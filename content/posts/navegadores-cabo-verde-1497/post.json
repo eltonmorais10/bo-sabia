@@ -1,0 +1,914 @@
+{
+  "slug": "navegadores-cabo-verde-1497",
+  "title": "8 navegadores famosos que passaram por Cabo Verde (1497–1922)",
+  "status": "draft",
+  "event": {
+    "date": "1497-07-27",
+    "place": "Santiago, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Colombo, Vasco da Gama ku Darwin pasá pa Cabo Verde, ma ka foi ês só! 🇨🇻\n\nGama (1497), Colombo (1498), Cabral (1500), Elcano (1522), Drake (1585), Cook (1772), Darwin (1832) ku Gago Coutinho ku Sacadura Cabral (1922) tudu fazê skala na nos ilhas. Na 1522, tripulason d'Elcano diskubri li ma ês tinha perdê un dia!",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "Gama (1497), Colombo (1498), Cabral (1500), Elcano (1522), Drake (1585), Cook (1772), Darwin (1832) e Gago Coutinho e Sacadura Cabral (1922) fizeram escala nas nossas ilhas. Em 1522, a tripulação de Elcano descobriu aqui que tinha perdido um dia!"
+    },
+    "en": {
+      "text": "Gama (1497), Columbus (1498), Cabral (1500), Elcano (1522), Drake (1585), Cook (1772), Darwin (1832) and Gago Coutinho and Sacadura Cabral (1922) all stopped in our islands. In 1522, Elcano's crew found out here that they had lost a day!"
+    }
+  },
+  "question": {
+    "kea": "Kal ki surprendê-bu más? Algen d'bo família ta lembrá d'un navio? Partilhá!",
+    "pt": "Qual te surpreendeu mais? Alguém da tua família se lembra de um navio? Partilha!",
+    "en": "Which surprised you most? Does anyone in your family remember a ship? Share!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "HistoriaDeCaboVerde",
+    "Navegadores"
+  ],
+  "facts": [
+    {
+      "claim": "A frota de Vasco da Gama fez a primeira paragem da viagem à Índia na ilha de Santiago, a 27 de julho de 1497 (fundeou na baía de Santa Maria para tomar carne, água e lenha).",
+      "sources": [
+        "gama-journal",
+        "marinha-gama"
+      ],
+      "notes": "Journal (trad. Ravenstein): \"The day after this, a Thursday [July 27], we arrived at the island of Samtiago [São Thiago], and joyfully anchored in the bay of Santa Maria, where we took on board meat, water and wood\" (o [July 27] é acrescento do tradutor). Marinha: \"A primeira paragem efetuada após a partida foi na ilha de Santiago a 27 de julho\"."
+    },
+    {
+      "claim": "Na terceira viagem (1498), Colombo chegou às ilhas de Cabo Verde a 27 de junho e partiu da Boa Vista a 5 de julho; ficou cerca de uma semana a abastecer-se de mantimentos e gado.",
+      "sources": [
+        "major-columbus",
+        "young-columbus"
+      ],
+      "notes": "Major: \"he steered for the Cape Verde Islands, which he reached on the 27th of June. On the 5th of July he left Boavista\". Young (cap. V, A Terceira Viagem, 1498): \"He stayed for about a week at the Cape Verde Islands, getting in provisions and cattle\". Regra 17: as fontes divergem quanto às ilhas visitadas (outras falam de Santiago); o carrossel diz só que partiu da Boa Vista."
+    },
+    {
+      "claim": "Na Boa Vista, Colombo observou os leprosos portugueses que ali iam em número para se curarem comendo a carne e banhando-se no sangue de tartarugas.",
+      "sources": [
+        "young-columbus",
+        "major-columbus"
+      ],
+      "notes": "Young: \"curiously observing the life of the Portuguese lepers who came in numbers to the island of Buenavista\" ... \"to be cured there by eating the flesh and bathing in the blood of turtles\". Major só confirma a partida da Boa Vista, não os leprosos: PEDIR 2.ª FONTE para este pormenor antes de usar em novo texto (no carrossel vai atribuído a Filson Young).",
+      "detail": true
+    },
+    {
+      "claim": "Em 1500, a frota de Cabral avistou as ilhas de Cabo Verde, mais precisamente São Nicolau, a 22 de março, a caminho do Brasil (só avistou).",
+      "sources": [
+        "caminha-1500",
+        "rfm-cabral"
+      ],
+      "notes": "Carta de Caminha: \"domingo XXIJ do dito mez, a as X oras pouco mais ou menos ouuemos vista das Ilhas do cabo verde a saber da Ilha de Sam njcolaao, segundo dito de Pero Escobar, piloto\". RFM: \"Avistaram Cabo Verde a 22 de março.\" A RFM diz que reabasteceram em São Nicolau; a carta só fala em avistar: o carrossel diz \"avistou\"."
+    },
+    {
+      "claim": "A 9 de julho de 1522, a nau Victoria (Elcano) fundeou em Ribeira Grande, Santiago; ali a tripulação percebeu que a sua data estava errada num dia (quarta para eles, quinta para os portugueses) e vários homens ficaram presos em terra.",
+      "sources": [
+        "pigafetta-bp",
+        "armada-elcano"
+      ],
+      "notes": "Blair & Robertson, vol. 34, sumário dos editores: \"Wednesday, July 9, reach Santiago... They are surprised to find themselves out one day in their reckoning\"; \"The boat with thirteen men returns once more, but the secret leaks out in part\". Blanco Núñez (Armada): \"el día 9 fondeó en el puerto de Río Grande (Ribeira Grande...) allí la expedición se dio cuenta de que la fecha que llevaba estaba equivocada en un día\"; \"En tierra quedaron presos trece hombres\". O número varia (12 ou 13, segundo outro artigo da Armada): o carrossel diz \"vários\". ATENÇÃO: o PDF da Armada não foi lido por mim (PDF digitalizado); o texto veio do extrato do motor de pesquisa. O Pigafetta foi lido só no sumário dos editores. Confirmar as duas páginas.",
+      "detail": true
+    },
+    {
+      "claim": "Em novembro de 1585, a frota de Francis Drake chegou a Santiago (ancorou entre a Praia e Santiago a 16) e saqueou a Ribeira Grande, então capital.",
+      "sources": [
+        "bigges-1589",
+        "uta-drake",
+        "atlas-drake"
+      ],
+      "notes": "Bigges: \"we descried the Island of Santiago. And in the evening we anchored the fleet between the town called the Playa or Praya and Santiago\" (dia 16). UTA: \"an attack by an English fleet commanded by Sir Francis Drake in November 1585\". Atlas of Mutual Heritage: Drake \"twice sacked the (then) capital Ribeira Grande in 1585\". O dia do saque varia (a Library of Congress, que não consegui abrir, diz 17 de novembro): o carrossel diz só novembro de 1585."
+    },
+    {
+      "claim": "Em agosto de 1772, na segunda viagem, James Cook ancorou em Port Praya, na ilha de St Jago (Santiago).",
+      "sources": [
+        "cook-1777",
+        "cooksoc"
+      ],
+      "notes": "Cook: \"On the 9th, at nine o'clock in the morning, we made the island of Bonavista [...] the same evening anchored in Port Praya in the island of St Jago\" (secção de agosto de 1772). Captain Cook Society: \"steer'd SSW, SW and WSW for the Island of St Jago\" e \"Port Praya Bay\". O dia varia (Cook escreve dia 10 à noite; a Sociedade fala de 12 de agosto para a Boa Vista): o carrossel diz \"1772\"."
+    },
+    {
+      "claim": "A 16 de janeiro de 1832, o Beagle, com Charles Darwin, ancorou em Porto Praya, em St Jago.",
+      "sources": [
+        "darwin-1845",
+        "darwin-diary"
+      ],
+      "notes": "Journal of Researches: \"On the 16th of January, 1832, we anchored at Porto Praya, in St. Jago, the chief island of the Cape de Verd archipelago.\" Diário: \"Monday 16th ... by about three we anchored in the bay of Porto Praya.\""
+    },
+    {
+      "claim": "Em 1922, na travessia aérea do Atlântico Sul, o Lusitânia de Gago Coutinho e Sacadura Cabral chegou ao Mindelo a 5 de abril e amarou na Praia a 17 de abril.",
+      "sources": [
+        "anacao-2022",
+        "fapesp-2022"
+      ],
+      "notes": "A Nação: \"O «Lusitânia» chegou ao Mindelo, a 05 de Abril de 1922\" e amararam na Praia \"a 17 de Abril\". FAPESP: \"Fizeram escalas nas ilhas Canárias e em Cabo Verde\". As duas são imprensa (aviso do validador): a página do Museu da Marinha (marinha-97) não fala de Cabo Verde."
+    }
+  ],
+  "sources": [
+    {
+      "id": "gama-journal",
+      "author": "E. G. Ravenstein (trad.)",
+      "title": "A Journal of the First Voyage of Vasco da Gama, 1497-1499",
+      "publisher": "Hakluyt Society, 1898 (Project Gutenberg #46440)",
+      "year": 1898,
+      "type": "académica",
+      "url": "https://www.gutenberg.org/cache/epub/46440/pg46440.txt",
+      "accessed": "2026-11-16",
+      "cite": "Journal of the First Voyage of Vasco da Gama (Hakluyt, 1898)"
+    },
+    {
+      "id": "marinha-gama",
+      "author": "Marinha Portuguesa / Biblioteca Central de Marinha",
+      "title": "525 anos da dobra do cabo da Boa Esperança, por Vasco da Gama, na viagem à Índia",
+      "publisher": "cultura.marinha.pt",
+      "type": "institucional",
+      "url": "https://cultura.marinha.pt/pt/biblioteca_web/multimedia_web/Paginas/525-dobra-cabo-boa-esperanca-vasco-da-gama.aspx",
+      "accessed": "2026-11-16",
+      "cite": "Marinha Portuguesa (525 anos da dobra do Cabo)"
+    },
+    {
+      "id": "major-columbus",
+      "author": "R. H. Major (ed.)",
+      "title": "Select Letters of Christopher Columbus",
+      "publisher": "Hakluyt Society (Project Gutenberg #77820)",
+      "type": "académica",
+      "url": "https://www.gutenberg.org/cache/epub/77820/pg77820.txt",
+      "accessed": "2026-11-16",
+      "cite": "Select Letters of Columbus (Hakluyt)"
+    },
+    {
+      "id": "young-columbus",
+      "author": "Filson Young",
+      "title": "Christopher Columbus and the New World of His Discovery, vol. 6",
+      "publisher": "Project Gutenberg #4113",
+      "year": 1906,
+      "type": "académica",
+      "url": "https://www.gutenberg.org/cache/epub/4113/pg4113.txt",
+      "accessed": "2026-11-16",
+      "cite": "Filson Young (1906)"
+    },
+    {
+      "id": "caminha-1500",
+      "author": "A. A. Baldaque da Silva",
+      "title": "O descobrimento do Brasil por Pedro Alvares Cabral, com a Carta de Caminha",
+      "publisher": "Project Gutenberg #35131",
+      "type": "académica",
+      "url": "https://www.gutenberg.org/cache/epub/35131/pg35131.txt",
+      "accessed": "2026-11-16",
+      "cite": "Carta de Caminha (ed. Baldaque da Silva)"
+    },
+    {
+      "id": "rfm-cabral",
+      "author": "RFM",
+      "title": "Chegada ao Brasil: acaso ou certeza",
+      "publisher": "rfm.pt",
+      "type": "imprensa",
+      "url": "https://rfm.pt/atualidade/10062/chegada-ao-brasil-acaso-ou-certeza",
+      "accessed": "2026-11-16",
+      "cite": "RFM (Chegada ao Brasil)"
+    },
+    {
+      "id": "pigafetta-bp",
+      "author": "Antonio Pigafetta (Blair & Robertson, eds.)",
+      "title": "Primo viaggio intorno al mondo, in The Philippine Islands 1493-1898, vol. 34",
+      "publisher": "Project Gutenberg #47927",
+      "type": "académica",
+      "url": "https://www.gutenberg.org/cache/epub/47927/pg47927.txt",
+      "accessed": "2026-11-16",
+      "notes": "Só o sumário dos editores foi lido; falta confirmar o texto de Pigafetta.",
+      "cite": "Pigafetta, Primo viaggio (Blair & Robertson)"
+    },
+    {
+      "id": "armada-elcano",
+      "author": "José María Blanco Núñez",
+      "title": "La vuelta por el Atlántico, la llegada a Sevilla de J.S. Elcano",
+      "publisher": "Armada Española, Cuadernos Monográficos do Instituto de Historia y Cultura Naval n.º 86",
+      "type": "institucional",
+      "url": "https://armada.defensa.gob.es/archivo/mardigitalrevistas/cuadernosihcn/86cuaderno/Cuaderno86Cap01.pdf",
+      "accessed": "2026-11-16",
+      "notes": "PDF digitalizado: o texto foi confirmado só pelo extrato do motor de pesquisa; confirmar na página.",
+      "cite": "Blanco Núñez (Armada Española)"
+    },
+    {
+      "id": "bigges-1589",
+      "author": "Walter Bigges",
+      "title": "A Summarie and True Discourse of Sir Francis Drakes West Indian Voyage",
+      "publisher": "Project Gutenberg #3334",
+      "year": 1589,
+      "type": "académica",
+      "url": "https://gutenberg.org/cache/epub/3334/pg3334.txt",
+      "accessed": "2026-11-16",
+      "cite": "Bigges (1589)"
+    },
+    {
+      "id": "uta-drake",
+      "author": "University of Texas at Arlington Libraries",
+      "title": "Drake's attack on Santiago, Cape Verde (Maps of Africa)",
+      "publisher": "UTA Special Collections",
+      "type": "académica",
+      "url": "https://mavmatrix.uta.edu/specialcollections_cartography_mapsofafrica/54",
+      "accessed": "2026-11-16",
+      "cite": "UTA Libraries (Maps of Africa)"
+    },
+    {
+      "id": "atlas-drake",
+      "author": "Atlas of Mutual Heritage",
+      "title": "Ribeira Grande (Cidade Velha)",
+      "publisher": "atlasofmutualheritage.nl",
+      "type": "académica",
+      "url": "https://atlasofmutualheritage.nl/en/id/10309",
+      "accessed": "2026-11-16",
+      "cite": "Atlas of Mutual Heritage"
+    },
+    {
+      "id": "cook-1777",
+      "author": "James Cook",
+      "title": "A Voyage Towards the South Pole and Round the World, vol. 1",
+      "publisher": "Project Gutenberg #15777",
+      "year": 1777,
+      "type": "académica",
+      "url": "https://www.gutenberg.org/cache/epub/15777/pg15777.txt",
+      "accessed": "2026-11-16",
+      "cite": "Cook (1777)"
+    },
+    {
+      "id": "cooksoc",
+      "author": "Captain Cook Society",
+      "title": "Resolution and Adventure Sail South (July–September 1772)",
+      "publisher": "captaincooksociety.com",
+      "type": "geral",
+      "url": "https://captaincooksociety.com/cooks-voyages/second-pacific-voyage/july-september-1772",
+      "accessed": "2026-11-16",
+      "cite": "Captain Cook Society"
+    },
+    {
+      "id": "darwin-1845",
+      "author": "Charles Darwin",
+      "title": "Journal of Researches, 2.ª ed., cap. I",
+      "publisher": "John Murray, 1845 (Darwin Online)",
+      "year": 1845,
+      "type": "académica",
+      "url": "https://darwin-online.org.uk/converted/published/1845_Beagle_F14/1845_Beagle_F14.html",
+      "accessed": "2026-11-16",
+      "cite": "Darwin, Journal of Researches (1845)"
+    },
+    {
+      "id": "darwin-diary",
+      "author": "Charles Darwin (ed. Keynes)",
+      "title": "Charles Darwin's Beagle Diary",
+      "publisher": "Cambridge University Press (Darwin Online)",
+      "type": "académica",
+      "url": "https://darwin-online.org.uk/converted/published/2001_KeynesBeagleDiary_F1925/2001_KeynesBeagleDiary_F1925.html",
+      "accessed": "2026-11-16",
+      "cite": "Darwin, Beagle Diary (ed. Keynes)"
+    },
+    {
+      "id": "anacao-2022",
+      "author": "A Nação",
+      "title": "Cabo Verde comemora centenário da Travessia Aérea do Atlântico Sul",
+      "publisher": "A Nação (Cabo Verde)",
+      "year": 2022,
+      "type": "imprensa",
+      "url": "https://www.anacao.cv/noticia/2022/04/26/cabo-verde-comemora-centenario-da-travessia-aerea-do-atlantico-sul/",
+      "accessed": "2026-11-16",
+      "cite": "A Nação (2022)"
+    },
+    {
+      "id": "fapesp-2022",
+      "author": "Revista Pesquisa FAPESP",
+      "title": "Um voo de 67 dias entre Lisboa e Recife",
+      "publisher": "Revista Pesquisa FAPESP",
+      "year": 2022,
+      "type": "imprensa",
+      "url": "https://revistapesquisa.fapesp.br/um-voo-de-67-dias-entre-lisboa-e-recife/",
+      "accessed": "2026-11-16",
+      "cite": "Pesquisa FAPESP (2022)"
+    }
+  ],
+  "images": [
+    {
+      "id": "darwin",
+      "commons": "File:Charles Darwin by G. Richmond.png",
+      "kind": "portrait",
+      "depicts": "Charles Darwin, aguarela de George Richmond",
+      "place": "Inglaterra",
+      "date": "fim dos anos 1830",
+      "focus": {
+        "x": 50,
+        "y": 25
+      },
+      "credit": {
+        "file": "darwin.png",
+        "author": "George Richmond",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_by_G._Richmond.png",
+        "originalDate": "Late 1830s",
+        "fetchedAt": "2026-11-16",
+        "width": 2340,
+        "height": 3131
+      }
+    },
+    {
+      "id": "praya-1777",
+      "commons": "File:Port Praya in the island St. Jago, one of the Cape de Verds. Published Feby. 1st., 1777 by Wm. Strahan in New Street (IA dr port-praya-in-the-island-st-jago-one-of-the-cape-de-verds-published-feby-00874070).jpg",
+      "kind": "period",
+      "depicts": "Porto da Praia, gravura do livro da 2.ª viagem de Cook",
+      "place": "Praia, ilha de Santiago",
+      "creditAs": "James Cook (gravura)",
+      "date": "1777",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "praya-1777.jpg",
+        "author": "Cook, James, 1728-1779",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_Praya_in_the_island_St._Jago,_one_of_the_Cape_de_Verds._Published_Feby._1st.,_1777_by_Wm._Strahan_in_New_Street_(IA_dr_port-praya-in-the-island-st-jago-one-of-the-cape-de-verds-published-feby-00874070).jpg",
+        "fetchedAt": "2026-11-16",
+        "width": 3420,
+        "height": 3756
+      }
+    },
+    {
+      "id": "gama",
+      "commons": "File:D. Vasco da Gama (Livro de Lisuarte de Abreu).jpg",
+      "kind": "portrait",
+      "depicts": "Retrato de Vasco da Gama no Livro de Lisuarte de Abreu",
+      "place": "Portugal",
+      "date": "c. 1560",
+      "focus": {
+        "x": 50,
+        "y": 30
+      },
+      "credit": {
+        "file": "gama.jpg",
+        "author": "Lisuarte de Abreu",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:D._Vasco_da_Gama_(Livro_de_Lisuarte_de_Abreu).jpg",
+        "originalDate": "circa 1560",
+        "fetchedAt": "2026-11-16",
+        "width": 1512,
+        "height": 2242
+      }
+    },
+    {
+      "id": "colombo",
+      "commons": "File:Portrait of a Man, Said to be Christopher Columbus (born about 1446, died 1506) MET DT369.jpg",
+      "kind": "portrait",
+      "depicts": "Retrato dito de Cristóvão Colombo, Sebastiano del Piombo (identificação não certa)",
+      "place": "Itália",
+      "date": "1519",
+      "focus": {
+        "x": 50,
+        "y": 30
+      },
+      "credit": {
+        "file": "colombo.jpg",
+        "author": "Sebastiano del Piombo",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man,_Said_to_be_Christopher_Columbus_(born_about_1446,_died_1506)_MET_DT369.jpg",
+        "originalDate": "1519",
+        "fetchedAt": "2026-11-16",
+        "width": 3064,
+        "height": 3714
+      }
+    },
+    {
+      "id": "elcano",
+      "commons": "File:Juan Sebastián Elcano (Museo Naval de Madrid) 01.jpg",
+      "kind": "portrait",
+      "depicts": "Juan Sebastián Elcano, Museo Naval de Madrid",
+      "place": "Espanha",
+      "date": "século XIX",
+      "focus": {
+        "x": 50,
+        "y": 30
+      },
+      "credit": {
+        "file": "elcano.jpg",
+        "author": "Anónimo",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juan_Sebasti%C3%A1n_Elcano_(Museo_Naval_de_Madrid)_01.jpg",
+        "originalDate": "Siglo XIX",
+        "fetchedAt": "2026-11-16",
+        "width": 1828,
+        "height": 2323
+      }
+    },
+    {
+      "id": "drake",
+      "commons": "File:Sir Francis Drake, 1540-96 RMG BHC2662.tiff",
+      "kind": "portrait",
+      "depicts": "Francis Drake por Marcus Gheeraerts, o Jovem, Royal Museums Greenwich",
+      "place": "Inglaterra",
+      "date": "1591",
+      "focus": {
+        "x": 50,
+        "y": 30
+      },
+      "credit": {
+        "file": "drake.jpg",
+        "author": "Marcus Gheeraerts the Younger",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_Francis_Drake,_1540-96_RMG_BHC2662.tiff",
+        "originalDate": "1591",
+        "fetchedAt": "2026-11-16",
+        "width": 5002,
+        "height": 6317
+      }
+    },
+    {
+      "id": "cook",
+      "commons": "File:Captain James Cook, 1728-79 RMG BHC2628.tiff",
+      "kind": "portrait",
+      "depicts": "James Cook por Nathaniel Dance-Holland, Royal Museums Greenwich",
+      "place": "Inglaterra",
+      "date": "1776",
+      "focus": {
+        "x": 50,
+        "y": 30
+      },
+      "credit": {
+        "file": "cook.jpg",
+        "author": "Nathaniel Dance-Holland",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Captain_James_Cook,_1728-79_RMG_BHC2628.tiff",
+        "originalDate": "1776",
+        "fetchedAt": "2026-11-16",
+        "width": 6131,
+        "height": 7692
+      }
+    },
+    {
+      "id": "gago-sacadura",
+      "commons": "File:Gago Coutinho e Sacadura Cabral.jpg",
+      "kind": "period",
+      "depicts": "Sacadura Cabral e Gago Coutinho no Lusitânia",
+      "place": "Portugal",
+      "creditAs": "João Carvalho",
+      "date": "1922",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "gago-sacadura.jpg",
+        "author": "The original uploader was João Carvalho at Portuguese Wikipedia .",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gago_Coutinho_e_Sacadura_Cabral.jpg",
+        "originalDate": "28 May 2005 (original upload date)",
+        "fetchedAt": "2026-11-16",
+        "width": 2183,
+        "height": 1460
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Ês navegador famoso tud pasá pa Cabo Verde! Na 1497, Vasco da Gama parô na Santiago, a kaminhu d'Índia. Na 1498, Colombo pasá uma simana na ilhas e sai da Boa Vista. Na 1500, frota d'Cabral oiá São Nicolau, a kaminhu d'Brasil. Na 1522, nau Victoria d'Elcano parô na Ribeira Grande, na volta ao mundo: tripulason diskubri ma ês tinha perdê un dia, e uns omi fká prezu na tera. Despôs Drake saquiá Ribeira Grande (1585), Cook ankrá na Praia (1772), Darwin tanbê (1832), e Gago Coutinho ku Sacadura Cabral parô na Mindelo ku na Praia (1922). Guardá ês post pa bô mostrá algen!",
+    "pt": "Sabias que alguns dos navegadores mais famosos da história passaram por Cabo Verde? Vasco da Gama fez a primeira paragem da viagem à Índia em Santiago, a 27 de julho de 1497. Colombo passou cerca de uma semana nas ilhas em 1498 e partiu da Boa Vista (as fontes divergem quanto às ilhas visitadas). A frota de Pedro Álvares Cabral avistou São Nicolau a 22 de março de 1500, a caminho do Brasil. Em 1522, a nau Victoria, de Elcano, parou na Ribeira Grande, na volta ao mundo: foi lá que perceberam que tinham 'perdido' um dia no calendário, e vários homens ficaram presos em terra. Depois vieram Francis Drake, que saqueou a Ribeira Grande em novembro de 1585, James Cook (1772), Charles Darwin (16 de janeiro de 1832) e Gago Coutinho e Sacadura Cabral, que em 1922 pararam no Mindelo (5 de abril) e na Praia (17 de abril). Guarda este post para mostrar a alguém!",
+    "invite": {
+      "kea": "Si algen d'bo família ta lembrá d'un navio o d'un viajante famoso, si bo ten fotografia o história, partilhá ku nos na komentáriu.",
+      "pt": "Se alguém da tua família se lembra de um navio ou de um viajante famoso, se tens fotografias ou histórias, partilha connosco nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1078,
+      "reach": 693,
+      "likes": 6,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 289,
+      "reach": 126,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1136,
+      "reach": 730,
+      "likes": 10,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 310,
+      "reach": 142,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1155,
+      "reach": 740,
+      "likes": 10,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 329,
+      "reach": 153,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1162,
+      "reach": 746,
+      "likes": 10,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 335,
+      "reach": 158,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1169,
+      "reach": 747,
+      "likes": 10,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 348,
+      "reach": 161,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1175,
+      "reach": 747,
+      "likes": 10,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 355,
+      "reach": 164,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1179,
+      "reach": 750,
+      "likes": 10,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 369,
+      "reach": 173,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1194,
+      "reach": 759,
+      "likes": 10,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 376,
+      "reach": 176,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1195,
+      "reach": 759,
+      "likes": 10,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 382,
+      "reach": 177,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1196,
+      "reach": 759,
+      "likes": 10,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 385,
+      "reach": 178,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1196,
+      "reach": 759,
+      "likes": 10,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 392,
+      "reach": 179,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1199,
+      "reach": 762,
+      "likes": 10,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 392,
+      "reach": 179,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1201,
+      "reach": 762,
+      "likes": 10,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 392,
+      "reach": 179,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1204,
+      "reach": 763,
+      "likes": 10,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 396,
+      "reach": 182,
+      "followersGained": 1,
+      "likes": 15,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1204,
+      "reach": 763,
+      "likes": 10,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 396,
+      "reach": 182,
+      "followersGained": 1,
+      "likes": 15,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122120947005510288",
+      "kind": "carousel",
+      "views": 1226,
+      "reach": 775,
+      "likes": 10,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18149474002657134",
+      "kind": "carousel",
+      "views": 397,
+      "reach": 183,
+      "followersGained": 1,
+      "likes": 15,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122120947005510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122120947005510288",
+      "publishedAt": "2026-11-21T10:00:24+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18149474002657134",
+      "permalink": "https://www.instagram.com/p/Df_93OtAu1D/",
+      "publishedAt": "2026-11-21T10:00:38+0000"
+    }
+  ]
+}

@@ -1,0 +1,1408 @@
+{
+  "slug": "coutinho-cabral-1922",
+  "title": "A primeira travessia aérea do Atlântico Sul passou por Cabo Verde (1922)",
+  "status": "draft",
+  "event": {
+    "date": "1922-04-05",
+    "place": "Mindelo (São Vicente) e Praia (Santiago), Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0,
+    "tempo": 1.1,
+    "maxPause": 0.3
+  },
+  "script": [
+    {
+      "id": "s1",
+      "text": "[excited] O primeiro voo a atravessar o Atlântico Sul... parou em Mindelo!",
+      "image": "vitral",
+      "overlays": [
+        {
+          "type": "pin",
+          "at": "Mindelo",
+          "label": "Mindelo"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "[fast-paced] Mil novecentos e vinte e dois. Sacadura Cabral e Gago Coutinho saem de Lisboa num pequeno hidroavião, rumo ao Rio!",
+      "image": "lisboa-1922",
+      "transition": "whip",
+      "overlays": [
+        {
+          "type": "badge",
+          "at": "Mil",
+          "text": "1922"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "[warmly] Em Mindelo, ficam quase duas semanas a reparar o avião.",
+      "image": "monte-cara",
+      "transition": "slide",
+      "overlays": [
+        {
+          "type": "route",
+          "at": "Mindelo",
+          "route": "atlantico-sul-1922",
+          "to": "mindelo",
+          "from": "lisboa"
+        },
+        {
+          "type": "badge",
+          "at": "duas",
+          "text": "12 dias"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "[dramatic] Depois, da Praia, saltam para o oceano.",
+      "image": "praia-bateria",
+      "transition": "zoom",
+      "overlays": [
+        {
+          "type": "route",
+          "at": "Praia",
+          "route": "atlantico-sul-1922",
+          "to": "praia",
+          "from": "mindelo"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Mil seiscentos e oitenta quilómetros sem terra à vista... guiados pelos astros, com um sextante adaptado por Gago Coutinho.",
+      "image": "coutinho",
+      "transition": "flash",
+      "overlays": [
+        {
+          "type": "counter",
+          "at": "Mil",
+          "to": 1680,
+          "suffix": " km"
+        },
+        {
+          "type": "icon",
+          "at": "sextante",
+          "name": "star",
+          "label": "sextante"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "[tense] Chegam aos Penedos com dois ou três litros de gasolina! [gasps] Mas uma onda parte um flutuador... e o avião afunda.",
+      "image": "penedos",
+      "transition": "whip",
+      "overlays": [
+        {
+          "type": "route",
+          "at": "Penedos",
+          "route": "atlantico-sul-1922",
+          "to": "penedos",
+          "from": "praia"
+        },
+        {
+          "type": "icon",
+          "at": "litros",
+          "name": "fuel",
+          "label": "2–3 litros"
+        },
+        {
+          "type": "icon",
+          "at": "onda",
+          "name": "wave"
+        },
+        {
+          "type": "icon",
+          "at": "afunda",
+          "name": "cross"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "[serious] Um segundo avião também cai ao mar. [excited] Só o terceiro chega ao Rio, a dezassete de junho!",
+      "image": "rio-1922",
+      "transition": "slide",
+      "overlays": [
+        {
+          "type": "planes",
+          "at": "segundo",
+          "lost": 2
+        },
+        {
+          "type": "badge",
+          "at": "dezassete",
+          "text": "17 junho"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "[proudly] E Cabo Verde fez parte desta história.",
+      "image": "mindelo-1905",
+      "transition": "zoom"
+    },
+    {
+      "id": "s9",
+      "text": "[cheerfully] Segue o Bô Sabia, Cabo Verde, para mais!",
+      "cta": true
+    }
+  ],
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Primer voo ke travesá Atlântic Sul parâ na Mindelo 🇨🇻\n\n🇨🇻\nNa 1922, Sacadura Cabral ke Gago Coutinho faze primer travesia d'Atlântic Sul d'avion. Hidroavion Lusitânia mará na baía d'Mindelo dia 5 d'abril e el fká kuaze dos semana na Soncente, ta konsertá. D'Praia, ultima eskala, el voá 1680 km té Penedos d'São Pedro e São Paulo, ta guía pa strela e pa sol. El afundá ora k'el mará. Un segund avion tambê kai na mar; só terseru, Santa Cruz, txegá na Rio, dia 17 d'junh.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nEm 1922, Sacadura Cabral e Gago Coutinho fizeram a primeira travessia aérea do Atlântico Sul. O hidroavião Lusitânia amarou em Mindelo a 5 de abril e ficou quase duas semanas em São Vicente, em reparações. Da Praia, a última escala, voou 1680 km até aos Penedos de São Pedro e São Paulo, guiado pelos astros. Afundou-se ao amarar. Um segundo avião também caiu ao mar; só o terceiro, o Santa Cruz, chegou ao Rio, a 17 de junho."
+    },
+    "en": {
+      "text": "🇬🇧\nIn 1922, Sacadura Cabral and Gago Coutinho made the first flight across the South Atlantic. Their seaplane, the Lusitânia, landed in Mindelo on 5 April and spent almost two weeks in São Vicente for repairs. From Praia, its last stop, it flew 1,680 km to the St Peter and St Paul Rocks using celestial navigation. It sank on landing. A second plane was also lost at sea; only the third, the Santa Cruz, reached Rio, on 17 June."
+    }
+  },
+  "question": {
+    "kea": "Bo tava ta sabê ma Mindelo fazê parte d'es viagem?",
+    "pt": "Sabias que Mindelo fez parte desta viagem?",
+    "en": "Did you know Mindelo was part of this flight?"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Mindelo",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "Em 1922 Sacadura Cabral e Gago Coutinho fizeram a primeira travessia aérea do Atlântico Sul: partiram de Lisboa a 30 de março no hidroavião Lusitânia, rumo ao Rio de Janeiro.",
+      "sources": [
+        "marinha-97",
+        "fapesp-2022",
+        "historynet-2019"
+      ]
+    },
+    {
+      "claim": "O Lusitânia amarou em São Vicente (Mindelo) a 5 de abril de 1922, vindo de Gando (Gran Canaria).",
+      "sources": [
+        "rm-1972",
+        "bispo-2022"
+      ]
+    },
+    {
+      "claim": "Ficou em São Vicente até 17 de abril (quase duas semanas), em reparações e manutenção.",
+      "sources": [
+        "rm-1972",
+        "bispo-2022",
+        "anacao-2022",
+        "bcm-gac"
+      ],
+      "notes": "A HistoryNet atribui a demora ao mau tempo."
+    },
+    {
+      "claim": "A 17 de abril passou de São Vicente para a Praia (Santiago), última escala antes da etapa oceânica; partiu da Praia a 18 de abril.",
+      "sources": [
+        "rm-1972",
+        "bispo-2022",
+        "daroz-2022"
+      ]
+    },
+    {
+      "claim": "A etapa Praia–Penedos de São Pedro e São Paulo tinha cerca de 1680 km, toda sobre o mar.",
+      "sources": [
+        "bispo-2022",
+        "fapesp-2022"
+      ]
+    },
+    {
+      "claim": "A navegação foi feita pelos astros, com um sextante adaptado por Gago Coutinho (com horizonte artificial).",
+      "sources": [
+        "fapesp-2022",
+        "historynet-2019",
+        "bcm-gac"
+      ]
+    },
+    {
+      "claim": "Chegaram aos Penedos ao fim de cerca de 11 horas, com dois ou três litros de gasolina.",
+      "sources": [
+        "fapesp-2022",
+        "bispo-2022"
+      ]
+    },
+    {
+      "claim": "Ao amarar no mar agitado, uma onda partiu um flutuador e o Lusitânia afundou-se.",
+      "sources": [
+        "fapesp-2022",
+        "bcm-gac"
+      ]
+    },
+    {
+      "claim": "O segundo hidroavião (Fairey n.º 16) caiu ao mar por avaria no motor.",
+      "sources": [
+        "ctt-2022",
+        "museu-marinha-en",
+        "historynet-2019"
+      ]
+    },
+    {
+      "claim": "O terceiro hidroavião, o Santa Cruz, chegou ao Rio de Janeiro a 17 de junho de 1922.",
+      "sources": [
+        "museu-marinha-en",
+        "fapesp-2022",
+        "historynet-2019"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "marinha-97",
+      "author": "Direção Cultural da Marinha / Museu de Marinha",
+      "title": "1.ª Travessia Aérea do Atlântico Sul | 97 anos",
+      "publisher": "Marinha Portuguesa",
+      "year": 2019,
+      "type": "institucional",
+      "url": "https://cultura.marinha.pt/pt/museumarinha_web/multimedia_web/Paginas/travessia-atlantico-sul-97-anos.aspx",
+      "accessed": "2026-10-20",
+      "cite": "Museu de Marinha"
+    },
+    {
+      "id": "museu-marinha-en",
+      "author": "Museu de Marinha",
+      "title": "Naval Aviation – First Air Crossing of the South Atlantic",
+      "publisher": "Marinha Portuguesa",
+      "type": "institucional",
+      "url": "https://cultura.marinha.pt/en/museumarinha_web/exposicoes_web/pavilhao-galeotas/Pages/aviacao-naval-travessia-aerea-atlantico.aspx",
+      "accessed": "2026-10-20",
+      "cite": "Museu de Marinha"
+    },
+    {
+      "id": "fapesp-2022",
+      "author": "Carlos Fioravanti",
+      "title": "Um voo de 67 dias entre Lisboa e Recife",
+      "publisher": "Revista Pesquisa FAPESP",
+      "year": 2022,
+      "type": "imprensa",
+      "url": "https://revistapesquisa.fapesp.br/um-voo-de-67-dias-entre-lisboa-e-recife/",
+      "accessed": "2026-10-20",
+      "cite": "Pesquisa FAPESP (2022)"
+    },
+    {
+      "id": "historynet-2019",
+      "author": "Derek O'Connor",
+      "title": "Forgotten First Flight Across the South Atlantic",
+      "publisher": "HistoryNet / Aviation History",
+      "year": 2019,
+      "type": "imprensa",
+      "url": "https://historynet.com/forgotten-transatlantic-odyssey-cabral-and-coutinho/",
+      "accessed": "2026-10-20",
+      "cite": "HistoryNet (2019)"
+    },
+    {
+      "id": "ctt-2022",
+      "author": "CTT / Comissão Aeronaval 100TAAS",
+      "title": "Pagela – 1.ª Travessia Aérea do Atlântico Sul",
+      "publisher": "CTT Correios de Portugal",
+      "year": 2022,
+      "type": "institucional",
+      "url": "https://ctt.pt/contentAsset/raw-data/c5701c85-424a-4675-9fb7-6ea52c43e600/ficheiro/7f3d3be9-0969-44ac-921b-80dd3ce87e2c/export/Pagela_travessia_do_atlantico_WEB.pdf",
+      "accessed": "2026-10-20",
+      "cite": "CTT (2022)"
+    },
+    {
+      "id": "bispo-2022",
+      "author": "António de Jesus Bispo",
+      "title": "Algumas Notas sobre a Primeira Travessia Aérea do Atlântico Sul",
+      "publisher": "Revista Militar n.º 2644",
+      "year": 2022,
+      "type": "académica",
+      "url": "https://www.revistamilitar.pt/artigo/1634",
+      "accessed": "2026-10-20",
+      "cite": "Revista Militar (1972, 2022)"
+    },
+    {
+      "id": "rm-1972",
+      "author": "Revista Militar",
+      "title": "Cinquentenário da I Travessia Aérea do Atlântico-Sul",
+      "publisher": "Revista Militar n.º 6",
+      "year": 1972,
+      "type": "académica",
+      "url": "https://www.revistamilitar.pt/artigo/1642",
+      "accessed": "2026-10-20",
+      "cite": "Revista Militar (1972, 2022)"
+    },
+    {
+      "id": "daroz-2022",
+      "author": "Carlos Roberto Carvalho Daróz",
+      "title": "A inédita travessia aérea Lisboa-Rio de Janeiro de 1922: uma visão brasileira pelo olhar da imprensa",
+      "publisher": "Revista Militar n.º 2644",
+      "year": 2022,
+      "type": "académica",
+      "url": "https://www.revistamilitar.pt/artigo/1636",
+      "accessed": "2026-10-20",
+      "cite": "Revista Militar (1972, 2022)"
+    },
+    {
+      "id": "bcm-gac",
+      "author": "Biblioteca Central de Marinha",
+      "title": "The First South Atlantic Air Crossing",
+      "publisher": "Google Arts & Culture",
+      "type": "institucional",
+      "url": "https://artsandculture.google.com/story/the-first-south-atlantic-air-crossing/PAXhu_v4PBXHRA",
+      "accessed": "2026-10-20",
+      "cite": "Biblioteca Central de Marinha"
+    },
+    {
+      "id": "anacao-2022",
+      "author": "A Nação",
+      "title": "Cabo Verde comemora centenário da Travessia Aérea do Atlântico Sul",
+      "publisher": "A Nação (Cabo Verde)",
+      "year": 2022,
+      "type": "imprensa",
+      "url": "https://www.anacao.cv/noticia/2022/04/26/cabo-verde-comemora-centenario-da-travessia-aerea-do-atlantico-sul/",
+      "accessed": "2026-10-20",
+      "cite": "A Nação (2022)"
+    }
+  ],
+  "images": [
+    {
+      "id": "vitral",
+      "commons": "File:Vitral (Pedro Álvares Cabral, Gago Coutinho e Sacadura Cabral), Sociedade de Geografia de Lisboa.png",
+      "kind": "period",
+      "depicts": "Vitral comemorativo da travessia, Sociedade de Geografia de Lisboa",
+      "place": "Lisboa",
+      "date": "1922",
+      "focus": {
+        "x": 50,
+        "y": 40
+      },
+      "creditAs": "Ricardo Leone",
+      "credit": {
+        "file": "vitral.png",
+        "author": "Ricardo Leone",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vitral_(Pedro_%C3%81lvares_Cabral,_Gago_Coutinho_e_Sacadura_Cabral),_Sociedade_de_Geografia_de_Lisboa.png",
+        "originalDate": "1922",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "lisboa-1922",
+      "commons": "File:Gago Coutinho e Sacadura Cabral.jpg",
+      "kind": "period",
+      "depicts": "Sacadura Cabral e Gago Coutinho no Lusitânia, partida de Lisboa",
+      "place": "Lisboa",
+      "date": "1922",
+      "focus": {
+        "x": 45,
+        "y": 40
+      },
+      "creditAs": "autor desconhecido",
+      "credit": {
+        "file": "lisboa-1922.jpg",
+        "author": "The original uploader was João Carvalho at Portuguese Wikipedia .",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gago_Coutinho_e_Sacadura_Cabral.jpg",
+        "originalDate": "28 May 2005 (original upload date)",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "monte-cara",
+      "commons": "File:Monte cara.JPG",
+      "kind": "modern",
+      "depicts": "Monte Cara visto da baía de Mindelo",
+      "place": "Mindelo, São Vicente",
+      "date": "2012",
+      "focus": {
+        "x": 55,
+        "y": 45
+      },
+      "creditAs": "Cuenqui",
+      "credit": {
+        "file": "monte-cara.jpg",
+        "author": "Cuenqui",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_cara.JPG",
+        "originalDate": "2012-11-08 15:03:20",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "praia-bateria",
+      "commons": "File:Cabo Verde - S. Thiago - Bateria, asset Z1i9ncgAUCoR6bFDPwwXQMO4.jpg",
+      "kind": "period",
+      "depicts": "Bateria de canhões no Plateau, Praia (postal)",
+      "place": "Praia, Santiago",
+      "date": "antes de 1930",
+      "crop": {
+        "x": 0,
+        "y": 10,
+        "w": 100,
+        "h": 90
+      },
+      "focus": {
+        "x": 35,
+        "y": 55
+      },
+      "creditAs": "postal, MAS Antuérpia",
+      "credit": {
+        "file": "praia-bateria.jpg",
+        "author": "Unknown author Unknown author",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabo_Verde_-_S._Thiago_-_Bateria,_asset_Z1i9ncgAUCoR6bFDPwwXQMO4.jpg",
+        "originalDate": "Unknown date",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "coutinho",
+      "commons": "File:Gago Coutinho e Sacadura Cabral.jpg",
+      "kind": "period",
+      "depicts": "Gago Coutinho, navegador, no Lusitânia",
+      "place": "Lisboa",
+      "date": "1922",
+      "crop": {
+        "x": 44,
+        "y": 0,
+        "w": 42,
+        "h": 100
+      },
+      "focus": {
+        "x": 50,
+        "y": 40
+      },
+      "creditAs": "autor desconhecido",
+      "credit": {
+        "file": "coutinho.jpg",
+        "author": "The original uploader was João Carvalho at Portuguese Wikipedia .",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gago_Coutinho_e_Sacadura_Cabral.jpg",
+        "originalDate": "28 May 2005 (original upload date)",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "penedos",
+      "commons": "File:Atobás no rochedo Arquipélago de São Pedro e São Paulo.jpg",
+      "kind": "modern",
+      "depicts": "Penedos de São Pedro e São Paulo",
+      "place": "Arquipélago de São Pedro e São Paulo",
+      "date": "2017",
+      "focus": {
+        "x": 38,
+        "y": 50
+      },
+      "creditAs": "Canindé Soares",
+      "credit": {
+        "file": "penedos.jpg",
+        "author": "Canindé Soares",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atob%C3%A1s_no_rochedo_Arquip%C3%A9lago_de_S%C3%A3o_Pedro_e_S%C3%A3o_Paulo.jpg",
+        "originalDate": "2017-06-24 13:44:49",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "rio-1922",
+      "commons": "File:Recepção de Gago Coutinho e Sacadura Cabral (007ALA098).jpg",
+      "kind": "period",
+      "depicts": "Receção aos aviadores na baía de Guanabara, Rio de Janeiro",
+      "place": "Rio de Janeiro",
+      "date": "1922",
+      "crop": {
+        "x": 35,
+        "y": 3,
+        "w": 34,
+        "h": 94
+      },
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Instituto Moreira Salles",
+      "credit": {
+        "file": "rio-1922.jpg",
+        "author": "Núcleo de digitalização / IMS",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Recep%C3%A7%C3%A3o_de_Gago_Coutinho_e_Sacadura_Cabral_(007ALA098).jpg",
+        "originalDate": "between circa 1916 and circa 1926",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "mindelo-1905",
+      "commons": "File:JRD - Mindelo, Washington Head, S. Vicente, Cabo Verde.jpg",
+      "kind": "period",
+      "depicts": "Mindelo e a baía do Porto Grande (postal)",
+      "place": "Mindelo, São Vicente",
+      "date": "1905",
+      "crop": {
+        "x": 2,
+        "y": 2,
+        "w": 96,
+        "h": 80
+      },
+      "focus": {
+        "x": 55,
+        "y": 40
+      },
+      "creditAs": "postal, col. Jill R. Dias",
+      "credit": {
+        "file": "mindelo-1905.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_Mindelo,_Washington_Head,_S._Vicente,_Cabo_Verde.jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-10-20"
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 288,
+      "reach": 219,
+      "avgWatchTimeSec": 14.2,
+      "retention3s": 42.5,
+      "likes": 12,
+      "comments": 5,
+      "saves": 1,
+      "shares": 1,
+      "skipRate": 57.5
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2391,
+      "avgWatchTimeSec": 12.5,
+      "followersGained": 10,
+      "likes": 38,
+      "comments": 2,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 316,
+      "reach": 241,
+      "avgWatchTimeSec": 14.4,
+      "retention3s": 45,
+      "likes": 12,
+      "comments": 5,
+      "saves": 1,
+      "shares": 1,
+      "skipRate": 55
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2397,
+      "avgWatchTimeSec": 12.5,
+      "followersGained": 10,
+      "likes": 38,
+      "comments": 2,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 320,
+      "reach": 243,
+      "avgWatchTimeSec": 14.4,
+      "retention3s": 45.7,
+      "likes": 12,
+      "comments": 5,
+      "saves": 1,
+      "shares": 1,
+      "skipRate": 54.3
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2443,
+      "avgWatchTimeSec": 12.9,
+      "followersGained": 10,
+      "likes": 38,
+      "comments": 2,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 358,
+      "reach": 278,
+      "avgWatchTimeSec": 16,
+      "retention3s": 49.3,
+      "likes": 13,
+      "comments": 5,
+      "saves": 1,
+      "shares": 1,
+      "skipRate": 50.7
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2521,
+      "avgWatchTimeSec": 13.1,
+      "followersGained": 10,
+      "likes": 41,
+      "comments": 2,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 489,
+      "reach": 379,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 57.4,
+      "likes": 19,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 42.6
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2558,
+      "avgWatchTimeSec": 13.3,
+      "followersGained": 10,
+      "likes": 42,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 533,
+      "reach": 414,
+      "avgWatchTimeSec": 18.6,
+      "retention3s": 58.3,
+      "likes": 22,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41.7
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2581,
+      "avgWatchTimeSec": 13.4,
+      "followersGained": 10,
+      "likes": 43,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 550,
+      "reach": 431,
+      "avgWatchTimeSec": 18.6,
+      "retention3s": 58.7,
+      "likes": 24,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41.3
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2594,
+      "avgWatchTimeSec": 13.4,
+      "followersGained": 10,
+      "likes": 43,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 572,
+      "reach": 449,
+      "avgWatchTimeSec": 18.5,
+      "retention3s": 59,
+      "likes": 26,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2666,
+      "avgWatchTimeSec": 13.6,
+      "followersGained": 11,
+      "likes": 45,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 576,
+      "reach": 450,
+      "avgWatchTimeSec": 18.5,
+      "retention3s": 58.7,
+      "likes": 26,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41.3
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2676,
+      "avgWatchTimeSec": 13.7,
+      "followersGained": 12,
+      "likes": 45,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 577,
+      "reach": 450,
+      "avgWatchTimeSec": 18.5,
+      "retention3s": 58.7,
+      "likes": 26,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41.3
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2684,
+      "avgWatchTimeSec": 13.7,
+      "followersGained": 12,
+      "likes": 45,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 581,
+      "reach": 451,
+      "avgWatchTimeSec": 18.5,
+      "retention3s": 59,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2691,
+      "avgWatchTimeSec": 13.7,
+      "followersGained": 12,
+      "likes": 45,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 597,
+      "reach": 464,
+      "avgWatchTimeSec": 18.7,
+      "retention3s": 59,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2755,
+      "avgWatchTimeSec": 14,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 599,
+      "reach": 468,
+      "avgWatchTimeSec": 18.7,
+      "retention3s": 59,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2758,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.7,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 599,
+      "reach": 468,
+      "avgWatchTimeSec": 18.7,
+      "retention3s": 59,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2768,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.6,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 599,
+      "reach": 468,
+      "avgWatchTimeSec": 18.7,
+      "retention3s": 59,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2769,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.6,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 599,
+      "reach": 468,
+      "avgWatchTimeSec": 18.7,
+      "retention3s": 59,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2779,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.6,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 602,
+      "reach": 469,
+      "avgWatchTimeSec": 19,
+      "retention3s": 59.1,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 40.9
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2787,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.7,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 606,
+      "reach": 470,
+      "avgWatchTimeSec": 19,
+      "retention3s": 59.2,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 40.8
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2794,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.7,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 608,
+      "reach": 473,
+      "avgWatchTimeSec": 19,
+      "retention3s": 58.9,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41.1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2803,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.8,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 608,
+      "reach": 473,
+      "avgWatchTimeSec": 19,
+      "retention3s": 58.9,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41.1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2805,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.7,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 608,
+      "reach": 473,
+      "avgWatchTimeSec": 19,
+      "retention3s": 58.9,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41.1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2807,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.7,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 610,
+      "reach": 475,
+      "avgWatchTimeSec": 18.9,
+      "retention3s": 58.7,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41.3
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2807,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.7,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 610,
+      "reach": 475,
+      "avgWatchTimeSec": 18.9,
+      "retention3s": 58.7,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41.3
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2808,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.7,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 610,
+      "reach": 475,
+      "avgWatchTimeSec": 18.9,
+      "retention3s": 58.7,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41.3
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2810,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.7,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 611,
+      "reach": 476,
+      "avgWatchTimeSec": 18.9,
+      "retention3s": 58.6,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41.4
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2819,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.7,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 613,
+      "reach": 476,
+      "avgWatchTimeSec": 19,
+      "retention3s": 58.6,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41.4
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2824,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 58.8,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17946422781344794",
+      "kind": "reel",
+      "views": 622,
+      "reach": 483,
+      "avgWatchTimeSec": 18.9,
+      "retention3s": 59,
+      "likes": 27,
+      "comments": 5,
+      "saves": 1,
+      "shares": 80,
+      "skipRate": 41
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1801027804469079",
+      "kind": "reel",
+      "views": 2860,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.6,
+      "retention10s": 59,
+      "followersGained": 12,
+      "likes": 46,
+      "comments": 2,
+      "shares": 9
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "NG6lNzofznk",
+      "permalink": "https://www.youtube.com/shorts/NG6lNzofznk",
+      "publishedAt": "2026-11-17T12:59:52.009Z"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "17946422781344794",
+      "permalink": "https://www.instagram.com/reel/Dets8Cvg6ri/",
+      "publishedAt": "2026-10-20T11:18:25+0000"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "1801027804469079",
+      "permalink": "https://www.facebook.com/reel/1801027804469079/",
+      "publishedAt": "2026-10-22T06:34:14+0000"
+    }
+  ]
+}

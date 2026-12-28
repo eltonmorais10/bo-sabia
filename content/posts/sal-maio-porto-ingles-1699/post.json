@@ -1,0 +1,991 @@
+{
+  "slug": "sal-maio-porto-ingles-1699",
+  "title": "O sal do Maio e o Porto Inglês (1699)",
+  "status": "draft",
+  "event": {
+    "date": "1699-02-11",
+    "place": "Porto Inglês (Mayo Road), ilha do Maio, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bo sabia ma tinha ano ki kuaze CEM navio inglês ta bem karregá sal na ilha di Maio? 🇨🇻\n\n🇨🇻\nÉ pur isso ki vila txoma Porto Inglês! Na 1699, William Dampier kontá ma ilhéu ta levá sal pa praia na lombo di burro, pagadu ku kumida, un poku di dinher y ropa bédju. Na 1715: 90 navio, kuaze 17 mil tonelada, pa salgá bakaliau na Terra Nova. Oji inda ta tirá sal na mon.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nHouve anos em que perto de CEM navios ingleses carregavam sal na ilha do Maio. Daí o nome Porto Inglês! Em 1699, William Dampier contou que os ilhéus levavam o sal à praia no lombo dos burros, pagos com comida, algum dinheiro e roupa velha. Em 1715: 90 navios e quase 17 mil toneladas, para salgar bacalhau na Terra Nova. Hoje ainda se tira sal à mão."
+    },
+    "en": {
+      "text": "🇬🇧\nSome years, close to ONE HUNDRED English ships loaded salt on Maio. Hence Porto Inglês! In 1699 William Dampier wrote that islanders carried the salt to the beach on donkeys, paid in food, some money and old clothes. In 1715: 90 ships and almost 17,000 tons, to cure cod in Newfoundland. Salt is still harvested by hand today."
+    }
+  },
+  "question": {
+    "kea": "Bo família é di Maio? Algen trabadjá na salina? Partilhá memória y foto!",
+    "pt": "A tua família é do Maio? Alguém trabalhou nas salinas? Partilha memórias e fotos!",
+    "en": "Is your family from Maio? Did anyone work the salt pans? Share memories and photos!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "IlhaDoMaio",
+    "PortoIngles"
+  ],
+  "facts": [
+    {
+      "claim": "Em alguns anos, 'não menos de 100' navios ingleses por ano vinham carregar sal ao Maio (Dampier, por ouvir dizer, 1699); um registo britânico de 1715 conta 90 navios e 16 890 toneladas a carregar sal na ilha.",
+      "sources": [
+        "dampier-1699",
+        "tavenor-2011",
+        "heuijerjans"
+      ],
+      "notes": "Dampier diz 'I have been informed'; o número de 1715 vem de 'At the Isle of May in 1715', CO 194/5, 394-95, citado por Tavenor. Por isso o gancho diz 'perto de cem' e não 'mais de cem'."
+    },
+    {
+      "claim": "Os ingleses tinham normalmente um navio de guerra no Maio a guardar os navios e barcos que vinham carregar sal.",
+      "sources": [
+        "dampier-1699",
+        "heuijerjans"
+      ],
+      "notes": "As duas fontes reproduzem o mesmo texto de Dampier; não são independentes."
+    },
+    {
+      "claim": "William Dampier ancorou na Mayo Road a 11 de fevereiro de 1699, esteve 6 dias no Maio e levou 7 ou 8 toneladas de sal para a sua viagem; largou a 19 de fevereiro.",
+      "sources": [
+        "dampier-1699",
+        "heuijerjans"
+      ],
+      "notes": "Fonte primária; o heuijerjans.net reproduz o excerto do Gutenberg."
+    },
+    {
+      "claim": "O sal era raspado à medida que cristalizava e juntado em montes em terra seca; os habitantes carregavam-no nos seus burros até à praia, com um número certo de viagens de manhã e à tarde, e um barco reforçado a que os marinheiros chamavam 'frape-boat' levava-o para os navios.",
+      "sources": [
+        "dampier-1699",
+        "heuijerjans"
+      ],
+      "notes": "Pormenor humano. Só Dampier o descreve; o heuijerjans.net é uma transcrição do mesmo texto. Assinalado ao Elton.",
+      "detail": true
+    },
+    {
+      "claim": "Os ingleses não pagavam o sal, pagavam o trabalho dos ilhéus e dos seus burros: comida, algum dinheiro e roupa velha, chapéus, camisas e outras roupas.",
+      "sources": [
+        "dampier-1699",
+        "heuijerjans"
+      ],
+      "notes": "Pormenor humano. Citação: 'We don't pay them for their salt, but for the labour of themselves and their beasts in lading it: for which we give them victuals, some money, and old clothes, namely hats, shirts, and other clothes'. Só Dampier; o heuijerjans.net é uma transcrição.",
+      "detail": true
+    },
+    {
+      "claim": "Em 1699 a ilha tinha 230 almas, segundo um padre; no início do século XVIII o Maio contava cerca de 200 habitantes.",
+      "sources": [
+        "dampier-1699",
+        "hpip"
+      ],
+      "detail": true
+    },
+    {
+      "claim": "O governador do Maio era um homem negro com patente do governador português de Santiago e tinha acabado de voltar de um cativeiro entre piratas.",
+      "sources": [
+        "dampier-1699",
+        "heuijerjans"
+      ],
+      "notes": "Só no texto do Facebook. Só Dampier (e a sua transcrição)."
+    },
+    {
+      "claim": "Grande parte do sal do Maio ia para a Terra Nova (Newfoundland), para a pesca do bacalhau: os navios mercantes que Dampier viu iam 'todos' para lá, e o Maio era uma das fontes de sal mais importantes da Terra Nova no início do século XVIII.",
+      "sources": [
+        "dampier-1699",
+        "tavenor-2011"
+      ]
+    },
+    {
+      "claim": "A vila do Maio ficou conhecida como Vila do Porto Inglês por causa dos navios ingleses que ali carregavam sal; o HPIP fala em ingleses e americanos nos séculos XVII e XIX.",
+      "sources": [
+        "hpip",
+        "turismo-cv",
+        "sapo-tours"
+      ],
+      "notes": "O blogue sapo.cv dá outra versão (navios britânicos naufragados); o post segue a do sal (HPIP e Turismo de Cabo Verde). Não há data certa para o início do comércio inglês: o capeverdeislands.org diz fim do século XVI, mas é um site geral e não entra.",
+      "presentLink": true
+    },
+    {
+      "claim": "A povoação principal do Maio terá nascido no século XVIII e só se desenvolveu a partir de 1870–1880; numa planta de 1902 aparece como 'Povoação de Nossa Senhora da Luz e Porto Inglês'. Em 1699 havia o ancoradouro (Mayo Road) e as salinas, não a vila de hoje.",
+      "sources": [
+        "hpip",
+        "dampier-1699"
+      ],
+      "notes": "Fases: a vila atual é mais recente do que o comércio de 1699–1715. Dampier descreve só a 'road' (ancoradouro) e as salinas.",
+      "presentLink": true
+    },
+    {
+      "claim": "As salinas do Porto Inglês continuam ativas e a extração é artesanal, feita sobretudo por mulheres da ilha, hoje organizadas numa cooperativa.",
+      "sources": [
+        "lusa-2021",
+        "rufford-2014",
+        "expresso-2019"
+      ],
+      "presentLink": true
+    },
+    {
+      "claim": "O Centro de Interpretação das Salinas do Porto Inglês foi inaugurado em dezembro de 2019.",
+      "sources": [
+        "lusa-2021",
+        "expresso-2019"
+      ],
+      "notes": "O Expresso das Ilhas (14/12/2019) diz 'inaugurado no passado sábado'; a Lusa (2021) diz 'inaugurado em 2019'."
+    }
+  ],
+  "sources": [
+    {
+      "id": "dampier-1699",
+      "author": "William Dampier",
+      "title": "A Voyage to New Holland, Etc. in the Year 1699 (cap. 1: The Island of Mayo)",
+      "publisher": "Project Gutenberg, eBook #15675 (fonte primária, 1703)",
+      "year": 1699,
+      "type": "académica",
+      "url": "https://gutenberg.org/cache/epub/15675/pg15675-images.html",
+      "accessed": "2026-11-05",
+      "cite": "Dampier (1699), Gutenberg"
+    },
+    {
+      "id": "tavenor-2011",
+      "author": "Joshua Tavenor",
+      "title": "Research Notes: Imports to Newfoundland in the Late Seventeenth and Early Eighteenth Centuries",
+      "publisher": "Newfoundland and Labrador Studies, vol. 26, n.º 1 (Memorial University)",
+      "year": 2011,
+      "type": "académica",
+      "url": "https://journals.lib.unb.ca/index.php/NFLDS/article/download/18748/20539?inline=1",
+      "accessed": "2026-11-05",
+      "cite": "Tavenor (2011), Newfoundland Studies"
+    },
+    {
+      "id": "hpip",
+      "author": "José Manuel Fernandes",
+      "title": "Maio [Nossa Senhora da Luz/Vila do Porto Inglês/Vila do Maio]",
+      "publisher": "HPIP – Heritage of Portuguese Influence (Fundação Calouste Gulbenkian)",
+      "type": "institucional",
+      "url": "https://hpip.org/en/Contents/Place/210",
+      "accessed": "2026-10-30",
+      "cite": "HPIP / Fundação Gulbenkian"
+    },
+    {
+      "id": "turismo-cv",
+      "author": "Turismo de Cabo Verde (ITCV)",
+      "title": "Visit Maio Island",
+      "publisher": "visit-caboverde.com, Turismo de Cabo Verde",
+      "type": "institucional-cv",
+      "url": "https://www.visit-caboverde.com/en/islands/maio-island",
+      "accessed": "2026-11-05",
+      "cite": "Turismo de Cabo Verde"
+    },
+    {
+      "id": "sapo-tours",
+      "author": "Cabo Verde Island Tours",
+      "title": "Ilha do Maio",
+      "publisher": "blogs.sapo.cv",
+      "type": "geral",
+      "url": "https://caboverdeislandtours.blogs.sapo.cv/ilha-do-maio-41588",
+      "accessed": "2026-11-05",
+      "cite": "Cabo Verde Island Tours (sapo.cv)"
+    },
+    {
+      "id": "heuijerjans",
+      "author": "Heuijerjans.net (transcrição de William Dampier, 1699)",
+      "title": "CaboHist WD: William Dampier at Mayo, 1699",
+      "publisher": "heuijerjans.net, secção Cape Verde history",
+      "type": "geral",
+      "url": "https://heuijerjans.net/CapeVerde/CaboHist_WD.html",
+      "accessed": "2026-11-05",
+      "cite": "heuijerjans.net (Dampier)"
+    },
+    {
+      "id": "lusa-2021",
+      "author": "Lusa",
+      "title": "UE financia modelo de turismo sustentável na ilha cabo-verdiana do Maio",
+      "publisher": "Correio da Manhã / Lusa",
+      "year": 2021,
+      "type": "imprensa",
+      "url": "https://www.cmjornal.pt/mundo/detalhe/ue-financia-modelo-de-turismo-sustentavel-na-ilha-cabo-verdiana-do-maio",
+      "accessed": "2026-11-05",
+      "cite": "Lusa (2021)"
+    },
+    {
+      "id": "expresso-2019",
+      "author": "Andre Amaral",
+      "title": "Porto Inglês: Centro Interpretativo das Salinas do Maio é oportunidade para desenvolvimento turístico",
+      "publisher": "Expresso das Ilhas",
+      "year": 2019,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/pais/2019/12/14/porto-ingles-centro-interpretativo-das-salinas-do-maio-e-oportunidade-para-desenvolvimento-turistico/67075",
+      "accessed": "2026-11-05",
+      "cite": "Expresso das Ilhas (2019)"
+    },
+    {
+      "id": "rufford-2014",
+      "author": "Daniel Santos",
+      "title": "Improving the Socio-Ecological System of Salina do Porto Inglês, Cape Verde, for the Benefit of Wildlife and Local Community",
+      "publisher": "The Rufford Foundation",
+      "year": 2014,
+      "type": "institucional",
+      "url": "https://rufford.org/projects/daniel-santos/improving-the-socio-ecological-system-of-salina-do-porto-inglês-cape-verde-for-the-benefit-of-wildlife-and-local-community",
+      "accessed": "2026-11-05",
+      "cite": "Rufford Foundation (2014)"
+    }
+  ],
+  "images": [
+    {
+      "id": "vista-1775",
+      "commons": "File:Vues de l'isle de Mai et de St Jago - btv1b53168537c (1 of 2).jpg",
+      "kind": "period",
+      "depicts": "Vistas costeiras da ilha do Maio e de Santiago, perfis de navegação (BnF)",
+      "place": "Ilha do Maio, Cabo Verde",
+      "date": "1775",
+      "creditAs": "BnF",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 48
+      },
+      "focus": {
+        "x": 60,
+        "y": 50
+      },
+      "credit": {
+        "file": "vista-1775.jpg",
+        "author": "Bibliothèque nationale de France",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vues_de_l%27isle_de_Mai_et_de_St_Jago_-_btv1b53168537c_(1_of_2).jpg",
+        "originalDate": "1775",
+        "fetchedAt": "2026-11-05",
+        "width": 4453,
+        "height": 1229
+      }
+    },
+    {
+      "id": "salinas",
+      "commons": "File:Sea-salt-minemaio.jpg",
+      "kind": "modern",
+      "depicts": "Salinas do Maio: montes de sal e sacos a encher (foto atual)",
+      "place": "Salinas do Porto Inglês, Maio",
+      "date": "sem data",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Embaixada dos EUA, CV",
+      "credit": {
+        "file": "salinas.jpg",
+        "author": "http://usembassy.state.gov/posts/cv1/wwwhcvpictures.html",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sea-salt-minemaio.jpg",
+        "originalDate": "Unknown date",
+        "fetchedAt": "2026-11-05",
+        "width": 1280,
+        "height": 960
+      }
+    },
+    {
+      "id": "porto",
+      "commons": "File:Porto Inglês.JPG",
+      "kind": "modern",
+      "depicts": "O porto e a praia do Porto Inglês, Maio (foto atual)",
+      "place": "Porto Inglês, Maio",
+      "date": "2012",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "porto.jpg",
+        "author": "Nanda santoro",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porto_Ingl%C3%AAs.JPG",
+        "originalDate": "2012-05-12 09:20:53",
+        "fetchedAt": "2026-11-05",
+        "width": 3872,
+        "height": 2592
+      }
+    },
+    {
+      "id": "vila",
+      "commons": "File:Cidade do Maio 294A6403 Porto Inglês.jpg",
+      "kind": "modern",
+      "depicts": "A vila do Porto Inglês (Cidade do Maio) vista do mar (foto atual)",
+      "place": "Porto Inglês, Maio",
+      "date": "2022",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "vila.jpg",
+        "author": "Christian Pirkl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cidade_do_Maio_294A6403_Porto_Ingl%C3%AAs.jpg",
+        "originalDate": "2022-02-09 21:03:06",
+        "fetchedAt": "2026-11-05",
+        "width": 5001,
+        "height": 3334
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Bo sabia ma, tinha ano ki kuaze cem navio inglês ta bem carregá sal na Maio? É pur isso ki vila ficá conhecida pa Porto Inglês! Na 1699, kapitão inglês William Dampier passá la e el screvê kma gente di ilha tava rapá sal na salina, ta pô el na monte, e ta lebá el pa bera mar na lombo di burro. Es ka tava pagá pa sal, má pa trabói: kumida, un txiquinho di dinher e ropa bedjo, xapéu e kamisa. Na kel tempe, ilha tinha só uns 230 pessoa. Kel sal tava bai pa Terra Nova, pa salgá bacalhau. Oje salina inda ta la, e sal inda ta tirod di manera tradicional. Bo família é di Maio? Alguém trabaiá na salina? Konta-nu na komentário, mandá foto o storia!",
+    "pt": "Houve anos em que perto de cem navios ingleses vinham carregar sal ao Maio, e foi por isso que a vila ficou conhecida como Porto Inglês. Em fevereiro de 1699, o navegador inglês William Dampier esteve seis dias ancorado no Maio e levou 7 ou 8 toneladas de sal. Deixou-nos um retrato raro da ilha: o sal formava-se na salina na estação seca, e quem o vinha buscar raspava-o e juntava-o em montes antes de a maré voltar a entrar. Os habitantes carregavam-no nos seus burros até à praia, com um número certo de viagens de manhã e à tarde, e ali um barco reforçado, a que os marinheiros chamavam \"frape-boat\", levava-o para os navios. Os ingleses não pagavam o sal, pagavam o trabalho: comida, algum dinheiro e roupa velha, chapéus e camisas. Segundo um padre, a ilha tinha então 230 almas, e o governador, um homem negro nomeado pelo governador português de Santiago, tinha acabado de voltar de um cativeiro nas mãos de piratas. Dampier ouviu dizer que em alguns anos chegavam \"não menos de 100\" navios; um registo britânico de 1715 conta 90 navios e quase 17 mil toneladas. Grande parte desse sal ia para a Terra Nova, no Canadá, para salgar o bacalhau. A vila que hoje conhecemos é mais recente: terá nascido no século XVIII e cresceu sobretudo a partir de 1870–1880, mas o nome ficou. Há também quem conte que o nome vem de navios britânicos naufragados; a explicação mais documentada é a do sal. As salinas do Porto Inglês continuam lá, a extração ainda é artesanal, feita sobretudo por mulheres da ilha, e há um Centro de Interpretação das Salinas desde dezembro de 2019. Foi um comércio do tempo colonial, em que os ilhéus trabalhavam para navios estrangeiros a troco de pouco.",
+    "invite": {
+      "kea": "Bo família é di Maio? Algen trabadjá na salina, karregá sal o ten fotografia antiga di Porto Inglês? Partilhá na komentáriu memória, fotografia y stória di bo família.",
+      "pt": "A tua família é do Maio? Alguém trabalhou nas salinas, carregou sal ou guarda fotografias antigas do Porto Inglês? Partilha nos comentários as memórias, as fotografias e as histórias da tua família."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Foi komérsiu kolonial: ilhéu ta trabadjá pa navio stranjeru pa poku. Nu ta kontá-l sen elojiá kel ténpu.",
+    "pt": "Foi um comércio colonial: os ilhéus trabalhavam para navios estrangeiros a troco de pouco. Contamo-lo sem elogiar essa época.",
+    "en": "A colonial trade: islanders worked for foreign ships for very little. Told without praising that time."
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 357,
+      "reach": 217,
+      "likes": 2,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 152,
+      "reach": 67,
+      "followersGained": 0,
+      "likes": 8,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 378,
+      "reach": 228,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 216,
+      "reach": 100,
+      "followersGained": 0,
+      "likes": 9,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 391,
+      "reach": 236,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 295,
+      "reach": 133,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 482,
+      "reach": 302,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 356,
+      "reach": 165,
+      "followersGained": 0,
+      "likes": 15,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 508,
+      "reach": 322,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 441,
+      "reach": 204,
+      "followersGained": 0,
+      "likes": 15,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 513,
+      "reach": 324,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 454,
+      "reach": 213,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 516,
+      "reach": 324,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 466,
+      "reach": 219,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 516,
+      "reach": 324,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 475,
+      "reach": 223,
+      "followersGained": 0,
+      "likes": 18,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 531,
+      "reach": 328,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 495,
+      "reach": 230,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 536,
+      "reach": 330,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 495,
+      "reach": 230,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 537,
+      "reach": 331,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 495,
+      "reach": 230,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 539,
+      "reach": 334,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 495,
+      "reach": 230,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 539,
+      "reach": 334,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 496,
+      "reach": 231,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 541,
+      "reach": 335,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 496,
+      "reach": 232,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 542,
+      "reach": 336,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 497,
+      "reach": 233,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 546,
+      "reach": 337,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 497,
+      "reach": 233,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 548,
+      "reach": 338,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 498,
+      "reach": 234,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 548,
+      "reach": 338,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 498,
+      "reach": 234,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 548,
+      "reach": 338,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 499,
+      "reach": 235,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 548,
+      "reach": 338,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 499,
+      "reach": 235,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 549,
+      "reach": 340,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 499,
+      "reach": 235,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 549,
+      "reach": 340,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 501,
+      "reach": 236,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 549,
+      "reach": 340,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 501,
+      "reach": 236,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122116020435510288",
+      "kind": "carousel",
+      "views": 553,
+      "reach": 342,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17984925542901307",
+      "kind": "carousel",
+      "views": 501,
+      "reach": 236,
+      "followersGained": 0,
+      "likes": 19,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122116020435510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122116020435510288",
+      "publishedAt": "2026-11-07T18:00:12+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "17984925542901307",
+      "permalink": "https://www.instagram.com/p/DfcxpQBDLU4/",
+      "publishedAt": "2026-11-07T18:00:27+0000"
+    }
+  ]
+}

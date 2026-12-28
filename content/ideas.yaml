@@ -1,0 +1,467 @@
+# Ideias e posts. Estados: idea -> researching -> scripted -> produced -> published
+# Cada ideia só passa a "scripted" com pelo menos duas fontes verificáveis por facto.
+# /plan idea "<texto>" acrescenta ideias aqui (com from: de onde veio, por exemplo um comentário).
+# island, category e era servem ao /plan para não repetir temas e equilibrar a semana.
+
+- slug: darwin-santiago-1832
+  title: Charles Darwin em Santiago (1832)
+  year: 1832
+  island: Santiago
+  status: published
+  notes: Primeira paragem em terra do HMS Beagle. Primeiro post, refeito como teste do processo completo.
+  category: ciência
+  era: século XIX
+
+- slug: coutinho-cabral-1922
+  title: Gago Coutinho e Sacadura Cabral, primeira travessia aérea do Atlântico Sul (1922)
+  year: 1922
+  island: São Vicente, Santiago
+  status: published
+  notes: Lisboa → Rio de Janeiro com escalas em São Vicente e na Praia. Gancho proposto - "O primeiro voo a atravessar o Atlântico Sul parou em Mindelo". Tensão - sextante adaptado por Gago Coutinho; aviões perdidos pelo caminho.
+  category: aviação
+  era: século XX
+
+- slug: aeroporto-sal-1939
+  title: O aeroporto do Sal, construído pela Itália de Mussolini (1939)
+  year: 1939
+  island: Sal
+  status: published
+  notes: Escala da rota aérea italiana Roma → América do Sul. Ligação possível à travessia de 1922 (Cabo Verde como trampolim para atravessar o Atlântico Sul), só se as fontes o sustentarem.
+  category: aviação
+  era: século XX
+
+- slug: drake-ribeira-grande-1585
+  title: Francis Drake saqueia a Ribeira Grande (1585)
+  year: 1585
+  island: Santiago
+  status: published
+  notes: Primeiro post no formato curto. Gancho proposto - "O pirata mais famoso de Inglaterra atacou Cabo Verde". Confirmar a data (novembro de 1585, calendário juliano vs gregoriano) e o número de navios.
+  category: pirataria
+  era: século XVI
+- title: Legado do período italiano no Sal
+  status: idea
+  addedAt: 2026-10-23
+  from: comentário
+  island: Sal
+  category: aviação
+- slug: fogo-erupcao-2014
+  title: O vulcão do Fogo que engoliu duas aldeias (2014)
+  year: 2014
+  island: Fogo
+  category: natureza
+  era: século XXI
+  status: published
+- slug: tarrafal-1936
+  title: Tarrafal, o Campo da Morte Lenta (1936–1974)
+  year: 1936
+  island: Santiago
+  category: política
+  era: século XX
+  status: published
+- slug: cesaria-evora-2004
+  title: Cesária Évora, a diva dos pés descalços
+  year: 2004
+  island: São Vicente
+  category: música
+  era: século XX
+  status: published
+  notes: "Reaproveitado como carrossel para o Facebook (plano p20261031, 2026-10-31): content/posts/cesaria-evora-2004/carousel.json → out/cesaria-evora-2004.carrossel/. Mesmos factos, fontes e imagens do reel."
+- slug: santa-luzia-quiz
+  title: "Quiz: até quando viveu gente em Santa Luzia?"
+  year: 1950
+  island: Santa Luzia
+  category: natureza
+  era: atual
+  status: published
+- slug: mil-seguidores-2026
+  title: "1000 seguidores no Facebook: obrigado!"
+  year: 2026
+  island: Cabo Verde
+  category: comunidade
+  era: atual
+  status: published
+- slug: ernestina-1948
+  title: A Ernestina, o último veleiro dos emigrantes cabo-verdianos (1948–1965)
+  year: 1948
+  island: Brava
+  category: diáspora
+  era: século XX
+  status: published
+- slug: tres-aeroportos-sal-1939
+  title: Os três aeroportos do Sal (1939, 1949, 1963–66)
+  island: Sal
+  category: aviação
+  era: século XX
+  year: 1939
+  status: published
+  from: correções de seguidores no post do aeroporto do Sal
+  addedAt: 2026-10-24
+  notes: "Carrossel em cronologia: 1939 (base italiana em Espargos), 1949 (Portugal compra e reabre), 1963–66 (reconstrução quase total), 1975 (já como Aeroporto Internacional Amílcar Cabral, Boletim Oficial). Fonte principal: revista da ASA, edição dos 25 anos (2009), páginas a guardar em content/sources/aeroporto-sal/. Detalhe dos cerca de 800 trabalhadores de São Nicolau que construíram a base: A CONFIRMAR nas páginas da revista (Pegorin 2023 fala em ~300 trabalhadores, locais e de outras ilhas). Último slide: agradecimento aos seguidores que ajudaram a corrigir, sem nomes. Liga ao post aeroporto-sal-1939 e segue content/corrections.md (24/10/2026)."
+- title: "Quando Cabo Verde foi espanhol: a União Ibérica (1580-1640). Durante 60 anos, Cabo Verde esteve sob a coroa de Espanha, com Filipe II e os seus sucessores, porque Portugal perdeu a independência em 1580. Foi por isso que Francis Drake atacou a Ribeira Grande em 1585: para Inglaterra, as ilhas eram território de um inimigo, apesar da aliança luso-inglesa de 1386, que só voltou a valer depois da Restauração de 1640. Ângulo: ligação direta ao post do Drake (surgiu de um comentário de um seguidor sobre a aliança com Inglaterra). Pormenores a investigar: o que mudou na vida das ilhas nesse período (comércio de escravos com a América espanhola, ataques de corsários holandeses e ingleses, a reconstrução da Ribeira Grande); se houve reação em Cabo Verde à Restauração de 1640 e como foi recebida a notícia; e o papel do Forte Real de São Filipe, construído em 1587-1593 depois do ataque de Drake, que tem o nome do rei espanhol. Formato: reel história ou carrossel. Fontes a procurar: Instituto do Património Cultural (Cidade Velha), História Geral de Cabo Verde (IICT/INIC), Arquivo Nacional; nunca só a Wikipédia."
+  slug: uniao-iberica-1580
+  year: 1580
+  era: século XVI
+  status: published
+  addedAt: 2026-10-27
+  producedAt: 2026-10-30
+  from: comentário de um seguidor no post do Drake (aliança com Inglaterra)
+  island: Santiago
+  category: política
+  notes: "Produzido como reel story (42 s) a partir do plano p20261101. Ficou de fora por falta de 2 fontes: a aliança luso-inglesa de 1386, a reação em Santiago à Restauração de 1640 e a ideia de que o forte 'tem o nome do rei'."
+- title: A comunidade cabo verdiana em Roterdão.
+  status: idea
+  addedAt: 2026-10-30
+  island: Diáspora
+  category: diáspora
+- slug: cabo-submarino-mindelo-1874
+  title: O cabo submarino que ligou o Mindelo ao Brasil e à Europa (1874)
+  year: 1874
+  island: São Vicente
+  category: comunicações
+  era: século XIX
+  status: published
+  addedAt: 2026-10-30
+  producedAt: 2026-11-02
+  from: plano p20261103 (content/plans/2026-11-01.yaml)
+  notes: "Reel story (42,9 s). Fontes: RMG (STC/15), Figueiredo (Revista de História/USP 2023), Pesquisa FAPESP 2024, Melo (Motriz 2012), Buala/Friedlaender 1914, der Freitag 2013, Arquivo Histórico da PGR (1906), decreto brasileiro 5.058 (1872); a página da Câmara de São Vicente (citada no plano) estava em baixo (erro 500) no dia da produção. Ficou de fora: a carta do Almirantado 'Published 1874' (a digitalização do Commons é a edição corrigida em 1952, com aeródromo e antenas); o mês de junho só vai no Facebook; a frase do Jornal do Recife ('comunicação instantânea com o mundo inteiro', resposta em duas horas) e o encerramento da Western em 1973-74 têm uma fonte só."
+- slug: cabo-santa-maria-1968
+  title: O navio espanhol que encalhou na Boa Vista e ainda lá está (1968)
+  year: 1968
+  island: Boa Vista
+  category: mar
+  era: século XX
+  status: published
+  addedAt: 2026-10-30
+  producedAt: 2026-11-02
+  from: plano p20261102
+  notes: "Carrossel de 6 slides. Fora dos slides por terem só uma fonte: o nome do rebocador Damão, as 1.720 toneladas de carga, a duração de um ano da descarga, a origem do nome Atalanta (veleiro de 1916) e a Catedral de Brasília como destino dos sinos. O inventário de 141 naufrágios (49 na Boa Vista) só existe em despachos da Lusa."
+- slug: seminario-sao-nicolau-1866
+  title: "Quiz: em que ilha nasceu a primeira escola secundária de Cabo Verde (1866)?"
+  year: 1866
+  island: São Nicolau
+  category: educação
+  era: século XIX
+  status: published
+  addedAt: 2026-10-30
+  producedAt: 2026-11-02
+  from: plano p20261104
+  notes: "Quiz em carrossel de 5 slides (Santo Antão / São Nicolau / Fogo). Resposta: São Nicolau, Seminário-Liceu da Ribeira Brava, decreto de 3/9/1866, extinto pela Lei 701 de 13/6/1917; Liceu Nacional no Mindelo a 19/11/1917; presídio de deportados em 1931. Fora dos slides por terem só uma fonte: 'só as famílias abastadas mandavam os filhos a Portugal' (A Nação), a casa do Dr. Júlio José Dias alugada por 500$000 réis e comprada em 1874, os 28 + 54 alunos de 1909/10 (Expresso das Ilhas I), os cerca de 3.500 alunos até 1917/18 e o uso atual do edifício (Lusa 2025), os 31 alunos de 1917 (A Nação). A Nação chama ao Liceu de 1917 'a primeira escola secundária deste arquipélago' e regista um liceu efémero na Praia em 1846: o quiz usa 'primeira escola secundária' para o seminário (segundo grau, 'primeiro liceu' segundo a Lusa) e esclarece no slide 5 que o liceu público só abriu em 1917."
+- slug: forte-sal-rei-1820
+  title: "O forte do ilhéu de Sal Rei, construído contra os piratas (Boa Vista, c. 1820)"
+  year: 1820
+  island: Boa Vista
+  category: defesa
+  era: século XIX
+  status: published
+  addedAt: 2026-11-02
+  producedAt: 2026-11-05
+  from: plano p20261106
+  notes: "Reel story de 38,5 s. Datas divergentes (carta régia de 1818 / 1820 / 1820–1821): o post diz 'por volta de 1820'. Fora do post por terem só uma fonte: o canhão recuperado de uma coleção privada (Lusa 29-3-2023), o nome em honra de D. Pedro de Alcântara, o pedido do governador António Pusich, a planta vinda do Rio de Janeiro, os calceteiros madeirenses e a origem inglesa dos canhões (c. 1790, só Arquipélagos/Commons). A mudança da vila (Povoação Velha → Porto Inglês/Sal Rei) assenta em Arquipélagos/UMa e HPIP; caboverdeexpert dá 1810 para a mudança administrativa, por isso o guião não a data. O site do IPC devolveu 503 a 2026-11-05 (citado do plano de 2026-11-02); o HPIP foi lido através de um leitor por erro de certificado."
+- title: "O Porto Grande do Mindelo como estação de carvão do Atlântico (1850–1958): perto de 2000 navios em 1889, companhias inglesas (Royal Mail 1850, Millers & Cory, Wilson Sons), barcaças e carregadores, crise de 1891 e saída em 1958. Fontes verificadas a 2026-11-02 (Barros/CEAUP 2008, Andrade/IST 2016, FO Handbook 1920, relatos de época); imagens PD no Commons (carta 1874, planta 1888, Reclus 1892)."
+  status: idea
+  addedAt: 2026-11-02
+  from: candidato do /plan 2026-11-06 (ficou fora por já haver dois posts do Mindelo inglês na mesma semana)
+  island: São Vicente
+  category: economia
+- title: "Eugénio Tavares, poeta da morna da Brava (1867–1930): desfalque inventado na Fazenda, fuga para New Bedford em 1900, jornal A Alvorada, absolvição só em 1921, Mornas – Cantigas Crioulas (início dos anos 1930), esteve na nota de 2000 escudos de 1999 (retirada em 2017), casa-museu desde 2006. Fontes verificadas a 2026-11-02 (BCV, Fundação Eugénio Tavares, A Nação 2019, Sobrinho 2010/2011). Falta retrato de época com licença livre e resolução no Commons."
+  status: idea
+  addedAt: 2026-11-02
+  from: candidato do /plan 2026-11-06 (ficou fora por falta de imagens de época)
+  island: Brava
+  category: literatura
+
+- slug: sinagoga-santo-antao-1850
+  title: A aldeia de Santo Antão que se chama Sinagoga e os judeus de Marrocos em Cabo Verde (século XIX)
+  year: 1850
+  island: Santo Antão
+  category: religião
+  era: século XIX
+  status: published
+  addedAt: 2026-11-02
+  producedAt: 2026-11-05
+  from: plano p20261108 (content/plans/2026-11-06.yaml)
+  notes: "Reel story (45,3 s). Fontes: Cohen (Hamsa 2021), AP 2018, Cape Verde Jewish Heritage Project 2018, A Nação 2018, JewishGen, Moment Magazine 2018, AJC 2024, Jewish News/JTA 2017, Aish 2026. Ficou de fora por ter uma fonte só: a carta de 1733 do capitão-mor Cláudio Roquete da Silva com o topónimo Sinagoga (só Cohen; o AHU, a monografia de Isa Lima Fernandes 2005 no Portal do Conhecimento e a tese de Marco Coutinho sobre o município da Ribeira Grande não puderam ser abertos), a distância de 4 km à Ribeira Grande, o nome James Wahnon, o restauro da Várzea (Praia) em maio de 2013, a classificação dos cemitérios como património (2017). Não se fala em perseguição religiosa: as fontes dão razões económicas. A foto da Ribeira Grande do Commons (categoria de cemitérios) é o cemitério católico, não o judaico: não se usou. A única foto da aldeia de Sinagoga tem 1920x1080 e fica ampliada."
+- slug: semana-diaspora-2026
+  title: "Semana da Diáspora: 7 dias, 7 paragens (9 a 15 de novembro de 2026)"
+  year: 2026
+  island: Cabo Verde
+  category: comunidade
+  era: atual
+  status: published
+  addedAt: 2026-11-02
+  producedAt: 2026-11-06
+  from: plano p20261108b
+  notes: "Refeito a 2026-11-06 como reel story (42,8 s, 6 frases) pelas regras confirmadas a 2026-11-05; a v1 (teaser short, 14,9 s, 2026-11-05) está em content/posts/semana-diaspora-2026/v1/ e out/semana-diaspora-2026.v1.mp4. Tema visual diaspora e overlay route Cabo Verde → Argentina pelas 7 paragens. Pormenores novos: Pracinha d'Quebrôd (Stadsarchief Rotterdam, OPEN Rotterdam), dezenas de milhares em Dakar (Expresso das Ilhas 2024, au-senegal.com), Ernestina oferecida em 1982 e ainda a navegar (ernestina.org, Mass. Maritime Academy, NPS). Ficou de fora 'Dakar há mais de cem anos': o Boletim Oficial de 2021 (boe.incv.cv/Bulletins/Download/3831) e o artigo da Abralin sobre São Tomé descarregaram mas o texto dos PDF não se extraiu; só o Expresso das Ilhas (Brito-Semedo 2024) abriu. Fora do texto por ter só a ONU como fonte: a frase do ministro Fernando Elísio Freire em Genebra (2022), 'cerca de um milhão, quase o dobro'. Sem fonte institucional-cv: o PDF 'Governo em Ação: Diáspora' (governo.cv, abril 2026) não deixa extrair texto; guardar em content/sources/diaspora/. Sai como imagem (publishAs: image) a 8/11 pela regra das 48 h."
+- slug: cabo-verdianas-roma-1963
+  title: "Roma: as cabo-verdianas que chegaram primeiro (anos 1960)"
+  year: 1963
+  island: Diáspora
+  category: diáspora
+  era: século XX
+  status: published
+  addedAt: 2026-11-02
+  producedAt: 2026-11-05
+  from: plano p20261109 (content/plans/2026-11-09.yaml)
+  notes: "Reel story com tema diaspora (Roma) e texto em italiano sem revisão. Fontes: Silva (Pedagogia Oggi 2017, texto integral aberto), Silva (JCVS 2015, só o resumo), Bongianino (MÉTIS 2012), Tsimba (Lares/L'Indiscreto 2024), Gissi (Modern Italy 2024), Andall (Modern Italy 1999, resumo e notas), Lapov (2023), Mendes Evora (Acli Colf 2013), Scego (Domani 2020), RSI (2020), CV de Annamaria Gallone. Face ao plano: São Nicolau entrou no guião (agora com 4 fontes: Silva 2017, Bongianino, Mendes Evora, Tsimba) e a cadeia começa 'a partir de 1963' (Silva 2017: padre Gesualdo; Bongianino). Os números (3400 em 1972 / 6 mil em Roma em 1975) têm uma fonte cada: o reel diz 'milhares' e os números vão só na descrição e no Facebook, com atribuição. 'Marichica' (Maria Francisca, de Santo Antão, camareira no Sal) só no Facebook (Silva 2017 + documentário de Gallone). Fora por terem 1 fonte: padre Gesualdo e Adriana, OMCVI/Radio Bleza, associação de 1975, escola portuguesa de Roma. Sem fonte cabo-verdiana: pedir o livro 'Cabo-verdianas de Itália' (Silva & Jesus, 2020) para content/sources/."
+- slug: sal-maio-porto-ingles-1699
+  title: "O sal do Maio e o Porto Inglês (1699)"
+  year: 1699
+  island: Maio
+  category: economia
+  era: século XVII
+  status: published
+  addedAt: 2026-10-30
+  producedAt: 2026-11-05
+  from: plano p20261105 (content/plans/2026-11-01.yaml)
+  notes: "Carrossel de 6 slides. Fontes: Dampier 1699 (Gutenberg, fonte primária), Tavenor 2011 (Newfoundland and Labrador Studies), HPIP, Turismo de Cabo Verde (visit-caboverde.com, única institucional-cv), heuijerjans.net (transcrição de Dampier), Lusa 2021, Expresso das Ilhas 2019, Rufford 2014. Os pormenores de Dampier (burros, viagens contadas, pagamento em roupa velha, frape-boat, governador preso por piratas) só têm o próprio Dampier e uma transcrição: não são fontes independentes. O mapa WDL534 do plano era do Cap-Vert (Senegal, com Gorée), não da ilha do Maio: retirado. A vista de 1775 (BnF) fica 76 anos depois de 1699 e foi recortada aos dois perfis do Maio. Nome Porto Inglês: HPIP + Turismo de Cabo Verde; o blogue sapo.cv dá a versão dos naufrágios. Ficou fora: concessão exclusiva aos ingleses (só Goodreads), data de início do comércio (fontes divergem), 'salineiros escravizados' (sem fonte)."
+- slug: argentina-quiz-1927
+  title: "Quiz: em que país da América do Sul os cabo-verdianos entraram como 'portugueses'?"
+  year: 1927
+  island: Diáspora
+  category: navegação
+  era: século XX
+  status: produced
+- slug: burela-1978
+  title: "Burela: a vila galega onde uma em cada dez pessoas é de Cabo Verde (1978)"
+  year: 1978
+  island: Santiago
+  category: economia
+  era: século XX
+  status: published
+- slug: roterdao-pracinha-1965
+  title: "Roterdão: a praça com nome em crioulo e o primeiro LP cabo-verdiano (1965)"
+  year: 1965
+  island: Diáspora
+  category: música
+  era: século XX
+  status: published
+- slug: cabo-verdianos-dakar-1960
+  title: "Dakar: a diáspora mais próxima, há mais de cem anos (anos 1960)"
+  year: 1960
+  island: Diáspora
+  category: trabalho
+  era: século XX
+  status: published
+- slug: contratados-sao-tome-1903
+  title: "São Tomé: os contratados cabo-verdianos das roças (1903–1975)"
+  year: 1903
+  island: Cabo Verde
+  category: colonialismo
+  era: século XX
+  status: published
+- slug: estudantes-braganca-2025
+  title: "A diáspora que parte com a mochila dos livros: de Amílcar Cabral em Lisboa (1945) à '11.ª ilha' de Bragança (2025)"
+  year: 2025
+  island: Diáspora
+  category: educação
+  era: século XXI
+  status: published
+  addedAt: 2026-11-02
+  producedAt: 2026-11-06
+  from: plano p20261115 (content/plans/2026-11-09.yaml)
+  notes: "Quiz em carrossel de 5 slides (resposta: Argentina), tema diaspora sem destino (para não revelar). Fontes: Canal 26 (29/6, 3/7 e 9/6/2026), Los Andes, La Nación, La Izquierda Diario (cita Marta Maffia), DEF, El Litoral, The Continent 2024, Billiken 2024 (ponte de Ensenada). Todas de imprensa: os trabalhos de Maffia (ALADAA, Travessia, Trabalhos de Antropologia e Etnologia 1986/2020) só existem em PDF e não se conseguiu extrair o texto; pedir ao Elton que os guarde em content/sources/argentina/. Face ao plano: o '1933' do Canal 26 refere-se a 'La Cabo Verde' de Avellaneda, outra entidade, por isso Dock Sud fica só com 13 de agosto de 1932; a lista 'marinheiros, mecânicos, cozinheiros e estivadores' e as frotas baleeiras (só The Continent), 'até à década de 1960' e os 8 a 12 mil chegados (só El Litoral), as ilhas de origem (só Los Andes) e o dia 13 de setembro de 1927 (só Canal 26) ficaram fora. Imagens: carta do Almirantado de 1935 recortada ao painel do Porto La Plata/Ensenada (domínio público), pescadores de Mar del Plata 1910 (Arquivo Palabra, domínio público) e a ponte giratória de Ensenada, de 1913, em foto atual (presentLink com Canal 26 + Billiken)."
+- title: "Semana da Diáspora, post bónus: a emigração cabo-verdiana do século XXI para estudar. Cabo-verdianos que saem para tirar formação superior e fazer carreira fora, sobretudo em Portugal (a maior comunidade de estudantes estrangeiros no ensino superior português vem de Cabo Verde?), mas também para o resto do mundo. Ângulo: a diáspora de hoje sai com a mochila dos livros, não só com a mala do trabalho. Verificar: números de estudantes cabo-verdianos no ensino superior em Portugal (DGEEC), peso no total de estudantes internacionais, bolsas (Cabo Verde/Portugal), outros destinos (Brasil, EUA, França, China). Fontes a procurar: DGEEC/Portugal, INE-CV, Governo de Cabo Verde (ensino superior), Observatório da Emigração."
+  status: idea
+  addedAt: 2026-11-08
+  from: ideia do Elton, 2026-11-08
+  category: diáspora
+- title: "Seguimento do post da Sinagoga: de onde vem o nome da aldeia de Sinagoga (Santo Antão)? Três peças: (1) a carta de 6-4-1733 do capitão-mor Cláudio Roquete da Silva (AHU, Documentos Avulsos, cx. 16, doc. 17, citada por Zelinda Cohen, Hamsa 2021) já fala no 'sítio a que chamam Sinagoga', um século antes dos judeus de Marrocos e Gibraltar; (2) a tradição oral recolhida por Luís Romano no livro 'Ilha' (1991): naufrágio de judeus naquela costa, sobreviventes a improvisar cultos nas furnas das rochas, descendentes 'de Almeida' na aldeia (sugestão de Adriano Reis nos comentários, 2026-11-08; falta o livro em content/sources/ e a página); (3) as ruínas da aldeia, que várias fontes de viagem e seguidores dizem ter sido uma leprosaria (Leprosy Review 1981 confirma leprosarias em Santo Antão: lei de 1913, nova em 1959, fecho em 1964, sem dizer onde; monografia de Isa Lima Fernandes 2005 por abrir). Agradecer aos seguidores que trouxeram pistas (Adriano Reis, Antónia Andrade, Maria José Monteiro). Só avançar com o livro do Luís Romano e, se possível, a monografia de 2005 em mãos."
+  status: idea
+  addedAt: 2026-11-08
+  from: comentários ao post sinagoga-santo-antao-1850 e investigação de 2026-11-07
+  island: Santo Antão
+  category: religião
+- title: "São Bento, o bairro cabo-verdiano de Lisboa: uma seguidora (anasurpanu, Instagram) diz que 'a zona de São Bento em Lisboa era a zona dos criolos'. Lisboa ficou fora das 7 paragens da Semana da Diáspora de propósito; merece post ou semana própria. Por investigar: quando (anos 60–70?), que ruas, casas de pasto, associações, quem lá viveu. Sem fonte ainda, só testemunho."
+  status: idea
+  addedAt: 2026-11-09
+  from: comentário no Instagram ao anúncio da Semana da Diáspora, 2026-11-09
+  category: diáspora
+- title: "O cemitério judaico do Mindelo que desapareceu: um seguidor (Jose Lima da Luz, Facebook) diz que o maior cemitério judaico de Cabo Verde ficava em São Vicente, entre a avenida da Holanda e a avenida Manuel Matos, e foi destruído nos anos 1980 pelo delegado do Governo para venda dos terrenos para construção. O Cape Verde Jewish Heritage Project fala de lápides retiradas do 'antigo cemitério inglês' de São Vicente: pode ser o mesmo caso. Por investigar: década exata, decisão oficial, o que foi construído, fotografias, Cohen (Hamsa 2021) sobre São Vicente. Sem fonte ainda, só testemunho; pedido ao seguidor mais pormenores a 2026-11-08."
+  status: idea
+  addedAt: 2026-11-09
+  from: comentário no Facebook ao post sinagoga-santo-antao-1850, 2026-11-08
+  island: São Vicente
+  category: religião
+- title: "Os cristãos-novos em Cabo Verde (séculos XV-XVI): judeus convertidos à força em Portugal que vieram para as ilhas como degredados, fugidos da Inquisição ou como comerciantes, muito antes das famílias sefarditas do século XIX. Investigar: quando e porquê chegaram, em que ilhas (Santiago, Fogo), o papel no comércio da Ribeira Grande, e porque quase não deixaram apelidos reconhecíveis. Pistas dos comentários por verificar: sefarditas no Fogo e em São Nicolau, apelidos ligados a cristãos-novos. Liga ao post sinagoga-santo-antao-1850 (chain). Fontes a procurar: História Geral de Cabo Verde, António Carreira, IPC, estudos sobre a Inquisição; nunca só a Wikipédia."
+  status: idea
+  addedAt: 2026-11-11
+  from: comentários de seguidores no post da Sinagoga (Santo Antão), 11/11/2026
+  island: Santiago
+  category: religião
+- slug: cidade-velha-quiz
+  title: "Quiz: em que ano a Cidade Velha foi declarada Património Mundial da UNESCO?"
+  year: 1466
+  island: Santiago
+  category: cultura
+  era: século XV
+  status: published
+- slug: navegadores-cabo-verde-1497
+  title: "8 navegadores famosos que passaram por Cabo Verde (1497–1922)"
+  year: 1497
+  island: Cabo Verde
+  category: navegação
+  era: séculos XV–XX
+  status: published
+- slug: baleeiros-brava-1847
+  title: "Os baleeiros da Brava: como começou a emigração cabo-verdiana para a América"
+  year: 1847
+  island: Brava
+  category: diáspora
+  era: século XIX
+  status: published
+- slug: bleza-dia-da-morna-1905
+  title: "B.Léza e o Dia Nacional da Morna"
+  year: 1905
+  island: São Vicente
+  category: música
+  era: século XX
+  status: published
+- slug: ilhas-nomes-santos-1462
+  title: "Porque é que as ilhas de Cabo Verde têm nomes de santos?"
+  year: 1462
+  island: Cabo Verde
+  category: navegação
+  era: século XV
+  status: published
+- slug: porto-grande-carvao-1850
+  title: "O Porto Grande do Mindelo, a bomba de carvão do Atlântico (1850–anos 1950)"
+  year: 1850
+  island: São Vicente
+  category: economia
+  era: séculos XIX–XX
+  status: published
+- slug: semana-da-morna-2026
+  title: "Semana da Morna: 7 dias de música cabo-verdiana (27 de novembro a 3 de dezembro)"
+  year: 2019
+  island: Cabo Verde
+  category: cultura
+  era: séculos XVIII–XXI
+  status: published
+- slug: ildo-lobo-1953
+  title: "Ildo Lobo, a voz d'Os Tubarões (nasceu a 25 de novembro de 1953)"
+  year: 1953
+  island: Sal
+  category: música
+  era: século XX
+  status: published
+- slug: eugenio-tavares-1867
+  title: "Eugénio Tavares, o poeta da morna da Brava (1867–1930)"
+  year: 1900
+  island: Brava
+  category: literatura
+  era: fim do século XIX – início do século XX
+  status: published
+- slug: morna-ilha-quiz
+  title: "Quiz: em que ilha nasceu a morna?"
+  year: 2019
+  island: Boa Vista
+  category: cultura
+  era: século XIX
+  status: published
+- slug: ritmos-de-cada-ilha
+  title: "Os ritmos de Cabo Verde: de que ilha vem cada um"
+  year: 2019
+  island: Cabo Verde
+  category: música
+  era: séculos XIX–XXI
+  status: published
+- slug: paigc-guine-cabo-verde-1975
+  title: "Cabo Verde e a Guiné: o projeto de um só país (1956–1981)"
+  year: 1975
+  island: Santiago
+  category: política
+  era: século XX
+  status: published
+- slug: sodade-zeferino-2006
+  title: "A verdadeira história de 'Sodade'"
+  year: 2006
+  island: São Nicolau
+  category: diáspora
+  era: século XX
+  status: published
+- slug: submarinos-tarrafal-monte-trigo-1941
+  title: "Os submarinos de Hitler na baía do Tarrafal de Monte Trigo, Santo Antão (1941)"
+  year: 1941
+  island: Santo Antão
+  category: defesa
+  era: século XX
+  status: published
+  notes: "Reaproveitado como carrossel (plano p20261214, 2026-12-18): content/posts/submarinos-tarrafal-monte-trigo-1941/carousel.json → out/submarinos-tarrafal-monte-trigo-1941.carrossel/. Mesmos factos, fontes e imagens do reel."
+- slug: batuku-funana-proibidos-1772
+  title: "Batuku e funaná: a música que foi proibida"
+  year: 1772
+  island: Santiago
+  category: colonialismo
+  era: séculos XVIII–XX
+  status: published
+- title: "Os Rabelados de Santiago: desde 1941, comunidades do interior de Santiago recusaram os ritos novos dos padres Espiritanos e resistiram às campanhas sanitárias (DDT, anos 60); foram presos, julgados e deportados (Nhô Nhô Landim para o Fogo em 1962, só 1 fonte). Líderes: Nhô Fernandi, Nhô Agostinho (m. 2006), Tchétcho; Espinho Branco desde 2000; Misá e a Rabelarte desde 1997. Fontes verificadas a 2026-11-24: Gonçalves (Uni-CV 2009), Lasierra Muñiz (UB 2012), Silva (Iluminuras 2016). Sem PIDE nem cortes de cabelo nas fontes. BLOQUEIO: no Commons só há 1 imagem (400x360); pedir fotos à Rabelarte ou à Misá."
+  status: idea
+  addedAt: 2026-11-24
+  from: candidato do /plan 2026-12-08 (ficou fora por falta de imagens)
+  island: Santiago
+  category: religião
+- title: "Os paquetes da Brava para a América (1892–1965), carrossel cronologia: Nellie May comprada por Antonio Coelho em 1892 (NPS + Edwards/JAEH 2023); mais de uma dúzia de paquetes no auge (1900–1921); baleeiros e escunas velhas com vida nova; Coriolanus, o maior (1927 ou 1929, sucata em 1936); John R. Manta, último baleeiro de New Bedford, perdido com todos a bordo no inverno de 1934–35; mais de 1200 viagens até 1965; Henrique Mendes, do Fogo, com 30 navios. Pedido nos comentários do Ernestina (~45) e dos baleeiros (~27). BLOQUEIO: no Commons não há fotos livres dos paquetes nem da Brava antes de 1970; pedir ao New Bedford Whaling Museum ou ao Cape Verdean Museum (parceiro desde 16/11)."
+  status: idea
+  addedAt: 2026-11-24
+  from: comentários aos posts ernestina-1948 e baleeiros-brava-1847; candidato do /plan 2026-12-08
+  island: Brava
+  category: diáspora
+- title: "Cabo-verdianos na Argentina: a comunidade de Dock Sud e Ensenada (Buenos Aires), com praças e ruas com o nome de Cabo Verde. Possível parceira: Unión Caboverdeana de Dock Sud (convite enviado pelo Elton por mensagem no Instagram a 2026-11-25, em português; à espera de resposta). Por verificar com 2 fontes: datas da emigração, as ruas e praças, a história da Unión. Pedir fotografias e memórias de família (formulário). Semana da Diáspora: língua local castelhano."
+  status: idea
+  addedAt: 2026-11-25
+  from: comentário no Instagram no post de anúncio da Semana da Diáspora (2026-11-25)
+  island: Diáspora
+  category: diáspora
+- title: "Os italianos do Mindelo: a Casa Galleano, de fundador italiano, e a bebida Supirinha. Por verificar com 2 fontes: quem fundou a Casa Galleano e quando, a Supirinha e a presença italiana em São Vicente. Pedir memórias e fotografias à família (por mensagem, com autorização)."
+  status: idea
+  addedAt: 2026-11-25
+  from: comentário no Instagram no post de Roma (2026-11-24)
+  island: São Vicente
+  category: comunidade
+- title: "Os carvoeiros do Porto Grande (2.ª versão do reel do carvão, contada pelas pessoas): os trabalhadores das companhias (Miller's e outras) que iam de lancha carregar os navios, as famílias que viviam do carvão e os vestígios que ainda aparecem na praia. Seguidores contaram memórias de pais, avós e maridos que trabalharam no carvão. Abrir com pessoas, não com números (regra de 2026-11-25). Factos novos precisam de 2 fontes; testemunhos entram atribuídos e só com autorização."
+  status: idea
+  addedAt: 2026-11-25
+  from: comentários no Facebook no reel porto-grande-carvao-1850 (2026-11-23 a 25)
+  island: São Vicente
+  category: trabalho
+- slug: bandeira-1992-quiz
+  title: "Quiz: em que ano Cabo Verde adotou a bandeira das 10 estrelas?"
+  year: 1992
+  island: Cabo Verde
+  category: política
+  era: século XX
+  status: published
+- slug: maes-escondiam-filhos-italia-1970
+  title: As mães que tinham de esconder os filhos para trabalhar em Itália
+  year: 1970
+  island: Diáspora
+  category: diáspora
+  era: século XX
+  status: published
+- slug: tarrafal-sao-nicolau-1931
+  title: "O outro Tarrafal: os deportados da Madeira em São Nicolau (1931)"
+  year: 1931
+  island: São Nicolau
+  category: política
+  era: século XX
+  status: produced
+- slug: nho-erman-montrond-1872
+  title: "Nho Erman di França: o conde francês que ficou no Fogo e os Montrond da Chã das Caldeiras"
+  year: 1872
+  island: Fogo
+  category: comunidade
+  era: séculos XIX–XX
+  status: produced
+- title: Cabo-verdeanos que lutaram na guerra civil dos EUA
+  status: idea
+  addedAt: 2026-12-04
+  from: call com kriolish
+  island: Diáspora
+  category: diáspora
+- slug: cesaria-nota-2000-2026
+  title: "15 anos sem Cesária: a nota de 2000 escudos que foi eleita a melhor de África"
+  year: 2026
+  island: São Vicente
+  category: música
+  era: século XXI
+  status: produced

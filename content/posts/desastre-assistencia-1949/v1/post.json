@@ -1,0 +1,466 @@
+{
+  "slug": "desastre-assistencia-1949",
+  "title": "O Desastre da Assistência (Praia, 20 de fevereiro de 1949)",
+  "status": "draft",
+  "event": {
+    "date": "1949-02-20",
+    "place": "Várzea, cidade da Praia, ilha de Santiago, Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[serious] Centenas de pessoas esperavam um prato de comida quando o MURO caiu sobre elas!",
+      "image": "plateau-varzea",
+      "screenText": "Centenas de pessoas esperavam um prato de comida quando o MURO caiu sobre elas!"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[serious] Praia, vinte de fevereiro de quarenta e nove, tempo de FOME.",
+        "image": "cidade-baixa",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "quarenta",
+            "text": "20 fev. 1949"
+          },
+          {
+            "type": "pin",
+            "at": "Praia",
+            "label": "Praia, Santiago"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "[warmly] Todos os dias, mais de DUAS MIL pessoas, sobretudo mulheres e crianças do interior, vinham buscar uma refeição quente.",
+        "image": "gamboa-varzea",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "counter",
+            "at": "DUAS",
+            "to": 2000,
+            "suffix": " pessoas por dia"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "[serious] Ao meio-dia, um muro de TRINTA metros desabou sobre a multidão.",
+        "image": "plateau-varzea",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "counter",
+            "at": "TRINTA",
+            "to": 30,
+            "suffix": " metros de muro"
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "text": "[serious] Oficialmente, DUZENTOS E TRINTA E DOIS mortos; há quem fale em mais de trezentos.",
+        "image": "cidade-baixa",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "counter",
+            "at": "DUZENTOS",
+            "to": 232,
+            "suffix": " mortos (número oficial)"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "[serious] Sem caixões, muitos foram enterrados em valas comuns, embrulhados em lençóis.",
+        "image": "gamboa-varzea",
+        "transition": "slide"
+      },
+      {
+        "id": "s6",
+        "text": "[serious] A censura escondeu a notícia: caiu um muro e levantou-se um muro de SILÊNCIO.",
+        "image": "gamboa-avenida",
+        "transition": "whip"
+      }
+    ],
+    "cta": {
+      "text": "[warmly] Comenta se a tua família se lembra da fome de quarenta e nove!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Centena d'pesoa ta sperá un pratu d'kumida kuandu un muru kai riba d'es 🇨🇻\n\n🇨🇻\n20 d'fevereru d'1949, Praia: un paredão d'Asisténsia kai riba d'multidão ki ta sperá kumida. Era tempu d'fomi; más d'2000 pesoa pa dia ta ben buská kumida. 232 mortu ofisial; tem kenha ta falá d'más d'300. Txeu foi enterrádu na vala komun, sem kaixãu. Oxe la ê CVTelecom; dsdê 2006 un monumentu na São Januário ta lembrá kes vítima.",
+      "reviewed": false
+    },
+    "pt": {
+      "text": "🇵🇹\nA 20 de fevereiro de 1949, na Praia, um paredão dos Serviços de Assistência caiu sobre a multidão que esperava comida. Era tempo de fome: mais de 2000 pessoas por dia iam lá buscar comida. 232 mortos oficiais; há quem fale em mais de 300. Muitos foram para valas comuns, sem caixões. Hoje é a CVTelecom; desde 2006 um monumento em São Januário lembra as vítimas."
+    },
+    "en": {
+      "text": "🇬🇧\nOn 20 February 1949, in Praia, a wall of the Assistance Services collapsed onto a crowd waiting for food. It was famine time: over 2,000 people a day came for food. 232 dead officially; some say over 300. Many went to mass graves, with no coffins. Now CVTelecom stands there; since 2006 a monument in São Januário remembers the victims."
+    }
+  },
+  "question": {
+    "kea": "Bo família ta lembrá d'fomi d'47 o d'Desastre d'Asisténsia? Partilhá memória e foto.",
+    "pt": "A tua família lembra-se da fome de 47 ou do Desastre? Partilha memórias e fotos.",
+    "en": "Does your family remember the 1947 famine or the Disaster? Share memories and photos."
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Praia",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "A 20 de fevereiro de 1949, na Várzea, na cidade da Praia, caiu o paredão do edifício dos Serviços Cabo-verdianos de Assistência sobre as pessoas que esperavam a distribuição de refeições.",
+      "sources": [
+        "inforpress-2024",
+        "anacao-2019",
+        "expresso-2019",
+        "expresso-2021",
+        "dn-lusa-2019",
+        "tavares-moreira-2023"
+      ],
+      "notes": "Inforpress 2024: 'inúmeros mortos…' e data; A Nação 2019: 'O Desastre da Assistência deu-se a 20 de Fevereiro de 1949, na Cidade da Praia'; Expresso 2019: 'queda do paredão do edifício dos Serviços Cabo-verdianos de Assistência'; Expresso 2021: 'aconteceu a 20 de Fevereiro de 1949'. A Inforpress (2025) situa o local na 'Várzea da Companhia', num barracão onde se serviam refeições."
+    },
+    {
+      "claim": "A queda deu-se por volta do meio-dia.",
+      "sources": [
+        "inforpress-2024",
+        "anacao-2019",
+        "expresso-2017",
+        "expresso-2021",
+        "inforpress-2025-02"
+      ],
+      "notes": "Inforpress 2024, A Nação 2019 e Expresso 2021: 'por volta do meio-dia'; Expresso 2017: 'O facto ocorreu cerca do meio-dia'; Inforpress 2025 cita a testemunha Maria Cabral: 'Era meio dia quando a Assistência arrombou'. O DN/Lusa (2019) diz 'na manhã de 20 de fevereiro'."
+    },
+    {
+      "claim": "Todos os dias vinham aos Serviços de Assistência mais de duas mil pessoas, sobretudo mulheres e crianças do interior de Santiago, para receber uma refeição quente.",
+      "sources": [
+        "dn-lusa-2019",
+        "expresso-2019",
+        "inforpress-2024",
+        "anacao-2019",
+        "expresso-2017"
+      ],
+      "notes": "Os números variam: 'cerca de 2.000 pessoas' (DN/Lusa 2019), 'mais de duas mil pessoas' (Expresso 2019 e 2017), 'cerca de 2500 almas' (Expresso 2017), 'mais de três mil pessoas' (Inforpress 2024, A Nação 2019, Expresso 2021), 'cerca de 3.500' segundo José Vicente Lopes citado pela Inforpress (2025). O guião usa 'mais de duas mil', o valor mais baixo comum a todas; a descrição dá o intervalo. 'Sobretudo mulheres e crianças': DN/Lusa 2019 ('sobretudo mulheres e crianças'), Expresso 2019 ('sobretudo crianças e mulheres'), Inforpress 2024 e A Nação 2019 ('do interior de Santiago').",
+      "detail": true
+    },
+    {
+      "claim": "O muro que caiu tinha cerca de 30 metros de comprimento (7 a 8 metros de altura).",
+      "sources": [
+        "expresso-2017",
+        "inforpress-2025-02"
+      ],
+      "notes": "Expresso 2017 (citando Joaquim Saial): 'de sete metros de altura por 30 de comprimento'. Inforpress 2025 (citando José Vicente Lopes): muro 'com cerca de 30 metros de comprimento e 8 metros de altura', em 'muito mau estado de conservação'. O guião só usa os 30 metros, em que as duas concordam.",
+      "detail": true
+    },
+    {
+      "claim": "Os números oficiais dão 232 mortos; outras estimativas apontam para mais de 300.",
+      "sources": [
+        "anacao-2019",
+        "expresso-2021",
+        "dn-lusa-2019",
+        "inforpress-2024"
+      ],
+      "notes": "A Nação 2019 e Expresso 2021: 'Dados oficiais apontam para 232 vítimas, mas há quem estime que tenham sido muitos mais, no mínimo, acima de 300'. DN/Lusa 2019: 'matando 232 pessoas'. Inforpress 2024: número oficial 232. Expresso 2017: 'mais de 232 vítimas mortais'. A Inforpress (2025) e Osvaldo Lopes da Silva falam só em 'centenas'."
+    },
+    {
+      "claim": "Por falta de caixões, muitos mortos foram enterrados em valas comuns no Cemitério da Várzea, embrulhados em lençóis.",
+      "sources": [
+        "inforpress-2024",
+        "anacao-2019",
+        "expresso-2021",
+        "inforpress-2025-02",
+        "expresso-2017"
+      ],
+      "notes": "Inforpress 2024: 'inúmeros mortos foram sepultados em valas comuns no Cemitério da Várzea, embrulhados em lençóis, por falta de caixões'; A Nação 2019 e Expresso 2021 repetem; Inforpress 2025: falta de madeira para caixões, enterrados em valas comuns embrulhados em lençóis; Expresso 2017: 'No dia seguinte, abriam-se no cemitério da Praia as valas para a deposição dos corpos'.",
+      "detail": true
+    },
+    {
+      "claim": "As notícias do desastre foram censuradas pelo Estado Novo; o historiador António Correia e Silva resume: caiu um muro e ergueu-se um muro de silêncio.",
+      "sources": [
+        "anacao-2019",
+        "expresso-2019",
+        "expresso-2021"
+      ],
+      "notes": "A Nação 2019: 'Os jornais foram impedidos de reportar o evento, na sua plenitude e na sua verdade' e 'se ergueu um muro de silêncio'; Expresso 2019: 'informações censuradas' e 'um máximo de esforço para esconder este facto'; Expresso 2021: censura 'porque isto embaraçou imensamente o então governo de Portugal'. Expresso 2017 nota que uma reportagem do Diário Popular 'terá escapado à censura'.",
+      "detail": true
+    },
+    {
+      "claim": "Desde 2006 um monumento na rampa de São Januário, na Praia, lembra as vítimas da fome e do Desastre da Assistência; é do arquiteto Carlos Hamelberg, com três barras de ferro (uma família) e argolas (as vítimas).",
+      "sources": [
+        "expresso-2017",
+        "dn-lusa-2019",
+        "anacao-2022",
+        "inforpress-2025-02",
+        "anacao-2019"
+      ],
+      "notes": "Expresso 2017 e DN/Lusa 2019: inaugurado a 8 de março de 2006, autoria de Carlos Hamelberg, 'simbolizando as três barras de ferro uma família e as argolas as vítimas'. A Nação 2022: 'na rampa de São Januário, está o monumento às Vítimas do Desastre da Assistência', 'inaugurada em 2006' (escreve 'Helmeberg'). Inforpress 2025: 'Rotunda da Rampa de São Januário'. DTudo1Pouco (2014) fala em 232 argolas; só uma fonte, não entra no guião."
+    },
+    {
+      "claim": "No local do antigo edifício dos Serviços Cabo-verdianos de Assistência está hoje a sede da CVTelecom.",
+      "sources": [
+        "inforpress-2024",
+        "anacao-2019",
+        "expresso-2019",
+        "expresso-2021"
+      ],
+      "notes": "Expresso 2019: 'nas actuais instalações da CVTelecom'; Expresso 2021: 'precisamente no sítio onde fica situada, hoje, a sede da empresa Cabo Verde Telecom'; A Nação 2019: 'no local da actual sede da Cabo Verde Telecom'; Inforpress 2024: edifício hoje da CVTelecom.",
+      "presentLink": true
+    },
+    {
+      "claim": "O desastre aconteceu durante a fome de 1946–1949, uma das últimas grandes fomes das ilhas.",
+      "sources": [
+        "inforpress-2025-02",
+        "tavares-moreira-2023",
+        "anacao-2019"
+      ],
+      "notes": "Inforpress 2025 cita Amílcar Cabral sobre a fome de 1946–1949; Tavares e Moreira (2023) situam a fome de 1946–1949 entre as últimas com grande mortalidade; A Nação 2019 liga o desastre ao 'ciclo de fomes' de 1580 a 1949. O número de mortos da fome não se usa."
+    }
+  ],
+  "sources": [
+    {
+      "id": "tavares-moreira-2023",
+      "author": "J. M. Borges Tavares e A. M. Gomes Furtado Moreira",
+      "title": "As secas e as fomes na iconografia colonial de Cabo Verde (séc. XIX–XX)",
+      "publisher": "Cartas diferentes, n.º 19 (autores do Arquivo Nacional de Cabo Verde)",
+      "year": 2023,
+      "type": "académica",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/9352810.pdf",
+      "accessed": "2026-10-30",
+      "notes": "Citação copiada no plano (26/10): 'o «Desastre da Assistência» ocorrido na cidade da Praia, em 20 de fevereiro de 1949, causando centenas de vítimas mortais'. Hoje o PDF descarregou mas o texto não foi extraível nesta sessão; a guardar em content/sources/.",
+      "cite": "Tavares e Moreira (2023)"
+    },
+    {
+      "id": "inforpress-2024",
+      "author": "Inforpress",
+      "title": "Praia: desastre da Assistência que ceifou a vida de centenas de pessoas ocorreu há 75 anos",
+      "publisher": "Inforpress",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://inforpress.cv/en/praiadesastredeassistnciaqueceifouavidadecentenasdepessoasocorreuh75anos",
+      "accessed": "2026-10-30",
+      "cite": "Inforpress (2024, 2025)"
+    },
+    {
+      "id": "inforpress-2025-02",
+      "author": "Luís Carvalho (Inforpress)",
+      "title": "Praia: há 76 anos centenas de pessoas morreram à espera da única refeição do dia",
+      "publisher": "Inforpress",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://www.inforpress.cv/en/praia-ha-76-anos-centenas-de-pessoas-morreram-a-espera-da-unica-refeicao-do-dia",
+      "accessed": "2026-10-30",
+      "notes": "Cita José Vicente Lopes ('Um corpo que se recusa a morrer') e as testemunhas Maria Cabral e Leonardo Gomes.",
+      "cite": "Inforpress (2024, 2025)"
+    },
+    {
+      "id": "anacao-2019",
+      "author": "Gisela Coelho",
+      "title": "70 anos do desastre da Assistência: 'As fomes e as suas vítimas são cobertas por uma grande amnésia colectiva'",
+      "publisher": "A Nação",
+      "year": 2019,
+      "type": "imprensa",
+      "url": "https://www.anacao.cv/noticia/2019/02/20/70-anos-do-desastre-da-assistencia-as-fomes-e-as-suas-vitimas-sao-cobertas-por-uma-grande-amnesia-colectiva/",
+      "accessed": "2026-10-30",
+      "notes": "Entrevista ao historiador António Correia e Silva (Uni-CV).",
+      "cite": "A Nação (2019, 2022)"
+    },
+    {
+      "id": "anacao-2022",
+      "author": "A Nação",
+      "title": "Praia: estátuas e bustos, ilustres desconhecidos do tempo presente",
+      "publisher": "A Nação",
+      "year": 2022,
+      "type": "imprensa",
+      "url": "https://www.anacao.cv/noticia/2022/02/25/praia-estatuas-e-bustos-ilustres-desconhecidos-do-tempo-presente/",
+      "accessed": "2026-10-30",
+      "cite": "A Nação (2019, 2022)"
+    },
+    {
+      "id": "expresso-2017",
+      "author": "Expresso das Ilhas",
+      "title": "Memória: Desastre da Assistência foi há 68 anos",
+      "publisher": "Expresso das Ilhas",
+      "year": 2017,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/pais/2017/03/04/memoria-desastre-da-assistencia-foi-ha-68-anos/52298",
+      "accessed": "2026-10-30",
+      "notes": "Cita o investigador Joaquim Saial (blogue 'Praia de Bote') e uma reportagem do Diário Popular de 1949.",
+      "cite": "Expresso das Ilhas (2017, 2019, 2021)"
+    },
+    {
+      "id": "expresso-2019",
+      "author": "Expresso das Ilhas / Inforpress",
+      "title": "Desastre da Assistência foi há 70 anos",
+      "publisher": "Expresso das Ilhas",
+      "year": 2019,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/pais/2019/02/20/desastre-da-assistencia-foi-ha-70-anos/62461",
+      "accessed": "2026-10-30",
+      "cite": "Expresso das Ilhas (2017, 2019, 2021)"
+    },
+    {
+      "id": "expresso-2021",
+      "author": "Expresso das Ilhas",
+      "title": "Desastre da Assistência foi há 72 anos",
+      "publisher": "Expresso das Ilhas",
+      "year": 2021,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/pais/2021/02/20/desastre-da-assistencia-foi-ha-72-anos/73505",
+      "accessed": "2026-10-30",
+      "cite": "Expresso das Ilhas (2017, 2019, 2021)"
+    },
+    {
+      "id": "dn-lusa-2019",
+      "author": "Lusa",
+      "title": "Cabo Verde assinala 70 anos do 'Desastre da Assistência' para não esquecer as fomes",
+      "publisher": "Diário de Notícias",
+      "year": 2019,
+      "type": "imprensa",
+      "url": "https://www.dn.pt/arquivo/diario-de-noticias/cabo-verde-assinala-70-anos-do-desastre-da-assistencia-para-nao-esquecer-as-fomes-10594826.html",
+      "accessed": "2026-10-30",
+      "cite": "DN/Lusa (2019)"
+    },
+    {
+      "id": "dtudo1pouco-2014",
+      "author": "DTudo1Pouco",
+      "title": "Desastre da assistência – 65 anos depois",
+      "publisher": "dtudo1pouco.cv",
+      "year": 2014,
+      "type": "geral",
+      "url": "https://dtudo1pouco.cv/desastre-da-assistencia-65-anos-depois/",
+      "accessed": "2026-10-30",
+      "notes": "Só para o número 232 e a foto do monumento com as argolas.",
+      "cite": "DTudo1Pouco (2014)"
+    }
+  ],
+  "images": [
+    {
+      "id": "plateau-varzea",
+      "commons": "File:Praia-Plateau.jpg",
+      "kind": "modern",
+      "depicts": "A escarpa do Plateau vista da Várzea, com gente no mercado (foto atual)",
+      "place": "Várzea, Praia, Santiago",
+      "date": "2012",
+      "focus": {
+        "x": 50,
+        "y": 68
+      },
+      "credit": {
+        "file": "plateau-varzea.jpg",
+        "author": "Ji-Elle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praia-Plateau.jpg",
+        "originalDate": "Taken on 21 February 2012",
+        "fetchedAt": "2026-10-30",
+        "width": 3648,
+        "height": 2736
+      }
+    },
+    {
+      "id": "gamboa-varzea",
+      "commons": "File:Gamboa panorama from Plateau on Praia, Cape Verde.jpg",
+      "kind": "modern",
+      "depicts": "A Gamboa e a Várzea vistas do Plateau (foto atual)",
+      "place": "Praia, Santiago",
+      "date": "2014",
+      "crop": {
+        "x": 22,
+        "y": 0,
+        "w": 32,
+        "h": 100
+      },
+      "focus": {
+        "x": 50,
+        "y": 55
+      },
+      "credit": {
+        "file": "gamboa-varzea.jpg",
+        "author": "Reino Baptista",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gamboa_panorama_from_Plateau_on_Praia,_Cape_Verde.jpg",
+        "originalDate": "2014-10-03 11:43:36",
+        "fetchedAt": "2026-10-30",
+        "width": 4569,
+        "height": 3828
+      }
+    },
+    {
+      "id": "gamboa-avenida",
+      "commons": "File:Praia coast Cape Verde.jpg",
+      "kind": "modern",
+      "depicts": "A Gamboa e a avenida por baixo do Plateau, perto de São Januário (foto atual)",
+      "place": "Praia, Santiago",
+      "date": "2011",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "gamboa-avenida.jpg",
+        "author": "Cayambe",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praia_coast_Cape_Verde.jpg",
+        "originalDate": "2011-01-14",
+        "fetchedAt": "2026-10-30",
+        "width": 4146,
+        "height": 2036
+      }
+    },
+    {
+      "id": "cidade-baixa",
+      "commons": "File:Praia Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "A cidade baixa da Praia vista do Plateau (foto atual)",
+      "place": "Praia, Santiago",
+      "date": "2007",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "cidade-baixa.jpg",
+        "author": "Ingo Wölbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praia_Cabo_Verde.jpg",
+        "originalDate": "2007-10-02",
+        "fetchedAt": "2026-10-30",
+        "width": 2592,
+        "height": 1944
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Na 20 d'fevereru d'1949, na meiu-dia, un paredão d'Serviçu Kabuverdianu d'Asisténsia, na Várzea, na Praia, kai riba d'un multidão ki ta sperá kumida. Kel era tempu d'fomi: tud dia más d'dôs mil pesoa (kes fonte ta falá entre dôs mil e três mil e kinhentu), más ké tud mudjer ku mininu d'interior d'Santiago, ta ben buská un refeisãu kenti. Kel muru tinha más o menus 30 metru d'kumprimentu e 7 o 8 metru d'altura. Kontajen ofisial ta dá 232 mortu; tem kenha ta falá d'más d'300. Txeu foi enterrádu na vala komun na Simitériu d'Várzea, imbrudjádu na lensol, pamód ka tinha kaixãu. Kes jornal ka podê kontá tud: kumu ta fla istoriador António Correia e Silva, kai un muru e levantá un muru d'silénsiu. Na kel lugar oxe ê sede d'CVTelecom. Dsdê 8 d'marsu d'2006 un monumentu na rampa d'São Januário, d'arkitetu Carlos Hamelberg, ta lembrá kes vítima d'fomi e d'Desastre d'Asisténsia: três barra d'ferru ê un família, e kes argola ê kes vítima.",
+    "pt": "A 20 de fevereiro de 1949, por volta do meio-dia, um paredão dos Serviços Cabo-verdianos de Assistência, na Várzea, na Praia, caiu sobre uma multidão que esperava comida. Era tempo de fome: todos os dias mais de duas mil pessoas (as fontes falam entre duas mil e três mil e quinhentas), sobretudo mulheres e crianças do interior de Santiago, vinham buscar uma refeição quente. O muro tinha cerca de 30 metros de comprimento e 7 a 8 de altura. Os números oficiais dão 232 mortos; há quem fale em mais de 300. Muitos foram enterrados em valas comuns no Cemitério da Várzea, embrulhados em lençóis, por falta de caixões. Os jornais não puderam contar tudo: como diz o historiador António Correia e Silva, caiu um muro e levantou-se um muro de silêncio. No local está hoje a sede da CVTelecom. Desde 8 de março de 2006, um monumento na rampa de São Januário, do arquiteto Carlos Hamelberg, lembra as vítimas da fome e do Desastre da Assistência: as três barras de ferro são uma família, e as argolas, as vítimas.",
+    "invite": {
+      "kea": "Si bo família ta lembrá d'fomi d'anus 40 o d'Desastre d'Asisténsia, si algen d'bo kaza tevê la o bo ta guardá nomi, stória o fotografia d'kel tempu, partilhá ku nos na komentáriu.",
+      "pt": "Se a tua família se lembra da fome dos anos 40 ou do Desastre da Assistência, se alguém da tua casa esteve lá ou se guardas nomes, histórias ou fotografias desse tempo, partilha connosco nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Nu ta lembrá kes vítima d'un trajédia kolonial, agravádu pa fomi e skondidu pa sensura d'Estado Novo.",
+    "pt": "Lembramos as vítimas de uma tragédia colonial, agravada pela fome e silenciada pela censura do Estado Novo.",
+    "en": "We remember the victims of a colonial tragedy, worsened by famine and silenced by Estado Novo censorship."
+  }
+}

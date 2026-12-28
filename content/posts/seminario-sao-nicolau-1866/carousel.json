@@ -1,0 +1,36 @@
+{
+  "planItem": "p20261104",
+  "slides": [
+    {
+      "image": "vista",
+      "kicker": "QUIZ",
+      "text": "A primeira escola secundária de Cabo Verde *não nasceu na Praia nem no Mindelo*. Em que ilha foi?",
+      "big": true
+    },
+    {
+      "image": "centro",
+      "kicker": "Escolhe",
+      "text": "*A)* Santo Antão\n*B)* São Nicolau\n*C)* Fogo"
+    },
+    {
+      "kicker": "Comenta primeiro!",
+      "text": "Escreve a tua resposta nos comentários antes de passar para o slide seguinte. *A, B ou C?*"
+    },
+    {
+      "image": "seminario",
+      "kicker": "Resposta: B",
+      "text": "*São Nicolau!* O Seminário-Liceu foi criado por decreto a *3 de setembro de 1866*, na Ribeira Brava. Formava padres, mas também recebia alunos para a *vida civil*. O poeta *José Lopes* estudou lá."
+    },
+    {
+      "image": "praca",
+      "kicker": "1917",
+      "text": "A Lei n.º 701, de *13 de junho de 1917*, fechou o seminário. O liceu abriu no Mindelo a *19 de novembro de 1917*. Em *1931* o edifício foi presídio de deportados políticos.",
+      "question": "Alguém da tua família estudou lá? Partilha memórias e fotografias!"
+    }
+  ],
+  "question": {
+    "kea": "Algen d'bo família studá o dá aula na Seminário d'São Nicolau? Partilhá memória ku fotografia.",
+    "pt": "Alguém da tua família estudou ou deu aulas no Seminário de São Nicolau? Partilha memórias e fotografias.",
+    "en": "Did anyone in your family study or teach at the São Nicolau Seminary? Share memories and photos."
+  }
+}

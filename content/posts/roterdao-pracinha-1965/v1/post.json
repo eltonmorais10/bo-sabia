@@ -1,0 +1,607 @@
+{
+  "slug": "roterdao-pracinha-1965",
+  "title": "Roterdão: a praça com nome em crioulo e o primeiro LP cabo-verdiano (1965)",
+  "status": "draft",
+  "event": {
+    "date": "1965",
+    "place": "Roterdão, Países Baixos (Heemraadsplein, Delfshaven; porto e Katendrecht)"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] Uma praça de Roterdão tem nome em CRIOULO: Pracinha d'Quebrôd, a praça dos marinheiros SEM DINHEIRO!",
+      "image": "heemraadsplein-2024",
+      "screenText": "Uma praça de Roterdão tem nome em CRIOULO: Pracinha d'Quebrôd!",
+      "textAt": "bottom"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[enthusiastic] Desde os anos cinquenta, marinheiros cabo-verdianos desembarcavam em Roterdão!",
+        "image": "porto-1957",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "Desde",
+            "text": "anos 1950"
+          },
+          {
+            "type": "pin",
+            "at": "Roterdão",
+            "label": "Roterdão"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "Muitos chegavam sem um cêntimo e esperavam aqui por um patrício que os ajudasse.",
+        "image": "heemraadsplein-2024",
+        "transition": "slide"
+      },
+      {
+        "id": "s3",
+        "text": "[amazed] Em dois mil e um, a praça ganhou uma placa em crioulo!",
+        "image": "placa-2023",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "Em",
+            "text": "2001"
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "text": "Em mil novecentos e sessenta e cinco, João Silva começou a gravar discos em Roterdão: primeiro Casa Silva, depois MORABEZA Records!",
+        "image": "delistraat-1948",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "Em",
+            "text": "1965"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "O primeiro LP, Caboverdianos na Holanda, tinha na capa um punho fechado com uma maraca!",
+        "image": "oceanbar-1948",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "LP",
+            "text": "LP · 1965"
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "text": "[excited] E foi lá que CESÁRIA ÉVORA gravou o primeiro disco!",
+        "image": "porto-1957",
+        "transition": "zoom"
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta se alguém da tua família desembarcou em Roterdão!"
+    }
+  },
+  "format": "story",
+  "theme": {
+    "name": "diaspora",
+    "to": "roterdao"
+  },
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Un praça na Roterdão tem nome na KRIOL: Pracinha d'Quebrôd, praça d'marinher SEN DINHER 🇨🇻\n\n🇨🇻\nDsd'anos 50, marinher kabuverdian sen dinher ta speraba na Heemraadsplein pa un patrísio ki djudá-s; na 2001 praça ganhá plaka na kriol. Na 1965, João Silva komesá ta grabá diske na Roterdão (Casa Silva, dpos Morabeza Records), undi Cesária Évora grabá se primer diske.",
+      "reviewed": true
+    },
+    "local": {
+      "lang": "nl",
+      "text": "🇳🇱\nEen plein in Rotterdam heeft een naam in het Kaapverdisch Creools: Pracinha d'Quebrôd. Vanaf de jaren vijftig wachtten Kaapverdische zeelieden zonder geld hier op landgenoten. In 2001 kreeg het plein een straatnaambord met deze naam. In 1965 begon João Silva in Rotterdam met Kaapverdische platen.",
+      "reviewed": false
+    },
+    "pt": {
+      "text": "🇵🇹\nDesde os anos 1950, marinheiros cabo-verdianos sem dinheiro esperavam no Heemraadsplein por um patrício que os ajudasse; em 2001 a praça ganhou placa em crioulo. Em 1965, João Silva começou a gravar discos em Roterdão (Casa Silva, depois Morabeza Records), onde Cesária Évora gravou o primeiro disco."
+    },
+    "en": {
+      "text": "🇬🇧\nFrom the 1950s, penniless Cabo Verdean sailors waited on the Heemraadsplein for a countryman to help them; in 2001 the square got a Kriolu sign. In 1965 João Silva began recording in Rotterdam (Casa Silva, later Morabeza Records), where Cesária Évora made her first record."
+    }
+  },
+  "question": {
+    "kea": "Algen d'bô família desembarká na Roterdão? Bô tem diske d'Morabeza? Kontá-nu!",
+    "pt": "Alguém da tua família desembarcou em Roterdão? Tens discos da Morabeza? Conta-nos!",
+    "en": "Did someone in your family land in Rotterdam? Got Morabeza records? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Diaspora",
+    "Rotterdam"
+  ],
+  "facts": [
+    {
+      "claim": "A partir dos anos 1950, marinheiros cabo-verdianos chegaram a Roterdão pelo porto e foram a origem da comunidade cabo-verdiana da cidade (o Stadsarchief dá 1949 como início das chegadas).",
+      "sources": [
+        "leiden-2023",
+        "mare-2023",
+        "open-rotterdam-2025",
+        "verhalenhuis-2025",
+        "stadsarchief-lessonup",
+        "kersbergen-2023"
+      ],
+      "notes": "Leiden: 'begint met de komst van de eerste zeelieden in de jaren vijftig'. Mare: 'De migratie begon vanaf de jaren vijftig.' OPEN Rotterdam: 'Vanaf de jaren vijftig is er veel Kaapverdische zeelui aan land gekomen via de Rotterdamse havens'. Verhalenhuis: 'In de jaren 50 kwam een aantal zeemannen [...] aan in de Rotterdamse haven, op de kade van Katendrecht'. Stadsarchief (diapositivo 8): chegadas a partir de 1949. Kersbergen (p. 95): primeira geração nos anos 1950 e 1960."
+    },
+    {
+      "claim": "Os primeiros desembarcavam no cais de Katendrecht; numa casa da Atjehstraat, em Katendrecht, dormiram João Silva e Constantino Delgado, o primeiro ponto de encontro informal dos cabo-verdianos em Roterdão.",
+      "sources": [
+        "verhalenhuis-2025",
+        "verkerk-2020"
+      ],
+      "notes": "Verhalenhuis: 'op de kade van Katendrecht'. Verkerk (p. 44): 'the same address on the Atjehstraat in Katendrecht [...] first unofficial meeting place of Cape Verdeans in Rotterdam'. Justifica as fotos de Katendrecht (1948); o guião não diz que os marinheiros da foto são cabo-verdianos."
+    },
+    {
+      "claim": "Muitos marinheiros chegavam sem dinheiro e juntavam-se no Heemraadsplein à espera de um conterrâneo que os ajudasse; por isso a praça ficou conhecida entre os cabo-verdianos como Pracinha d'Quebrôd, a praça dos 'quebrados' (sem dinheiro).",
+      "sources": [
+        "stadsarchief-lessonup",
+        "open-rotterdam-2025",
+        "kersbergen-2023",
+        "mare-2023"
+      ],
+      "notes": "Stadsarchief (diapositivos 13 e 19): 'Het komt snel bekend te staan als Pracinha d'Quebrod [...] Zeeman's Plattezakken Plein'; 'Op het plein wachten de zeemannen tot ze een landgenoot vinden die hen verder de weg kan helpen'; 'blut aan, platzak'. OPEN Rotterdam: 'zeelieden die platzak, zonder geld, samenkwamen op het Heemraadsplein'. Kersbergen (pp. 95–96): 'Square of the Broken Ones' ou 'Poor man's Square', 'a place for seafarers to go to whenever they were broke'. Mare: 'zonder een cent op zak'. O Stadsarchief chama ao nome 'Portugees' e diz que a placa traduz 'Arme Zielen Plein'; o nome é crioulo (Kersbergen: 'which the Cabo Verdeans named').",
+      "detail": true
+    },
+    {
+      "claim": "Em 2001 o Heemraadsplein recebeu oficialmente um segundo nome e uma placa de rua: Pracinha d'Quebrôd (com o presidente da câmara Ivo Opstelten e membros da comunidade, segundo Kersbergen). A praça continua a ser o ponto de encontro da comunidade e recebe todos os anos a festa de São João.",
+      "sources": [
+        "stadsarchief-lessonup",
+        "open-rotterdam-2025",
+        "kersbergen-2023"
+      ],
+      "notes": "Stadsarchief (diapositivo 19): 'In 2001 wordt een straatnaambordje met de naam Pracinha d'Quebrôd op het plein onthuld.' OPEN Rotterdam: 'In 2001 heeft het plein een Kaapverdiaans straatnaambordje gekregen'. Kersbergen (p. 95): 'In 2001 the square was officially given a second name, Pracinha d'Quêbrod, by the then-mayor Ivo Opstelten'. O nome do presidente da câmara só está em Kersbergen: não entra no guião. São João: OPEN Rotterdam ('al sinds de jaren tachtig op het Heemraadsplein') e Kersbergen (p. 2: 'hosted every year on the Heemraadsplein').",
+      "presentLink": true
+    },
+    {
+      "claim": "João Silva (Djunga de Biluca), nascido no Mindelo em 1929, antigo marinheiro, instalou-se em Roterdão em 1955; em 1965 abriu a Casa Silva no Beukelsdijk, uma loja de roupa de trabalho para marinheiros que era também ponto de encontro.",
+      "sources": [
+        "verkerk-2020",
+        "caboverdeamusica-djunga",
+        "kersbergen-2023",
+        "stadsarchief-lessonup"
+      ],
+      "notes": "Verkerk (p. 44): 'Silva left Cape Verde for Rotterdam in 1955 [...] opened his own ship store Casa Silva in 1965 on the Beukelsdijk'. Cabo Verde & a Música: 'Mindelo, São Vicente, 1929'; trabalhou na Philips em 1955. Kersbergen (p. 52): a loja era 'a meeting point where creoles from all the islands met'. Stadsarchief (diapositivo 10): 'werkkleding via Casa Silva'. Mare: 'de eerste zeevaarder die vanuit Kaapverdië naar Rotterdam kwam' (versão que não se usa: outras fontes falam de um grupo)."
+    },
+    {
+      "claim": "Os recém-chegados ficavam na Pension Delta, a pensão cabo-verdiana aberta por Constantino Delgado, e compravam a roupa de trabalho na Casa Silva.",
+      "sources": [
+        "verkerk-2020",
+        "stadsarchief-lessonup"
+      ],
+      "notes": "Verkerk (pp. 44–45): 'Delgado found the first Cape Verdean pension for seafarers in Rotterdam: Pension Delta'; 'the men were received in pension Delta [...] they got their necessary working clothes from Casa Silva'. Stadsarchief (diapositivo 10): 'Men vindt onderdak bij Pension Delta & werkkleding via Casa Silva.' O ano de abertura (1960) só está em Verkerk. Só no convite do Facebook."
+    },
+    {
+      "claim": "Em 1965 João Silva começou a editar discos cabo-verdianos em Roterdão, primeiro com o nome Casa Silva e depois como Morabeza Records. As datas do novo nome variam: fim de 1965 (Verkerk) ou 1968 (Cabo Verde & a Música); a Universidade de Leiden e a Muziekweb datam a Morabeza de 1965.",
+      "sources": [
+        "kersbergen-2023",
+        "verkerk-2020",
+        "leiden-2023",
+        "mare-2023",
+        "muziekweb-morabeza",
+        "caboverdeamusica-djunga"
+      ],
+      "notes": "Kersbergen (p. 51): 'Morabeza Records - initially called Casa Silva - was founded in 1965'. Verkerk (p. 55): 'Morabeza Records was brought into existence in late 1965'. Leiden: 'al in 1965 werd in Rotterdam het Kaapverdiaanse platenlabel Morabeza Records opgericht door João Silva'. Mare: 'Silva richtte Morabeza Records – eerst onder de naam Casa Silva – op'. Muziekweb: 'founded in Rotterdam in 1965 [...] the first Cape Verde record label in the world'. Cabo Verde & a Música: Casa Silva 'for three years' e 'from 1968 with Morabeza Records'. Regra 17: o guião diz 'primeiro Casa Silva, depois Morabeza Records'. 'Primeira editora cabo-verdiana do mundo' só está na Muziekweb: não entra no guião."
+    },
+    {
+      "claim": "O primeiro LP, 'Caboverdianos na Holanda' (Casa Silva, 1965), é apontado como o primeiro LP cabo-verdiano; a capa mostra um punho fechado erguido a segurar uma maraca.",
+      "sources": [
+        "kersbergen-2023",
+        "verkerk-2020"
+      ],
+      "notes": "Kersbergen (pp. 53 e 57–58): 'the first Cabo Verdean LP, Caboverdianos na Holanda [...] was recorded under the Casa Silva label, later Morabeza'; a capa tem 'a combative, clenched fist holding up maracas'. Verkerk (pp. 5, 22 e 64): 'the very first Cape Verdean vinyl album which was recorded in the spring of 1965 in Rotterdam'; data 26-04-1965 na base do Stadsarchief; 'a raised brown fist clenching a maraca'. Kersbergen diz maracas no plural, Verkerk uma maraca; o guião segue Verkerk (a capa é uma pintura). Gravado em estúdio da Philips (Kersbergen) ou num estúdio em Hilversum por contactos da Philips (Verkerk): não entra no guião.",
+      "detail": true
+    },
+    {
+      "claim": "Cesária Évora gravou o seu primeiro disco com a editora de João Silva, ainda com o nome Casa Silva (o EP 'Mornas de Cabo-Verde', 4 temas, que Verkerk data de 1965, com gravações levadas para a Holanda por Frank Cavaquinho).",
+      "sources": [
+        "mare-2023",
+        "kersbergen-2023",
+        "verkerk-2020",
+        "caboverdeamusica-djunga"
+      ],
+      "notes": "Mare: 'Cesária Évora [...] nam er haar allereerste plaat ooit op'. Kersbergen (p. 86): 'Cesária Évora [...] recorded her first album with Morabeza Records, then still known as Casa Silva'. Verkerk (p. 22): 'Cézaria Evora – Mornas de Cabo-Verde – 4 – 1965'. Cabo Verde & a Música: três EP com gravações levadas por Frank Cavaquinho, 'including the first in which Cesária Évora's voice appears'. O ano 1965 só está em Verkerk: o guião não dá o ano.",
+      "detail": true
+    },
+    {
+      "claim": "João Silva fez a editora a pedido de Amílcar Cabral, para guardar e divulgar a cultura cabo-verdiana a partir da diáspora; muitas canções levavam mensagens escondidas sobre a terra e a independência.",
+      "sources": [
+        "kersbergen-2023",
+        "verkerk-2020",
+        "leiden-2023",
+        "muziekweb-morabeza"
+      ],
+      "notes": "Kersbergen (pp. 51 e 58–59): 'With the assignment given to Silva, Cabral [...]'; 'the songs released by Morabeza often hid secret messages' (Gonçalves). Verkerk (p. 54): 'João Silva had already been approached by Cabral to embark on a mission to safeguard Cape Verdean culture through the recording of music in the diaspora'. Leiden: 'João Silva kreeg opdracht van de leider in de onafhankelijkheidsstrijd tegen Portugal'. Muziekweb: 'at Cabral's request'. Só no Facebook; leva enquadramento."
+    },
+    {
+      "claim": "As gravações originais da Morabeza estão hoje no Arquivo Municipal de Roterdão (Stadsarchief), que as recebeu como património da cidade (2016 segundo a Muziekweb, 2017 segundo Verkerk).",
+      "sources": [
+        "muziekweb-morabeza",
+        "verkerk-2020"
+      ],
+      "notes": "Muziekweb: 'The master tapes went to the Rotterdam City Archives in 2016'. Verkerk (p. 57): 'Morabeza Records was made cultural heritage of Rotterdam in 2017 and taken up into the collections of the Rotterdam City Archives'. Os anos diferem: o texto não dá o ano.",
+      "presentLink": true
+    },
+    {
+      "claim": "Hoje a comunidade cabo-verdiana de Roterdão é estimada entre 20 e mais de 30 mil pessoas.",
+      "sources": [
+        "leiden-2023",
+        "verhalenhuis-2025"
+      ],
+      "notes": "Leiden: 'wordt geschat op 20.000 tot 30.000 mensen'. Verhalenhuis: 'meer dan 30.000 Kaapverdianen in Rotterdam'. O Stadsarchief fala em cerca de 20 000 pessoas com raízes cabo-verdianas em todos os Países Baixos: versões diferentes, por isso só no Facebook e com intervalo.",
+      "presentLink": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "kersbergen-2023",
+      "author": "Seger Kersbergen",
+      "title": "Nightlife in the Cabo Verdean diaspora: the case of Rotterdam City (tese de doutoramento)",
+      "publisher": "Universiteit Leiden",
+      "year": 2023,
+      "type": "académica",
+      "url": "https://hdl.handle.net/1887/3563611",
+      "pages": "2, 51–53, 57–59, 86, 95–96",
+      "accessed": "2026-11-10",
+      "cite": "Kersbergen (2023)"
+    },
+    {
+      "id": "verkerk-2020",
+      "author": "Wessel Verkerk",
+      "title": "'Caboverdianos na Holanda': A study into the role of Cape Verdean music from Rotterdam in establishing a collective cultural identity among the Cape Verdean diaspora (dissertação de mestrado)",
+      "publisher": "Erasmus Universiteit Rotterdam",
+      "year": 2020,
+      "type": "académica",
+      "url": "https://thesis.eur.nl/pub/54489/Verkerk-W..pdf",
+      "pages": "5, 22, 44–45, 54–55, 57, 64",
+      "accessed": "2026-11-10",
+      "cite": "Verkerk (2020)"
+    },
+    {
+      "id": "leiden-2023",
+      "author": "Dagmar Aarts",
+      "title": "Hoe muziek een Kaapverdiaanse gemeenschap vormde in Rotterdam",
+      "publisher": "Universiteit Leiden (notícias)",
+      "year": 2023,
+      "type": "institucional",
+      "url": "https://www.universiteitleiden.nl/nieuws/2023/02/hoe-muziek-een-kaapverdiaanse-gemeenschap-vormde-in-rotterdam",
+      "accessed": "2026-11-10",
+      "cite": "Universiteit Leiden (2023)"
+    },
+    {
+      "id": "stadsarchief-lessonup",
+      "author": "Stadsarchief Rotterdam",
+      "title": "Kaapverdianen in Rotterdam 1: Het ontstaan van de Kaapverdiaanse gemeenschap (lição)",
+      "publisher": "Stadsarchief Rotterdam, via LessonUp",
+      "type": "institucional",
+      "url": "https://www.lessonup.com/nl/lesson/Lrou9KzKrwb5Z85Fr",
+      "pages": "diapositivos 8, 10, 13, 19",
+      "accessed": "2026-11-10",
+      "cite": "Stadsarchief Rotterdam"
+    },
+    {
+      "id": "muziekweb-morabeza",
+      "author": "Muziekweb",
+      "title": "Collectie Morabeza",
+      "publisher": "Muziekweb (Centrale Discotheek Rotterdam)",
+      "type": "institucional",
+      "url": "https://www.muziekweb.nl/en/Muziekweb/Collecties/Morabeza",
+      "accessed": "2026-11-10",
+      "cite": "Muziekweb"
+    },
+    {
+      "id": "verhalenhuis-2025",
+      "author": "Verhalenhuis Belvédère",
+      "title": "Di 24 juni: Van Kaap tot Kaap – kick-off bijzonder Kaapverdiaans project",
+      "publisher": "Verhalenhuis Belvédère (Roterdão)",
+      "year": 2025,
+      "type": "institucional",
+      "url": "https://verhalenhuisrotterdam.nl/di-24-juni-van-kaap-tot-kaap-kick-off-bijzonder-kaapverdiaans-project/",
+      "accessed": "2026-11-10",
+      "cite": "Verhalenhuis (2025)"
+    },
+    {
+      "id": "mare-2023",
+      "author": "Marciëlle van der Kraan",
+      "title": "De Kaapverdiaanse bands die Rotterdam lieten trillen",
+      "publisher": "Mare (jornal da Universiteit Leiden)",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://www.mareonline.nl/wetenschap/de-kaapverdiaanse-bands-die-rotterdam-lieten-trillen",
+      "accessed": "2026-11-10",
+      "cite": "Mare (2023)"
+    },
+    {
+      "id": "open-rotterdam-2025",
+      "author": "OPEN Rotterdam",
+      "title": "São João transformeert het Heemraadsplein in klein Kaapverdië: 'Het is gewoon feest!'",
+      "publisher": "OPEN Rotterdam",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://openrotterdam.nl/sao-joao-transformeert-het-heemraadsplein-in-klein-kaapverdie-het-is-gewoon-feest/",
+      "accessed": "2026-11-10",
+      "cite": "OPEN Rotterdam (2025)"
+    },
+    {
+      "id": "caboverdeamusica-djunga",
+      "author": "Cabo Verde & a Música",
+      "title": "Djunga de Biluca",
+      "publisher": "Cabo Verde & a Música (dicionário de personagens)",
+      "year": 2025,
+      "type": "geral",
+      "url": "https://eng.caboverdeamusica.online/djunga-de-biluca/",
+      "accessed": "2026-11-10",
+      "cite": "CV & a Música"
+    }
+  ],
+  "images": [
+    {
+      "id": "placa-2023",
+      "commons": "File:Straatnaambordje Heemraadsplein (bijgenaamd Pracinha d'Quebrôd) in Rotterdam.jpg",
+      "kind": "modern",
+      "depicts": "Placa de rua do Heemraadsplein com o nome Pracinha d'Quebrôd, Roterdão (foto atual da placa de 2001)",
+      "place": "Heemraadsplein, Roterdão",
+      "date": "2023",
+      "focus": {
+        "x": 27,
+        "y": 55
+      },
+      "credit": {
+        "file": "placa-2023.jpg",
+        "author": "Michzondag",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Straatnaambordje_Heemraadsplein_(bijgenaamd_Pracinha_d%27Quebr%C3%B4d)_in_Rotterdam.jpg",
+        "originalDate": "2023-12-29 13:27:37",
+        "fetchedAt": "2026-11-10",
+        "width": 4624,
+        "height": 2084
+      }
+    },
+    {
+      "id": "heemraadsplein-2024",
+      "commons": "File:2024 Heemraadsplein, Rotterdam gezien vanaf de zuidwestelijke zijde.jpg",
+      "kind": "modern",
+      "depicts": "O Heemraadsplein, Roterdão (foto atual; a praça já existia nos anos 1950)",
+      "place": "Heemraadsplein, Roterdão",
+      "date": "2024",
+      "focus": {
+        "x": 40,
+        "y": 55
+      },
+      "credit": {
+        "file": "heemraadsplein-2024.jpg",
+        "author": "Marcel Douwe Dekker",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Heemraadsplein,_Rotterdam_gezien_vanaf_de_zuidwestelijke_zijde.jpg",
+        "originalDate": "2024-09-15 18:00:08",
+        "fetchedAt": "2026-11-10",
+        "width": 4608,
+        "height": 3456
+      }
+    },
+    {
+      "id": "delistraat-1948",
+      "commons": "File:Rotterdam (Nederland) Op Katendrecht de Delistraat, SFA006008571.jpg",
+      "kind": "period",
+      "depicts": "Rua Delistraat em Katendrecht, o bairro do cais de Roterdão, 1948",
+      "place": "Katendrecht, Roterdão",
+      "date": "1948",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "delistraat-1948.jpg",
+        "author": "Wiel van der Randen",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rotterdam_(Nederland)_Op_Katendrecht_de_Delistraat,_SFA006008571.jpg",
+        "originalDate": "1948-03-25",
+        "fetchedAt": "2026-11-10",
+        "width": 1712,
+        "height": 2448
+      }
+    },
+    {
+      "id": "oceanbar-1948",
+      "commons": "File:Rotterdam (Nederland) De Oceanbar op Katendrecht, SFA006008566.jpg",
+      "kind": "period",
+      "depicts": "Bar de marinheiros (Oceanbar) em Katendrecht, Roterdão, 1948",
+      "place": "Katendrecht, Roterdão",
+      "date": "1948",
+      "focus": {
+        "x": 45,
+        "y": 45
+      },
+      "credit": {
+        "file": "oceanbar-1948.jpg",
+        "author": "Wiel van der Randen",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rotterdam_(Nederland)_De_Oceanbar_op_Katendrecht,_SFA006008566.jpg",
+        "originalDate": "1948-03-25",
+        "fetchedAt": "2026-11-10",
+        "width": 1696,
+        "height": 2440
+      }
+    },
+    {
+      "id": "porto-1957",
+      "commons": "File:Luchtfoto havengebied Rotterdam - Tarwewijk, Maashaven, Katendrecht, RijnhavenNL-RtSA 4121 624-1-01.jpg",
+      "kind": "period",
+      "depicts": "Vista aérea do porto de Roterdão com Katendrecht, Rijnhaven e Maashaven, 1957",
+      "place": "Porto de Roterdão",
+      "date": "1957",
+      "focus": {
+        "x": 50,
+        "y": 65
+      },
+      "credit": {
+        "file": "porto-1957.jpg",
+        "author": "Ary Groeneveld",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luchtfoto_havengebied_Rotterdam_-_Tarwewijk,_Maashaven,_Katendrecht,_RijnhavenNL-RtSA_4121_624-1-01.jpg",
+        "originalDate": "1957",
+        "fetchedAt": "2026-11-10",
+        "width": 2849,
+        "height": 2271
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Un praça na Roterdão tem nome na KRIOL: Pracinha d'Quebrôd, praça d'marinher sen dinher!\nDsd'anos 50, marinher d'Kabu Verdi ta saíba d'Porto Grande y ta desembarkaba na porto d'Roterdão, primer na kais d'Katendrecht. Txeu d'es ta txigaba sen un sentim na bolsu. Es ta djuntaba na Heemraadsplein, na Delfshaven, ta spera un patrísio ki djudá-s ku trabadje y ku un kama, y pur isu kabuverdian po nome na praça: Pracinha d'Quebrôd, praça d'kes ki ta 'kebród'. Na 2001, praça ganhá ofisialmente un segundo nome y un plaka na kriol, y inda oje é ponto d'enkontro d'komunidade, ku festa d'São João tud an.\nUn d'kes marinher era João Silva, Djunga d'Biluca, nasid na Mindelo na 1929. Na 1965 el abri Casa Silva, un loja d'ropa d'trabadje pa marinher na Beukelsdijk, y es mesmo an el komesá ta grabá diske. Primer LP txomaba 'Caboverdianos na Holanda', ku un punhu fitxód y un maraka na kapa, y é kontód komo primer LP kabuverdian. Dpos, editora pasá ta txomá Morabeza Records. Fonte ka ta konkordá na data d'nome nobu: fim d'1965 o 1968. Foi la ki Cesária Évora grabá se primer diske, txeu an antes d'fama. João Silva fazê es trabadje a pididu d'Amílcar Cabral, pa guardá kultura kabuverdian na diáspora, y txeu múzika tinha mensajen skondid sobre terra y independênsia.\nOje kes gravason orijinal sta guardód na Arkivu Munisipal d'Roterdão, y komunidade kabuverdian d'Roterdão é stimód entre 20 mil y más d'30 mil pesoa.",
+    "pt": "Uma praça de Roterdão tem nome em crioulo: Pracinha d'Quebrôd, a praça dos marinheiros sem dinheiro!\nDesde os anos 1950, marinheiros de Cabo Verde desembarcavam no porto de Roterdão, primeiro no cais de Katendrecht. Muitos chegavam sem um cêntimo no bolso. Juntavam-se no Heemraadsplein, em Delfshaven, à espera de um patrício que os ajudasse com trabalho e uma cama, e por isso os cabo-verdianos deram nome à praça: Pracinha d'Quebrôd, a praça dos 'quebrados'. Em 2001 o Heemraadsplein ganhou oficialmente um segundo nome e uma placa em crioulo, e ainda hoje é o ponto de encontro da comunidade, com a festa de São João todos os anos.\nUm desses marinheiros era João Silva, Djunga de Biluca, nascido no Mindelo em 1929. Em 1965 abriu a Casa Silva, uma loja de roupa de trabalho para marinheiros no Beukelsdijk, e nesse mesmo ano começou a gravar discos. O primeiro LP chamava-se \"Caboverdianos na Holanda\", com um punho fechado a segurar uma maraca na capa, e é apontado como o primeiro LP cabo-verdiano. Depois, a editora passou a chamar-se Morabeza Records; as fontes não concordam na data do novo nome (fim de 1965 ou 1968). Foi lá que Cesária Évora gravou o seu primeiro disco, muitos anos antes da fama. João Silva fez este trabalho a pedido de Amílcar Cabral, para guardar a cultura cabo-verdiana na diáspora, e muitas canções levavam mensagens escondidas sobre a terra e a independência.\nHoje as gravações originais estão guardadas no Arquivo Municipal de Roterdão, e a comunidade cabo-verdiana da cidade é estimada entre 20 mil e mais de 30 mil pessoas.",
+    "local": "Een plein in Rotterdam heeft een naam in het Kaapverdisch Creools: Pracinha d'Quebrôd. Vanaf de jaren vijftig kwamen Kaapverdische zeelieden naar Rotterdam, vaak zonder geld. Op het Heemraadsplein wachtten zij op landgenoten. In 2001 kreeg het plein een straatnaambord met deze naam. In 1965 begon João Silva in Rotterdam met Kaapverdische platen, eerst als Casa Silva, later als Morabeza Records. Cesária Évora nam er haar eerste plaat op.",
+    "invite": {
+      "kea": "Bô pai, bô tiu o bô avô foi marinher na Roterdão? Kem ki lembrá d'Pracinha, d'Casa Silva, d'Pension Delta? Kem ki tem diske d'Morabeza, karta o fotografia d'kes anos: partilhá na komentáriu!",
+      "pt": "O teu pai, tio ou avô foi marinheiro em Roterdão? Quem se lembra da Pracinha, da Casa Silva, da Pension Delta? Quem tem discos da Morabeza, cartas ou fotografias desses anos: partilhem nos comentários!"
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Kes marinher ta fuxiba d'pobreza y d'fomi na ilhas sob dumíniu kolonial.",
+    "pt": "Estes marinheiros fugiam da pobreza e da fome nas ilhas sob domínio colonial.",
+    "en": "These sailors fled poverty and hunger on islands under colonial rule."
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2212773982986865",
+      "kind": "reel",
+      "views": 0,
+      "avgWatchTimeSec": 0,
+      "followersGained": 0,
+      "likes": 0
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2212773982986865",
+      "kind": "reel",
+      "views": 6913,
+      "avgWatchTimeSec": 19.2,
+      "followersGained": 15,
+      "likes": 142,
+      "comments": 35,
+      "shares": 22
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027370484949209",
+      "kind": "reel",
+      "views": 2267,
+      "reach": 1751,
+      "avgWatchTimeSec": 16.3,
+      "retention3s": 59.1,
+      "likes": 109,
+      "comments": 5,
+      "saves": 16,
+      "shares": 11,
+      "skipRate": 40.9
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2212773982986865",
+      "kind": "reel",
+      "views": 0,
+      "avgWatchTimeSec": 19.8,
+      "followersGained": 31,
+      "likes": 325,
+      "comments": 60,
+      "shares": 56
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027370484949209",
+      "kind": "reel",
+      "views": 2418,
+      "reach": 1870,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 59.1,
+      "likes": 117,
+      "comments": 5,
+      "saves": 17,
+      "shares": 14,
+      "skipRate": 40.9
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2212773982986865",
+      "kind": "reel",
+      "views": 0,
+      "avgWatchTimeSec": 19.7,
+      "followersGained": 31,
+      "likes": 328,
+      "comments": 61,
+      "shares": 57
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027370484949209",
+      "kind": "reel",
+      "views": 2431,
+      "reach": 1880,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 59,
+      "likes": 117,
+      "comments": 5,
+      "saves": 17,
+      "shares": 14,
+      "skipRate": 41
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "2212773982986865",
+      "permalink": "https://www.facebook.com/reel/2212773982986865/",
+      "publishedAt": "2026-11-11T10:09:00+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "18027370484949209",
+      "permalink": "https://www.instagram.com/reel/DfmPtQNDVE0/",
+      "publishedAt": "2026-11-11T10:16:53+0000"
+    }
+  ],
+  "cover": {
+    "image": "oceanbar-1948",
+    "text": "Chegavam a Roterdão SEM DINHEIRO e a praça ganhou nome em CRIOULO!"
+  }
+}

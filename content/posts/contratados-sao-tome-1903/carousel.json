@@ -1,0 +1,42 @@
+{
+  "planItem": "p20261112",
+  "slides": [
+    {
+      "image": "servicais-1910",
+      "kicker": "São Tomé, 1903–1975",
+      "text": "*Milhares* de cabo-verdianos foram contratados para as roças de cacau de São Tomé, e *muitos nunca mais voltaram*.",
+      "big": true
+    },
+    {
+      "image": "amparo-1905",
+      "kicker": "1903",
+      "text": "O recrutamento organizado de cabo-verdianos como *«serviçais»* para as roças de cacau e café começou em *1903*. Os últimos chegaram poucos anos antes da independência, em *1975*."
+    },
+    {
+      "image": "monte-cafe-2019-b",
+      "kicker": "A fome",
+      "text": "Nas fomes de *1941–43 e 1947–48*, que mataram cerca de 45 mil pessoas nas ilhas, o contrato para São Tomé era muitas vezes *a única saída*."
+    },
+    {
+      "image": "agua-ize-ponte",
+      "kicker": "«Para o Sul»",
+      "text": "Nas ilhas, ir para as roças era visto como *um degredo*: não se dizia que alguém foi para São Tomé, mas *«para o Sul»*. Os que foram lembram: *«gente vinha no porão como saco»*."
+    },
+    {
+      "image": "sulfatacao-1920",
+      "kicker": "Nas roças",
+      "text": "O trabalho era *forçado* e duro, com *castigos físicos*. Um antigo contratado resumiu: *«Éramos escravos de outro tipo»*."
+    },
+    {
+      "image": "agostinho-neto-2019",
+      "kicker": "Hoje",
+      "text": "Depois de 1975, *muitos ficaram*. Os números variam: 8,5% da população de São Tomé em 2012, *um terço* segundo outra fonte, ou cerca de 3 mil numa estimativa de 2026.",
+      "question": "Tens alguém na família que foi para São Tomé? Partilha as memórias!"
+    }
+  ],
+  "question": {
+    "kea": "Bô tem algen na família ki foi pa São Tomé? Kem ki voltá, kem ki fká? Kontá-nu bo lembrança!",
+    "pt": "Tens alguém na família que foi para São Tomé? Quem voltou, quem ficou? Partilha as memórias!",
+    "en": "Did anyone in your family go to São Tomé? Share their story!"
+  }
+}

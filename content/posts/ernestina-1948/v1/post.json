@@ -1,0 +1,591 @@
+{
+  "slug": "ernestina-1948",
+  "title": "A Ernestina, o último veleiro dos emigrantes cabo-verdianos (1948–1965)",
+  "status": "draft",
+  "event": {
+    "date": "1949-08-08",
+    "place": "Brava, Cabo Verde, e Providence / New Bedford, Estados Unidos"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] Cabo Verde OFERECEU um navio aos Estados Unidos, e ele ainda navega!",
+      "image": "ernestina-vela",
+      "screenText": "Cabo Verde OFERECEU um navio aos Estados Unidos, e ele ainda navega!"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[warmly] Na América chamavam BRAVAS aos cabo-verdianos, e aos seus navios, Brava packets.",
+        "image": "furna",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "BRAVAS",
+            "label": "Brava"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "[enthusiastic] O último foi a ERNESTINA, uma escuna de mil oitocentos e noventa e quatro!",
+        "image": "morrissey-1926",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "mil",
+            "text": "1894"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "[warmly] O capitão Henrique Mendes comprou-a e deu-lhe o nome da filha!",
+        "image": "ernestina-cais",
+        "transition": "zoom"
+      },
+      {
+        "id": "s4",
+        "text": "[excited] Em quarenta e nove partiu da Brava com só CINCO passageiros, e até sessenta e cinco levou emigrantes à América!",
+        "image": "faja",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "quarenta",
+            "text": "1949"
+          },
+          {
+            "type": "counter",
+            "at": "CINCO",
+            "to": 5,
+            "suffix": " passageiros"
+          },
+          {
+            "type": "badge",
+            "at": "sessenta",
+            "text": "1965"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "[proudly] Depois da independência, Cabo Verde ofereceu-a aos Estados Unidos em oitenta e dois.",
+        "image": "ernestina-cais",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "oitenta",
+            "text": "1982"
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "text": "[amazed] Ainda hoje navega, e esteve na nota de DUZENTOS escudos!",
+        "image": "nota-200",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "DUZENTOS",
+            "text": "200$00 (1992)"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[warmly] Comenta se a tua família viajou num paquete da Brava!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Kabu Verdi oferecê un naviu a Estados Unidos, e el inda ta navegá 🇨🇻\n\n🇨🇻\nNa Amérika es ta txomá 'Bravas' kabuverdianu, e 'Brava packets' ses naviu. Kel último foi Ernestina, un eskuna d'1894 ki kapitãu Henrique Mendes kumprá e dá nom d'se fidja. Na 1949 el saí d'Brava ku só sinku pasajeru; té 1965 el lebá emigrante pa New Bedford. Na 1982 Kabu Verdi oferecêl a Stados Unidos.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nNa América chamavam \"Bravas\" aos cabo-verdianos e \"Brava packets\" aos seus navios. O último foi a Ernestina (1894): Henrique Mendes deu-lhe o nome da filha, em 1949 partiu da Brava com só cinco passageiros e até 1965 levou emigrantes a New Bedford. Em 1982 Cabo Verde ofereceu-a aos Estados Unidos."
+    },
+    "en": {
+      "text": "🇬🇧\nIn America, Cape Verdeans were the \"Bravas\" and their ships the \"Brava packets\". The last was the Ernestina, an 1894 schooner Henrique Mendes bought and named after his daughter. In 1949 she left Brava with only five passengers; until 1965 she carried emigrants to New Bedford. In 1982 Cape Verde gave her to the United States."
+    }
+  },
+  "question": {
+    "kea": "Algen d'bo família viajá na un paquete d'Brava? Partilhá memória e fotografia.",
+    "pt": "Alguém da tua família viajou num paquete da Brava? Partilha memórias e fotografias.",
+    "en": "Did anyone in your family travel on a Brava packet? Share memories and photos."
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Brava",
+    "Ernestina"
+  ],
+  "facts": [
+    {
+      "claim": "Na América, os primeiros cabo-verdianos eram chamados \"Bravas\", porque a maioria dos emigrantes vinha da ilha Brava.",
+      "sources": [
+        "rihs",
+        "oncape-2023",
+        "globalboston"
+      ],
+      "notes": "RIHS: 'early Cape Verdeans in America were often referred to as Bravas' e 'the overwhelming majority of Cape Verdean immigrants came from there'. OnCape: 'Sick and destitute Bravas, as they were called'. Global Boston: vinham 'mainly from the islands of Brava and Fogo'.",
+      "detail": true
+    },
+    {
+      "claim": "Os navios que os levavam eram os \"Brava packets\": a frota de paquetes cabo-verdianos que, entre 1892 e 1965, transportou pessoas, carga e correio entre as ilhas e a Nova Inglaterra.",
+      "sources": [
+        "nps-nebe",
+        "edwards-2023",
+        "rihs"
+      ],
+      "notes": "NPS (1825–1925): 'the vessels commonly known as Brava packets'. Edwards (2023): 'Between 1892 and 1965, this fleet of ships, named the Cape Verdean Packet Trade, specialized in the transportation of goods, people, and news'. RIHS: 'the packet trade which carried goods, mail, and travelers'. O PDF do NPS foi citado no plano (26/10); nesta sessão não consegui extrair o texto do PDF.",
+      "detail": true
+    },
+    {
+      "claim": "A Ernestina foi o último veleiro em serviço regular a levar emigrantes de Cabo Verde para os Estados Unidos.",
+      "sources": [
+        "ernestina-history",
+        "sres373"
+      ],
+      "notes": "ernestina.org: 'the last sailing ship, in regular service, to carry immigrants across the Atlantic to the United States'. S.Res.373: 'the last sailing vessel to bring immigrants to the United States from the archipelago of Cabo Verde'."
+    },
+    {
+      "claim": "Foi lançada a 1 de fevereiro de 1894 em Essex, Massachusetts, como Effie M. Morrissey.",
+      "sources": [
+        "ernestina-history",
+        "nps-3d",
+        "mma-history",
+        "dn-2014"
+      ]
+    },
+    {
+      "claim": "Entre 1926 e 1946, com o capitão Robert 'Bob' Bartlett, fez expedições ao Ártico.",
+      "sources": [
+        "ernestina-history",
+        "nps-3d",
+        "mma-history"
+      ],
+      "notes": "ernestina.org: comprada por Bartlett em 1926, '20 regular voyages' ao norte; NPS: 'from 1926 to 1946'; MMA: 'two decades of explorations to the Arctic'."
+    },
+    {
+      "claim": "O capitão cabo-verdiano Henrique Mendes comprou-a (em 1948, ou 1947 segundo o NPS) e deu-lhe o nome da filha, Ernestina.",
+      "sources": [
+        "nps-3d",
+        "ernestina-history",
+        "archive-mendes",
+        "brava-news-2018"
+      ],
+      "notes": "Compra: 1948 (ernestina.org, arquivo, DN 2014) ou 1947 (NPS). Nome da filha: NPS ('after his daughter'), ernestina.org, arquivo ('his thirty-four-year-old daughter, Ernestina'), Brava News ('chamou-lhe Ernestina, o nome da sua filha'). O arquivo diz que a compra foi feita em nome da nora Louise Mendes, cidadã americana, por 7 000 dólares, e que Mendes nasceu no Fogo (São Filipe); DN chama-lhe irmã. Pormenores só com uma fonte: ficam fora do guião.",
+      "detail": true
+    },
+    {
+      "claim": "Na primeira viagem com passageiros para a América, a Ernestina saiu da Brava a 14 de maio de 1949 com só cinco passageiros e chegou a Providence a 8 de agosto de 1949.",
+      "sources": [
+        "archive-1949",
+        "brava-news-2018"
+      ],
+      "notes": "Arquivo: 'found five passengers anxious to go', 'left Brava on May 14, 1949', 'on August 8, the Ernestina arrived in Providence'. Brava News: 'Na primeira viagem aos EUA levou apenas cinco passageiros homens'. O DN (2014) fala numa primeira viagem com 50 toneladas de comida e um único passageiro, provavelmente a viagem de 1948 para Cabo Verde. A data de 8 de agosto é a que a nota de 200 escudos de 1992 comemora.",
+      "detail": true
+    },
+    {
+      "claim": "De 1948 a 1965 levou emigrantes e carga entre Cabo Verde e New Bedford / Providence.",
+      "sources": [
+        "ernestina-history",
+        "nps-3d",
+        "mma-history",
+        "dn-2014"
+      ],
+      "notes": "ernestina.org: 'from 1948 until 1965'; NPS: 'carried cargo and immigrants between America and the Cape Verde Islands from 1948 to 1965'; MMA: '1948-1960s'. Depois de 1965 continuou entre as ilhas até cerca de 1972–74 (ernestina.org)."
+    },
+    {
+      "claim": "Depois da independência, Cabo Verde restaurou a Ernestina e ofereceu-a ao povo dos Estados Unidos; chegou a New Bedford em agosto de 1982 (decisão anunciada em 1977–78).",
+      "sources": [
+        "ernestina-history",
+        "archive-1982",
+        "mma-history",
+        "nps-3d",
+        "dn-2014"
+      ],
+      "notes": "ernestina.org: 'The Republic of Cape Verde restored ERNESTINA and presented her to the Commonwealth of Massachusetts as a gift to the people of the United States' (decisão em 1978). Arquivo 1982: saiu do Mindelo a 15 de julho de 1982, cerimónia de transferência a 29 de agosto em New Bedford; carta de Reagan: 'restored so carefully by your government'. NPS data a oferta de 1977 e o regresso a 30 de agosto de 1982. MMA (história): 'given to the state of Massachusetts as a gift from the people of Cape Verde' (1982). DN/Lusa 2014: chegou a Massachusetts em 1982."
+    },
+    {
+      "claim": "A Ernestina ainda navega hoje: voltou à água no fim de 2022, depois de restaurada no Maine, e em 2025 fez viagens com estudantes a partir de New Bedford.",
+      "sources": [
+        "nps-3d",
+        "mma-2025-07-07"
+      ],
+      "notes": "NPS: 'returning to the water again in late 2022', 'often at sea'. MMA (7/7/2025): viagem de 23 a 26 de junho de 2025 com alunas, por Stellwagen Bank e Provincetown. Também The Maritime Executive (1/8/2025): 15 viagens de um dia com 650 alunos (https://maritime-executive.com/corporate/mass-maritime-partners-with-buzzards-bay-coalition-for-schooner-learning).",
+      "presentLink": true
+    },
+    {
+      "claim": "A Ernestina aparece na frente da nota de 200 escudos de 1992 do Banco de Cabo Verde, datada de 8 de agosto de 1992.",
+      "sources": [
+        "wbc-200-1992",
+        "realbanknotes-200-1992"
+      ],
+      "notes": "Só catálogos de notas (sites gerais). A brochura 'Notas e Moedas de Cabo Verde' do Banco de Cabo Verde (bcv.cv) deve confirmar, mas o PDF não abriu nesta sessão: a guardar em content/sources/.",
+      "detail": true
+    },
+    {
+      "claim": "A emigração cabo-verdiana para a América nasceu da pobreza e das secas das ilhas no século XIX.",
+      "sources": [
+        "rihs",
+        "globalboston"
+      ],
+      "notes": "RIHS: 'poverty became widespread in Cape Verde during the mid to late 19th century'. Global Boston: 'severe drought conditions and poverty drove many … to seek work on whaling ships'."
+    }
+  ],
+  "sources": [
+    {
+      "id": "sres373",
+      "author": "Senado dos Estados Unidos",
+      "title": "S.Res.373 (119th Congress): 50th anniversary of the independence of the Republic of Cabo Verde",
+      "publisher": "govinfo.gov",
+      "year": 2025,
+      "type": "institucional",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119sres373is/html/BILLS-119sres373is.htm",
+      "accessed": "2026-10-27",
+      "cite": "Senado dos EUA (2025)"
+    },
+    {
+      "id": "nps-3d",
+      "author": "National Park Service",
+      "title": "How a 3D Virtual Tour Shared a Beloved Ship's Story with the World",
+      "publisher": "National Park Service (New Bedford Whaling NHP)",
+      "type": "institucional",
+      "url": "https://www.nps.gov/articles/000/how-a-3d-virtual-tour-shared-a-beloved-ship-s-story-with-the-world.htm",
+      "accessed": "2026-10-27",
+      "cite": "NPS (EUA)"
+    },
+    {
+      "id": "nps-nebe",
+      "author": "National Park Service",
+      "title": "New Bedford Communities of Whaling, 1825–1925 (Special Ethnographic Report)",
+      "publisher": "National Park Service",
+      "type": "institucional",
+      "url": "https://www.nps.gov/nebe/learn/historyculture/upload/NEBE_Ethnographic_1825-1925_FY22_508.pdf",
+      "accessed": "2026-10-26",
+      "notes": "Citação copiada no plano de 26/10: 'the vessels commonly known as Brava packets, mostly because they often sailed to and from that island'.",
+      "cite": "NPS (EUA)"
+    },
+    {
+      "id": "rihs",
+      "author": "Rhode Island Historical Society",
+      "title": "Cape Verdean Immigration to Rhode Island (EnCompass)",
+      "publisher": "Rhode Island Historical Society",
+      "type": "institucional",
+      "url": "https://encompass.rihs.org/immigration-to-rhode-island/primary-sources/cape-verdean-immigration-to-rhode-island/",
+      "accessed": "2026-10-27",
+      "cite": "RI Historical Society"
+    },
+    {
+      "id": "mma-history",
+      "author": "Massachusetts Maritime Academy",
+      "title": "Ernestina-Morrissey: History",
+      "publisher": "Massachusetts Maritime Academy",
+      "type": "institucional",
+      "url": "https://www.maritime.edu/fleet/ernestina-morrissey/history",
+      "accessed": "2026-10-27",
+      "cite": "Mass. Maritime Academy"
+    },
+    {
+      "id": "mma-2025-07-07",
+      "author": "Massachusetts Maritime Academy",
+      "title": "Women in STEAM: An Ernestina-Morrissey Interdisciplinary Experience (press release, 7 July 2025)",
+      "publisher": "Massachusetts Maritime Academy",
+      "year": 2025,
+      "type": "institucional",
+      "url": "https://www.maritime.edu/press-releases/7-7-2025",
+      "accessed": "2026-10-27",
+      "cite": "Mass. Maritime Academy"
+    },
+    {
+      "id": "ernestina-history",
+      "author": "Schooner Ernestina-Morrissey Association",
+      "title": "History | Schooner Ernestina-Morrissey",
+      "publisher": "ernestina.org",
+      "type": "institucional",
+      "url": "https://www.ernestina.org/about/about-ernestina/history/",
+      "accessed": "2026-10-27",
+      "cite": "ernestina.org"
+    },
+    {
+      "id": "archive-mendes",
+      "author": "Schooner Ernestina Commission",
+      "title": "Henrique Mendes (arquivo histórico da escuna)",
+      "publisher": "archive.ernestina.org",
+      "type": "institucional",
+      "url": "https://archive.ernestina.org/history/Mendes/HenriqueMendes.html",
+      "accessed": "2026-10-27",
+      "cite": "ernestina.org"
+    },
+    {
+      "id": "archive-1949",
+      "author": "Schooner Ernestina Commission",
+      "title": "1949 (arquivo histórico da escuna)",
+      "publisher": "archive.ernestina.org",
+      "type": "institucional",
+      "url": "https://archive.ernestina.org/history/1949.html",
+      "accessed": "2026-10-27",
+      "cite": "ernestina.org"
+    },
+    {
+      "id": "archive-1982",
+      "author": "Schooner Ernestina Commission",
+      "title": "1982 (arquivo histórico da escuna, com recortes do New Bedford Standard-Times)",
+      "publisher": "archive.ernestina.org",
+      "type": "institucional",
+      "url": "https://archive.ernestina.org/history/1982.html",
+      "accessed": "2026-10-27",
+      "cite": "ernestina.org"
+    },
+    {
+      "id": "edwards-2023",
+      "author": "J. Marlena Edwards",
+      "title": "\"Travel on the Highways of the Broad Atlantic\": Toward a Brief History of the Cape Verdean Packet Trade",
+      "publisher": "Journal of American Ethnic History, vol. 42, n.º 4, pp. 60–82",
+      "year": 2023,
+      "type": "académica",
+      "url": "https://pure.psu.edu/en/publications/travel-on-the-highways-of-the-broad-atlantic-toward-a-brief-histo/",
+      "accessed": "2026-10-27",
+      "cite": "Edwards (2023)"
+    },
+    {
+      "id": "globalboston",
+      "author": "Boston College",
+      "title": "Cape Verdeans",
+      "publisher": "Global Boston (Boston College)",
+      "type": "académica",
+      "url": "https://globalboston.bc.edu/?p=673",
+      "accessed": "2026-10-27",
+      "cite": "Boston College"
+    },
+    {
+      "id": "oncape-2023",
+      "author": "OnCape Magazine",
+      "title": "Islands lost in the middle of the sea: from Cape Verde arrived a rich chapter in American history",
+      "publisher": "OnCape Magazine",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://oncapemagazine.com/islands-lost-in-the-middle-of-the-sea-from-cape-verde-arrived-a-rich-chapter-in-american-history/",
+      "accessed": "2026-10-27",
+      "cite": "OnCape (2023)"
+    },
+    {
+      "id": "dn-2014",
+      "author": "Lusa",
+      "title": "A \"Ernestina\" levou milhares de cabo-verdianos para os EUA. E vai voltar a navegar",
+      "publisher": "Diário de Notícias / Dinheiro Vivo",
+      "year": 2014,
+      "type": "imprensa",
+      "url": "https://dinheirovivo.dn.pt/a-ernestina-levou-milhares-de-cabo-verdianos-para-os-eua-e-vai-voltar-a-navegar-12659325.html",
+      "accessed": "2026-10-27",
+      "cite": "DN/Lusa (2014)"
+    },
+    {
+      "id": "brava-news-2018",
+      "author": "Brava News",
+      "title": "\"Ernestina\": um barco histórico construído em 1893 e que simboliza a ligação entre os Estados Unidos e Cabo Verde",
+      "publisher": "Brava News",
+      "year": 2018,
+      "type": "imprensa",
+      "url": "https://www.brava.news/ernestina-um-barco-historico-construido-em-1893-e-que-simboliza-a-ligacao-entre-os-estados-unidos-e-cabo-verde",
+      "accessed": "2026-10-27",
+      "notes": "O título diz 1893; o navio foi lançado a 1 de fevereiro de 1894.",
+      "cite": "Brava News (2018)"
+    },
+    {
+      "id": "wbc-200-1992",
+      "author": "World Banknotes & Coins",
+      "title": "Currency of Cape Verde: 200 Escudos banknote 1992, Schooner Ernestina",
+      "publisher": "worldbanknotescoins.com",
+      "year": 2017,
+      "type": "geral",
+      "url": "https://worldbanknotescoins.com/2017/09/cape-verde-200-escudos-banknote-1992-schooner.html",
+      "accessed": "2026-10-27",
+      "cite": "catálogos de notas"
+    },
+    {
+      "id": "realbanknotes-200-1992",
+      "author": "RealBanknotes.com",
+      "title": "Cape Verde p63a: 200 Escudos from 1992",
+      "publisher": "realbanknotes.com",
+      "type": "geral",
+      "url": "https://www.realbanknotes.com/banknote/2188-Cape-Verde-p63a-200-Escudos-from-1992",
+      "accessed": "2026-10-27",
+      "cite": "catálogos de notas"
+    }
+  ],
+  "images": [
+    {
+      "id": "ernestina-vela",
+      "commons": "File:Ernestina at sail in the New Bedford Harbor (1b653be7-155d-451f-67f2-2c246a7bc791).jpg",
+      "kind": "modern",
+      "depicts": "A Ernestina à vela no porto de New Bedford (foto atual)",
+      "place": "New Bedford, Massachusetts",
+      "date": "2010",
+      "focus": {
+        "x": 50,
+        "y": 45
+      },
+      "credit": {
+        "file": "ernestina-vela.jpg",
+        "author": "NPS",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ernestina_at_sail_in_the_New_Bedford_Harbor_(1b653be7-155d-451f-67f2-2c246a7bc791).jpg",
+        "originalDate": "Taken on 16 July 2010",
+        "fetchedAt": "2026-10-27",
+        "width": 2160,
+        "height": 1440
+      }
+    },
+    {
+      "id": "furna",
+      "commons": "File:Furna Cape Verde 2.jpg",
+      "kind": "modern",
+      "depicts": "O porto da Furna, na Brava, de onde partiam os paquetes (foto atual)",
+      "place": "Furna, Brava",
+      "date": "2001",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "furna.jpg",
+        "author": "Ingo Wölbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furna_Cape_Verde_2.jpg",
+        "originalDate": "2001-11-29",
+        "fetchedAt": "2026-10-27",
+        "width": 2394,
+        "height": 1790
+      }
+    },
+    {
+      "id": "morrissey-1926",
+      "commons": "File:The Morrissey in Jones Sound.jpg",
+      "kind": "period",
+      "depicts": "O mesmo navio, ainda Effie M. Morrissey, no gelo do Ártico (Jones Sound)",
+      "place": "Jones Sound, Ártico canadiano",
+      "date": "1926",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "anónimo",
+      "credit": {
+        "file": "morrissey-1926.jpg",
+        "author": "Unknown photographer",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Morrissey_in_Jones_Sound.jpg",
+        "originalDate": "1926",
+        "fetchedAt": "2026-10-27",
+        "width": 1773,
+        "height": 2258
+      }
+    },
+    {
+      "id": "ernestina-cais",
+      "commons": "File:Line1353 - Flickr - NOAA Photo Library.jpg",
+      "kind": "modern",
+      "depicts": "A Ernestina atracada em New Bedford (foto atual)",
+      "place": "New Bedford, Massachusetts",
+      "date": "2009",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "W. Folsom (NOAA)",
+      "credit": {
+        "file": "ernestina-cais.jpg",
+        "author": "Mr. William Folsom, NOAA, NMFS.",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Line1353_-_Flickr_-_NOAA_Photo_Library.jpg",
+        "originalDate": "2009-04-25 11:36",
+        "fetchedAt": "2026-10-27",
+        "width": 1172,
+        "height": 1512
+      }
+    },
+    {
+      "id": "faja",
+      "commons": "File:Fajã d'água, Ilha Brava - Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "A baía da Fajã d'Água, na Brava (foto atual)",
+      "place": "Fajã d'Água, Brava",
+      "date": "2018",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "faja.jpg",
+        "author": "TxetxeCV",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faj%C3%A3_d%27%C3%A1gua,_Ilha_Brava_-_Cabo_Verde.jpg",
+        "originalDate": "2018-08-04",
+        "fetchedAt": "2026-10-27",
+        "width": 3264,
+        "height": 2448
+      }
+    },
+    {
+      "id": "nota-200",
+      "commons": "File:Cape Verde - 1992 200CVE note - front.jpg",
+      "kind": "period",
+      "depicts": "A frente da nota de 200 escudos de 1992 do Banco de Cabo Verde, com a Ernestina e a data de 8 de agosto de 1992",
+      "place": "Cabo Verde",
+      "date": "1992",
+      "crop": {
+        "x": 46,
+        "y": 0,
+        "w": 42,
+        "h": 100
+      },
+      "focus": {
+        "x": 78,
+        "y": 21
+      },
+      "creditAs": "Banco de Cabo Verde",
+      "credit": {
+        "file": "nota-200.jpg",
+        "author": "Will's Online World Paper Money Gallery",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Verde_-_1992_200CVE_note_-_front.jpg",
+        "originalDate": "1992",
+        "fetchedAt": "2026-10-27",
+        "width": 322,
+        "height": 396
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Na Amérika es ta txomá 'Bravas' tud kabuverdianu, pamód kes primer emigrante ben más d'Brava, e kes naviu ki ta lebás ta txomá 'Brava packets': entre 1892 e 1965, kes paquete lebá jenti, karga e karta entre ilha e Nova Inglaterra. Kel último veleru d'es travesia foi Ernestina: un eskuna konstruídu na 1894 na Essex, Massachusetts, ki di 1926 té 1946 tevê ta bai pa Ártiku ku kapitãu Bob Bartlett. Capitão Henrique Mendes kumprál (na 1948, o 1947 konforme fonte) e el dál nom d'se fidja, Ernestina. Na primer viajen ku pasajeru, el saí d'Brava na 14 d'maiu d'1949 ku só sinku pasajeru e el txegá Providence na 8 d'agostu. Té 1965 el lebá emigrante e karga entre Kabu Verdi e New Bedford ku Providence. Dpos d'independênsia, Kabu Verdi restaurál e oferecêl a povu d'Stados Unidos: el saí d'Mindelo na 15 d'julhu d'1982 e txegá New Bedford na fin d'agostu. Na 1992 el tevê na nota d'200 skudu, ku data d'8 d'agostu, dia d'kel primer viajen. Oxe el inda ta navegá, ku studante, a partir d'New Bedford.",
+    "pt": "Na América chamavam \"Bravas\" a todos os cabo-verdianos, porque os primeiros emigrantes vinham sobretudo da Brava, e os navios que os levavam eram os \"Brava packets\": entre 1892 e 1965, esses paquetes levaram gente, carga e cartas entre as ilhas e a Nova Inglaterra. O último veleiro dessa travessia foi a Ernestina: uma escuna construída em 1894 em Essex, no Massachusetts, que de 1926 a 1946 andou em expedições ao Ártico com o capitão Bob Bartlett. O capitão Henrique Mendes comprou-a (em 1948, ou 1947 conforme a fonte) e deu-lhe o nome da filha, Ernestina. Na primeira viagem com passageiros, saiu da Brava a 14 de maio de 1949 com só cinco passageiros e chegou a Providence a 8 de agosto. Até 1965 levou emigrantes e carga entre Cabo Verde e New Bedford e Providence. Depois da independência, Cabo Verde restaurou-a e ofereceu-a ao povo dos Estados Unidos: saiu do Mindelo a 15 de julho de 1982 e chegou a New Bedford no fim de agosto. Em 1992 esteve na nota de 200 escudos, com a data de 8 de agosto, o dia daquela primeira viagem. Ainda hoje navega, com estudantes, a partir de New Bedford.",
+    "invite": {
+      "kea": "Si alguen d'bo família viajá na Ernestina o na otu paquete d'Brava, si bo ta guardá karta, fotografia o stória d'kel tempu, partilhá ku nos na komentáriu.",
+      "pt": "Se alguém da tua família viajou na Ernestina ou noutro paquete da Brava, se guardas cartas, fotografias ou histórias desse tempo, partilha connosco nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Nu ta lembrá es emigrasãu, fidja d'pobreza e d'seka d'tempu kolonial.",
+    "pt": "Lembramos esta emigração, filha da pobreza e das secas do tempo colonial.",
+    "en": "We remember this emigration, born of the poverty and droughts of colonial times."
+  }
+}

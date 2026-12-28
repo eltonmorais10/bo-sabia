@@ -1,0 +1,1212 @@
+{
+  "slug": "darwin-santiago-1832",
+  "title": "Charles Darwin em Santiago (1832)",
+  "status": "review",
+  "event": {
+    "date": "1832-01-16",
+    "place": "Porto Praya (Praia), ilha de Santiago, Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt"
+  },
+  "script": [
+    {
+      "id": "s1",
+      "text": "[curious] Sabias que a grande viagem científica de Charles Darwin começou em Cabo Verde?",
+      "image": "darwin"
+    },
+    {
+      "id": "s2",
+      "text": "[storytelling] Em mil oitocentos e trinta e dois, o navio em que Darwin viajava devia parar em Tenerife. [serious] Mas uma quarentena de cólera obrigou-o a seguir viagem.",
+      "image": "tenerife"
+    },
+    {
+      "id": "s3",
+      "text": "[warmly] A primeira terra que Darwin pisou foi Santiago, aqui na Praia.",
+      "image": "porto-praya"
+    },
+    {
+      "id": "s4",
+      "text": "[intrigued] Nas falésias do Ilhéu de Santa Maria, viu uma faixa branca de conchas marinhas... [short pause] [amazed] bem acima do mar.",
+      "image": "ilheu"
+    },
+    {
+      "id": "s5",
+      "text": "[thoughtful] Percebeu que aquela terra já tinha sido fundo do mar, e que tinha subido devagar, ao longo de muito tempo. [short pause] [proudly] E foi aqui que lhe surgiu, pela primeira vez, a ideia de escrever um livro.",
+      "image": "st-jago"
+    },
+    {
+      "id": "s6",
+      "text": "[warmly] Cabo Verde fez parte desta história.",
+      "image": "praia-hoje"
+    },
+    {
+      "id": "s7",
+      "text": "[cheerfully] Segue o Bô Sabia, Cabo Verde, para mais.",
+      "cta": true
+    }
+  ],
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Grande viagem d'Charles Darwin kmesá na Kabu Verd 🇨🇻\n\n🇨🇻\nPrimer terra ke Charles Darwin pisá na se viagem na Beagle foi Santiago, na Praia, na 1832. El tava pa parâ na Tenerife, mas pa kauza d'kólera es ka txá ninguém descê. Na Ilhéu d'Santa Maria, el oiá na rotxa un faxa d'konxa d'mar txeu métre riba d'mar. El konkluí ke kel terra tava dbaxe d'agua e ke el subí devagarinhe. Foi li k'el pensá pa primer vez na skrevê un livr. Es manera d'oiá pa mudansa lente ajudál, mas tard, a txegá na teoria d'evolusão.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nA primeira terra que Charles Darwin pisou na viagem do Beagle foi Santiago, na Praia, em 1832. Devia ter parado em Tenerife, mas uma quarentena de cólera impediu o desembarque. No Ilhéu de Santa Maria, viu nas falésias uma faixa de conchas marinhas vários metros acima do mar e concluiu que aquela terra tinha estado submersa e se elevou lentamente. Foi ali que pensou pela primeira vez em escrever um livro. Essa forma de ver a mudança lenta foi essencial, anos depois, para a teoria da evolução."
+    },
+    "en": {
+      "text": "🇬🇧\nThe first land Charles Darwin set foot on during the Beagle voyage was Santiago, Cape Verde, in 1832. He was meant to stop in Tenerife, but a cholera quarantine stopped them landing. On a small islet off Praia, he spotted a band of sea shells high up in the cliffs and realised the land had once been underwater and slowly risen. It was there he first thought of writing a book, and that idea of slow, gradual change later shaped his theory of evolution."
+    }
+  },
+  "question": {
+    "kea": "Bo ta konxê es stória?",
+    "pt": "Já conhecias esta história?",
+    "en": "Did you know this story?"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Darwin",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "Em janeiro de 1832 o Beagle não pôde desembarcar em Tenerife por causa de uma quarentena de cólera e seguiu para Cabo Verde.",
+      "sources": [
+        "fitzroy-narrative-1839",
+        "darwin-journal-1845",
+        "darwin-letter-father-1832"
+      ]
+    },
+    {
+      "claim": "Santiago (Porto Praya) foi a primeira terra em que Darwin desembarcou na viagem; o Beagle chegou a 16 de janeiro e partiu a 8 de fevereiro de 1832.",
+      "sources": [
+        "darwin-diary-keynes",
+        "fitzroy-narrative-1839",
+        "dcp-geology-darwin"
+      ]
+    },
+    {
+      "claim": "Santiago foi o primeiro lugar que Darwin estudou na viagem (base do gancho: a viagem científica começou em Cabo Verde).",
+      "sources": [
+        "darwin-autobiography",
+        "dcp-geology-darwin"
+      ]
+    },
+    {
+      "claim": "Nas falésias do Ilhéu de Santa Maria (Quail Island) e da costa da Praia, Darwin viu uma faixa branca de conchas marinhas acima do nível do mar (cerca de 12 m no ilhéu, 14 m na costa).",
+      "sources": [
+        "darwin-geodiary-quail",
+        "darwin-volcanic-islands-1844",
+        "darwin-journal-1845"
+      ]
+    },
+    {
+      "claim": "Concluiu que aquele fundo de mar foi coberto por lava e depois elevado, de forma lenta.",
+      "sources": [
+        "darwin-autobiography",
+        "darwin-volcanic-islands-1844"
+      ]
+    },
+    {
+      "claim": "Foi em Santiago que lhe surgiu pela primeira vez a ideia de escrever um livro (sobre a geologia dos lugares visitados).",
+      "sources": [
+        "darwin-autobiography",
+        "dcp-geology-beagle"
+      ]
+    },
+    {
+      "claim": "A geologia de Lyell (mudança lenta ao longo de tempos imensos), que Darwin aplicou em Santiago, foi importante para a sua teoria posterior.",
+      "sources": [
+        "darwin-origin-1859",
+        "dcp-geology-beagle",
+        "pasquare-2009"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "fitzroy-narrative-1839",
+      "author": "Robert FitzRoy",
+      "title": "Narrative of the Surveying Voyages of HMS Adventure and Beagle, vol. II",
+      "publisher": "Henry Colburn (Project Gutenberg)",
+      "year": 1839,
+      "type": "académica",
+      "url": "https://www.gutenberg.org/cache/epub/79486/pg79486-images.html",
+      "accessed": "2026-10-19",
+      "cite": "FitzRoy, Narrative (1839)"
+    },
+    {
+      "id": "darwin-journal-1845",
+      "author": "Charles Darwin",
+      "title": "Journal of Researches, 2.ª ed., cap. I",
+      "publisher": "John Murray (Darwin Online)",
+      "year": 1845,
+      "type": "académica",
+      "url": "https://darwin-online.org.uk/converted/published/1845_Beagle_F14/1845_Beagle_F14.html",
+      "accessed": "2026-10-19",
+      "cite": "Darwin, Journal of Researches (1845)"
+    },
+    {
+      "id": "darwin-diary-keynes",
+      "author": "Charles Darwin, ed. R. D. Keynes",
+      "title": "Charles Darwin's Beagle Diary",
+      "publisher": "Cambridge University Press (Darwin Online)",
+      "year": 2001,
+      "type": "académica",
+      "url": "https://darwin-online.org.uk/converted/published/2001_KeynesBeagleDiary_F1925/2001_KeynesBeagleDiary_F1925.html",
+      "accessed": "2026-10-19",
+      "cite": "Darwin, Beagle Diary"
+    },
+    {
+      "id": "darwin-letter-father-1832",
+      "author": "Charles Darwin",
+      "title": "Carta a R. W. Darwin, 8 fev.–1 mar. 1832",
+      "publisher": "Darwin Correspondence Project",
+      "year": 1832,
+      "type": "académica",
+      "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-158.xml",
+      "accessed": "2026-10-19",
+      "cite": "Darwin, carta e diário geológico (1832)"
+    },
+    {
+      "id": "darwin-geodiary-quail",
+      "author": "Charles Darwin",
+      "title": "Geological diary: Quail Island (CUL-DAR32.15-20)",
+      "publisher": "Darwin Online",
+      "year": 1832,
+      "type": "académica",
+      "url": "https://darwin-online.org.uk/converted/manuscripts/Darwin_C_R_Geological_diary_CUL-DAR32.15-20.html",
+      "accessed": "2026-10-19",
+      "cite": "Darwin, carta e diário geológico (1832)"
+    },
+    {
+      "id": "darwin-volcanic-islands-1844",
+      "author": "Charles Darwin",
+      "title": "Geological Observations on the Volcanic Islands, cap. I",
+      "publisher": "Smith, Elder (Darwin Online)",
+      "year": 1844,
+      "type": "académica",
+      "url": "https://darwin-online.org.uk/converted/published/1844_VolcanicIslands_F272/1844_VolcanicIslands_F272.html",
+      "accessed": "2026-10-19",
+      "cite": "Darwin, Volcanic Islands (1844)"
+    },
+    {
+      "id": "darwin-autobiography",
+      "author": "Charles Darwin, ed. Nora Barlow",
+      "title": "The Autobiography of Charles Darwin",
+      "publisher": "Collins (Darwin Online)",
+      "year": 1958,
+      "type": "académica",
+      "url": "https://darwin-online.org.uk/converted/published/1958_Autobiography_F1497/1958_Autobiography_F1497.html",
+      "accessed": "2026-10-19",
+      "cite": "Darwin, Autobiografia"
+    },
+    {
+      "id": "dcp-geology-beagle",
+      "author": "Darwin Correspondence Project",
+      "title": "The geology of the Beagle voyage",
+      "publisher": "University of Cambridge",
+      "type": "académica",
+      "url": "https://www.darwinproject.ac.uk/commentary/geology/geology-beagle-voyage",
+      "accessed": "2026-10-19",
+      "cite": "Darwin Correspondence Project"
+    },
+    {
+      "id": "dcp-geology-darwin",
+      "author": "Darwin Correspondence Project",
+      "title": "Darwin and geology",
+      "publisher": "University of Cambridge",
+      "type": "académica",
+      "url": "https://www.darwinproject.ac.uk/commentary/geology/darwin-geology",
+      "accessed": "2026-10-19",
+      "cite": "Darwin Correspondence Project"
+    },
+    {
+      "id": "darwin-origin-1859",
+      "author": "Charles Darwin",
+      "title": "On the Origin of Species, cap. IX",
+      "publisher": "John Murray (Darwin Online)",
+      "year": 1859,
+      "type": "académica",
+      "url": "https://darwin-online.org.uk/converted/published/1859_Origin_F373/1859_Origin_F373.html",
+      "accessed": "2026-10-19",
+      "cite": "Darwin, Origin of Species (1859)"
+    },
+    {
+      "id": "pasquare-2009",
+      "author": "G. Pasquarè et al.",
+      "title": "Charles Darwin geologist at Santiago (Cape Verde Islands): a field reappraisal",
+      "publisher": "Acta Vulcanologica 20-21 (Darwin Online)",
+      "year": 2009,
+      "type": "académica",
+      "url": "https://darwin-online.org.uk/converted/Ancillary/2009_Santiago_A715.html",
+      "accessed": "2026-10-19",
+      "notes": "Ressalva: a 'conversão' de Darwin a Lyell foi gradual e não ficou completa em Santiago.",
+      "cite": "Pasquarè et al. (2009)"
+    }
+  ],
+  "images": [
+    {
+      "id": "darwin",
+      "commons": "File:Charles Darwin by G. Richmond.png",
+      "kind": "portrait",
+      "depicts": "Charles Darwin, aguarela de George Richmond",
+      "place": "Inglaterra",
+      "date": "1840",
+      "focus": {
+        "x": 47,
+        "y": 35
+      },
+      "creditAs": "G. Richmond",
+      "credit": {
+        "file": "darwin.png",
+        "author": "George Richmond",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_by_G._Richmond.png",
+        "originalDate": "Late 1830s",
+        "fetchedAt": "2026-10-19"
+      }
+    },
+    {
+      "id": "tenerife",
+      "commons": "File:Sainte Croix de Ténéliffe. (Canaries.) (NYPL b13624459-1266776).jpg",
+      "kind": "period",
+      "depicts": "Santa Cruz de Tenerife vista do mar",
+      "place": "Santa Cruz de Tenerife",
+      "date": "1833",
+      "crop": {
+        "x": 17,
+        "y": 14.5,
+        "w": 64,
+        "h": 47.5
+      },
+      "focus": {
+        "x": 40,
+        "y": 50
+      },
+      "creditAs": "L. de Sainson / J. Tastu",
+      "credit": {
+        "file": "tenerife.jpg",
+        "author": "J. Tastu",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sainte_Croix_de_T%C3%A9n%C3%A9liffe._(Canaries.)_(NYPL_b13624459-1266776).jpg",
+        "originalDate": "1833",
+        "fetchedAt": "2026-10-19"
+      }
+    },
+    {
+      "id": "porto-praya",
+      "commons": "File:View of Porto Praya from Admiralty Chart No 384, Published 1813.jpg",
+      "kind": "period",
+      "depicts": "Vista do Porto da Praia, gravura de W. Roberts",
+      "place": "Praia, Santiago",
+      "date": "1813",
+      "crop": {
+        "x": 1.5,
+        "y": 1,
+        "w": 97,
+        "h": 93
+      },
+      "focus": {
+        "x": 52,
+        "y": 50
+      },
+      "creditAs": "W. Roberts",
+      "credit": {
+        "file": "porto-praya.jpg",
+        "author": "Dickinson, S; Hydrographic Office; J. Walker; Lieutenant W Roberts",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Porto_Praya_from_Admiralty_Chart_No_384,_Published_1813.jpg",
+        "originalDate": "1813-12-31",
+        "fetchedAt": "2026-10-19"
+      }
+    },
+    {
+      "id": "ilheu",
+      "commons": "File:Praia-Ilhéu de Santa Maria (4).jpg",
+      "kind": "modern",
+      "depicts": "Falésias do Ilhéu de Santa Maria",
+      "place": "Praia, Santiago",
+      "date": "2012",
+      "focus": {
+        "x": 35,
+        "y": 57
+      },
+      "creditAs": "Ji-Elle",
+      "credit": {
+        "file": "ilheu.jpg",
+        "author": "Ji-Elle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praia-Ilh%C3%A9u_de_Santa_Maria_(4).jpg",
+        "originalDate": "Taken on 25 February 2012",
+        "fetchedAt": "2026-10-19"
+      }
+    },
+    {
+      "id": "st-jago",
+      "commons": "File:Admiralty Chart No 383 A Survey of St. Jago, Published 1823.jpg",
+      "kind": "period",
+      "depicts": "Carta da ilha de Santiago (levantamento do HMS Leven)",
+      "place": "Ilha de Santiago",
+      "date": "1823",
+      "crop": {
+        "x": 3,
+        "y": 31,
+        "w": 74,
+        "h": 67
+      },
+      "focus": {
+        "x": 55,
+        "y": 50
+      },
+      "creditAs": "HMS Leven",
+      "credit": {
+        "file": "st-jago.jpg",
+        "author": "Baldey, Robert",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_383_A_Survey_of_St._Jago,_Published_1823.jpg",
+        "originalDate": "1862",
+        "fetchedAt": "2026-10-19"
+      }
+    },
+    {
+      "id": "praia-hoje",
+      "commons": "File:Praia-Ilhéu de Santa Maria (2).jpg",
+      "kind": "modern",
+      "depicts": "Praia com o Ilhéu de Santa Maria ao fundo",
+      "place": "Praia, Santiago",
+      "date": "2012",
+      "focus": {
+        "x": 42,
+        "y": 55
+      },
+      "creditAs": "Ji-Elle",
+      "credit": {
+        "file": "praia-hoje.jpg",
+        "author": "Ji-Elle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praia-Ilh%C3%A9u_de_Santa_Maria_(2).jpg",
+        "originalDate": "Taken on 25 February 2012",
+        "fetchedAt": "2026-10-19"
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 134,
+      "reach": 93,
+      "avgWatchTimeSec": 19.5,
+      "retention3s": 75.3,
+      "likes": 6,
+      "comments": 0,
+      "saves": 0,
+      "shares": 6,
+      "skipRate": 24.7
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1152,
+      "avgWatchTimeSec": 19.8,
+      "followersGained": 6,
+      "likes": 23,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 160,
+      "reach": 113,
+      "avgWatchTimeSec": 20.6,
+      "retention3s": 76.5,
+      "likes": 6,
+      "comments": 0,
+      "saves": 0,
+      "shares": 6,
+      "skipRate": 23.5
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1161,
+      "avgWatchTimeSec": 19.8,
+      "followersGained": 6,
+      "likes": 24,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 165,
+      "reach": 115,
+      "avgWatchTimeSec": 20.7,
+      "retention3s": 77,
+      "likes": 6,
+      "comments": 0,
+      "saves": 0,
+      "shares": 6,
+      "skipRate": 23
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1208,
+      "avgWatchTimeSec": 20.4,
+      "followersGained": 7,
+      "likes": 24,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 214,
+      "reach": 147,
+      "avgWatchTimeSec": 22.9,
+      "retention3s": 78.1,
+      "likes": 10,
+      "comments": 0,
+      "saves": 0,
+      "shares": 7,
+      "skipRate": 21.9
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1293,
+      "avgWatchTimeSec": 20.8,
+      "followersGained": 9,
+      "likes": 27,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 295,
+      "reach": 205,
+      "avgWatchTimeSec": 25.3,
+      "retention3s": 79.6,
+      "likes": 12,
+      "comments": 2,
+      "saves": 0,
+      "shares": 18,
+      "skipRate": 20.4
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1341,
+      "avgWatchTimeSec": 21.4,
+      "followersGained": 10,
+      "likes": 31,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 349,
+      "reach": 245,
+      "avgWatchTimeSec": 25.9,
+      "retention3s": 79.8,
+      "likes": 16,
+      "comments": 2,
+      "saves": 0,
+      "shares": 20,
+      "skipRate": 20.2
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1371,
+      "avgWatchTimeSec": 21.7,
+      "followersGained": 10,
+      "likes": 33,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 365,
+      "reach": 256,
+      "avgWatchTimeSec": 25.9,
+      "retention3s": 80.2,
+      "likes": 18,
+      "comments": 2,
+      "saves": 1,
+      "shares": 20,
+      "skipRate": 19.8
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1385,
+      "avgWatchTimeSec": 21.8,
+      "followersGained": 10,
+      "likes": 33,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 380,
+      "reach": 268,
+      "avgWatchTimeSec": 25.7,
+      "retention3s": 80,
+      "likes": 19,
+      "comments": 2,
+      "saves": 1,
+      "shares": 20,
+      "skipRate": 20
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1450,
+      "avgWatchTimeSec": 22,
+      "followersGained": 10,
+      "likes": 34,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 385,
+      "reach": 269,
+      "avgWatchTimeSec": 25.5,
+      "retention3s": 79.9,
+      "likes": 20,
+      "comments": 2,
+      "saves": 1,
+      "shares": 20,
+      "skipRate": 20.1
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1459,
+      "avgWatchTimeSec": 22.1,
+      "followersGained": 10,
+      "likes": 35,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 386,
+      "reach": 270,
+      "avgWatchTimeSec": 25.4,
+      "retention3s": 80,
+      "likes": 20,
+      "comments": 2,
+      "saves": 1,
+      "shares": 20,
+      "skipRate": 20
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1466,
+      "avgWatchTimeSec": 22.1,
+      "followersGained": 10,
+      "likes": 35,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 389,
+      "reach": 271,
+      "avgWatchTimeSec": 25.5,
+      "retention3s": 80.1,
+      "likes": 20,
+      "comments": 2,
+      "saves": 1,
+      "shares": 20,
+      "skipRate": 19.9
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1478,
+      "avgWatchTimeSec": 22.1,
+      "followersGained": 10,
+      "likes": 35,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 404,
+      "reach": 281,
+      "avgWatchTimeSec": 25.7,
+      "retention3s": 80.1,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 19.9
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1538,
+      "avgWatchTimeSec": 22.7,
+      "followersGained": 11,
+      "likes": 36,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 408,
+      "reach": 284,
+      "avgWatchTimeSec": 25.8,
+      "retention3s": 80.3,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 19.7
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1541,
+      "avgWatchTimeSec": 22.7,
+      "retention3s": 99.5,
+      "retention10s": 74.7,
+      "followersGained": 11,
+      "likes": 36,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 408,
+      "reach": 284,
+      "avgWatchTimeSec": 25.8,
+      "retention3s": 80.3,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 19.7
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1551,
+      "avgWatchTimeSec": 22.7,
+      "retention3s": 99.3,
+      "retention10s": 74.6,
+      "followersGained": 11,
+      "likes": 36,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 409,
+      "reach": 284,
+      "avgWatchTimeSec": 25.7,
+      "retention3s": 80,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 20
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1554,
+      "avgWatchTimeSec": 22.8,
+      "retention3s": 99.3,
+      "retention10s": 74.6,
+      "followersGained": 11,
+      "likes": 36,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 409,
+      "reach": 284,
+      "avgWatchTimeSec": 25.7,
+      "retention3s": 80,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 20
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1562,
+      "avgWatchTimeSec": 22.8,
+      "retention3s": 99.3,
+      "retention10s": 74.7,
+      "followersGained": 11,
+      "likes": 36,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 413,
+      "reach": 286,
+      "avgWatchTimeSec": 25.8,
+      "retention3s": 79.9,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 20.1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1569,
+      "avgWatchTimeSec": 22.9,
+      "retention3s": 99.3,
+      "retention10s": 74.8,
+      "followersGained": 11,
+      "likes": 36,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 423,
+      "reach": 290,
+      "avgWatchTimeSec": 25.9,
+      "retention3s": 79.9,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 20.1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1577,
+      "avgWatchTimeSec": 22.9,
+      "retention3s": 99.4,
+      "retention10s": 74.7,
+      "followersGained": 11,
+      "likes": 37,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 424,
+      "reach": 291,
+      "avgWatchTimeSec": 25.8,
+      "retention3s": 79.6,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 20.4
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1588,
+      "avgWatchTimeSec": 22.9,
+      "retention3s": 99.4,
+      "retention10s": 74.7,
+      "followersGained": 11,
+      "likes": 37,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 425,
+      "reach": 292,
+      "avgWatchTimeSec": 25.8,
+      "retention3s": 79.7,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 20.3
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1588,
+      "avgWatchTimeSec": 22.9,
+      "retention3s": 99.4,
+      "retention10s": 74.7,
+      "followersGained": 11,
+      "likes": 37,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 426,
+      "reach": 293,
+      "avgWatchTimeSec": 25.8,
+      "retention3s": 79.4,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 20.6
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1588,
+      "avgWatchTimeSec": 22.9,
+      "retention3s": 99.4,
+      "retention10s": 74.7,
+      "followersGained": 11,
+      "likes": 37,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 428,
+      "reach": 295,
+      "avgWatchTimeSec": 25.7,
+      "retention3s": 79.2,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 20.8
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1588,
+      "avgWatchTimeSec": 22.9,
+      "retention3s": 99.4,
+      "retention10s": 74.7,
+      "followersGained": 11,
+      "likes": 37,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 428,
+      "reach": 295,
+      "avgWatchTimeSec": 25.7,
+      "retention3s": 79.2,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 20.8
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1591,
+      "avgWatchTimeSec": 22.8,
+      "retention3s": 99.4,
+      "retention10s": 74.7,
+      "followersGained": 11,
+      "likes": 37,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 428,
+      "reach": 295,
+      "avgWatchTimeSec": 25.7,
+      "retention3s": 79.2,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 20.8
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1592,
+      "avgWatchTimeSec": 22.8,
+      "retention3s": 99.4,
+      "retention10s": 74.7,
+      "followersGained": 11,
+      "likes": 37,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 430,
+      "reach": 296,
+      "avgWatchTimeSec": 25.8,
+      "retention3s": 79.3,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 20.7
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1594,
+      "avgWatchTimeSec": 22.8,
+      "retention3s": 99.4,
+      "retention10s": 74.6,
+      "followersGained": 11,
+      "likes": 37,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 430,
+      "reach": 296,
+      "avgWatchTimeSec": 25.8,
+      "retention3s": 79.3,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 20.7
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1604,
+      "avgWatchTimeSec": 22.8,
+      "retention3s": 99.4,
+      "retention10s": 74.8,
+      "followersGained": 11,
+      "likes": 38,
+      "shares": 8
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18103153493358579",
+      "kind": "reel",
+      "views": 442,
+      "reach": 306,
+      "avgWatchTimeSec": 25.6,
+      "retention3s": 79.2,
+      "likes": 22,
+      "comments": 2,
+      "saves": 2,
+      "shares": 20,
+      "skipRate": 20.8
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1657663639064795",
+      "kind": "reel",
+      "views": 1641,
+      "avgWatchTimeSec": 22.8,
+      "retention3s": 99.4,
+      "retention10s": 74.8,
+      "followersGained": 12,
+      "likes": 38,
+      "shares": 8
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "pze9WXJUI5w",
+      "permalink": "https://www.youtube.com/shorts/pze9WXJUI5w",
+      "publishedAt": "2026-11-17T12:47:41.412Z"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "18103153493358579",
+      "permalink": "https://www.instagram.com/reel/Deq9GLoATBb/",
+      "publishedAt": "2026-10-19T09:42:39+0000"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "1657663639064795",
+      "permalink": "https://www.facebook.com/reel/1657663639064795/",
+      "publishedAt": "2026-10-22T06:33:09+0000"
+    }
+  ]
+}

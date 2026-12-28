@@ -1,0 +1,1324 @@
+{
+  "slug": "estudantes-braganca-2025",
+  "title": "A diáspora que parte com a mochila dos livros: de Amílcar Cabral em Lisboa (1945) à '11.ª ilha' de Bragança (2025)",
+  "status": "draft",
+  "event": {
+    "date": "1945–2025",
+    "place": "Lisboa e Bragança, Portugal"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] Há tantos cabo-verdianos no ensino superior em PORTUGAL como em toda a Universidade de Cabo Verde: quase 5 MIL!",
+      "image": "unicv-praia",
+      "screenText": "Cabo-verdianos em PORTUGAL: tantos como a Uni-CV inteira, quase 5 MIL!",
+      "textAt": "bottom"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[enthusiastic] E não é de agora! Em 1945, um rapaz que estudou em Cabo Verde ganhou uma bolsa para estudar agronomia em Lisboa: AMÍLCAR CABRAL!",
+        "image": "cabral-1948",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "1945",
+            "text": "1945"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "Na Casa dos Estudantes do Império conviveu com Agostinho Neto e Marcelino dos Santos.",
+        "image": "cei-placa",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "Casa",
+            "label": "Lisboa"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "Em 1952 acabou o curso, com um trabalho sobre a EROSÃO do solo.",
+        "image": "cabral-praia",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "1952",
+            "text": "1952"
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "text": "[amazed] Hoje, a escola portuguesa mais procurada pelos cabo-verdianos fica numa cidade pequena de Trás-os-Montes: BRAGANÇA!",
+        "image": "braganca-castelo",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "BRAGANÇA",
+            "label": "Bragança, Portugal"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "É a escola portuguesa com mais alunos dos PALOP, e a grande maioria vem de Cabo Verde.",
+        "image": "braganca-vila",
+        "transition": "flash"
+      },
+      {
+        "id": "s6",
+        "text": "São cerca de 1200 cabo-verdianos, o maior grupo entre alunos de 70 países!",
+        "image": "cedri-lab",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "counter",
+            "at": "1200",
+            "to": 1200,
+            "suffix": " cabo-verdianos"
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "text": "A maior queixa? O FRIO! Um estudante disse que, sem o frio, Bragança era a décima primeira ilha!",
+        "image": "fervenca",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "décima",
+            "text": "11.ª ilha"
+          }
+        ]
+      },
+      {
+        "id": "s8",
+        "text": "Em 2019, a presidente de um encontro de estudantes chamou-lhe a terceira ilha cabo-verdiana em Portugal!",
+        "image": "domus",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "2019",
+            "text": "2019"
+          }
+        ]
+      },
+      {
+        "id": "s9",
+        "text": "Em todo o Portugal eram 4696; só o Brasil tem mais, mais de 18 mil.",
+        "image": "braganca-vila",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "counter",
+            "at": "4696",
+            "to": 4696,
+            "suffix": " em Portugal"
+          }
+        ]
+      },
+      {
+        "id": "s10",
+        "text": "Mas há um lado duro: em 2025, quase 65% dos jovens cabo-verdianos diziam querer emigrar, e estudar era o segundo motivo.",
+        "image": "unicv-praia",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "65%",
+            "text": "64,6% (INE, 2025)"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta se alguém da tua família estudou fora e partilha as fotografias!"
+    }
+  },
+  "format": "long",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Tem tantu kabuverdianu ta studá na ensinu superior na Purtugal kom na tud Universidade d'Kabu Verdi: kuaze 5 MIL 🇨🇻\n\n🇨🇻\nNa 1945, Amílcar Cabral bai studá agronomia na Lisboa ku un bolsa. Oje, a skola mas prokurada é o Politékniku d'Bragança, ku serka d'1.200 kabuverdianu. A maior keixa? O friu!",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nQuase 5 mil cabo-verdianos no ensino superior em Portugal (4.696 em 2024/25, Pordata): tantos como a Uni-CV inteira. Em 1945, Amílcar Cabral foi estudar agronomia para Lisboa com uma bolsa. Hoje, a escola mais procurada é o Politécnico de Bragança, com cerca de 1.200 cabo-verdianos. A maior queixa? O frio!"
+    },
+    "en": {
+      "text": "🇬🇧\nAlmost 5,000 Cabo Verdeans in higher education in Portugal (4,696 in 2024/25, Pordata): as many as the whole University of Cabo Verde. In 1945, Amílcar Cabral went to Lisbon on a scholarship to study agronomy. Today the most chosen school is the Polytechnic of Bragança, with about 1,200 Cabo Verdeans. Their main complaint? The cold!"
+    }
+  },
+  "theme": {
+    "name": "diaspora"
+  },
+  "question": {
+    "kea": "Bô ô algen d'bô família studá na Purtugal? Kontá-nu y manda fotografia!",
+    "pt": "Tu ou alguém da tua família estudou em Portugal? Conta e partilha as fotografias!",
+    "en": "Did you or your family study in Portugal? Tell us and share the photos!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Diaspora",
+    "Braganca"
+  ],
+  "facts": [
+    {
+      "claim": "No ano letivo de 2024/25 havia 4.696 estudantes de Cabo Verde no ensino superior em Portugal (dados Pordata), dos quais 2.813 em licenciaturas e 738 em cursos técnicos superiores profissionais; o Brasil, com 18.271, é a principal nacionalidade.",
+      "sources": [
+        "je-pordata-2026",
+        "lusiada-pordata-2026",
+        "publico-dgeec-2024"
+      ],
+      "notes": "Jornal Económico: 'Cabo Verde soma 4696 estudantes, assim distribuídos: CTSP 738; licenciatura 2813; mestrado de 2. ciclo 692; mestrado integrado 317; doutoramento 131 e cinco em outras formações'; 'No ano letivo de 2024/25 havia em Portugal 18.271 estudantes deste país lusófono' (Brasil); dados Pordata. Lusíada.net: 'Cabo Verde soma 4.696 alunos'; 'O Brasil é a principal nacionalidade, com 18.271 estudantes'. Outra contagem (regra 17): a DGEEC/RAIDES, citada pelo Público, dá 5144 estudantes de Cabo Verde em 2023/24 (outro ano e outro critério). Por isso o gancho diz 'quase 5 mil' e a descrição dá o ano e a fonte.",
+      "detail": true
+    },
+    {
+      "claim": "A Universidade de Cabo Verde (Uni-CV) tinha cerca de 4.600 a 4.650 estudantes: 4.650 em 2024/25 segundo a WHED (IAU) e 4.600 inscritos segundo o site da própria universidade.",
+      "sources": [
+        "whed-unicv",
+        "unicv-numeros",
+        "rtp-unicv-2026"
+      ],
+      "notes": "WHED: 'Statistics Year: 2024-2025 [...] Total: 4650'. Uni-CV em números: '4.600 Estudantes inscritos' (sem ano). Atenção: a reitora disse à Lusa (RTP, 2026) que a Uni-CV aumentou os estudantes em 30% de 2024 para 2025 com as propinas gratuitas ('que já superava os 4.000'); em 2025/26 a Uni-CV já deve ter mais alunos do que os cabo-verdianos em Portugal. A comparação do gancho ('tantos como') vale para 2024/25; nunca dizer 'mais do que'."
+    },
+    {
+      "claim": "Amílcar Cabral estudou em Cabo Verde (no Liceu de São Vicente, no Mindelo, segundo a Comissão dos 50 anos do 25 de Abril) e em 1945 foi para Lisboa estudar agronomia, com uma bolsa, no Instituto Superior de Agronomia.",
+      "sources": [
+        "cabral-50anos",
+        "aljube-cabral",
+        "lusa-agroportal-2024"
+      ],
+      "notes": "50anos25abril.pt: 'Estudou no Liceu de São Vicente, no Mindelo'; 'Em 1945, mudou-se para Lisboa, a fim de estudar Agronomia'. Museu do Aljube: 'when he was still a child, he went to live in Cape Verde, where he studied'; 'In 1945, he gets a scholarship and enters the Instituto Superior de Agronomia in Lisbon'. Lusa/Agroportal: 'conseguiu uma bolsa para o Instituto Superior de Agronomia de Lisboa'. O nome do liceu (Mindelo) só está numa fonte aberta: o guião diz 'um rapaz que estudou em Cabo Verde'. Pista não verificada (a página não abriu): um estudo da NOVA (run.unl.pt) dirá que frequentou o ISA 'a partir de 1946' e cita a bolsa de 800 escudos no Boletim Oficial de 22-9-1945; se se confirmar, a data de 1945 refere-se à bolsa e à partida.",
+      "detail": true
+    },
+    {
+      "claim": "Em Lisboa, Amílcar Cabral frequentou (e foi dirigente da) Casa dos Estudantes do Império, e conviveu com Agostinho Neto, Mário Pinto de Andrade e Marcelino dos Santos.",
+      "sources": [
+        "aljube-cabral",
+        "scaraggi-ilcml",
+        "cabral-50anos"
+      ],
+      "notes": "Museu do Aljube: 'where he meets Mário Pinto de Andrade, Agostinho Neto and Marcelino dos Santos at the Casa dos Estudantes do Império'. Scaraggi (Diásporas em Português, ILCML/FLUP), sobre Mário Pinto de Andrade em Lisboa (1948–1954): 'convívio com um grupo de estudantes vindos de Angola e de outras colónias portuguesas, como Amílcar Cabral, Alda do Espírito Santo, Noémia de Sousa, Agostinho Neto, Marcelino dos Santos'. 50anos25abril.pt: 'Frequentou e foi dirigente da Casa dos Estudantes do Império'.",
+      "detail": true
+    },
+    {
+      "claim": "Amílcar Cabral acabou o curso de agronomia em 1952 (fevereiro, segundo a Comissão dos 50 anos do 25 de Abril) com um trabalho de fim de curso sobre a erosão do solo.",
+      "sources": [
+        "cabral-50anos",
+        "lusa-agroportal-2024"
+      ],
+      "notes": "50anos25abril.pt: 'conclui a licenciatura em fevereiro de 1952, com uma monografia em torno do problema da erosão do solo na região alentejana de Cuba'. Lusa/Agroportal: 'conclusão do curso, em 1952'; 'trabalho de fim de curso [...] dedicado à erosão e conservação do solo em Portugal'. O mês e a região (Cuba, Alentejo) só estão numa fonte.",
+      "detail": true
+    },
+    {
+      "claim": "O Instituto Politécnico de Bragança é a instituição portuguesa que recebe mais alunos dos PALOP, a grande maioria de Cabo Verde, e a mais procurada pelos estudantes cabo-verdianos (relatório do Iscte sobre 2015–2021).",
+      "sources": [
+        "rtp-iscte-palop",
+        "expresso-palop-2024"
+      ],
+      "notes": "RTP/Lusa: 'Instituto Politécnico de Bragança é, neste momento, a instituição portuguesa, que recebe mais alunos dos PALOP [...] a grande maioria esmagadora maioria vêm de Cabo Verde'. Expresso das Ilhas: o IPB é 'a instituição mais procurada por estudantes cabo-verdianos em termos de número de inscritos' (5.361 inscrições de 2015 a 2021: são inscrições acumuladas, não alunos num ano; não se usa o número). As duas notícias citam o mesmo relatório (Perfil do Estudante dos PALOP, CEI-Iscte); o PDF do Iscte devolveu 403. Bragança é a 'cidade transmontana' (Lusa, 2019)."
+    },
+    {
+      "claim": "Cerca de 1.200 estudantes cabo-verdianos estão no Instituto Politécnico de Bragança, o maior grupo de estrangeiros; em 2024 o IPB tinha cerca de 10.500 alunos de 70 países.",
+      "sources": [
+        "expresso-braganca-2019",
+        "asemana-ipb-2024",
+        "anacao-ipb-2022"
+      ],
+      "notes": "Lusa/Expresso das Ilhas (7-12-2019): 'acolhe 1.200 estudantes cabo-verdianos, a maior comunidade dos cerca de três mil estudantes estrangeiros' de 70 nacionalidades. A Semana (20-5-2024, visita do Presidente José Maria Neves): '1.200 estudantes cabo-verdianos, o maior grupo, entre os cerca de 10.500 alunos oriundos de 70 países'. A Nação/Inforpress (2022): 'mais de mil alunos de todas as ilhas'. História do crescimento (Público, 2017): 554 em 2016 e 687 em 2017.",
+      "detail": true
+    },
+    {
+      "claim": "A grande dificuldade dos estudantes cabo-verdianos em Bragança é o frio.",
+      "sources": [
+        "publico-braganca-2017",
+        "dn-braganca-2018"
+      ],
+      "notes": "Público (título): 'Aqui os estrangeiros só lamentam uma coisa: Isso mesmo, o frio'; os estudantes cabo-verdianos e brasileiros, habituados a climas tropicais, têm essa dificuldade. DN (2018): o treinador da equipa de futebol dos estudantes africanos, quase toda cabo-verdiana, diz que o principal problema é adaptar-se ao clima: 'depois vem o frio e malta começa a ficar com anginas, com gripe, com febre'.",
+      "detail": true
+    },
+    {
+      "claim": "Os cabo-verdianos comparam Bragança a uma ilha de Cabo Verde: um estudante disse ao Público (2017) que, 'se não fosse pelo frio, Bragança era uma 11.ª ilha de Cabo Verde'; em 2019, a presidente do encontro de jovens cabo-verdianos a estudar em Portugal chamou-lhe a terceira 'ilha' de cabo-verdianos em Portugal, a seguir a Lisboa e ao Porto.",
+      "sources": [
+        "publico-braganca-2017",
+        "expresso-braganca-2019"
+      ],
+      "notes": "Público: 'Se não fosse pelo frio, Bragança era uma 11.ª ilha de Cabo Verde.' (Délvis Reis, estudante de Arte e Design no IPB). Lusa/Expresso das Ilhas: Maribel Brito, presidente do encontro, 'terceira ilha de cabo-verdianos em Portugal'. Cada frase tem uma fonte só, porque é uma citação: no reel vai como citação ('um estudante disse'), nunca como facto nosso.",
+      "detail": true
+    },
+    {
+      "claim": "Em 2025, 64,6% dos jovens cabo-verdianos de 15 a 35 anos disseram ao INE que tencionam emigrar; a procura de trabalho é o principal motivo e a continuação dos estudos vem a seguir.",
+      "sources": [
+        "expresso-ine-2026",
+        "dnoticias-ine-2026"
+      ],
+      "notes": "Expresso das Ilhas: 'Cerca de 64,6% dos jovens afirmam ter intenção de emigrar'; trabalho 68,7%, estudos 20,3% (os dois percentuais só nesta fonte). DNotícias: 64,6%, jovens dos 15 aos 35 anos, 'a procura de trabalho surge como principal razão, seguida da continuação dos estudos'. Módulo 'Aspirações dos Jovens Cabo-Verdianos', Inquérito Multiobjetivo Contínuo 2025 (INE). O relatório do INE não foi aberto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "je-pordata-2026",
+      "author": "Almerinda Romeira",
+      "title": "Há 80 mil estrangeiros no ensino superior em Portugal (dados Pordata, 2024/25)",
+      "publisher": "Jornal Económico",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://jornaleconomico.sapo.pt/noticias/ha-80-mil-estrangeiros-no-ensino-superior-em-portugal/",
+      "accessed": "2026-11-10",
+      "cite": "Jornal Económico 2026"
+    },
+    {
+      "id": "lusiada-pordata-2026",
+      "author": "Lusíada.net",
+      "title": "Já há 80 mil estudantes estrangeiros no ensino superior em Portugal",
+      "publisher": "Lusíada.net",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://lusiada.net/ja-ha-80-mil-estudantes-estrangeiros-no-ensino-superior-em-portugal/",
+      "accessed": "2026-11-10",
+      "cite": "Lusíada.net 2026"
+    },
+    {
+      "id": "publico-dgeec-2024",
+      "author": "Daniela Carmo",
+      "title": "Número de alunos no superior atingiu um novo máximo, mas subida desacelerou (dados DGEEC/RAIDES 2023/24)",
+      "publisher": "Público",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://www.publico.pt/2024/09/27/sociedade/noticia/numero-alunos-inscritos-superior-atingiu-novo-maximo-subida-desacelerou-2105762",
+      "accessed": "2026-11-10",
+      "cite": "Público 2024"
+    },
+    {
+      "id": "whed-unicv",
+      "author": "International Association of Universities",
+      "title": "Universidade de Cabo Verde (World Higher Education Database)",
+      "publisher": "WHED / IAU",
+      "year": "2024-2025",
+      "type": "institucional",
+      "url": "https://whed.net/institutions/IAU-018544",
+      "accessed": "2026-11-10",
+      "cite": "WHED/IAU"
+    },
+    {
+      "id": "unicv-numeros",
+      "author": "Universidade de Cabo Verde",
+      "title": "Uni-CV em números",
+      "publisher": "Universidade de Cabo Verde",
+      "type": "institucional-cv",
+      "url": "https://unicv.edu.cv/pt/planeamento/numeros",
+      "accessed": "2026-11-10",
+      "cite": "Uni-CV"
+    },
+    {
+      "id": "rtp-unicv-2026",
+      "author": "Lusa",
+      "title": "Universidade pública de Cabo Verde passa a ter propinas gratuitas e recebe mais alunos",
+      "publisher": "RTP Notícias",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/mundo/universidade-publica-de-cabo-verde-passa-a-ter-propinas-gratuitas-e-recebe-mais-alunos_n1771093",
+      "accessed": "2026-11-10",
+      "cite": "RTP 2026"
+    },
+    {
+      "id": "cabral-50anos",
+      "author": "Comissão Comemorativa 50 Anos do 25 de Abril",
+      "title": "Amílcar Cabral",
+      "publisher": "50anos25abril.pt",
+      "type": "institucional",
+      "url": "https://50anos25abril.pt/historia/amilcar-cabral/",
+      "accessed": "2026-11-10",
+      "cite": "Comissão 50 Anos do 25 de Abril"
+    },
+    {
+      "id": "aljube-cabral",
+      "author": "Museu do Aljube – Resistência e Liberdade",
+      "title": "Amílcar Lopes Cabral",
+      "publisher": "Museu do Aljube",
+      "year": 2024,
+      "type": "institucional",
+      "url": "https://www.museudoaljube.pt/en/2024/09/12/amilcar-lopes-cabral-2/",
+      "accessed": "2026-11-10",
+      "cite": "Museu do Aljube"
+    },
+    {
+      "id": "lusa-agroportal-2024",
+      "author": "Lusa",
+      "title": "Formação em agronomia 'moldou' Amílcar Cabral para a luta política - agrónomos",
+      "publisher": "Agroportal",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://www.agroportal.pt/formacao-em-agronomia-moldou-amilcar-cabral-para-a-luta-politica-agronomos/",
+      "accessed": "2026-11-10",
+      "cite": "Lusa/Agroportal 2024"
+    },
+    {
+      "id": "scaraggi-ilcml",
+      "author": "Elisa Scaraggi",
+      "title": "Mário Pinto de Andrade (glossário)",
+      "publisher": "Diásporas em Português, Instituto de Literatura Comparada Margarida Losa (Faculdade de Letras da Universidade do Porto)",
+      "type": "académica",
+      "url": "https://diasporasemportugues.ilcml.com/glossary/mario-pinto-de-andrade/",
+      "accessed": "2026-11-10",
+      "cite": "Scaraggi (ILCML/FLUP)"
+    },
+    {
+      "id": "rtp-iscte-palop",
+      "author": "Lusa",
+      "title": "Relatório sugere semestre preparatório para alunos dos PALOP que procuram Portugal (relatório do CEI-Iscte, 2015–2021)",
+      "publisher": "RTP Notícias",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/pais/relatorio-sugere-semestre-preparatorio-para-alunos-dos-palop-que-procuram-portugal_n1557916",
+      "accessed": "2026-11-10",
+      "notes": "A página não mostra a data; o mesmo relatório saiu no Expresso das Ilhas a 20-4-2024.",
+      "cite": "RTP/Iscte"
+    },
+    {
+      "id": "expresso-palop-2024",
+      "author": "Sheilla Ribeiro",
+      "title": "Cabo Verde é segundo país dos PALOP com mais estudantes no Ensino Superior em Portugal",
+      "publisher": "Expresso das Ilhas",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/pais/2024/04/20/cabo-verde-e-segundo-pais-dos-palop-com-mais-estudantes-no-ensino-superior-em-portugal/91034",
+      "accessed": "2026-11-10",
+      "cite": "Expresso das Ilhas 2024"
+    },
+    {
+      "id": "expresso-braganca-2019",
+      "author": "Lusa",
+      "title": "Cabo Verde considera 'inadmissível' vistos impedirem estudantes de se deslocarem na Lusofonia",
+      "publisher": "Expresso das Ilhas",
+      "year": 2019,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/politica/2019/12/07/cabo-verde-considera-inadmissivel-vistos-impedirem-estudantes-de-se-deslocarem-na-lusofonia/66985",
+      "accessed": "2026-11-10",
+      "cite": "Expresso das Ilhas 2019"
+    },
+    {
+      "id": "asemana-ipb-2024",
+      "author": "A Semana",
+      "title": "PR apela aos estudantes no IPB para se capacitarem e depois ajudar no processo transformacional do país",
+      "publisher": "A Semana",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://asemana.cv/atualidade/6120-pr-apela-aos-estudantes-no-ipb-para-se-capacitarem-e-depois-ajudar-no-processo-transformacional-do-pais",
+      "accessed": "2026-11-10",
+      "cite": "A Semana 2024"
+    },
+    {
+      "id": "anacao-ipb-2022",
+      "author": "Inforpress",
+      "title": "Portugal: Aumenta abandono escolar de alunos cabo-verdianos no Politécnico de Bragança",
+      "publisher": "A Nação",
+      "year": 2022,
+      "type": "imprensa",
+      "url": "https://www.anacao.cv/noticia/2022/11/22/portugal-aumenta-abandono-escolar-de-alunos-cabo-verdianos-no-politecnico-de-braganca/",
+      "accessed": "2026-11-10",
+      "cite": "A Nação 2022"
+    },
+    {
+      "id": "publico-braganca-2017",
+      "author": "Samuel Silva",
+      "title": "Aqui os estrangeiros só lamentam uma coisa: 'Isso mesmo, o frio'",
+      "publisher": "Público",
+      "year": 2017,
+      "type": "imprensa",
+      "url": "https://www.publico.pt/2017/12/26/sociedade/reportagem/porque-aumentam-os-estrangeiros-em-braganca-1797029",
+      "accessed": "2026-11-10",
+      "cite": "Público 2017"
+    },
+    {
+      "id": "dn-braganca-2018",
+      "author": "Diário de Notícias",
+      "title": "Bragança: \"Afinal, os estrangeiros são a melhor coisa que nos podia ter acontecido\"",
+      "publisher": "Diário de Notícias",
+      "year": 2018,
+      "type": "imprensa",
+      "url": "https://www.dn.pt/arquivo/diario-de-noticias/braganca-afinal-os-estrangeiros-sao-a-melhor-coisa-que-nos-podia-ter-acontecido-10045271.html",
+      "accessed": "2026-11-10",
+      "cite": "DN 2018"
+    },
+    {
+      "id": "expresso-ine-2026",
+      "author": "Sheilla Ribeiro",
+      "title": "64,6% dos jovens cabo-verdianos pretende emigrar em busca de melhores oportunidades (INE, IMC 2025)",
+      "publisher": "Expresso das Ilhas",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/pais/2026/07/28/646-dos-jovens-cabo-verdianos-pretende-emigrar-em-busca-de-melhores-oportunidades/103844",
+      "accessed": "2026-11-10",
+      "cite": "Expresso das Ilhas 2026"
+    },
+    {
+      "id": "dnoticias-ine-2026",
+      "author": "DNotícias (Lusa)",
+      "title": "Quase 65% dos jovens cabo-verdianos querem emigrar",
+      "publisher": "DNotícias",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.dnoticias.pt/app/2026/7/29/500722-quase-65-dos-jovens-cabo-verdianos-querem-emigrar/",
+      "accessed": "2026-11-10",
+      "cite": "DNotícias 2026"
+    }
+  ],
+  "images": [
+    {
+      "id": "unicv-praia",
+      "commons": "File:Praia 294A3394 University of Cape Verde.jpg",
+      "kind": "modern",
+      "depicts": "Entrada do campus da Universidade de Cabo Verde (Uni-CV), Praia (foto atual)",
+      "place": "Praia, Santiago, Cabo Verde",
+      "date": "2021",
+      "focus": {
+        "x": 47,
+        "y": 50
+      },
+      "creditAs": "Christian Pirkl",
+      "credit": {
+        "file": "unicv-praia.jpg",
+        "author": "Christian Pirkl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praia_294A3394_University_of_Cape_Verde.jpg",
+        "originalDate": "2021-11-19 18:30:53",
+        "fetchedAt": "2026-11-10",
+        "width": 6017,
+        "height": 4011
+      }
+    },
+    {
+      "id": "cabral-1948",
+      "commons": "File:Cabral 1.png",
+      "kind": "portrait",
+      "depicts": "Amílcar Cabral, retrato de estudante em Lisboa (2-9-1948)",
+      "place": "Lisboa, Portugal",
+      "date": "1948",
+      "focus": {
+        "x": 50,
+        "y": 35
+      },
+      "creditAs": "Autor desconhecido",
+      "credit": {
+        "file": "cabral-1948.png",
+        "author": "Anonymous Unknown author",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabral_1.png",
+        "originalDate": "1948-09-02",
+        "fetchedAt": "2026-11-10",
+        "width": 1122,
+        "height": 1560
+      }
+    },
+    {
+      "id": "braganca-castelo",
+      "commons": "File:Castelo de Bragança - Portugal (4714294970).jpg",
+      "kind": "modern",
+      "depicts": "Bragança vista do castelo, com a cidade e os montes de Trás-os-Montes (foto atual)",
+      "place": "Bragança, Portugal",
+      "date": "2010",
+      "focus": {
+        "x": 82,
+        "y": 50
+      },
+      "creditAs": "Vitor Oliveira",
+      "credit": {
+        "file": "braganca-castelo.jpg",
+        "author": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castelo_de_Bragan%C3%A7a_-_Portugal_(4714294970).jpg",
+        "originalDate": "2010-06-19 13:37",
+        "fetchedAt": "2026-11-10",
+        "width": 5149,
+        "height": 3802
+      }
+    },
+    {
+      "id": "braganca-vila",
+      "commons": "File:Bragança (50884529183).jpg",
+      "kind": "modern",
+      "depicts": "Casas de Bragança com a torre do castelo ao fundo (foto atual)",
+      "place": "Bragança, Portugal",
+      "date": "2020",
+      "focus": {
+        "x": 62,
+        "y": 45
+      },
+      "creditAs": "Pedro (Maia)",
+      "credit": {
+        "file": "braganca-vila.jpg",
+        "author": "Pedro from Maia (Porto), Portugal",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bragan%C3%A7a_(50884529183).jpg",
+        "originalDate": "2020-06-14 11:40",
+        "fetchedAt": "2026-11-10",
+        "width": 3696,
+        "height": 2448
+      }
+    },
+    {
+      "id": "fervenca",
+      "commons": "File:Parque Urbano do Fervença - Bragança - Portugal 🇵🇹 (54670982767).jpg",
+      "kind": "modern",
+      "depicts": "Rio Fervença e esplanada no centro de Bragança (foto atual)",
+      "place": "Bragança, Portugal",
+      "date": "2025",
+      "focus": {
+        "x": 22,
+        "y": 50
+      },
+      "creditAs": "Vitor Oliveira",
+      "credit": {
+        "file": "fervenca.jpg",
+        "author": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Urbano_do_Ferven%C3%A7a_-_Bragan%C3%A7a_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_(54670982767).jpg",
+        "originalDate": "2025-04-25 14:12",
+        "fetchedAt": "2026-11-10",
+        "width": 2048,
+        "height": 1365
+      }
+    },
+    {
+      "id": "cabral-praia",
+      "commons": "File:Amílcar Cabral e Marcelino dos Santos na praia, Portugal.png",
+      "kind": "portrait",
+      "depicts": "Amílcar Cabral e Marcelino dos Santos numa praia em Portugal, c. 1945",
+      "place": "Portugal",
+      "date": "c. 1945",
+      "focus": {
+        "x": 42,
+        "y": 50
+      },
+      "creditAs": "Autor desconhecido",
+      "credit": {
+        "file": "cabral-praia.png",
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Am%C3%ADlcar_Cabral_e_Marcelino_dos_Santos_na_praia,_Portugal.png",
+        "originalDate": "circa 1945",
+        "fetchedAt": "2026-11-10",
+        "width": 1217,
+        "height": 900
+      }
+    },
+    {
+      "id": "cei-placa",
+      "commons": "File:Casa Estudantes Império.jpg",
+      "kind": "modern",
+      "depicts": "Placa da Câmara Municipal de Lisboa (1992) em homenagem à Casa dos Estudantes do Império, 1943–1965 (foto atual)",
+      "place": "Lisboa, Portugal",
+      "date": "2018",
+      "crop": {
+        "x": 0,
+        "y": 8,
+        "w": 100,
+        "h": 80
+      },
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "cei-placa.jpg",
+        "author": "Hipersyl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casa_Estudantes_Imp%C3%A9rio.jpg",
+        "originalDate": "2018-07-09 13:45:12",
+        "fetchedAt": "2026-11-10",
+        "width": 3096,
+        "height": 3302
+      }
+    },
+    {
+      "id": "domus",
+      "commons": "File:Bragança Domus Municipalis 222.jpg",
+      "kind": "modern",
+      "depicts": "Domus Municipalis, edifício românico na cidadela de Bragança (foto atual)",
+      "place": "Bragança, Portugal",
+      "date": "2016",
+      "focus": {
+        "x": 50,
+        "y": 55
+      },
+      "credit": {
+        "file": "domus.jpg",
+        "author": "GFreihalter",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bragan%C3%A7a_Domus_Municipalis_222.jpg",
+        "originalDate": "2016-04-08",
+        "fetchedAt": "2026-11-10",
+        "width": 4896,
+        "height": 3264
+      }
+    },
+    {
+      "id": "cedri-lab",
+      "commons": "File:No reflexo da tecnologia, nós – célula industrial Festo no LCPS, CeDRI, Bragança.jpg",
+      "kind": "modern",
+      "depicts": "Laboratório do centro de investigação CeDRI, Instituto Politécnico de Bragança (foto atual)",
+      "place": "Bragança, Portugal",
+      "date": "2026",
+      "focus": {
+        "x": 45,
+        "y": 50
+      },
+      "credit": {
+        "file": "cedri-lab.jpg",
+        "author": "Caio.st.oliveira",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:No_reflexo_da_tecnologia,_n%C3%B3s_%E2%80%93_c%C3%A9lula_industrial_Festo_no_LCPS,_CeDRI,_Bragan%C3%A7a.jpg",
+        "originalDate": "2026-10-02 14:43:38",
+        "fetchedAt": "2026-11-10",
+        "width": 4000,
+        "height": 3000
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 89,
+      "avgWatchTimeSec": 34.8,
+      "followersGained": 0,
+      "likes": 0
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 358,
+      "reach": 245,
+      "avgWatchTimeSec": 18.1,
+      "retention3s": 66.7,
+      "likes": 9,
+      "comments": 1,
+      "saves": 1,
+      "shares": 0,
+      "skipRate": 33.3
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 2518,
+      "avgWatchTimeSec": 20.6,
+      "followersGained": 3,
+      "likes": 29,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 5190,
+      "reach": 4003,
+      "avgWatchTimeSec": 26.3,
+      "retention3s": 66.2,
+      "likes": 205,
+      "comments": 3,
+      "saves": 24,
+      "shares": 57,
+      "skipRate": 33.8
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 5420,
+      "avgWatchTimeSec": 26.1,
+      "followersGained": 10,
+      "likes": 98,
+      "comments": 2,
+      "shares": 28
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 5589,
+      "reach": 4299,
+      "avgWatchTimeSec": 26.4,
+      "retention3s": 65.6,
+      "likes": 211,
+      "comments": 3,
+      "saves": 28,
+      "shares": 76,
+      "skipRate": 34.4
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 7639,
+      "avgWatchTimeSec": 28.6,
+      "followersGained": 15,
+      "likes": 133,
+      "comments": 3,
+      "shares": 31
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 5882,
+      "reach": 4541,
+      "avgWatchTimeSec": 26.6,
+      "retention3s": 65.6,
+      "likes": 233,
+      "comments": 3,
+      "saves": 34,
+      "shares": 85,
+      "skipRate": 34.4
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8065,
+      "avgWatchTimeSec": 28.5,
+      "retention3s": 96,
+      "retention10s": 58,
+      "followersGained": 15,
+      "likes": 145,
+      "comments": 3,
+      "shares": 31
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 5912,
+      "reach": 4578,
+      "avgWatchTimeSec": 26.7,
+      "retention3s": 65.6,
+      "likes": 234,
+      "comments": 3,
+      "saves": 34,
+      "shares": 85,
+      "skipRate": 34.4
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8255,
+      "avgWatchTimeSec": 28.5,
+      "retention3s": 96,
+      "retention10s": 58,
+      "followersGained": 15,
+      "likes": 150,
+      "comments": 5,
+      "shares": 32
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 5942,
+      "reach": 4607,
+      "avgWatchTimeSec": 26.7,
+      "retention3s": 65.5,
+      "likes": 238,
+      "comments": 3,
+      "saves": 34,
+      "shares": 85,
+      "skipRate": 34.5
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8306,
+      "avgWatchTimeSec": 28.5,
+      "retention3s": 96,
+      "retention10s": 58,
+      "followersGained": 15,
+      "likes": 150,
+      "comments": 5,
+      "shares": 33
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 5974,
+      "reach": 4607,
+      "avgWatchTimeSec": 26.8,
+      "retention3s": 65.6,
+      "likes": 242,
+      "comments": 3,
+      "saves": 34,
+      "shares": 85,
+      "skipRate": 34.4
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8353,
+      "avgWatchTimeSec": 28.5,
+      "retention3s": 95.9,
+      "retention10s": 58,
+      "followersGained": 16,
+      "likes": 150,
+      "comments": 5,
+      "shares": 33
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 6037,
+      "reach": 4635,
+      "avgWatchTimeSec": 26.8,
+      "retention3s": 65.6,
+      "likes": 246,
+      "comments": 3,
+      "saves": 35,
+      "shares": 96,
+      "skipRate": 34.4
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8381,
+      "avgWatchTimeSec": 28.6,
+      "retention3s": 95.9,
+      "retention10s": 58,
+      "followersGained": 17,
+      "likes": 150,
+      "comments": 5,
+      "shares": 33
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 6051,
+      "reach": 4645,
+      "avgWatchTimeSec": 26.9,
+      "retention3s": 65.6,
+      "likes": 250,
+      "comments": 3,
+      "saves": 35,
+      "shares": 96,
+      "skipRate": 34.4
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8546,
+      "avgWatchTimeSec": 28.8,
+      "retention3s": 96,
+      "retention10s": 58.3,
+      "followersGained": 17,
+      "likes": 155,
+      "comments": 5,
+      "shares": 33
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 6180,
+      "reach": 4744,
+      "avgWatchTimeSec": 26.6,
+      "retention3s": 65.2,
+      "likes": 252,
+      "comments": 3,
+      "saves": 36,
+      "shares": 97,
+      "skipRate": 34.8
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8681,
+      "avgWatchTimeSec": 28.9,
+      "retention3s": 96,
+      "retention10s": 58.4,
+      "followersGained": 17,
+      "likes": 158,
+      "comments": 5,
+      "shares": 33
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 6232,
+      "reach": 4775,
+      "avgWatchTimeSec": 26.7,
+      "retention3s": 65.2,
+      "likes": 253,
+      "comments": 3,
+      "saves": 36,
+      "shares": 102,
+      "skipRate": 34.8
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8730,
+      "avgWatchTimeSec": 28.9,
+      "retention3s": 96,
+      "retention10s": 58.4,
+      "followersGained": 17,
+      "likes": 159,
+      "comments": 5,
+      "shares": 33
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 6247,
+      "reach": 4795,
+      "avgWatchTimeSec": 26.7,
+      "retention3s": 65.2,
+      "likes": 253,
+      "comments": 3,
+      "saves": 36,
+      "shares": 102,
+      "skipRate": 34.8
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8751,
+      "avgWatchTimeSec": 28.9,
+      "retention3s": 96,
+      "retention10s": 58.4,
+      "followersGained": 17,
+      "likes": 159,
+      "comments": 5,
+      "shares": 33
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 6276,
+      "reach": 4816,
+      "avgWatchTimeSec": 26.7,
+      "retention3s": 65.3,
+      "likes": 256,
+      "comments": 4,
+      "saves": 37,
+      "shares": 104,
+      "skipRate": 34.7
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8789,
+      "avgWatchTimeSec": 28.9,
+      "retention3s": 96,
+      "retention10s": 58.4,
+      "followersGained": 18,
+      "likes": 161,
+      "comments": 5,
+      "shares": 33
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 6289,
+      "reach": 4816,
+      "avgWatchTimeSec": 26.7,
+      "retention3s": 65.3,
+      "likes": 256,
+      "comments": 5,
+      "saves": 37,
+      "shares": 104,
+      "skipRate": 34.7
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8844,
+      "avgWatchTimeSec": 28.9,
+      "retention3s": 96,
+      "retention10s": 58.5,
+      "followersGained": 19,
+      "likes": 161,
+      "comments": 5,
+      "shares": 33
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 6303,
+      "reach": 4837,
+      "avgWatchTimeSec": 26.7,
+      "retention3s": 65.2,
+      "likes": 256,
+      "comments": 5,
+      "saves": 38,
+      "shares": 104,
+      "skipRate": 34.8
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8858,
+      "avgWatchTimeSec": 28.9,
+      "retention3s": 96,
+      "retention10s": 58.5,
+      "followersGained": 19,
+      "likes": 161,
+      "comments": 5,
+      "shares": 33
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 6307,
+      "reach": 4859,
+      "avgWatchTimeSec": 26.7,
+      "retention3s": 65.3,
+      "likes": 256,
+      "comments": 5,
+      "saves": 38,
+      "shares": 104,
+      "skipRate": 34.7
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8926,
+      "avgWatchTimeSec": 28.9,
+      "retention3s": 96,
+      "retention10s": 58.6,
+      "followersGained": 19,
+      "likes": 162,
+      "comments": 5,
+      "shares": 33
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 6323,
+      "reach": 4869,
+      "avgWatchTimeSec": 26.7,
+      "retention3s": 65.2,
+      "likes": 257,
+      "comments": 5,
+      "saves": 38,
+      "shares": 104,
+      "skipRate": 34.8
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 8939,
+      "avgWatchTimeSec": 28.9,
+      "retention3s": 96,
+      "retention10s": 58.6,
+      "followersGained": 19,
+      "likes": 162,
+      "comments": 5,
+      "shares": 33
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 6324,
+      "reach": 4869,
+      "avgWatchTimeSec": 26.7,
+      "retention3s": 65.2,
+      "likes": 257,
+      "comments": 5,
+      "saves": 38,
+      "shares": 104,
+      "skipRate": 34.8
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1773740650360454",
+      "kind": "reel",
+      "views": 9045,
+      "avgWatchTimeSec": 29,
+      "retention3s": 96,
+      "retention10s": 58.7,
+      "followersGained": 19,
+      "likes": 166,
+      "comments": 5,
+      "shares": 33
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18118017677023555",
+      "kind": "reel",
+      "views": 6344,
+      "reach": 4891,
+      "avgWatchTimeSec": 26.7,
+      "retention3s": 65.3,
+      "likes": 257,
+      "comments": 5,
+      "saves": 38,
+      "shares": 104,
+      "skipRate": 34.7
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "MSyICDXAwFk",
+      "permalink": "https://www.youtube.com/shorts/MSyICDXAwFk",
+      "publishedAt": "2026-11-17T13:59:56.110Z"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "1773740650360454",
+      "permalink": "https://www.facebook.com/reel/1773740650360454/",
+      "publishedAt": "2026-11-17T09:00:26+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "18118017677023555",
+      "permalink": "https://www.instagram.com/reel/Df1jzduivKA/",
+      "publishedAt": "2026-11-17T09:01:32+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Oje tem kuaze 5 mil kabuverdianu ta studá na universidade y politékniku d'Purtugal: 4.696 na anu letivu 2024/25, sigundu Pordata. É kuaze tantu kom tud studante d'Universidade d'Kabu Verdi nes anu (serka d'4.600).\nEs storia ka é nova. Na 1945, un rapaz ki studá na Kabu Verdi ganhá bolsa y bai pa Lisboa studá agronomia. Txomava Amílcar Cabral. Na Kaza d'Studanti d'Império el konvivê ku Agostinho Neto, Mário Pinto de Andrade y Marcelino dos Santos, y na 1952 el kabá kurs ku un trabadju sobre erozãu d'solu.\nOje a skola purtugesa mas prokurada pa kabuverdianu é na un sidadi pikinoti y friu d'Trás-os-Montes: Bragança. O Institutu Politékniku d'Bragança é a skola purtugesa ki ta resebê mas studante d'PALOP, y a grandi maioria é d'Kabu Verdi: serka d'1.200 kabuverdianu, o maior grupu entri alunu d'70 país. A maior keixa? O friu! Un studante dzê un dia: \"Si ka fosse o friu, Bragança era a 11.ª ilha d'Kabu Verdi.\" Y na 2019, na enkontru d'jovem kabuverdianu ki ta studá na Purtugal, feitu na Bragança, a prezidenti d'enkontru txomá-l a terseira \"ilha\" d'kabuverdianu na Purtugal, dipôs d'Lisboa y Porto.\nO Brazil ta mandá inda mas studante pa Purtugal (18.271). Má tem un ladu mas duru: na 2025 o INE perguntá a jovem d'15 a 35 anu si es kre emigrá, y 64,6% dzê ki sin; o trabadju é o motivu prinsipal y os studu ta ben logu dipôs.",
+    "pt": "Sabias? Há quase 5 mil cabo-verdianos a estudar em universidades e politécnicos de Portugal: 4.696 no ano letivo de 2024/25, segundo a Pordata. É quase o mesmo número de estudantes de toda a Universidade de Cabo Verde nesse ano (cerca de 4.600). Outra contagem, da DGEEC, dava 5.144 em 2023/24.\nA história não é nova. Em 1945, um rapaz que tinha estudado em Cabo Verde ganhou uma bolsa e foi para Lisboa estudar agronomia. Chamava-se Amílcar Cabral. Na Casa dos Estudantes do Império conviveu com Agostinho Neto, Mário Pinto de Andrade e Marcelino dos Santos, e em 1952 acabou o curso com um trabalho sobre a erosão do solo.\nHoje a escola portuguesa mais procurada pelos cabo-verdianos fica numa cidade pequena e fria de Trás-os-Montes: Bragança. O Instituto Politécnico de Bragança é a instituição portuguesa que recebe mais alunos dos PALOP, e a esmagadora maioria vem de Cabo Verde: cerca de 1.200 cabo-verdianos, o maior grupo entre alunos de 70 países. A maior queixa? O frio! Um estudante disse um dia ao Público: \"Se não fosse pelo frio, Bragança era uma 11.ª ilha de Cabo Verde.\" E em 2019, no encontro de jovens cabo-verdianos a estudar em Portugal, realizado em Bragança, a presidente do encontro chamou-lhe a terceira \"ilha\" de cabo-verdianos em Portugal, a seguir a Lisboa e ao Porto.\nO Brasil manda ainda mais estudantes para Portugal (18.271). Mas há um lado mais duro: em 2025 o INE perguntou aos jovens de 15 a 35 anos se tencionam emigrar e 64,6% disseram que sim. O trabalho é o motivo principal; os estudos vêm logo a seguir.",
+    "invite": {
+      "kea": "Bô bai studá pa fora? Bô pasá pa Bragança, Coimbra, Lisboa, Porto? Bô tem fidju, sobrinhu ô netu na universidade na Purtugal, Brazil ô otu país? Kem ki lembrá d'primer viagem, d'kuartu alugadu, d'primer invernu? Kontá-nu na komentáriu y manda fotografia d'kes anu!",
+      "pt": "Foste estudar para fora? Passaste por Bragança, Coimbra, Lisboa ou Porto? Tens filhos, sobrinhos ou netos numa universidade em Portugal, no Brasil ou noutro país? Quem se lembra da primeira viagem, do quarto alugado, do primeiro inverno? Contem-nos nos comentários e partilhem as fotografias desses anos!"
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Cabral studá na Lisboa na temp kolonial; nu ta kontá-l sem gabá kel regime.",
+    "pt": "Cabral estudou em Lisboa no tempo colonial; contamo-lo sem elogiar esse regime.",
+    "en": "Cabral studied in Lisbon under colonial rule; we tell it without praising that regime."
+  }
+}

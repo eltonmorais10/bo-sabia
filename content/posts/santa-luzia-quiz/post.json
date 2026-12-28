@@ -1,0 +1,888 @@
+{
+  "slug": "santa-luzia-quiz",
+  "title": "Quiz: até quando viveu gente em Santa Luzia?",
+  "status": "draft",
+  "event": {
+    "date": "1950",
+    "place": "Santa Luzia, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Quiz! Santa Luzia ka ten ningén, mas el dja tevê gentiu: té kantu vivê la algen? 🇨🇻\n\n🇨🇻\nA) té sékulu XVIII · B) té meiu d'sékulu XX · C) nunka el tevê ningén. Pasá pa bô odja resposta! Oxe Santa Luzia ê úniku ilha d'Kabu Verdi sem moradôr, e el ê un rezerva natural.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nQuiz! Santa Luzia não tem ninguém, mas já teve gente: até quando viveu lá alguém? A) até ao século XVIII · B) até meados do século XX · C) nunca teve ninguém. Passa os slides para ver a resposta! Hoje Santa Luzia é a única ilha de Cabo Verde sem habitantes, e é uma reserva natural."
+    },
+    "en": {
+      "text": "🇬🇧\nQuiz! Santa Luzia has no one living there, but it once had people: until when did anyone live there? A) until the 18th century · B) until the mid-20th century · C) never. Swipe for the answer! Today Santa Luzia is Cape Verde's only uninhabited island, and a nature reserve."
+    }
+  },
+  "question": {
+    "kea": "Kal ê bo resposta? Algen d'bo família vivê, peská o pasá pa Santa Luzia? Partilhá memória ku fotografia.",
+    "pt": "Qual é a tua resposta? Alguém da tua família viveu, pescou ou passou por Santa Luzia? Partilha memórias e fotografias.",
+    "en": "What's your answer? Did anyone in your family live on, fish around or visit Santa Luzia? Share memories and photos."
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "SantaLuzia",
+    "Quiz"
+  ],
+  "facts": [
+    {
+      "claim": "Santa Luzia é a única ilha de Cabo Verde sem habitantes.",
+      "sources": [
+        "infopedia",
+        "cva"
+      ],
+      "presentLink": true
+    },
+    {
+      "claim": "Santa Luzia foi habitada no século XIX e na primeira metade do século XX (até aos anos 1950 ainda lá vivia um habitante).",
+      "sources": [
+        "unesco",
+        "macaronesian"
+      ],
+      "notes": "'Um último habitante nos anos 50' e 'cerca de vinte pessoas no século XIX' são só do macaronesian.org: ficam fora do texto.",
+      "detail": true
+    },
+    {
+      "claim": "Santa Luzia é uma reserva natural.",
+      "sources": [
+        "infopedia",
+        "cva"
+      ],
+      "notes": "1990 (declarada património público por ser reserva natural) só na Infopédia: fica fora do texto."
+    }
+  ],
+  "sources": [
+    {
+      "id": "infopedia",
+      "author": "Infopédia",
+      "title": "Ilha de Santa Luzia",
+      "publisher": "Porto Editora (cópia web.archive.org)",
+      "type": "geral",
+      "url": "https://web.archive.org/web/20260707141021/https://www.infopedia.pt/$ilha-de-santa-luzia",
+      "accessed": "2026-10-26",
+      "cite": "Infopédia"
+    },
+    {
+      "id": "cva",
+      "author": "Cabo Verde Airports",
+      "title": "Santa Luzia",
+      "publisher": "Cabo Verde Airports",
+      "type": "institucional-cv",
+      "url": "https://www.caboverde-airports.cv/?p=1180",
+      "accessed": "2026-10-26",
+      "cite": "Cabo Verde Airports"
+    },
+    {
+      "id": "unesco",
+      "author": "Ministério da Cultura de Cabo Verde",
+      "title": "Complexe d'aires protégées de l'île de Santa Luzia et des îlots Branco et Raso (Liste indicative, réf. 6101)",
+      "publisher": "UNESCO (cópia web.archive.org)",
+      "year": 2016,
+      "type": "institucional-cv",
+      "url": "https://web.archive.org/web/20260725154854/https://whc.unesco.org/fr/listesindicatives/6101/",
+      "accessed": "2026-10-26",
+      "cite": "UNESCO, Lista Indicativa (Cabo Verde, 2016)"
+    },
+    {
+      "id": "macaronesian",
+      "author": "macaronesian.org",
+      "title": "Santa Luzia",
+      "publisher": "macaronesian.org",
+      "type": "geral",
+      "url": "https://macaronesian.org/en/map/cabo_verde/santa-luzia",
+      "accessed": "2026-10-26",
+      "cite": "macaronesian.org"
+    }
+  ],
+  "images": [
+    {
+      "id": "satelite",
+      "commons": "File:Santa Luzia, Sentinel-2.jpg",
+      "kind": "modern",
+      "depicts": "Santa Luzia vista de satélite",
+      "place": "Santa Luzia",
+      "date": "2016-2017",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "EOX IT Services (Sentinel-2 cloudless)",
+      "credit": {
+        "file": "satelite.jpg",
+        "author": "Sentinel-2 cloudless 2016 by EOX IT Services GmbH is licensed under a Creative Commons Attribution 4.0 International License.",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Luzia,_Sentinel-2.jpg",
+        "originalDate": "between 2016 and 2017",
+        "fetchedAt": "2026-10-26",
+        "width": 2125,
+        "height": 1483
+      }
+    },
+    {
+      "id": "mapa-1863",
+      "commons": "File:Sta. Luzia, Branco und Razo.jpg",
+      "kind": "period",
+      "depicts": "Mapa de Santa Luzia e dos ilhéus Branco e Raso, de Alphons Stübel",
+      "place": "Santa Luzia",
+      "date": "1863",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 86
+      },
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "mapa-1863.jpg",
+        "author": "Stübel, Alphons",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sta._Luzia,_Branco_und_Razo.jpg",
+        "originalDate": "1863",
+        "fetchedAt": "2026-10-26",
+        "width": 3453,
+        "height": 2841
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Santa Luzia ê úniku ilha d'Kabu Verdi ond oxe ka ta vivê ningén. Mas el ka foi sempre sim: na sékulu XIX vivê la gentiu, e té meiu d'sékulu XX inda tinha moradôr. Resposta: B, té meiu d'sékulu XX. Oxe ilha ê un rezerva natural, ku asesu restritu.",
+    "pt": "Santa Luzia é a única ilha de Cabo Verde onde hoje não vive ninguém. Mas nem sempre foi assim: no século XIX viveu lá gente, e até meados do século XX ainda havia moradores. Resposta: B, até meados do século XX. Hoje a ilha é uma reserva natural, de acesso restrito.",
+    "invite": {
+      "kea": "Bo kertá? Algen d'bo família vivê, peská o pasá pa Santa Luzia? Bo ta lembrá d'kes últimu moradôr? Partilhá memória ku fotografia na komentáriu.",
+      "pt": "Acertaste? Alguém da tua família viveu, pescou ou passou por Santa Luzia? Lembras-te dos últimos moradores? Partilha memórias e fotografias nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13257,
+      "reach": 7896,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1002,
+      "reach": 580,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13264,
+      "reach": 7901,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1057,
+      "reach": 603,
+      "followersGained": 0,
+      "likes": 15,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13268,
+      "reach": 7901,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1067,
+      "reach": 608,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13281,
+      "reach": 7902,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1149,
+      "reach": 642,
+      "followersGained": 0,
+      "likes": 18,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13286,
+      "reach": 7902,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1319,
+      "reach": 706,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13286,
+      "reach": 7902,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1354,
+      "reach": 719,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13286,
+      "reach": 7902,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1358,
+      "reach": 721,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13292,
+      "reach": 7908,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1365,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13293,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1365,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13294,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1365,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13294,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1365,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13299,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1365,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13299,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1365,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13300,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1365,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13301,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1365,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13301,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1365,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13301,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1365,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13301,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1366,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13301,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1366,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13302,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1366,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13302,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1366,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13302,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1369,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13302,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1369,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13303,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1369,
+      "reach": 726,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13303,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1371,
+      "reach": 727,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13303,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1371,
+      "reach": 727,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111210493510288",
+      "kind": "carousel",
+      "views": 13309,
+      "reach": 7910,
+      "likes": 20,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18168347407483055",
+      "kind": "carousel",
+      "views": 1372,
+      "reach": 728,
+      "followersGained": 0,
+      "likes": 22,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122111210493510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122111210493510288",
+      "publishedAt": "2026-10-27T10:00:47+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18168347407483055",
+      "permalink": "https://www.instagram.com/p/De_mA4gFC0U/",
+      "publishedAt": "2026-10-27T10:00:50+0000"
+    }
+  ]
+}

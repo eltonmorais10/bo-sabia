@@ -1,0 +1,772 @@
+{
+  "slug": "eugenio-tavares-1867",
+  "title": "Eugénio Tavares, o poeta da morna da Brava (1867–1930)",
+  "status": "draft",
+  "event": {
+    "date": "1867-10-18",
+    "place": "Vila Nova Sintra, Brava, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Poeta d'nota d'2000 escudos foi acusód d'roubá Estado, y só foi ABSOLVIDO vint ane depôs! 🇨🇻\n\nEugénio Tavares nascê na Brava na 1867. Autoridade proibí-l d'screvê sobre fome na Santiago y depôs ês acusá-l d'um desfalque. Na 1900 el bá pa exílio na Mérca y na New Bedford el fundá jornal A Alvorada. El voltá na 1910, el foi pres, y só na 1921 el foi absolvido. El morrê na Brava na 1930.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nEugénio Tavares nasceu na Brava em 1867. Proibido de escrever sobre a fome em Santiago, foi depois acusado de um desfalque. Em 1900 partiu para o exílio nos Estados Unidos e fundou em New Bedford o jornal A Alvorada. Voltou em 1910, chegou a ser preso e só foi absolvido em 1921. Morreu na Brava em 1930."
+    },
+    "en": {
+      "text": "🇬🇧\nEugénio Tavares (Brava, 1867–1930) was barred from writing about famine and then accused of embezzlement. Exiled in 1900, he founded the newspaper A Alvorada in New Bedford. Back in 1910, he was jailed and only acquitted in 1921."
+    }
+  },
+  "question": {
+    "kea": "Kal é bô morna preferida d'Eugénio Tavares? Na bô família, kenha k'tava ta kantá-l? Kontá-nos!",
+    "pt": "Qual é a tua morna preferida de Eugénio Tavares? Na tua família, quem a cantava? Conta-nos!",
+    "en": "What is your favourite Eugénio Tavares morna? Who sang it in your family? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "EugenioTavares",
+    "SemanaDaMorna"
+  ],
+  "facts": [
+    {
+      "claim": "Eugénio Tavares nasceu na Brava (Vila Nova Sintra) a 18 de outubro de 1867; a mãe morreu das complicações do parto.",
+      "sources": [
+        "fet-nascimento",
+        "publico-2017",
+        "museu-et",
+        "expresso-2020"
+      ],
+      "notes": "Fundação: 'nasceu na Ilha Brava, Cabo Verde, a 18 de Outubro de 1867'; 'A infeliz mãe não sobreviveu às complicações do parto'. Público (Nuno Pacheco, 2017): nascido a 18 de outubro de 1867 na Brava; a mãe 'não sobreviveu ao parto'. Museu Virtual: 'Nova Sintra, Brava Island, 1867'. Expresso das Ilhas (2020): 'nasceu na ilha Brava a 18 de Outubro de 1867'. Outras datas (5 de novembro, dia do batismo segundo a Fundação; 11 de maio na Britannica) não se usam.",
+      "detail": true
+    },
+    {
+      "claim": "Foi funcionário da Fazenda Pública (recebedor da Fazenda no Tarrafal de Santiago e depois na Brava).",
+      "sources": [
+        "fet-santiago",
+        "fet-grande-sonho",
+        "museu-et"
+      ],
+      "notes": "Fundação (Santiago): 'Feito Recebedor da Fazenda Pública no Tarrafal'; (O Grande Sonho): 'De regresso à Brava em 1890 [...] Feito Recebedor da Fazenda na Brava'. Museu Virtual: entrou para a função pública em 1889; cargos de 'receiver', meirinho da alfândega e delegado dos Correios da Brava; passou pelo Tarrafal. Nos slides diz-se só 'funcionário da Fazenda Pública'."
+    },
+    {
+      "claim": "Escreveu na imprensa sobre a fome em Santiago e as autoridades coloniais proibiram-no de falar dela nos jornais.",
+      "sources": [
+        "fet-vinganca",
+        "publico-2017",
+        "rtp-ensina"
+      ],
+      "notes": "Fundação: o governador Cesário de Lacerda 'proíbe na imprensa referências à fome que grassava em Santiago'. Público: o regime monárquico tentou manter as notícias da fome fora dos jornais, e seguiu-se a perseguição. RTP Ensina: chamou a atenção para a fome em Santiago, foi repreendido e depois exilado. O nome do governador só vem da Fundação: não se diz."
+    },
+    {
+      "claim": "Foi acusado de um desfalque na Fazenda Pública; a Fundação Eugénio Tavares e o Público dizem que a acusação foi inventada / política.",
+      "sources": [
+        "fet-vinganca",
+        "publico-2017",
+        "museu-et"
+      ],
+      "notes": "Fundação: 'Inventa-se um desfalque, na Fazenda Pública, para perseguir o poeta.' Público: acusado de 'desfalque na Fazenda Pública', acusação de motivação política. Museu Virtual: campanha contra ele a partir de 1898; acusado de desviar fundos por não apresentar contas.",
+      "detail": true
+    },
+    {
+      "claim": "Em 1900 partiu para o exílio nos Estados Unidos.",
+      "sources": [
+        "fet-fuga",
+        "fet-eua",
+        "publico-2017",
+        "museu-et"
+      ],
+      "notes": "Fundação: saída da Brava em junho de 1900 (1 de junho nos 'Factos históricos', 12 de junho na carta do poeta); carta de New Bedford datada de 11 de julho de 1900. Público: exilou-se nos Estados Unidos e visitou a Brava às escondidas 'entre 1900 e 1910'. Museu Virtual: partiu para os Estados Unidos no mesmo ano da acusação (o ano vem com gralha, '1990'). Por isso diz-se só o ano. A fuga disfarçado de velhinha e o navio de guerra só vêm da Fundação: ficam fora."
+    },
+    {
+      "claim": "Em New Bedford (Massachusetts) fundou o jornal A Alvorada.",
+      "sources": [
+        "fet-eua",
+        "publico-2017",
+        "museu-et"
+      ],
+      "notes": "Fundação: 'Funda o Jornal Alvorada'. Público: viveu em New Bedford, onde fundou o jornal Alvorada. Museu Virtual: 'founded the newspaper A Alvorada in New Bedford', de onde atacava o regime monárquico. Expresso das Ilhas (2025) diz 'colaborou em A Alvorada'."
+    },
+    {
+      "claim": "Nos Estados Unidos colaborou também com jornais de outros países, como o Brasil.",
+      "sources": [
+        "fet-eua",
+        "publico-2017"
+      ],
+      "notes": "Fundação: 'estende a colaboração com jornais em outros países, como o Brasil'. Público: escreveu também para jornais de outros países americanos, incluindo o Brasil."
+    },
+    {
+      "claim": "Depois da implantação da República em Portugal (5 de outubro de 1910), regressou a Cabo Verde.",
+      "sources": [
+        "fet-regresso-definitivo",
+        "publico-2017"
+      ],
+      "notes": "Fundação: 'Implantada a República em Portugal, a 5 de Outubro de 1910, Eugénio regressa definitivamente a Cabo Verde'. Público: voltou a Cabo Verde depois da implantação da República."
+    },
+    {
+      "claim": "O processo do desfalque continuou depois do regresso e chegou a ser preso.",
+      "sources": [
+        "museu-et",
+        "fet-vinganca",
+        "fet-regresso-definitivo"
+      ],
+      "notes": "Museu Virtual: em 1914 voltou a ser visado no processo, esteve algum tempo preso e as dívidas foram cobradas à força, com bens dos fiadores. Fundação (Vingança): o conflito 'incluiria o exílio, a prisão e uma absolvição'; (Regresso definitivo): em 1911 o processo 'ainda estava pendente em tribunal'. O ano da prisão (1914) só vem do Museu: nos slides não se diz."
+    },
+    {
+      "claim": "Só em 1921 foi julgado e absolvido; em 1922 voltou de vez para a Brava.",
+      "sources": [
+        "museu-et",
+        "fet-regresso-brava",
+        "fet-vinganca",
+        "publico-2017"
+      ],
+      "notes": "Museu Virtual: 'Only in 1921 was he tried and acquitted.' Fundação: 'Julgado e absolvido, Eugénio regressa à Ilha Brava definitivamente em 1922'; 'uma absolvição depois de vinte anos bem penosos'. Público: 'Absolvido'; fixou-se na Brava em 1922. O ano 1921 vem do Museu; a Fundação e o Público põem a absolvição antes de 1922. 'Vinte anos depois' segue a Fundação (a campanha começou em 1898, segundo o Museu)."
+    },
+    {
+      "claim": "Morreu na Brava, em Vila Nova Sintra, em 1930 (a 1 de junho, segundo a Fundação e o Público).",
+      "sources": [
+        "fet-morte",
+        "publico-2017",
+        "museu-et"
+      ],
+      "notes": "Fundação: 'Decorria o dia 1 Junho de 1930', na sua casa de Vila Nova Sintra, de angina de peito; reproduz o anúncio da missa no Boletim Oficial n.º 23, de 7 de junho de 1930. Público: morreu de repente na Brava a 1 de junho de 1930. Museu Virtual: Nova Sintra, 1930. A Britannica dá 6 de janeiro de 1930: nos slides diz-se só o ano."
+    },
+    {
+      "claim": "'Hora di bai' é uma morna de Eugénio Tavares.",
+      "sources": [
+        "museu-et",
+        "anacao-2019",
+        "fet-grande-sonho"
+      ],
+      "notes": "Museu Virtual: 'Dispidida (Hora di Bai)' na lista de canções; a morna Despedida, 'Marinheiros que partem'. A Nação (inquérito de 2019 às mornas mais emblemáticas): 'Hora di bai, Eugénio Tavares - 8 votos'. Fundação: 'A Hora di Bai com o objectivo do Regresso'.",
+      "detail": true
+    },
+    {
+      "claim": "As suas mornas saíram em livro, Mornas – Cantigas Crioulas, em Lisboa, em 1932, depois da morte.",
+      "sources": [
+        "museu-et",
+        "publico-2017",
+        "expresso-2025"
+      ],
+      "notes": "Museu Virtual: 'J. Rodrigues & Cª Editores, Lisboa, 1932'. Público: em 1932 a J. Rodrigues & Cia, de Lisboa, publicou Mornas – Cantigas Crioulas. Expresso das Ilhas (Brito-Semedo, 2025): 'Mornas – Cantigas Crioulas (1932)'."
+    },
+    {
+      "claim": "A casa da família em Vila Nova Sintra é hoje a Casa-Museu Eugénio Tavares, inaugurada a 18 de outubro de 2006.",
+      "sources": [
+        "fet-casa-museu",
+        "museu-et"
+      ],
+      "notes": "Fundação: 'Em 18 de Outubro 2006 [...] inaugurou a Casa Museu Eugénio Tavares'. Museu Virtual: 'In 2006, a house museum was established in the building that once served as his family's residence.'",
+      "presentLink": true
+    },
+    {
+      "claim": "O dia em que nasceu, 18 de outubro, é hoje o Dia Nacional da Cultura (e das Comunidades), instituído em 2005.",
+      "sources": [
+        "expresso-2025",
+        "museu-et",
+        "expresso-2020"
+      ],
+      "notes": "Expresso das Ilhas (Brito-Semedo, 2025): 'No dia 18 de Outubro, Cabo Verde celebra o Dia Nacional da Cultura e das Comunidades, efeméride instituída em homenagem a Eugénio Tavares'. Museu Virtual: 'His birth date, October 18th, is celebrated as the National Day of Culture, which was institutionalized in 2005.' Expresso das Ilhas (2020): patrono da cultura cabo-verdiana desde 2005.",
+      "presentLink": true
+    },
+    {
+      "claim": "A nota de 2000 escudos de 1999 do Banco de Cabo Verde tinha o retrato de Eugénio Tavares e versos da sua 'Morna aguada'; foi retirada de circulação em 2017.",
+      "sources": [
+        "bcv-2000",
+        "bcv-retiradas"
+      ],
+      "notes": "BCV (página da emissão de 1999, arquivo de 2010): 'A dominar a composição da frente [...] a figura de Eugênio Tavares'; no verso, uma estrofe da 'Morna aguada'. BCV (Notas retiradas de circulação): '2000 Escudos – Emissão 1999 Decreto-Lei nº 18/2017, de 17 de abril', reembolso até 17 de novembro de 2027, com a imagem da nota. As duas fontes são do mesmo emissor (o próprio banco): assinalado ao Elton. A imagem da nota não se usa (licença duvidosa)."
+    }
+  ],
+  "sources": [
+    {
+      "id": "fet-nascimento",
+      "author": "Fundação Eugénio Tavares",
+      "title": "Biografia: Nascimento, ascendência e a família do Poeta",
+      "publisher": "Fundação Eugénio Tavares",
+      "type": "institucional",
+      "url": "https://www.eugeniotavares.org/docs/pt/biografia/nascimento.html",
+      "accessed": "2026-11-24",
+      "cite": "Fundação Eugénio Tavares"
+    },
+    {
+      "id": "fet-santiago",
+      "author": "Fundação Eugénio Tavares",
+      "title": "Biografia: Eugénio Tavares na Ilha de Santiago",
+      "publisher": "Fundação Eugénio Tavares",
+      "type": "institucional",
+      "url": "https://www.eugeniotavares.org/docs/pt/biografia/santiago.html",
+      "accessed": "2026-11-24",
+      "cite": "Fundação Eugénio Tavares"
+    },
+    {
+      "id": "fet-grande-sonho",
+      "author": "Fundação Eugénio Tavares",
+      "title": "Biografia: O Grande Sonho",
+      "publisher": "Fundação Eugénio Tavares",
+      "type": "institucional",
+      "url": "https://www.eugeniotavares.org/docs/pt/biografia/grande_sonho.html",
+      "accessed": "2026-11-24",
+      "cite": "Fundação Eugénio Tavares"
+    },
+    {
+      "id": "fet-vinganca",
+      "author": "Fundação Eugénio Tavares",
+      "title": "Biografia: A Vingança dos Medíocres",
+      "publisher": "Fundação Eugénio Tavares",
+      "type": "institucional",
+      "url": "https://www.eugeniotavares.org/docs/pt/biografia/vinganca.html",
+      "accessed": "2026-11-24",
+      "cite": "Fundação Eugénio Tavares"
+    },
+    {
+      "id": "fet-fuga",
+      "author": "Fundação Eugénio Tavares",
+      "title": "Biografia: A Fuga para o Exílio",
+      "publisher": "Fundação Eugénio Tavares",
+      "type": "institucional",
+      "url": "https://www.eugeniotavares.org/docs/pt/biografia/fuga_exilio.html",
+      "accessed": "2026-11-24",
+      "cite": "Fundação Eugénio Tavares"
+    },
+    {
+      "id": "fet-eua",
+      "author": "Fundação Eugénio Tavares",
+      "title": "Biografia: Eugénio Tavares na Pátria Livre dos yanques",
+      "publisher": "Fundação Eugénio Tavares",
+      "type": "institucional",
+      "url": "https://www.eugeniotavares.org/docs/pt/biografia/eua.html",
+      "accessed": "2026-11-24",
+      "cite": "Fundação Eugénio Tavares"
+    },
+    {
+      "id": "fet-regresso-definitivo",
+      "author": "Fundação Eugénio Tavares",
+      "title": "Biografia: Um feliz regresso, depois de alguns tristes regressos – 1910",
+      "publisher": "Fundação Eugénio Tavares",
+      "type": "institucional",
+      "url": "https://www.eugeniotavares.org/docs/pt/biografia/regresso_definitivo.html",
+      "accessed": "2026-11-24",
+      "cite": "Fundação Eugénio Tavares"
+    },
+    {
+      "id": "fet-regresso-brava",
+      "author": "Fundação Eugénio Tavares",
+      "title": "Biografia: O regresso definitivo à Ilha Brava – 1922",
+      "publisher": "Fundação Eugénio Tavares",
+      "type": "institucional",
+      "url": "https://www.eugeniotavares.org/docs/pt/biografia/regresso_ilha_brava.html",
+      "accessed": "2026-11-24",
+      "cite": "Fundação Eugénio Tavares"
+    },
+    {
+      "id": "fet-morte",
+      "author": "Fundação Eugénio Tavares",
+      "title": "Biografia: A Morte do Poeta",
+      "publisher": "Fundação Eugénio Tavares",
+      "type": "institucional",
+      "url": "https://www.eugeniotavares.org/docs/pt/biografia/morte.html",
+      "accessed": "2026-11-24",
+      "cite": "Fundação Eugénio Tavares"
+    },
+    {
+      "id": "fet-casa-museu",
+      "author": "Fundação Eugénio Tavares",
+      "title": "Inauguração da Casa Museu",
+      "publisher": "Fundação Eugénio Tavares",
+      "type": "institucional",
+      "url": "https://www.eugeniotavares.org/docs/pt/casa_museu/inauguracao_casa_museu.html",
+      "accessed": "2026-11-24",
+      "cite": "Fundação Eugénio Tavares"
+    },
+    {
+      "id": "museu-et",
+      "author": "Gláucia Nogueira",
+      "title": "Eugénio Tavares",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "year": 2025,
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/?p=4067",
+      "accessed": "2026-11-24",
+      "notes": "Publicado a 17-10-2025. O ano da partida para os EUA aparece com gralha ('1990').",
+      "cite": "G. Nogueira, CV & a Música"
+    },
+    {
+      "id": "publico-2017",
+      "author": "Nuno Pacheco",
+      "title": "O renascimento de um ET cabo-verdiano",
+      "publisher": "Público",
+      "year": 2017,
+      "type": "imprensa",
+      "url": "https://www.publico.pt/2017/10/12/culturaipsilon/opiniao/o-renascimento-de-um-et-caboverdiano-1788446",
+      "accessed": "2026-11-24",
+      "cite": "Público (2017)"
+    },
+    {
+      "id": "rtp-ensina",
+      "author": "RTP Ensina (reportagem RTP África, 2008)",
+      "title": "Eugénio Tavares, o Camões de Cabo Verde",
+      "publisher": "RTP",
+      "type": "imprensa",
+      "url": "https://ensina.rtp.pt/artigo/eugenio-tavares-camoes-cabo-verde/",
+      "accessed": "2026-11-24",
+      "cite": "RTP Ensina"
+    },
+    {
+      "id": "expresso-2025",
+      "author": "Manuel Brito-Semedo",
+      "title": "Dia da Cultura: Dois Fundadores da Literatura Cabo-verdiana",
+      "publisher": "Expresso das Ilhas",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2025/10/20/dia-da-cultura-dois-fundadores-da-literatura-cabo-verdiana/99513",
+      "accessed": "2026-11-24",
+      "cite": "Expresso das Ilhas"
+    },
+    {
+      "id": "expresso-2020",
+      "author": "Expresso das Ilhas",
+      "title": "Eugénio Tavares: Dia Nacional da Cultura e das Comunidades",
+      "publisher": "Expresso das Ilhas",
+      "year": 2020,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2020/10/18/eugenio-tavares-dia-nacional-da-cultura-e-das-comunidades/71757",
+      "accessed": "2026-11-24",
+      "cite": "Expresso das Ilhas"
+    },
+    {
+      "id": "anacao-2019",
+      "author": "A Nação",
+      "title": "Especial Morna (inquérito: as mornas mais emblemáticas), n.º 641",
+      "publisher": "A Nação",
+      "year": 2019,
+      "type": "imprensa",
+      "url": "https://anacao.cv//wp-content/uploads/2020/09/641-12122019-Caderno_Morna.pdf",
+      "accessed": "2026-11-24",
+      "cite": "A Nação (2019)"
+    },
+    {
+      "id": "bcv-2000",
+      "author": "Banco de Cabo Verde",
+      "title": "Emissão 1999 – 2000 Escudos",
+      "publisher": "Banco de Cabo Verde (arquivo web.archive.org, 2010)",
+      "type": "institucional-cv",
+      "url": "http://web.archive.org/web/20100529020814/http://www.bcv.cv/_conteudo/dinheiro/nota/1999/2000.htm",
+      "accessed": "2026-11-24",
+      "cite": "Banco de Cabo Verde"
+    },
+    {
+      "id": "bcv-retiradas",
+      "author": "Banco de Cabo Verde",
+      "title": "Notas Retiradas de Circulação",
+      "publisher": "Banco de Cabo Verde",
+      "type": "institucional-cv",
+      "url": "https://www.bcv.cv/pt/Notas%20e%20Moedas/Notas/notasretiradasdecirculacao/Documents/Notas%20Retiradas.pdf",
+      "accessed": "2026-11-24",
+      "cite": "Banco de Cabo Verde"
+    }
+  ],
+  "images": [
+    {
+      "id": "furna-porto",
+      "commons": "File:Furna Cape Verde 2.jpg",
+      "kind": "modern",
+      "depicts": "O porto da Furna, na Brava (foto atual; o porto já existia no tempo de Eugénio Tavares)",
+      "place": "Furna, Brava",
+      "date": "2001",
+      "credit": {
+        "file": "furna-2001.jpg",
+        "author": "Ingo Wölbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furna_Cape_Verde_2.jpg",
+        "originalDate": "2001-11-29",
+        "fetchedAt": "2026-10-27",
+        "width": 2394,
+        "height": 1790
+      }
+    },
+    {
+      "id": "nb-aparelhar",
+      "commons": "File:Whalers Fitting Out, New Bedford, Mass (NYPL b12647398-66464).tiff",
+      "kind": "period",
+      "depicts": "Baleeiros a aparelhar no cais de New Bedford (c. 1903)",
+      "place": "New Bedford, Massachusetts",
+      "date": "c. 1903",
+      "credit": {
+        "file": "nb-aparelhar.jpg",
+        "author": "Detroit Publishing Company",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Whalers_Fitting_Out,_New_Bedford,_Mass_(NYPL_b12647398-66464).tiff",
+        "originalDate": "after 1898",
+        "fetchedAt": "2026-11-16",
+        "width": 2464,
+        "height": 1634
+      }
+    },
+    {
+      "id": "faja-baia",
+      "commons": "File:Fajã d'água, Ilha Brava - Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "A baía da Fajã d'Água, na Brava (foto atual)",
+      "place": "Fajã d'Água, Brava",
+      "date": "2018",
+      "credit": {
+        "file": "faja-baia.jpg",
+        "author": "TxetxeCV",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faj%C3%A3_d%27%C3%A1gua,_Ilha_Brava_-_Cabo_Verde.jpg",
+        "originalDate": "2018-08-04",
+        "fetchedAt": "2026-10-27",
+        "width": 3264,
+        "height": 2448
+      }
+    },
+    {
+      "id": "faja",
+      "commons": "File:Fajã de Água.jpg",
+      "kind": "modern",
+      "depicts": "Fajã de Água, Brava (foto atual)",
+      "place": "Fajã de Água, Brava",
+      "date": "2008",
+      "credit": {
+        "file": "faja.jpg",
+        "author": "Iwoelbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faj%C3%A3_de_%C3%81gua.jpg",
+        "originalDate": "2008-09-10",
+        "fetchedAt": "2026-11-16",
+        "width": 2592,
+        "height": 1944
+      }
+    },
+    {
+      "id": "furna",
+      "commons": "File:Furna Cape Verde.jpg",
+      "kind": "modern",
+      "depicts": "A baía da Furna, Brava (foto atual)",
+      "place": "Furna, Brava",
+      "date": "2007",
+      "credit": {
+        "file": "furna.jpg",
+        "author": "Ingo Wölbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furna_Cape_Verde.jpg",
+        "originalDate": "2007-11-27",
+        "fetchedAt": "2026-11-16",
+        "width": 2592,
+        "height": 1944
+      }
+    },
+    {
+      "id": "nb-baleeiros",
+      "commons": "File:Two Famous Whalers, New Bedford, Mass (NYPL b12647398-66463).tiff",
+      "kind": "period",
+      "depicts": "Dois baleeiros no porto de New Bedford (c. 1903)",
+      "place": "New Bedford, Massachusetts",
+      "date": "c. 1903",
+      "credit": {
+        "file": "nb-baleeiros.jpg",
+        "author": "Detroit Publishing Company",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Famous_Whalers,_New_Bedford,_Mass_(NYPL_b12647398-66463).tiff",
+        "originalDate": "after 1898",
+        "fetchedAt": "2026-11-16",
+        "width": 2464,
+        "height": 1590
+      }
+    },
+    {
+      "id": "nova-sintra",
+      "commons": "File:Cidade de Nova Sintra, ilha Brava - Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Nova Sintra, ilha Brava, onde fica a casa-museu Eugénio Tavares (foto atual)",
+      "place": "Nova Sintra, Brava, Cabo Verde",
+      "date": "2018",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "nova-sintra.jpg",
+        "author": "TxetxeCV",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cidade_de_Nova_Sintra,_ilha_Brava_-_Cabo_Verde.jpg",
+        "originalDate": "2018-08-02",
+        "fetchedAt": "2026-11-24",
+        "width": 3264,
+        "height": 1836
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Poeta d'nota d'2000 escudos foi acusód d'roubá Estado, y só foi absolvido vint ane depôs! Eugénio Tavares nascê na Brava na 18 d'otubre d'1867; se mãe morrê na part. El foi funcionário d'Fazenda Pública na Tarrafal y depôs na Brava, y el tava ta screvê na jornal. Ora el falá d'fome na Santiago, autoridade colonial proibí-l d'falá d'ês na imprensa, y depôs ês acusá-l d'um desfalque na Fazenda; Fundação Eugénio Tavares ta dzê ma foi inventód pa persegui-l. Na 1900 el bá pa exílio na Mérca, y na New Bedford el fundá jornal A Alvorada. Ma República, na 1910, el voltá pa Cabo Verde, ma processo continuá y el foi pres. Só na 1921 el foi julgód y absolvido, y na 1922 el voltá pa Brava d'vez. El morrê na Brava na 1930 y el dxá morna sima 'Hora di bai'; na 1932 se morna saí na livre na Lisboa. Hoje se casa na Nova Sintra é museu (desde 2006), y 18 d'otubre, dia k'el nascê, é Dia Nacional d'Cultura.",
+    "pt": "Sabias que o poeta da nota de 2000 escudos foi acusado de roubar o Estado e só foi absolvido vinte anos depois? Eugénio Tavares nasceu na Brava a 18 de outubro de 1867; a mãe morreu das complicações do parto. Foi funcionário da Fazenda Pública, no Tarrafal de Santiago e depois na Brava, e escrevia nos jornais. Quando falou da fome em Santiago, as autoridades coloniais proibiram-no de tocar no assunto na imprensa e, depois, acusaram-no de um desfalque na Fazenda Pública, que a Fundação Eugénio Tavares diz ter sido inventado para o perseguir. Em 1900 partiu para o exílio nos Estados Unidos e fundou em New Bedford, Massachusetts, o jornal A Alvorada. Com a República, em 1910, voltou a Cabo Verde, mas o processo continuou e chegou a ser preso. Só em 1921 foi julgado e absolvido (segundo o Museu Virtual de Gláucia Nogueira), e em 1922 voltou de vez para a Brava. Morreu em Vila Nova Sintra em 1930 (a 1 de junho, segundo a Fundação e o Público) e deixou mornas como 'Hora di bai'. Em 1932 saiu em Lisboa o livro 'Mornas – Cantigas Crioulas'. A sua casa em Nova Sintra é hoje a Casa-Museu Eugénio Tavares, inaugurada a 18 de outubro de 2006, e o 18 de outubro, dia em que nasceu, é o Dia Nacional da Cultura. Qual é a tua morna preferida de Eugénio Tavares?",
+    "invite": {
+      "kea": "Na bô família, kenha k'tava ta kantá morna d'Eugénio Tavares? Kenha k'tem fotografia antiga d'Brava o d'New Bedford? Partilhá ma nós na komentáre!",
+      "pt": "Na tua família, quem cantava as mornas de Eugénio Tavares? Quem tem fotografias antigas da Brava ou de New Bedford? Partilhe connosco nos comentários!"
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Eugénio Tavares foi persegido pa autoridade d'temp colonial; nô ta lembrá ês storia sem elogiá nenhum regime.",
+    "pt": "Eugénio Tavares foi perseguido pelas autoridades do tempo colonial; lembramos esta história sem elogiar nenhum regime.",
+    "en": "Eugénio Tavares was persecuted by the colonial authorities; we remember this story without praising any regime."
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17960062227337506",
+      "kind": "carousel",
+      "views": 413,
+      "reach": 200,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123978751510288",
+      "kind": "carousel",
+      "views": 1542,
+      "reach": 1034,
+      "likes": 19,
+      "comments": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17960062227337506",
+      "kind": "carousel",
+      "views": 587,
+      "reach": 291,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123978751510288",
+      "kind": "carousel",
+      "views": 6487,
+      "reach": 3948,
+      "likes": 40,
+      "comments": 5,
+      "shares": 4
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17960062227337506",
+      "kind": "carousel",
+      "views": 619,
+      "reach": 305,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123978751510288",
+      "kind": "carousel",
+      "views": 8592,
+      "reach": 5073,
+      "likes": 54,
+      "comments": 7,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17960062227337506",
+      "kind": "carousel",
+      "views": 624,
+      "reach": 306,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123978751510288",
+      "kind": "carousel",
+      "views": 9577,
+      "reach": 5531,
+      "likes": 60,
+      "comments": 7,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17960062227337506",
+      "kind": "carousel",
+      "views": 630,
+      "reach": 308,
+      "followersGained": 0,
+      "likes": 14,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123978751510288",
+      "kind": "carousel",
+      "views": 9812,
+      "reach": 5710,
+      "likes": 60,
+      "comments": 7,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17960062227337506",
+      "kind": "carousel",
+      "views": 636,
+      "reach": 313,
+      "followersGained": 0,
+      "likes": 14,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123978751510288",
+      "kind": "carousel",
+      "views": 9881,
+      "reach": 5763,
+      "likes": 60,
+      "comments": 7,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17960062227337506",
+      "kind": "carousel",
+      "views": 663,
+      "reach": 320,
+      "followersGained": 0,
+      "likes": 15,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123978751510288",
+      "kind": "carousel",
+      "views": 10379,
+      "reach": 5934,
+      "likes": 63,
+      "comments": 7,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17960062227337506",
+      "kind": "carousel",
+      "views": 663,
+      "reach": 320,
+      "followersGained": 0,
+      "likes": 15,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123978751510288",
+      "kind": "carousel",
+      "views": 10389,
+      "reach": 5941,
+      "likes": 63,
+      "comments": 7,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17960062227337506",
+      "kind": "carousel",
+      "views": 675,
+      "reach": 323,
+      "followersGained": 0,
+      "likes": 15,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123978751510288",
+      "kind": "carousel",
+      "views": 10452,
+      "reach": 5983,
+      "likes": 63,
+      "comments": 7,
+      "shares": 10
+    }
+  ],
+  "published": [
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "17960062227337506",
+      "permalink": "https://www.instagram.com/p/DgZtxBQnMfw/",
+      "publishedAt": "2026-12-01T10:00:14+0000"
+    },
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122123978751510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122123978751510288",
+      "publishedAt": "2026-12-01T10:00:18+0000"
+    }
+  ]
+}

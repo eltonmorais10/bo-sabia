@@ -1,0 +1,1072 @@
+{
+  "slug": "cabo-santa-maria-1968",
+  "title": "O navio espanhol que encalhou na Boa Vista e ainda lá está (1968)",
+  "status": "draft",
+  "event": {
+    "date": "1968-09-01",
+    "place": "Praia de Atalanta, costa norte da ilha da Boa Vista, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Un naviu spanhol enkadjá na un praia d'Boa Vista na 1968 y inda oxe el sta la! 🇨🇻\n\n🇨🇻\nNa 1 d'setembru d'1968, kargeru Cabo Santa Maria, d'Ybarra d'Sevilha, enkadjá na Praia d'Atalanta a kaminhu d'Amérika d'Sul. Un rebokadôr d'Mindelo ka konsigí tirál. Kuaze tud ilha bai diskaregá karga a mon y, na tempu d'fomi, gent txomá kel kumida 'Pão por Deus'. Razãu nunka foi revelada.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nA 1 de setembro de 1968, o cargueiro Cabo Santa Maria, da Ybarra, de Sevilha, encalhou na Praia de Atalanta a caminho da América do Sul. Um rebocador do Mindelo não o conseguiu tirar. Quase toda a ilha foi descarregar a carga à mão e, num tempo de fome, o povo chamou àquela comida \"Pão por Deus\". A causa nunca foi revelada."
+    },
+    "en": {
+      "text": "🇬🇧\nOn 1 September 1968 the freighter Cabo Santa Maria, of Ybarra of Seville, ran aground on Atalanta beach on her way to South America. A tug from Mindelo could not pull her free. Almost the whole island unloaded the cargo by hand and, in a time of famine, people called that food \"Pão por Deus\" (bread from God). The cause was never revealed."
+    }
+  },
+  "question": {
+    "kea": "Bo família diskaregá kel naviu? Bo ta lembrá d'kel tempu, o bo tem fotografia d'naviu inda interu? Partilhá ku nos!",
+    "pt": "A tua família descarregou o navio? Lembras-te desse tempo, ou tens fotografias do navio ainda inteiro? Partilha connosco!",
+    "en": "Did your family help unload the ship? Any memories or photos of it still whole? Share them with us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "BoaVista",
+    "BoSabia",
+    "CaboSantaMaria",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "O Cabo Santa Maria encalhou a 1 de setembro de 1968 na costa norte da Boa Vista, na Praia de Atalanta.",
+      "sources": [
+        "diaz-lorenzo-2014",
+        "theshipslist-ybarra",
+        "visita-caboverde",
+        "capeverdeislands",
+        "anacao-2018"
+      ],
+      "notes": "A Nação fala numa 'noite de agosto tempestuosa', num SOS 'na madrugada' e em 'a partir de Setembro de 1968'; Díaz Lorenzo, TheShipsList, Visita Cabo Verde e CapeVerdeIslands dão 1 de setembro de 1968. Compatível com a noite de 31 de agosto para 1 de setembro."
+    },
+    {
+      "claim": "Era um cargueiro espanhol da companhia Ybarra, de Sevilha, construído em 1957 nos estaleiros Bazán, em Cartagena, com o nome Díaz de Solís, e comprado pela Ybarra em 1964, que lhe deu o nome Cabo Santa Maria.",
+      "sources": [
+        "theshipslist-ybarra",
+        "diaz-lorenzo-2014",
+        "diaz-lorenzo-2016",
+        "anacao-2018",
+        "boavista-official"
+      ],
+      "notes": "Compra: 1964 (TheShipsList, Díaz Lorenzo 2014); Díaz Lorenzo 2016 diz 1963. Ybarra fundada em Sevilha em 1881 (TheShipsList); 'armadora sevilhana' (A Nação). Construção em 1957 em Cartagena: Boa Vista Official e Díaz Lorenzo (2014 e 2016)."
+    },
+    {
+      "claim": "Seguia para a América do Sul.",
+      "sources": [
+        "anacao-2018",
+        "boavista-official",
+        "diaz-lorenzo-2014"
+      ],
+      "notes": "As fontes dão rotas diferentes: A Nação e Boa Vista Official dizem Génova para Buenos Aires, com escalas no Mediterrâneo, nas Canárias e em Santos (Brasil); Díaz Lorenzo (2014) diz Santa Cruz de Tenerife para o Rio de Janeiro. Por isso o post diz só 'a caminho da América do Sul'."
+    },
+    {
+      "claim": "Ao SOS respondeu um rebocador saído do Mindelo (São Vicente), que não conseguiu desencalhar o navio.",
+      "sources": [
+        "anacao-2018",
+        "visita-caboverde",
+        "capeverdeislands"
+      ],
+      "notes": "Só A Nação dá o nome do rebocador (Damão) e explica que era um rebocador de acostagem, sem potência; as outras falam num rebocador de São Vicente. O nome não entra nos slides por ter só uma fonte.",
+      "detail": true
+    },
+    {
+      "claim": "A tripulação saiu ilesa.",
+      "sources": [
+        "visita-caboverde",
+        "capeverdeislands"
+      ]
+    },
+    {
+      "claim": "A causa do acidente nunca foi revelada.",
+      "sources": [
+        "anacao-2018",
+        "boavista-official"
+      ],
+      "notes": "Ambas afastam uma causa técnica (sem rombo nem danos estruturais) e apontam para erro humano, sem confirmação."
+    },
+    {
+      "claim": "Levava comida, bebidas, melões, carros desportivos, presentes do governo de Franco e quatro sinos para uma catedral no Brasil.",
+      "sources": [
+        "anacao-2018",
+        "visita-caboverde",
+        "capeverdeislands",
+        "boavista-official"
+      ],
+      "notes": "Sinos para uma catedral no Brasil: A Nação (carrilhão de quatro sinos para a Catedral de Brasília) e Visita Cabo Verde (four church bells for a new cathedral in Brazil). Melões: A Nação e Visita Cabo Verde. Carros desportivos: A Nação e CapeVerdeIslands. Bebidas: Visita Cabo Verde e CapeVerdeIslands. Presentes do governo de Franco: A Nação, Boa Vista Official e CapeVerdeIslands. Só numa fonte (fora dos slides): azeitonas, azeite, vinho de Jerez, farinhas, adubos (A Nação); cortiça e queijo (Visita Cabo Verde); cerca de 1.720 toneladas (A Nação).",
+      "detail": true
+    },
+    {
+      "claim": "Quase toda a população da Boa Vista participou na descarga manual do navio.",
+      "sources": [
+        "anacao-2018",
+        "capeverdeislands"
+      ],
+      "notes": "A Nação: 'quase toda a população', com apoio de funcionários públicos e operadores de máquinas de outras ilhas, 'como uma procissão diária'. CapeVerdeIslands: 'a large part of the population' e 'took no less than a year' (a duração só tem esta fonte).",
+      "detail": true
+    },
+    {
+      "claim": "Era um tempo de fome na ilha e a comida do navio alimentou a população; o povo chamou-lhe \"Pão por Deus\".",
+      "sources": [
+        "anacao-2018",
+        "boavista-official"
+      ],
+      "notes": "A expressão 'Pão por Deus' está no título e no texto de A Nação; Boa Vista Official fala em 'the gift of the sea that in a time of famine fed the people of Boa Vista'.",
+      "detail": true
+    },
+    {
+      "claim": "Desde o encalhe, a Praia de Atalanta é popularmente conhecida como Praia de Cabo Santa Maria.",
+      "sources": [
+        "anacao-2018",
+        "boavista-official"
+      ],
+      "notes": "Só A Nação explica que o nome Atalanta vem do naufrágio do veleiro Atalanta em 1916; essa origem fica fora dos slides.",
+      "presentLink": true
+    },
+    {
+      "claim": "O casco ainda hoje está na praia, cada vez mais destruído pela ferrugem e pelas ondas.",
+      "sources": [
+        "diaz-lorenzo-2016",
+        "anacao-2018",
+        "boavista-official",
+        "capeverdeislands",
+        "visita-caboverde"
+      ],
+      "presentLink": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "boavista-official",
+      "author": "Boa Vista Official",
+      "title": "Cabo Santa Maria (Atalanta Beach)",
+      "publisher": "Boa Vista Official, site oficial de turismo patrocinado pela Câmara Municipal da Boa Vista",
+      "type": "institucional-cv",
+      "url": "https://www.boavistaofficial.com/explore/atalanta-beach-cabo-santa-maria/",
+      "accessed": "2026-11-02",
+      "notes": "Site de turismo patrocinado pela Câmara Municipal da Boa Vista e pela Sociedade de Desenvolvimento Turístico; parte do texto parece seguir o artigo de A Nação.",
+      "cite": "Boa Vista Official (CM Boa Vista)"
+    },
+    {
+      "id": "anacao-2018",
+      "author": "Emanuel d'Oliveira e Pedro Bicudo",
+      "title": "Cabo de Santa Maria deu à costa: 'Pão por Deus' na Boavista",
+      "publisher": "A Nação",
+      "year": 2018,
+      "type": "imprensa",
+      "url": "https://www.anacao.cv/noticia/2018/09/08/cabo-santa-maria-deu-costa-pao-deus-na-boavista/",
+      "accessed": "2026-11-02",
+      "cite": "A Nação (2018)"
+    },
+    {
+      "id": "diaz-lorenzo-2014",
+      "author": "Juan Carlos Díaz Lorenzo",
+      "title": "Zacarías Lecumberri Sagastume (1886-1960)",
+      "publisher": "Protagonistas de la Mar",
+      "year": 2014,
+      "type": "geral",
+      "url": "https://protagonistasdelamar.wordpress.com/tag/diaz-de-solis/",
+      "accessed": "2026-11-02",
+      "cite": "Díaz Lorenzo (2014, 2016)"
+    },
+    {
+      "id": "diaz-lorenzo-2016",
+      "author": "Juan Carlos Díaz Lorenzo",
+      "title": "The Maritime Life of the Ship 'Pedro de Valdivia' (1957-1964)",
+      "publisher": "Puente de Mando",
+      "year": 2016,
+      "type": "geral",
+      "url": "https://www.puentedemando.com/en/maritime-life-pedro-valdivia/",
+      "accessed": "2026-11-02",
+      "notes": "Mesmo autor que diaz-lorenzo-2014: não conta como fonte independente dessa.",
+      "cite": "Díaz Lorenzo (2014, 2016)"
+    },
+    {
+      "id": "theshipslist-ybarra",
+      "author": "TheShipsList (dados de Ted Finch)",
+      "title": "Ybarra Line, fleet list",
+      "publisher": "TheShipsList",
+      "type": "geral",
+      "url": "https://www.benjidog.co.uk/TheShipsList/YbarraLine.php",
+      "accessed": "2026-11-02",
+      "cite": "TheShipsList, Ybarra Line"
+    },
+    {
+      "id": "visita-caboverde",
+      "author": "Visita Cabo Verde",
+      "title": "Shipwrecks in Boa Vista",
+      "publisher": "Visita Cabo Verde",
+      "type": "geral",
+      "url": "https://visita-caboverde.com/shipwrecks-on-boa-vista/",
+      "accessed": "2026-11-02",
+      "cite": "Visita Cabo Verde"
+    },
+    {
+      "id": "capeverdeislands",
+      "author": "CapeVerdeIslands.org",
+      "title": "Shipwreck MS Cabo Santa Maria (Boa Vista, Cape Verde)",
+      "publisher": "CapeVerdeIslands.org",
+      "type": "geral",
+      "url": "https://www.capeverdeislands.org/activities/shipwreck-ms-cabo-santa-maria/",
+      "accessed": "2026-11-02",
+      "cite": "CapeVerdeIslands.org"
+    }
+  ],
+  "images": [
+    {
+      "id": "casco-2023",
+      "commons": "File:2023-01-19 MV Cabo Santa Maria (52658255451).jpg",
+      "kind": "modern",
+      "depicts": "Casco do Cabo Santa Maria na Praia de Atalanta, Boa Vista",
+      "place": "Praia de Atalanta, Boa Vista",
+      "date": "2023",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Miguel Discart",
+      "credit": {
+        "file": "casco-2023.jpg",
+        "author": "Miguel Discart",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-01-19_MV_Cabo_Santa_Maria_(52658255451).jpg",
+        "originalDate": "2023-01-19 10:18",
+        "fetchedAt": "2026-11-02",
+        "width": 3376,
+        "height": 6000
+      }
+    },
+    {
+      "id": "casco-2010",
+      "commons": "File:Wreck of Cabo de Santa Maria, 2010 December - 4.jpg",
+      "kind": "modern",
+      "depicts": "Casco enferrujado do Cabo Santa Maria visto da praia",
+      "place": "Praia de Atalanta, Boa Vista",
+      "date": "2010",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Ximonic (Simo Räsänen)",
+      "credit": {
+        "file": "casco-2010.jpg",
+        "author": "Ximonic (Simo Räsänen)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wreck_of_Cabo_de_Santa_Maria,_2010_December_-_4.jpg",
+        "originalDate": "2010-12-20 18:12:05",
+        "fetchedAt": "2026-11-02",
+        "width": 3072,
+        "height": 2048
+      }
+    },
+    {
+      "id": "destrocos-2018",
+      "commons": "File:Wrack des aufgelaufenen Frachters am Strand des Cabo de Santa Maria.jpg",
+      "kind": "modern",
+      "depicts": "Destroços do cargueiro encalhado na praia, Boa Vista",
+      "place": "Praia de Atalanta, Boa Vista",
+      "date": "2018",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "destrocos-2018.jpg",
+        "author": "Mauro Sbicego",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wrack_des_aufgelaufenen_Frachters_am_Strand_des_Cabo_de_Santa_Maria.jpg",
+        "originalDate": "2018-04-07 11:00:07",
+        "fetchedAt": "2026-11-02",
+        "width": 5312,
+        "height": 2988
+      }
+    },
+    {
+      "id": "casco-2009",
+      "commons": "File:Cabo Santa Maria - panoramio.jpg",
+      "kind": "modern",
+      "depicts": "Casco do Cabo Santa Maria na Praia de Atalanta",
+      "place": "Praia de Atalanta, Boa Vista",
+      "date": "2009",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "casco-2009.jpg",
+        "author": "Fulvio Barudoni",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabo_Santa_Maria_-_panoramio.jpg",
+        "originalDate": "Taken on 26 October 2009",
+        "fetchedAt": "2026-11-02",
+        "width": 4000,
+        "height": 2306
+      }
+    },
+    {
+      "id": "casco-2023-b",
+      "commons": "File:2023-01-19 MV Cabo Santa Maria (52658254726).jpg",
+      "kind": "modern",
+      "depicts": "Casco do Cabo Santa Maria na praia, Boa Vista",
+      "place": "Praia de Atalanta, Boa Vista",
+      "date": "2023",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Miguel Discart",
+      "credit": {
+        "file": "casco-2023-b.jpg",
+        "author": "Miguel Discart",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-01-19_MV_Cabo_Santa_Maria_(52658254726).jpg",
+        "originalDate": "2023-01-19 10:18",
+        "fetchedAt": "2026-11-02",
+        "width": 6000,
+        "height": 3376
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Na madrugada d'1 d'setembru d'1968, kargeru spanhol Cabo Santa Maria, d'kompanhia Ybarra d'Sevilha, enkadjá na kosta nort d'Boa Vista, na Praia d'Atalanta, a kaminhu d'Amérika d'Sul. Era un naviu nobu: konstruídu na 1957 na Cartagena, ku nom d'Díaz de Solís, y kompradu pa Ybarra na 1964. El mandá SOS y d'Mindelo saí un rebokadôr, mas el ka tevê forsa pa tirál d'areia. Tripulasãu saí ilesa. Nunka ningén splicá pamodê ki naviu enkadjá.\n\nNa porãu el ta levá kumida, bebida, melãu, karu desportivu, prezenti d'guvernu d'Franco y kuatu sinu pa un katedral na Brasil. Kuaze tud populasãu d'Boa Vista bai diskaregá karga a mon, dia trás dia, y kel kumida ki ben na naviu bai pará na meza d'boavistianu, na un tempu d'fomi: gent txomál 'Pão por Deus'.\n\nDsdê kel dia, kel praia fiká konxidu kumu Praia d'Cabo Santa Maria. Kel kasku ferrujent inda sta la, kada vez más komidu pa mar.",
+    "pt": "Na madrugada de 1 de setembro de 1968, o cargueiro espanhol Cabo Santa Maria, da companhia Ybarra, de Sevilha, encalhou na costa norte da Boa Vista, na Praia de Atalanta, a caminho da América do Sul. Era um navio novo: construído em 1957 em Cartagena, com o nome Díaz de Solís, e comprado pela Ybarra em 1964. Mandou um SOS e do Mindelo saiu um rebocador, mas não teve força para o tirar da areia. A tripulação saiu ilesa. Nunca ninguém explicou porque é que o navio encalhou.\n\nNos porões levava comida, bebidas, melões, carros desportivos, presentes do governo de Franco e quatro sinos para uma catedral no Brasil. Quase toda a população da Boa Vista foi descarregar a carga à mão, dia após dia, e a comida que vinha no navio acabou nas mesas dos boavistenses, num tempo de fome: o povo chamou-lhe \"Pão por Deus\".\n\nDesde esse dia a praia ficou conhecida como Praia de Cabo Santa Maria. O casco ferrugento ainda lá está, cada vez mais comido pelo mar.",
+    "invite": {
+      "kea": "Bo família diskaregá kel naviu? Bo ta lembrá d'kel tempu, o bo tem fotografia d'naviu kuandu el inda era interu? Partilhá ku nos na komentáriu.",
+      "pt": "A tua família descarregou o navio? Lembras-te desse tempo, ou tens fotografias do navio quando ainda estava inteiro? Partilha connosco nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Na 1968 Spanha y Purtugal ta vivê na ditadura; nu ta kontá es stória sem elojiu a kes rejime.",
+    "pt": "Em 1968, Espanha e Portugal viviam em ditadura; contamos esta história sem elogio a esses regimes.",
+    "en": "In 1968 Spain and Portugal were dictatorships; we tell this story without praise for those regimes."
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3176,
+      "reach": 1963,
+      "likes": 8,
+      "comments": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 131,
+      "reach": 60,
+      "followersGained": 0,
+      "likes": 7,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3304,
+      "reach": 2033,
+      "likes": 8,
+      "comments": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 165,
+      "reach": 77,
+      "followersGained": 0,
+      "likes": 9,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3450,
+      "reach": 2114,
+      "likes": 8,
+      "comments": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 194,
+      "reach": 90,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3827,
+      "reach": 2327,
+      "likes": 10,
+      "comments": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 221,
+      "reach": 107,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3868,
+      "reach": 2354,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 257,
+      "reach": 132,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3875,
+      "reach": 2354,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 357,
+      "reach": 174,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3880,
+      "reach": 2356,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 415,
+      "reach": 196,
+      "followersGained": 0,
+      "likes": 18,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3895,
+      "reach": 2360,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 455,
+      "reach": 215,
+      "followersGained": 0,
+      "likes": 18,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3898,
+      "reach": 2362,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 458,
+      "reach": 217,
+      "followersGained": 0,
+      "likes": 18,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3899,
+      "reach": 2365,
+      "likes": 10,
+      "comments": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 458,
+      "reach": 217,
+      "followersGained": 0,
+      "likes": 18,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3905,
+      "reach": 2369,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 458,
+      "reach": 217,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3917,
+      "reach": 2375,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 460,
+      "reach": 218,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3917,
+      "reach": 2375,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 460,
+      "reach": 218,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3919,
+      "reach": 2375,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 460,
+      "reach": 218,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3921,
+      "reach": 2375,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 460,
+      "reach": 218,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3921,
+      "reach": 2375,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 460,
+      "reach": 218,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3922,
+      "reach": 2375,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 461,
+      "reach": 219,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3924,
+      "reach": 2375,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 461,
+      "reach": 219,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3926,
+      "reach": 2375,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 461,
+      "reach": 219,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3927,
+      "reach": 2375,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 463,
+      "reach": 220,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3927,
+      "reach": 2375,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 463,
+      "reach": 220,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3927,
+      "reach": 2375,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 465,
+      "reach": 221,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3927,
+      "reach": 2375,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 465,
+      "reach": 221,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3928,
+      "reach": 2375,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 465,
+      "reach": 221,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3930,
+      "reach": 2378,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 467,
+      "reach": 222,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3930,
+      "reach": 2378,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 467,
+      "reach": 222,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113941567510288",
+      "kind": "carousel",
+      "views": 3932,
+      "reach": 2378,
+      "likes": 10,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18141730606736235",
+      "kind": "carousel",
+      "views": 469,
+      "reach": 224,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122113941567510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122113941567510288",
+      "publishedAt": "2026-11-02T15:37:01+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18141730606736235",
+      "permalink": "https://www.instagram.com/p/DfPpQwjFNZv/",
+      "publishedAt": "2026-11-02T15:37:04+0000"
+    }
+  ]
+}

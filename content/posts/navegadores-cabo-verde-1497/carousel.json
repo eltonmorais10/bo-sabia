@@ -1,0 +1,72 @@
+{
+  "planItem": "p20261118",
+  "style": "lista",
+  "slides": [
+    {
+      "image": "darwin",
+      "kicker": "8 navegadores · 1497–1922",
+      "text": "Colombo, Vasco da Gama e Darwin passaram por Cabo Verde, e não foram os *ÚNICOS*!",
+      "big": true
+    },
+    {
+      "image": "praya-1777",
+      "focus": { "x": 50, "y": 35 },
+      "kicker": "Escala obrigatória",
+      "text": "Da Índia ao Brasil e à volta ao mundo: *as grandes viagens passavam por Cabo Verde*.",
+      "big": true
+    },
+    {
+      "image": "gama",
+      "focus": { "x": 50, "y": 3 },
+      "kicker": "Gama e Cabral · 1497 e 1500",
+      "text": "Em *1497*, a frota de *Vasco da Gama* fez a primeira paragem em *Santiago*, a caminho da Índia. Em *1500*, a de *Cabral* avistou *São Nicolau*, a caminho do Brasil."
+    },
+    {
+      "image": "colombo",
+      "focus": { "x": 50, "y": 0 },
+      "kicker": "Colombo · 1498",
+      "text": "Na terceira viagem, *Colombo* ficou cerca de *uma semana* nas ilhas e partiu da *Boa Vista*, onde, segundo Filson Young, viu *leprosos portugueses* que vinham curar-se com sangue de tartaruga."
+    },
+    {
+      "image": "elcano",
+      "focus": { "x": 50, "y": 8 },
+      "kicker": "Elcano · 1522",
+      "text": "A nau *Victoria*, na volta ao mundo, parou na *Ribeira Grande*. A tripulação descobriu que tinha *perdido um dia* no calendário, e *vários homens ficaram presos* em terra."
+    },
+    {
+      "image": "drake",
+      "focus": { "x": 50, "y": 8 },
+      "kicker": "Drake · 1585",
+      "text": "Em *novembro de 1585*, *Francis Drake* chegou a Santiago e *saqueou a Ribeira Grande*, então capital das ilhas."
+    },
+    {
+      "image": "cook",
+      "focus": { "x": 50, "y": 8 },
+      "kicker": "Cook e Darwin · 1772 e 1832",
+      "text": "*James Cook* ancorou na baía da *Praia* em *1772*. A *16 de janeiro de 1832* foi a vez de *Charles Darwin*, a bordo do Beagle."
+    },
+    {
+      "image": "gago-sacadura",
+      "fit": "contain",
+      "kicker": "Coutinho e Sacadura Cabral · 1922",
+      "text": "Na travessia aérea do Atlântico Sul, o *Lusitânia* chegou ao *Mindelo* a *5 de abril* e amarou na *Praia* a *17 de abril*."
+    },
+    {
+      "kicker": "Resumo",
+      "text": "*Santiago*, *Boa Vista*, *São Nicolau*, *Praia*, *Mindelo*: de *1497 a 1922*, grandes viagens fizeram escala em *Cabo Verde*.",
+      "summary": true
+    },
+    {
+      "image": "praya-1777",
+      "focus": { "x": 50, "y": 35 },
+      "kicker": "E tu?",
+      "text": "Cada um deixou a sua marca nas *ilhas*. E na tua família, quem se lembra de um navio ou de um viajante?",
+      "question": "Qual te surpreendeu mais? Partilha as memórias da tua família!"
+    }
+  ],
+  "question": {
+    "kea": "Kal ki surprendê-bu más? Algen d'bo família ta lembrá d'un navio? Partilhá!",
+    "pt": "Qual te surpreendeu mais? Alguém da tua família se lembra de um navio? Partilha!",
+    "en": "Which surprised you most? Does anyone in your family remember a ship? Share!"
+  }
+}

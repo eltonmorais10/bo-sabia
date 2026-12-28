@@ -1,0 +1,188 @@
+{
+  "textHash": "bfe1b0849aa36469",
+  "duration": 18.48,
+  "words": [
+    {
+      "text": "Há",
+      "start": 0.072,
+      "end": 0.2
+    },
+    {
+      "text": "MAIS",
+      "start": 0.24,
+      "end": 0.4
+    },
+    {
+      "text": "cabo-verdianos",
+      "start": 0.464,
+      "end": 1.28
+    },
+    {
+      "text": "fora",
+      "start": 1.392,
+      "end": 1.84
+    },
+    {
+      "text": "do",
+      "start": 2.027,
+      "end": 2.4
+    },
+    {
+      "text": "que",
+      "start": 2.42,
+      "end": 2.48
+    },
+    {
+      "text": "nas",
+      "start": 2.54,
+      "end": 2.72
+    },
+    {
+      "text": "ilhas!",
+      "start": 2.8,
+      "end": 3.96
+    },
+    {
+      "text": "Só",
+      "start": 4.63,
+      "end": 4.8
+    },
+    {
+      "text": "UM",
+      "start": 4.96,
+      "end": 5.28
+    },
+    {
+      "text": "em",
+      "start": 5.52,
+      "end": 6
+    },
+    {
+      "text": "cada",
+      "start": 6.08,
+      "end": 6.4
+    },
+    {
+      "text": "QUATRO",
+      "start": 6.56,
+      "end": 7.28
+    },
+    {
+      "text": "vive",
+      "start": 7.488,
+      "end": 8.32
+    },
+    {
+      "text": "em",
+      "start": 8.347,
+      "end": 8.4
+    },
+    {
+      "text": "Cabo",
+      "start": 8.46,
+      "end": 8.92
+    },
+    {
+      "text": "Verde!",
+      "start": 8.967,
+      "end": 9.92
+    },
+    {
+      "text": "Esta",
+      "start": 10.848,
+      "end": 10.88
+    },
+    {
+      "text": "semana,",
+      "start": 10.949,
+      "end": 11.44
+    },
+    {
+      "text": "SETE",
+      "start": 11.66,
+      "end": 12.4
+    },
+    {
+      "text": "paragens:",
+      "start": 12.5,
+      "end": 13.44
+    },
+    {
+      "text": "de",
+      "start": 13.6,
+      "end": 13.92
+    },
+    {
+      "text": "Dakar",
+      "start": 13.98,
+      "end": 14.48
+    },
+    {
+      "text": "a",
+      "start": 14.72,
+      "end": 14.96
+    },
+    {
+      "text": "New",
+      "start": 15.04,
+      "end": 15.28
+    },
+    {
+      "text": "Bedford!",
+      "start": 15.35,
+      "end": 16
+    },
+    {
+      "text": "Comenta",
+      "start": 16.85,
+      "end": 17.12
+    },
+    {
+      "text": "onde",
+      "start": 17.152,
+      "end": 17.28
+    },
+    {
+      "text": "vive",
+      "start": 17.328,
+      "end": 17.52
+    },
+    {
+      "text": "a",
+      "start": 17.58,
+      "end": 17.64
+    },
+    {
+      "text": "tua",
+      "start": 17.67,
+      "end": 17.76
+    },
+    {
+      "text": "família!",
+      "start": 17.82,
+      "end": 18.48
+    }
+  ],
+  "segments": [
+    {
+      "id": "hook",
+      "start": 0.072,
+      "end": 3.96
+    },
+    {
+      "id": "s1",
+      "start": 4.63,
+      "end": 9.92
+    },
+    {
+      "id": "s2",
+      "start": 10.848,
+      "end": 16
+    },
+    {
+      "id": "cta",
+      "start": 16.85,
+      "end": 18.48
+    }
+  ]
+}

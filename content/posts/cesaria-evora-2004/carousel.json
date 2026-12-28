@@ -1,0 +1,42 @@
+{
+  "planItem": "p20261031",
+  "slides": [
+    {
+      "image": "close-up",
+      "kicker": "Mindelo, São Vicente",
+      "text": "No Mindelo chamavam-lhe *Cize*. O mundo inteiro aprendeu a dizer *SODADE*.",
+      "big": true
+    },
+    {
+      "image": "porto-1973",
+      "kicker": "1941 · 16 anos",
+      "text": "Cesária Évora nasceu a 27 de agosto de 1941. Aos *16 anos* já cantava nos bares do Mindelo, cheios de marinheiros, sempre *descalça*."
+    },
+    {
+      "image": "baia-por-do-sol",
+      "kicker": "Os «anos negros»",
+      "text": "A meio dos anos 70 deixou de cantar durante *quase dez anos*, anos de dificuldades e de álcool. Voltou a cantar em 1985."
+    },
+    {
+      "image": "palco-musico",
+      "kicker": "Paris, 1988",
+      "text": "Em Lisboa, *José da Silva*, um ferroviário cabo-verdiano que trabalhava em França, ouviu-a e levou-a para Paris. Em 1988 saiu «La Diva aux pieds nus»."
+    },
+    {
+      "image": "concerto-2",
+      "kicker": "Grammy, 2004",
+      "text": "«Miss Perfumado» (1992) vendeu *mais de 300 mil cópias*. Em 2004, aos *62 anos*, ganhou o Grammy."
+    },
+    {
+      "image": "estatua",
+      "kicker": "Dezembro de 2011",
+      "text": "Cabo Verde decretou *dois dias de luto nacional* e funeral de Estado. O aeroporto de São Vicente tem o seu nome.",
+      "question": "Alguém da tua família a ouviu cantar no Mindelo? Partilha memórias e fotografias!"
+    }
+  ],
+  "question": {
+    "kea": "Bo o algen d'bo família ovi Cize ta kantá na Mindelo? Partilhá memória ku fotografia.",
+    "pt": "Tu ou alguém da tua família ouviu a Cize cantar no Mindelo? Partilha memórias e fotografias.",
+    "en": "Did you or anyone in your family hear Cize sing in Mindelo? Share memories and photos."
+  }
+}

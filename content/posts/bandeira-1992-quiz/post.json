@@ -1,0 +1,166 @@
+{
+  "slug": "bandeira-1992-quiz",
+  "title": "Quiz: em que ano Cabo Verde adotou a bandeira das 10 estrelas?",
+  "status": "draft",
+  "event": {
+    "date": "1992",
+    "place": "Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Kabu Verdi ja tev ot bandera, kuaze igual ki di Gine-Bisau! 🇨🇻\n\nkuiz: ki anu Kabu Verdi adota bandera di 10 strela? A) 1975 · B) 1980 · C) 1992 · D) 1999. Desliza pa oia rezultade!",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nSabias que Cabo Verde já teve outra bandeira, quase igual à da Guiné-Bissau? Quiz: em que ano Cabo Verde adotou a bandeira das 10 estrelas? A) 1975 · B) 1980 · C) 1992 · D) 1999. Passa os slides para ver a resposta!"
+    },
+    "en": {
+      "text": "🇬🇧\nDid you know Cape Verde once had another flag, almost identical to Guinea-Bissau's? Quiz: in which year did Cape Verde adopt the flag with the 10 stars? A) 1975 · B) 1980 · C) 1992 · D) 1999. Swipe for the answer!"
+    }
+  },
+  "question": {
+    "kea": "Kal ê bô resposta? Bô ta lembra de dia ki bandera muda? Ken k guarda bandera antigu? Partilha memória ku fotografia.",
+    "pt": "Qual é a tua resposta? Lembras-te do dia em que a bandeira mudou? Alguém da tua família guardou a bandeira antiga? Partilha memórias e fotografias.",
+    "en": "What's your answer? Do you remember the day the flag changed? Did anyone in your family keep the old flag? Share memories and photos."
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Bandeira",
+    "Quiz"
+  ],
+  "facts": [
+    {
+      "claim": "A bandeira atual de Cabo Verde, com o círculo de 10 estrelas amarelas, foi adotada em 1992.",
+      "sources": [
+        "poligrafo",
+        "fotw"
+      ],
+      "notes": "Só o ano. O dia diverge: a FOTW dá 22/09/1992, o plano citava a Britannica com 25/09/1992 (a página deu 403 e não foi confirmada). O Polígrafo diz só 'setembro de 1992'. O quiz não usa o dia."
+    },
+    {
+      "claim": "De 1975 (independência) a 1992 Cabo Verde teve outra bandeira, derivada da do PAIGC e muito semelhante à da Guiné-Bissau.",
+      "sources": [
+        "poligrafo",
+        "fotw"
+      ],
+      "notes": "Cores, estrela negra, 5 de julho e 'uma estrela por ilha' ficam fora do texto: só têm 1 fonte confirmada (Polígrafo ou FOTW).",
+      "presentLink": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "poligrafo",
+      "author": "Carlos Gonçalo Morais",
+      "title": "Cabo Verde e Guiné-Bissau tinham bandeiras praticamente iguais até 1992?",
+      "publisher": "Polígrafo África",
+      "type": "imprensa",
+      "url": "https://poligrafoafrica.com/fact-check/cabo-verde-e-guine-bissau-tinham-bandeiras-praticamente-iguais-ate-1992/",
+      "accessed": "2026-12-04",
+      "cite": "Polígrafo África (24-09-2024)"
+    },
+    {
+      "id": "fotw",
+      "author": "Flags of the World",
+      "title": "Cape Verde",
+      "publisher": "FOTW (CRW Flags)",
+      "type": "geral",
+      "url": "https://www.crwflags.com/fotw/flags/cv.html",
+      "accessed": "2026-12-04",
+      "cite": "Flags of the World – Cape Verde"
+    }
+  ],
+  "images": [
+    {
+      "id": "bandeira-atual",
+      "commons": "File:Flag of Cape Verde.svg",
+      "kind": "modern",
+      "depicts": "Bandeira atual de Cabo Verde (desde 1992)",
+      "place": "Cabo Verde",
+      "date": "1992",
+      "credit": {
+        "file": "bandeira-atual.jpg",
+        "author": "Original: Pedro Gregório Vector: SKopp",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Verde_(3-2).svg",
+        "fetchedAt": "2026-12-04",
+        "width": 450,
+        "height": 300
+      }
+    },
+    {
+      "id": "bandeira-1975",
+      "commons": "File:Flag of Cape Verde (1975–1992).svg",
+      "kind": "period",
+      "depicts": "Bandeira de Cabo Verde de 1975 a 1992",
+      "place": "Cabo Verde",
+      "date": "1975",
+      "credit": {
+        "file": "bandeira-1975.jpg",
+        "author": "Editor at Large , Waldir",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Verde_(1975%E2%80%931992).svg",
+        "originalDate": "2007-05-25",
+        "fetchedAt": "2026-12-04",
+        "width": 900,
+        "height": 600
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Kabu Verdi ja tevi otu bandera, kuazi igual ki di Gine-Bisau! Di 1975 te 1992, nos bandera ta derivadu di bandera di PAIGC, ki Gine-Bisau tanbe ta uza. Kiz: ki anu Kabu Verdi adota bandera di 10 strela? Rispósta: 1992. Bô ta lembra di dia ki bandera mudadu? Na skola, na bô zona, kenha ki gardadu bandera antigu? Partilha fotografia ku memória: kenha ki ta lembra, kenha ki tem fotografia.",
+    "pt": "Sabias que Cabo Verde já teve outra bandeira, quase igual à da Guiné-Bissau? De 1975 a 1992, a bandeira cabo-verdiana derivava da do PAIGC, que a Guiné-Bissau também usou. Quiz: em que ano Cabo Verde adotou a bandeira das 10 estrelas? Resposta: 1992. Lembras-te do dia em que a bandeira mudou? Na escola ou no teu bairro, alguém guardou a bandeira antiga? Partilha fotografias e memórias nos comentários: quem se lembra, quem tem fotografias.",
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Stória di simbolu nasional dispos di independénsia di 1975, kontadu sen elójiu a ningun rejime.",
+    "pt": "Uma história de símbolos nacionais depois da independência de 1975, contada sem elogio a nenhum regime.",
+    "en": "A story of national symbols after the 1975 independence, told without praise for any regime."
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122126934117510288",
+      "kind": "carousel",
+      "views": 3331,
+      "reach": 2201,
+      "likes": 11,
+      "comments": 6,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18024025400951439",
+      "kind": "carousel",
+      "views": 1361,
+      "reach": 636,
+      "followersGained": 2,
+      "likes": 50,
+      "comments": 5,
+      "saves": 7,
+      "shares": 3
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122126934117510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122126934117510288",
+      "publishedAt": "2026-12-12T12:00:15+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18024025400951439",
+      "permalink": "https://www.instagram.com/p/Dg2QQWkgcWZ/",
+      "publishedAt": "2026-12-12T12:00:20+0000"
+    }
+  ]
+}

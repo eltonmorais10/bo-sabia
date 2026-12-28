@@ -1,0 +1,1411 @@
+{
+  "slug": "cabo-verdianas-roma-1963",
+  "title": "Roma: as cabo-verdianas que chegaram primeiro (anos 1960)",
+  "status": "draft",
+  "event": {
+    "date": "1963",
+    "place": "Roma, Itália (a partir de São Nicolau e do Sal, Cabo Verde)"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] A emigração de Cabo Verde para ITÁLIA começou quase só com MULHERES!",
+      "image": "scalinata-1970",
+      "screenText": "A emigração de Cabo Verde para ITÁLIA começou quase só com MULHERES!",
+      "textAt": "bottom"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[enthusiastic] Tudo começou em São Nicolau, onde viviam frades capuchinhos italianos.",
+        "image": "ribeira-brava",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "São",
+            "label": "São Nicolau"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "Faziam de ponte com famílias italianas e arranjavam às jovens emprego, documentos e passagem paga!",
+        "image": "sant-ignazio-1970",
+        "transition": "slide"
+      },
+      {
+        "id": "s3",
+        "text": "Segundo o frade Gesualdo, a primeira, a Adriana, partiu em 1963.",
+        "image": "scalinata-1970",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "1963",
+            "text": "1963"
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "text": "[amazed] No Sal nasceu outra cadeia, com os pilotos da Alitalia que faziam escala na ilha!",
+        "image": "espargos-aeroporto",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "Sal",
+            "label": "Sal"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "A Marichica, de Santo Antão, era camareira num hotel do Sal.",
+        "image": "ponta-do-sol",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "Santo",
+            "label": "Santo Antão"
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "text": "Um comandante da Alitalia convidou-a para trabalhar em casa dele, em Roma, e ela aceitou!",
+        "image": "alitalia-dc8-1963",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "icon",
+            "at": "Alitalia",
+            "name": "plane",
+            "label": "Sal → Roma"
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "text": "É lembrada como a primeira, e depois arranjou trabalho a outras raparigas, numa cadeia que durou até ao fim dos anos 80.",
+        "image": "via-giulia-1970",
+        "transition": "flash"
+      },
+      {
+        "id": "s8",
+        "text": "Muitas tinham 16 a 20 anos e viviam em casa dos patrões, como empregadas internas.",
+        "image": "farnese-1960",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "16",
+            "text": "16–20 anos"
+          }
+        ]
+      },
+      {
+        "id": "s9",
+        "text": "Deixavam os filhos nas ilhas com a família e mandavam dinheiro e encomendas, a sonhar com uma casa.",
+        "image": "ribeira-brava",
+        "transition": "zoom"
+      },
+      {
+        "id": "s10",
+        "text": "[amazed] Nos anos 70 já eram MILHARES: só em 1975 registaram-se 6 mil chegadas a Roma!",
+        "image": "sant-ignazio-1970",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "counter",
+            "at": "6",
+            "to": 6000,
+            "suffix": " chegadas"
+          }
+        ]
+      },
+      {
+        "id": "s11",
+        "text": "Trabalhavam nas casas da alta burguesia romana, muitas vezes exploradas.",
+        "image": "scalinata-1970",
+        "transition": "slide"
+      },
+      {
+        "id": "s12",
+        "text": "Depois espalharam-se por Nápoles, Palermo, Milão, Génova, Turim e Bolonha.",
+        "image": "milano-noite",
+        "transition": "flash"
+      },
+      {
+        "id": "s13",
+        "text": "No fim dos anos 80, mais de 90% da comunidade ainda eram mulheres!",
+        "image": "via-giulia-1970",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "counter",
+            "at": "90%",
+            "to": 90,
+            "suffix": "% mulheres"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta se a tua mãe, tia ou avó foi para Itália, e se tens fotografias desses anos!"
+    }
+  },
+  "format": "long",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Emigrason d'Kabu Verdi pa Itália komesá kuaze só ku MDJER 🇨🇻\n\n🇨🇻\nDzd'1963, frade kapuchinho d'São Nicolau ta arranjava pa kes rapariga emprego, dokumento y pasajen paga; na Sal, pilote d'Alitalia levá rapariga pa se kaza na Roma. Muitas tinha 16 a 20 ano y ta vivia na kaza d'patrãu, longe d'fidje, muitas vez explorada.",
+      "reviewed": true
+    },
+    "local": {
+      "lang": "it",
+      "text": "🇮🇹\nL'emigrazione da Capo Verde all'Italia è cominciata quasi solo con donne. Dal 1963, frati cappuccini di São Nicolau trovavano alle ragazze lavoro, documenti e biglietto pagato; a Sal, piloti dell'Alitalia portarono ragazze nelle loro case a Roma. Molte avevano 16-20 anni e vivevano in casa dei datori di lavoro, lontane dai figli.",
+      "reviewed": false
+    },
+    "pt": {
+      "text": "🇵🇹\nA emigração de Cabo Verde para Itália começou quase só com mulheres. A partir de 1963, frades capuchinhos de São Nicolau arranjavam às jovens emprego, documentos e passagem paga; no Sal, pilotos da Alitalia levaram raparigas para as suas casas em Roma. Muitas tinham 16 a 20 anos e viviam na casa dos patrões, longe dos filhos, muitas vezes exploradas."
+    },
+    "en": {
+      "text": "🇬🇧\nEmigration from Cabo Verde to Italy began almost entirely with women. From 1963, Capuchin friars on São Nicolau found young women jobs, papers and a paid ticket; on Sal, Alitalia pilots took girls to their homes in Rome. Many were 16 to 20 and lived with their employers, far from their children, often exploited."
+    }
+  },
+  "theme": {
+    "name": "diaspora",
+    "to": "roma"
+  },
+  "question": {
+    "kea": "Bô tem mãe, tia o avó ki foi pa Itália? Tem fotografia? Kontá-nu!",
+    "pt": "Tens mãe, tia ou avó que foi para Itália? Tens fotografias? Conta-nos!",
+    "en": "Did your mother, aunt or grandmother go to Italy? Any photographs? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Diaspora",
+    "Roma"
+  ],
+  "facts": [
+    {
+      "claim": "A emigração cabo-verdiana para Itália começou no fim dos anos 1950 e início dos anos 1960 e foi, durante muito tempo, quase exclusivamente feminina; é considerada pioneira da imigração económica em Itália.",
+      "sources": [
+        "silva-2017",
+        "silva-2015",
+        "tsimba-2024",
+        "gissi-2024",
+        "scego-2020"
+      ],
+      "notes": "Silva 2017 (p. 375): 'the phenomenon originated in 1959 assuming, for a long time, an exclusively feminine character'. Silva 2015 (resumo): 'started in the early sixties [...] as an exclusively female one'. Tsimba: 'caratterizzato quasi esclusivamente da donne in giovane età'. Gissi: fluxo 'involved only women'. Scego: 'Le donne di Capoverde sono state le prime migranti economiche in Italia'. O guião diz 'quase só com mulheres' e não 'a primeira emigração feminina de Cabo Verde' (cautela do plano)."
+    },
+    {
+      "claim": "A partir de 1963 o fluxo tornou-se contínuo, dirigido primeiro a Roma; o frade capuchinho Gesualdo data de 1963 o envio da primeira rapariga (Adriana).",
+      "sources": [
+        "silva-2017",
+        "bongianino-2012"
+      ],
+      "notes": "Silva 2017 (p. 375): 'It was me – says Father Gesualdo – who sent the first girls to work in Italy [...] It was in 1963.' Bongianino (p. 260): 'A partir de 1963, esse fluxo se tornou contínuo, direcionado inicialmente para Roma'. O nome do padre Gesualdo e o de Adriana só estão em Silva 2017: não entram no guião."
+    },
+    {
+      "claim": "Frades capuchinhos italianos que viviam em São Nicolau faziam de ponte com famílias italianas: arranjavam às jovens emprego, documentos e passagem paga.",
+      "sources": [
+        "bongianino-2012",
+        "silva-2017",
+        "mendes-evora-2013",
+        "tsimba-2024"
+      ],
+      "notes": "Bongianino (pp. 260–261): 'missionários capuchinhos que moravam na ilha de São Nicolau [...] conseguiam emprego para que jovens mulheres saíssem de Cabo Verde munidas de documentos e de passagens pagas'. Silva 2017 (p. 375): 'young women also began to leave the island of São Nicolau [...] the Capuchin missionaries on the island' como ponte com famílias italianas. Mendes Evora: 'le prime donne capoverdiane sono partite per l'Italia tramite l'intermediazione di due frati cappuccini italiani [che] svolgevano il culto nell'Isola di São Nicolau'. Tsimba: a segunda cadeia 'dai frati cappuccini' que organizavam partidas de grupos de mulheres para famílias de Roma, Nápoles, Génova, Turim e Milão.",
+      "detail": true
+    },
+    {
+      "claim": "No Sal nasceu outra cadeia: pilotos da Alitalia, que faziam escala na ilha, levaram raparigas para trabalhar como empregadas nas suas casas em Roma.",
+      "sources": [
+        "silva-2017",
+        "tsimba-2024",
+        "bongianino-2012",
+        "gissi-2024"
+      ],
+      "notes": "Silva 2017 (p. 375): hotel no Sal 'frequented by Alitalia pilots, who used the airport of Sal as a refueling stop'; o comandante 'asked me if I would like to go and work in his home in Rome'. Tsimba: 'La prima [catena] ebbe origine sull'isola di Sal e nacque dal contatto con alcuni piloti di Alitalia'. Bongianino (p. 260): 'cabo-verdianas que trabalhavam como empregadas domésticas na equipe de bordo da Alitalia' seguiram os patrões para Itália. Gissi: 'pilots from the national airline Alitalia brought two local girls to Italy to work as maids' (sem nomear a ilha).",
+      "detail": true
+    },
+    {
+      "claim": "Maria Francisca, 'Marichica', natural de Santo Antão, camareira num hotel do Sal, aceitou o convite de um comandante da Alitalia para trabalhar em casa dele em Roma e é lembrada como a primeira; arranjou depois emprego a outras raparigas, numa cadeia que durou até ao fim dos anos 1980.",
+      "sources": [
+        "silva-2017",
+        "gallone-cv",
+        "gissi-2024"
+      ],
+      "notes": "Silva 2017 (p. 375): 'native of the island of Santo Antão'; 'In Sal I worked as a chamber maid in the Hotel Atlantic'; 'a true migratory chain that would last until the end of the eighties'. Gallone (CV): documentário 'Mariscica fu la prima' (as cabo-verdianas que voltaram às ilhas depois de trabalhar em Itália); Gissi cita o mesmo documentário (nota 8). A grafia varia (Marichica/Mariscica). Só no Facebook, com atribuição; não entra no reel.",
+      "detail": true
+    },
+    {
+      "claim": "Muitas partiam com 16 a 20 anos.",
+      "sources": [
+        "tsimba-2024",
+        "mendes-evora-2013"
+      ],
+      "notes": "Tsimba (citando Monteiro): a maioria das chegadas tinha entre 16 e 20 anos. Mendes Evora (história 1): 'Arriva, in Italia, all'età di 16 anni' (1974), 'con un contratto di lavoro presso una famiglia romana'.",
+      "detail": true
+    },
+    {
+      "claim": "Trabalhavam como empregadas internas ('fixas'), a viver em casa dos patrões, nas casas da alta burguesia e da classe média de Roma, muitas vezes em condições de exploração.",
+      "sources": [
+        "bongianino-2012",
+        "silva-2017",
+        "rsi-2020",
+        "scego-2020",
+        "silva-2015"
+      ],
+      "notes": "Bongianino (p. 260): o patrão pagava 'os custos de alimentação e moradia da funcionária que passava a residir no domicílio'. Silva 2017 (p. 378): 'live-in domestic worker'; (p. 375) 'homes of middle-class families'. RSI: 'destinate a lavorare come domestiche nelle case dell'alta borghesia romana'. Scego: 'facevano le governanti, spesso in condizioni di sfruttamento'. Silva 2015: 'demand for domestic workers by bourgeois families'."
+    },
+    {
+      "claim": "Muitas deixavam os filhos em Cabo Verde com familiares e mandavam dinheiro e encomendas para as ilhas, com o plano de construir uma casa.",
+      "sources": [
+        "bongianino-2012",
+        "silva-2017",
+        "mendes-evora-2013",
+        "tsimba-2024"
+      ],
+      "notes": "Bongianino (p. 261): 'as mulheres cabo-verdianas tendem a deixar os filhos e companheiros em Cabo Verde'; (p. 263) 'O plano inicial é permanecer no Exterior o tempo suficiente para construir uma casa em Cabo Verde'; (p. 268) 'dinheiro e de encomendas mandadas pelo correio, por navio ou em malas'. Silva 2017 (p. 380): 'reunited with their children left behind in Cape Verde'. Mendes Evora: 'madri con i figli lasciati nei luoghi di origine e affidati ai familiari [...] (es.: le donne capoverdiane)'. Tsimba: 'con il mio lavoro sono riuscita a costruire la casa ai miei genitori'."
+    },
+    {
+      "claim": "Nos anos 1970 já eram milhares: as estimativas vão de cerca de 3400 cabo-verdianas a trabalhar em Itália em 1972 (Carreira) a 6 mil chegadas registadas só em Roma em 1975 (La Stampa).",
+      "sources": [
+        "andall-1999",
+        "gissi-2024",
+        "rsi-2020"
+      ],
+      "notes": "Andall 1999 (nota 12): 'No reliable data exist on the number of Cape Verdeans in Italy in the 1970s'; Carreira 'estimated that by 1972 there were approximately 3400 Cape Verdean women working in Italy'. Gissi: 'by 1975, no fewer than 6,000 arrivals from the Cape Verde islands were registered only in Rome' (La Stampa, 18-10-1975) e Salvini 1980 ('about 6,000 domestic helpers'). RSI: 'migliaia di donne arrivate in Italia tra gli anni 60 e 90'. Cada número tem uma fonte só: o reel diz 'milhares'; os números vão na descrição, com a atribuição (regra 17)."
+    },
+    {
+      "claim": "A comunidade continuou maioritariamente feminina durante décadas: mais de 90% mulheres no fim dos anos 1980, 85% em 1996 e, em 2022, 2416 mulheres para 1278 homens.",
+      "sources": [
+        "silva-2015",
+        "andall-1999",
+        "lapov-2023"
+      ],
+      "notes": "Silva 2015: 'In the late eighties, the Cape Verdean community migrated to Italy was still composed of more than 90% of women.' Andall 1999 (nota 2): 85% de mulheres em 1996. Lapov 2023 (Istat, 1-1-2022): '2.416 donne capoverdiane ai 1.278 uomini', 'su un totale di 3.694 presenze'. O número de 90% é só de Silva 2015; as outras fontes confirmam a tendência."
+    },
+    {
+      "claim": "As duas cadeias levaram mulheres para Roma e, depois, para Nápoles, Palermo, Milão, Génova, Turim e Bolonha.",
+      "sources": [
+        "tsimba-2024",
+        "bongianino-2012"
+      ],
+      "notes": "Tsimba: 'famiglie italiane residenti a Roma, Napoli, Genova, Torino e Milano'. Bongianino (p. 260): 'inicialmente para Roma e, nos anos sucessivos, também para outras cidades, como Nápoles, Palermo, Milão, Gênova e Bolonha'."
+    }
+  ],
+  "sources": [
+    {
+      "id": "silva-2017",
+      "author": "Clara Silva",
+      "title": "Donne capoverdiane immigrate in Italia / Cape Verdean immigrant women in Italy",
+      "publisher": "Pedagogia Oggi (Rivista SIPED), anno XV, n. 1, pp. 373–383, Pensa MultiMedia",
+      "year": 2017,
+      "type": "académica",
+      "url": "https://ojs.pensamultimedia.it/index.php/siped/article/download/1961/1858/7304",
+      "accessed": "2026-11-05",
+      "cite": "Silva (2017)"
+    },
+    {
+      "id": "silva-2015",
+      "author": "Clara Silva",
+      "title": "Immigrants from Cabo Verde in Italy: History and Paths of Socio-educative Integration",
+      "publisher": "Journal of Cape Verdean Studies, vol. 2, n.º 1, Bridgewater State University",
+      "year": 2015,
+      "type": "académica",
+      "url": "https://vc.bridgew.edu/jcvs/vol2/iss1/4",
+      "accessed": "2026-11-05",
+      "notes": "Só o resumo abriu (o PDF devolve 403).",
+      "cite": "Silva (2015)"
+    },
+    {
+      "id": "bongianino-2012",
+      "author": "Claudia Fioreti Bongianino",
+      "title": "Malas de sonhos e saudade: família e mobilidade entre cabo-verdianos na Itália",
+      "publisher": "MÉTIS: história & cultura, v. 11, n. 22, Universidade de Caxias do Sul",
+      "year": 2012,
+      "type": "académica",
+      "url": "https://sou.ucs.br/etc/revistas/index.php/metis/article/view/1519",
+      "accessed": "2026-11-05",
+      "cite": "Bongianino (2012)"
+    },
+    {
+      "id": "tsimba-2024",
+      "author": "Neusa Tsimba",
+      "title": "Donne che abitano le distanze: modellare le identità nello spazio domestico",
+      "publisher": "L'Indiscreto (de Lares, 3-2023, Olschki)",
+      "year": 2024,
+      "type": "académica",
+      "url": "https://www.indiscreto.org/donne-che-abitano-le-distanze-modellare-le-identita-nello-spazio-domestico/",
+      "accessed": "2026-11-05",
+      "cite": "Tsimba (2024)"
+    },
+    {
+      "id": "gissi-2024",
+      "author": "Alessandra Gissi",
+      "title": "'Entirely white'? Female immigrants and domestic work in Italy (1960s–1970s)",
+      "publisher": "Modern Italy, vol. 29, n.º 2, Cambridge University Press",
+      "year": 2024,
+      "type": "académica",
+      "url": "https://doi.org/10.1017/mit.2024.5",
+      "accessed": "2026-11-05",
+      "cite": "Gissi (2024)"
+    },
+    {
+      "id": "andall-1999",
+      "author": "Jacqueline Andall",
+      "title": "Cape Verdean Women on the Move: 'Immigration Shopping' in Italy and Europe",
+      "publisher": "Modern Italy, vol. 4, n.º 2, Cambridge University Press",
+      "year": 1999,
+      "type": "académica",
+      "url": "https://www.cambridge.org/core/journals/modern-italy/article/cape-verdean-women-on-the-move-immigration-shopping-in-italy-and-europe/ED6F3764602D5471EA3A6FDA5B9E8C7F",
+      "accessed": "2026-11-05",
+      "notes": "Resumo e notas abertos; o texto completo está fechado.",
+      "cite": "Andall (1999)"
+    },
+    {
+      "id": "lapov-2023",
+      "author": "Zoran Lapov",
+      "title": "Recensão de Clara Silva e Maria de Lourdes Jesus, Capoverdiane d'Italia. Storie di vita e d'inclusione al femminile (FrancoAngeli, 2019)",
+      "publisher": "Women & Education, vol. 1, pp. 116–117 (repositório FLORE, Universidade de Florença)",
+      "year": 2023,
+      "type": "académica",
+      "url": "https://flore.unifi.it/retrieve/6f57c6b4-48e8-4716-a4f5-53b8465c0199/Lapov%20%282023%29%20-%20Capoverdiane%20d%e2%80%99Italia.%20Storie%20di%20vita%20e%20d%e2%80%99inclusione%20al%20femminile%20di%20Silva%20%26%20Jesus%20%5bRecensione%5d.pdf",
+      "accessed": "2026-11-05",
+      "cite": "Lapov (2023)"
+    },
+    {
+      "id": "mendes-evora-2013",
+      "author": "Maria José Mendes Evora",
+      "title": "Il lavoro di cura nel welfare che cambia. Antiche sapienze e nuova professione (XVIII Assemblea Nazionale Acli Colf, Roma, 29-11-2013)",
+      "publisher": "Acli Colf / Fondazione Nilde Iotti",
+      "year": 2013,
+      "type": "geral",
+      "url": "https://www.fondazionenildeiotti.it/docs/documento3902837.pdf",
+      "accessed": "2026-11-05",
+      "cite": "Mendes Evora (2013)"
+    },
+    {
+      "id": "scego-2020",
+      "author": "Igiaba Scego",
+      "title": "La storia d'Italia negli occhi delle donne di Capoverde",
+      "publisher": "Domani",
+      "year": 2020,
+      "type": "imprensa",
+      "url": "https://www.editorialedomani.it/politica/italia/la-storia-ditalia-negli-occhi-delle-donne-di-capoverde-i45wfb4n",
+      "accessed": "2026-11-05",
+      "cite": "Scego, Domani (2020)"
+    },
+    {
+      "id": "rsi-2020",
+      "author": "RSI Radiotelevisione svizzera",
+      "title": "Una radio ponte tra le onde (Radio mon amour, 6)",
+      "publisher": "RSI",
+      "year": 2020,
+      "type": "imprensa",
+      "url": "https://www.rsi.ch/info/oltre-la-news/Una-radio-ponte-tra-le-onde--1222702.html",
+      "accessed": "2026-11-05",
+      "cite": "RSI (2020)"
+    },
+    {
+      "id": "gallone-cv",
+      "author": "Annamaria Gallone",
+      "title": "Curriculum vitae (filmografia: 'Mariscica fu la prima', documentário, 1h22)",
+      "publisher": "Apulia Film Commission",
+      "year": 2022,
+      "type": "geral",
+      "url": "https://www.apuliafilmcommission.it/wp-content/uploads/2022/11/23.-CV-Gallone-Annamaria.pdf",
+      "accessed": "2026-11-05",
+      "cite": "Gallone (CV)"
+    }
+  ],
+  "images": [
+    {
+      "id": "scalinata-1970",
+      "commons": "File:Scalinata di Trinità dei Monti, 1970 - Archivio Accademia delle Scienze Torino, Millon 66 28 352.jpg",
+      "kind": "period",
+      "depicts": "Escadaria da Praça de Espanha (Trinità dei Monti), Roma, em 1970",
+      "place": "Roma, Itália",
+      "date": "1970",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Henry A. Millon",
+      "credit": {
+        "file": "scalinata-1970.jpg",
+        "author": "Henry A. Millon",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scalinata_di_Trinit%C3%A0_dei_Monti,_1970_-_Archivio_Accademia_delle_Scienze_Torino,_Millon_66_28_352.jpg",
+        "originalDate": "1970",
+        "fetchedAt": "2026-11-05",
+        "width": 3712,
+        "height": 3775
+      }
+    },
+    {
+      "id": "sant-ignazio-1970",
+      "commons": "File:Piazza Sant'Ignazio, 1970 - Archivio Accademia delle Scienze Torino, Millon 49 18 261.jpg",
+      "kind": "period",
+      "depicts": "Praça Sant'Ignazio, Roma, em 1970",
+      "place": "Roma, Itália",
+      "date": "1970",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Henry A. Millon",
+      "credit": {
+        "file": "sant-ignazio-1970.jpg",
+        "author": "Filippo Raguzzini",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_Sant%27Ignazio,_1970_-_Archivio_Accademia_delle_Scienze_Torino,_Millon_49_18_261.jpg",
+        "originalDate": "1970",
+        "fetchedAt": "2026-11-05",
+        "width": 2963,
+        "height": 2920
+      }
+    },
+    {
+      "id": "farnese-1960",
+      "commons": "File:Palazzo Farnese interno cortile, ca. 1960 - Archivio Accademia delle Scienze Torino, Millon 48 13 198.jpg",
+      "kind": "period",
+      "depicts": "Pátio interior do Palácio Farnese, Roma, c. 1960",
+      "place": "Roma, Itália",
+      "date": "c. 1960",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Henry A. Millon",
+      "credit": {
+        "file": "farnese-1960.jpg",
+        "author": "Henry A. Millon",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Farnese_interno_cortile,_ca._1960_-_Archivio_Accademia_delle_Scienze_Torino,_Millon_48_13_198.jpg",
+        "originalDate": "circa 1960",
+        "fetchedAt": "2026-11-05",
+        "width": 2944,
+        "height": 2953
+      }
+    },
+    {
+      "id": "via-giulia-1970",
+      "commons": "File:Facciata della chiesa di Santa Caterina dei Senesi in Via Giulia, 1970 - Archivio Accademia delle Scienze Torino, Millon 66 28 376.jpg",
+      "kind": "period",
+      "depicts": "Fachada da igreja de Santa Caterina dei Senesi, Via Giulia, Roma, em 1970",
+      "place": "Roma, Itália",
+      "date": "1970",
+      "focus": {
+        "x": 50,
+        "y": 45
+      },
+      "creditAs": "Henry A. Millon",
+      "credit": {
+        "file": "via-giulia-1970.jpg",
+        "author": "Henry A. Millon",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Facciata_della_chiesa_di_Santa_Caterina_dei_Senesi_in_Via_Giulia,_1970_-_Archivio_Accademia_delle_Scienze_Torino,_Millon_66_28_376.jpg",
+        "originalDate": "1970",
+        "fetchedAt": "2026-11-05",
+        "width": 5529,
+        "height": 3692
+      }
+    },
+    {
+      "id": "ribeira-brava",
+      "commons": "File:View Ribeira Brava São Nicolau, Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Vila da Ribeira Brava, São Nicolau (foto atual)",
+      "place": "Ribeira Brava, São Nicolau",
+      "date": "2023",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "ribeira-brava.jpg",
+        "author": "Herbert wie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_Ribeira_Brava_S%C3%A3o_Nicolau,_Cabo_Verde.jpg",
+        "originalDate": "2023-02-23 11:40:05",
+        "fetchedAt": "2026-11-06",
+        "width": 2048,
+        "height": 1536
+      }
+    },
+    {
+      "id": "espargos-aeroporto",
+      "commons": "File:Espargos - airport.JPG",
+      "kind": "modern",
+      "depicts": "Avião a descolar do aeroporto do Sal, visto de Espargos (foto atual)",
+      "place": "Espargos, Sal",
+      "date": "foto atual",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "espargos-aeroporto.jpg",
+        "author": "Ladislav Luppa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Espargos_-_airport.JPG",
+        "originalDate": "2012-03-24",
+        "fetchedAt": "2026-11-06",
+        "width": 4259,
+        "height": 2739
+      }
+    },
+    {
+      "id": "ponta-do-sol",
+      "commons": "File:Ponta do Sol, Santo Antao, Cabo Verde 2017-04 --1.jpg",
+      "kind": "modern",
+      "depicts": "Ponta do Sol, Santo Antão (foto atual)",
+      "place": "Ponta do Sol, Santo Antão",
+      "date": "2017",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "ponta-do-sol.jpg",
+        "author": "Zinneke",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponta_do_Sol,_Santo_Antao,_Cabo_Verde_2017-04_--1.jpg",
+        "originalDate": "2017-04-07 15:29:38",
+        "fetchedAt": "2026-11-06",
+        "width": 5184,
+        "height": 3456
+      }
+    },
+    {
+      "id": "alitalia-dc8-1963",
+      "commons": "File:Alitalia Douglas DC-8 I-DIWF.jpg",
+      "kind": "period",
+      "depicts": "Douglas DC-8 da Alitalia em 1963 (aeroporto de Londres)",
+      "place": "Londres (avião da Alitalia, não o lugar da história)",
+      "date": "1963-03-09",
+      "focus": {
+        "x": 40,
+        "y": 50
+      },
+      "credit": {
+        "file": "alitalia-dc8-1963.jpg",
+        "author": "Michael Thorne",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alitalia_Douglas_DC-8_I-DIWF.jpg",
+        "originalDate": "1963-03-09",
+        "fetchedAt": "2026-11-06",
+        "width": 2983,
+        "height": 1867
+      }
+    },
+    {
+      "id": "milano-noite",
+      "commons": "File:Paolo Monti – Milano. Veduta notturna, 1950-1970 – BEIC IE9091905.jpg",
+      "kind": "period",
+      "depicts": "Milão à noite, entre 1950 e 1970 (Paolo Monti)",
+      "place": "Milão, Itália",
+      "date": "1950–1970",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "milano-noite.jpg",
+        "author": "Paolo Monti",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_%E2%80%93_Milano._Veduta_notturna,_1950-1970_%E2%80%93_BEIC_IE9091905.jpg",
+        "originalDate": "between 1950 and 1970",
+        "fetchedAt": "2026-11-06",
+        "width": 2000,
+        "height": 1512
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 5980,
+      "avgWatchTimeSec": 31.9,
+      "followersGained": 14,
+      "likes": 99,
+      "comments": 20,
+      "shares": 38
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 3474,
+      "reach": 2258,
+      "avgWatchTimeSec": 19.4,
+      "retention3s": 70.7,
+      "likes": 149,
+      "comments": 14,
+      "saves": 45,
+      "shares": 24,
+      "skipRate": 29.3
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 39201,
+      "avgWatchTimeSec": 34.2,
+      "followersGained": 164,
+      "likes": 1027,
+      "comments": 189,
+      "shares": 225
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 23341,
+      "reach": 17997,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 62.4,
+      "likes": 990,
+      "comments": 48,
+      "saves": 232,
+      "shares": 606,
+      "skipRate": 37.6
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 55291,
+      "avgWatchTimeSec": 33.5,
+      "followersGained": 235,
+      "likes": 1495,
+      "comments": 242,
+      "shares": 315
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 31707,
+      "reach": 23184,
+      "avgWatchTimeSec": 19.9,
+      "retention3s": 60.9,
+      "likes": 1355,
+      "comments": 65,
+      "saves": 328,
+      "shares": 789,
+      "skipRate": 39.1
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 64119,
+      "avgWatchTimeSec": 32.7,
+      "followersGained": 281,
+      "likes": 1782,
+      "comments": 284,
+      "shares": 341
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 34312,
+      "reach": 25038,
+      "avgWatchTimeSec": 19.8,
+      "retention3s": 60.1,
+      "likes": 1466,
+      "comments": 79,
+      "saves": 354,
+      "shares": 834,
+      "skipRate": 39.9
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 78572,
+      "avgWatchTimeSec": 31.9,
+      "followersGained": 342,
+      "likes": 2135,
+      "comments": 312,
+      "shares": 396
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 36470,
+      "reach": 26467,
+      "avgWatchTimeSec": 19.7,
+      "retention3s": 59.8,
+      "likes": 1548,
+      "comments": 82,
+      "saves": 373,
+      "shares": 886,
+      "skipRate": 40.2
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 81435,
+      "avgWatchTimeSec": 31.8,
+      "followersGained": 363,
+      "likes": 2207,
+      "comments": 317,
+      "shares": 409
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 36717,
+      "reach": 26507,
+      "avgWatchTimeSec": 19.7,
+      "retention3s": 59.8,
+      "likes": 1560,
+      "comments": 82,
+      "saves": 376,
+      "shares": 910,
+      "skipRate": 40.2
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 83151,
+      "avgWatchTimeSec": 31.6,
+      "followersGained": 371,
+      "likes": 2252,
+      "comments": 334,
+      "shares": 416
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 37427,
+      "reach": 27194,
+      "avgWatchTimeSec": 19.8,
+      "retention3s": 60,
+      "likes": 1596,
+      "comments": 87,
+      "saves": 380,
+      "shares": 923,
+      "skipRate": 40
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 84744,
+      "avgWatchTimeSec": 31.5,
+      "followersGained": 379,
+      "likes": 2307,
+      "comments": 337,
+      "shares": 424
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 38143,
+      "reach": 27830,
+      "avgWatchTimeSec": 19.8,
+      "retention3s": 60.2,
+      "likes": 1617,
+      "comments": 87,
+      "saves": 394,
+      "shares": 952,
+      "skipRate": 39.8
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 90808,
+      "avgWatchTimeSec": 31.2,
+      "followersGained": 411,
+      "likes": 2447,
+      "comments": 361,
+      "shares": 446
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 40521,
+      "reach": 29717,
+      "avgWatchTimeSec": 19.7,
+      "retention3s": 60.1,
+      "likes": 1701,
+      "comments": 90,
+      "saves": 419,
+      "shares": 991,
+      "skipRate": 39.9
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 91729,
+      "avgWatchTimeSec": 31.2,
+      "retention3s": 94.9,
+      "retention10s": 59.4,
+      "followersGained": 414,
+      "likes": 2472,
+      "comments": 368,
+      "shares": 447
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 40905,
+      "reach": 30185,
+      "avgWatchTimeSec": 19.7,
+      "retention3s": 60.1,
+      "likes": 1710,
+      "comments": 92,
+      "saves": 422,
+      "shares": 994,
+      "skipRate": 39.9
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 92775,
+      "avgWatchTimeSec": 31.1,
+      "retention3s": 94.9,
+      "retention10s": 59.4,
+      "followersGained": 419,
+      "likes": 2497,
+      "comments": 370,
+      "shares": 451
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 41718,
+      "reach": 30889,
+      "avgWatchTimeSec": 19.6,
+      "retention3s": 59.9,
+      "likes": 1747,
+      "comments": 94,
+      "saves": 431,
+      "shares": 1005,
+      "skipRate": 40.1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 93450,
+      "avgWatchTimeSec": 31.1,
+      "retention3s": 94.9,
+      "retention10s": 59.3,
+      "followersGained": 422,
+      "likes": 2519,
+      "comments": 371,
+      "shares": 452
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 42412,
+      "reach": 31286,
+      "avgWatchTimeSec": 19.5,
+      "retention3s": 59.9,
+      "likes": 1774,
+      "comments": 95,
+      "saves": 433,
+      "shares": 1016,
+      "skipRate": 40.1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 94225,
+      "avgWatchTimeSec": 31,
+      "retention3s": 94.9,
+      "retention10s": 59.3,
+      "followersGained": 425,
+      "likes": 2539,
+      "comments": 375,
+      "shares": 457
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 42909,
+      "reach": 31748,
+      "avgWatchTimeSec": 19.5,
+      "retention3s": 59.9,
+      "likes": 1792,
+      "comments": 95,
+      "saves": 437,
+      "shares": 1024,
+      "skipRate": 40.1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 94592,
+      "avgWatchTimeSec": 31.1,
+      "retention3s": 94.9,
+      "retention10s": 59.3,
+      "followersGained": 427,
+      "likes": 2550,
+      "comments": 375,
+      "shares": 458
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 43124,
+      "reach": 31967,
+      "avgWatchTimeSec": 19.4,
+      "retention3s": 59.9,
+      "likes": 1797,
+      "comments": 95,
+      "saves": 438,
+      "shares": 1026,
+      "skipRate": 40.1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 95813,
+      "avgWatchTimeSec": 31,
+      "retention3s": 94.9,
+      "retention10s": 59.3,
+      "followersGained": 439,
+      "likes": 2579,
+      "comments": 376,
+      "shares": 459
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 44121,
+      "reach": 32634,
+      "avgWatchTimeSec": 19.5,
+      "retention3s": 59.9,
+      "likes": 1840,
+      "comments": 98,
+      "saves": 449,
+      "shares": 1042,
+      "skipRate": 40.1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 96867,
+      "avgWatchTimeSec": 31,
+      "retention3s": 94.9,
+      "retention10s": 59.4,
+      "followersGained": 444,
+      "likes": 2606,
+      "comments": 378,
+      "shares": 463
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 44737,
+      "reach": 32982,
+      "avgWatchTimeSec": 19.4,
+      "retention3s": 59.9,
+      "likes": 1861,
+      "comments": 101,
+      "saves": 457,
+      "shares": 1047,
+      "skipRate": 40.1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 97303,
+      "avgWatchTimeSec": 31,
+      "retention3s": 94.9,
+      "retention10s": 59.3,
+      "followersGained": 446,
+      "likes": 2617,
+      "comments": 381,
+      "shares": 464
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 45026,
+      "reach": 33133,
+      "avgWatchTimeSec": 19.4,
+      "retention3s": 59.9,
+      "likes": 1875,
+      "comments": 101,
+      "saves": 466,
+      "shares": 1051,
+      "skipRate": 40.1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 97573,
+      "avgWatchTimeSec": 31,
+      "retention3s": 94.9,
+      "retention10s": 59.3,
+      "followersGained": 447,
+      "likes": 2621,
+      "comments": 381,
+      "shares": 465
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 45278,
+      "reach": 33300,
+      "avgWatchTimeSec": 19.4,
+      "retention3s": 59.9,
+      "likes": 1885,
+      "comments": 101,
+      "saves": 467,
+      "shares": 1053,
+      "skipRate": 40.1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 97708,
+      "avgWatchTimeSec": 31,
+      "retention3s": 94.9,
+      "retention10s": 59.2,
+      "followersGained": 447,
+      "likes": 2622,
+      "comments": 381,
+      "shares": 465
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 45447,
+      "reach": 33416,
+      "avgWatchTimeSec": 19.4,
+      "retention3s": 59.9,
+      "likes": 1888,
+      "comments": 104,
+      "saves": 473,
+      "shares": 1059,
+      "skipRate": 40.1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 97874,
+      "avgWatchTimeSec": 31,
+      "retention3s": 94.9,
+      "retention10s": 59.2,
+      "followersGained": 447,
+      "likes": 2623,
+      "comments": 382,
+      "shares": 465
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 45608,
+      "reach": 33473,
+      "avgWatchTimeSec": 19.4,
+      "retention3s": 59.9,
+      "likes": 1892,
+      "comments": 104,
+      "saves": 471,
+      "shares": 1060,
+      "skipRate": 40.1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 97912,
+      "avgWatchTimeSec": 30.9,
+      "retention3s": 94.9,
+      "retention10s": 59.2,
+      "followersGained": 447,
+      "likes": 2623,
+      "comments": 382,
+      "shares": 465
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 45641,
+      "reach": 33502,
+      "avgWatchTimeSec": 19.4,
+      "retention3s": 59.8,
+      "likes": 1894,
+      "comments": 104,
+      "saves": 471,
+      "shares": 1060,
+      "skipRate": 40.2
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 98186,
+      "avgWatchTimeSec": 30.9,
+      "retention3s": 94.8,
+      "retention10s": 59.2,
+      "followersGained": 447,
+      "likes": 2627,
+      "comments": 383,
+      "shares": 465
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 46039,
+      "reach": 33677,
+      "avgWatchTimeSec": 19.4,
+      "retention3s": 59.8,
+      "likes": 1910,
+      "comments": 104,
+      "saves": 476,
+      "shares": 1065,
+      "skipRate": 40.2
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 98218,
+      "avgWatchTimeSec": 30.9,
+      "retention3s": 94.8,
+      "retention10s": 59.2,
+      "followersGained": 447,
+      "likes": 2627,
+      "comments": 383,
+      "shares": 465
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 46085,
+      "reach": 33748,
+      "avgWatchTimeSec": 19.4,
+      "retention3s": 59.8,
+      "likes": 1913,
+      "comments": 104,
+      "saves": 476,
+      "shares": 1067,
+      "skipRate": 40.2
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4509829612615812",
+      "kind": "reel",
+      "views": 99188,
+      "avgWatchTimeSec": 30.8,
+      "retention3s": 94.8,
+      "retention10s": 59.1,
+      "followersGained": 449,
+      "likes": 2641,
+      "comments": 383,
+      "shares": 467
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17943711690389200",
+      "kind": "reel",
+      "views": 46487,
+      "reach": 34100,
+      "avgWatchTimeSec": 19.3,
+      "retention3s": 59.8,
+      "likes": 1920,
+      "comments": 104,
+      "saves": 476,
+      "shares": 1070,
+      "skipRate": 40.2
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "3Wn4QUt03Fs",
+      "permalink": "https://www.youtube.com/shorts/3Wn4QUt03Fs",
+      "publishedAt": "2026-11-17T13:59:47.942Z"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "4509829612615812",
+      "permalink": "https://www.facebook.com/reel/4509829612615812/",
+      "publishedAt": "2026-11-09T11:00:32+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "17943711690389200",
+      "permalink": "https://www.instagram.com/reel/DfhLMhelLHh/",
+      "publishedAt": "2026-11-09T11:01:14+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Emigrason d'Kabu Verdi pa Itália komesá kuaze só ku MDJER! Dzd'fim d'anos 50 y komese d'anos 60, mil d'kabuverdiana bai pa Roma pa trabadjá komo empregada doméstika na kaza d'família rika. Es storia tem dôs kadeia. Na São Nicolau, frade kapuchinho italiano ki tava na ilha ta arranjava pa kes rapariga emprego, dokumento y pasajen paga; un d'es frade ta kontá ma mandá primêr rapariga na 1963. Na Sal, kadeia komesá ku pilote d'Alitalia ki ta fazia skala na ilha: un kamareira d'un hotel d'Sal, Maria Francisca, 'Marichica', natural d'Santo Antão, aseitá konvite d'un komandante pa bai trabadjá na kaza d'el na Roma, y dpos arranjá emprego pa otas rapariga; un dokumentáriu ta txomá-l 'a primeira'. Muitas tinha 16 a 20 ano. Ta vivia na kaza d'patrãu, dia y noite, y ta dxá fidje na Kabu Verdi ku família, ta mandá dinher y enkomenda pa kaza, ku sonhu d'konstruí un kaza na ilhas. Na anos 70 dja era mil: un studu ta falá na 3400 na Itália na 1972; un jornal italiano skrevê ma só na 1975 rejistá 6 mil txegada na Roma. Muitas trabadjá explorada. Na fim d'anos 80, más d'90% d'komunidade inda era mdjer, y na 2022 inda era 2416 mdjer pa 1278 omi. Dpos d'Roma, kes kadeia levá mdjer pa Nápoles, Palermo, Milão, Génova, Turim y Bolonha.",
+    "pt": "A emigração de Cabo Verde para Itália começou quase só com mulheres!\nDesde o fim dos anos 1950 e o início dos anos 1960, milhares de cabo-verdianas partiram para Roma para trabalhar como empregadas domésticas nas casas de famílias ricas. A história tem duas cadeias. Em São Nicolau, frades capuchinhos italianos que viviam na ilha arranjavam às jovens emprego, documentos e passagem paga; um desses frades conta que mandou a primeira rapariga em 1963. No Sal, a cadeia começou com os pilotos da Alitalia que faziam escala na ilha: uma camareira de um hotel do Sal, Maria Francisca, 'Marichica', natural de Santo Antão, aceitou o convite de um comandante para ir trabalhar em casa dele em Roma, e depois arranjou emprego a outras raparigas; um documentário chama-lhe 'a primeira'.\nMuitas tinham 16 a 20 anos. Viviam na casa dos patrões, dia e noite, e deixavam os filhos em Cabo Verde com a família, a mandar dinheiro e encomendas para casa, com o sonho de construir uma casa nas ilhas. Nos anos 1970 já eram milhares: um estudo fala em 3400 em Itália em 1972; um jornal italiano escrevia que só em 1975 se registaram 6 mil chegadas a Roma. Muitas trabalharam em condições de exploração. No fim dos anos 1980, mais de 90% da comunidade ainda eram mulheres, e em 2022 ainda eram 2416 mulheres para 1278 homens. Depois de Roma, as cadeias levaram mulheres para Nápoles, Palermo, Milão, Génova, Turim e Bolonha.",
+    "local": "L'emigrazione da Capo Verde all'Italia è cominciata quasi solo con donne. Dal 1963, frati cappuccini dell'isola di São Nicolau trovavano alle ragazze lavoro, documenti e biglietto pagato. Sull'isola di Sal, piloti dell'Alitalia portarono ragazze a lavorare nelle loro case a Roma. Molte avevano 16-20 anni e vivevano in casa dei datori di lavoro, lontane dai figli. Alla fine degli anni '80, più del 90% della comunità erano donne.",
+    "invite": {
+      "kea": "Bô tem mãe, tia o avó ki foi pa Itália? Kem ki lembrá d'kes karta, d'kes mala, d'kes fotografia d'Roma? Kem ki trabadjá la, kem ki tem memória o fotografia d'kes anos: partilhá na komentáriu!",
+      "pt": "Tens uma mãe, uma tia ou uma avó que foi para Itália? Quem se lembra das cartas, das malas, das fotografias de Roma? Quem lá trabalhou, quem tem memórias ou fotografias desses anos: partilhem nos comentários!"
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Es emigrason nasê d'pobreza y d'abandonu kolonial; nu ta kontá-l sen gabá ningen.",
+    "pt": "Esta emigração nasceu da pobreza e do abandono colonial; contamo-la sem elogiar ninguém.",
+    "en": "This emigration was born of poverty and colonial neglect; we tell it praising no one."
+  }
+}

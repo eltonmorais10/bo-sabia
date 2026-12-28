@@ -1,0 +1,64 @@
+{
+  "planItem": "p20261212",
+  "style": "lista",
+  "slides": [
+    {
+      "image": "mogador",
+      "kicker": "Apelidos judeus de Cabo Verde · século XIX",
+      "text": "*Benoliel* veio de *RABAT*, *Brigham* de *MOGADOR*, *Auday* de *TÂNGER*!",
+      "big": true
+    },
+    {
+      "image": "ponta-do-sol-2024",
+      "kicker": "Seis apelidos, seis caminhos",
+      "text": "Cada apelido judeu de Cabo Verde tem uma *cidade de origem*. E *onde* ficou cada família? *Desliza →*",
+      "big": true
+    },
+    {
+      "image": "sal-rei-1888",
+      "kicker": "Benoliel · Rabat → Boa Vista",
+      "text": "*Esther e Abraham Benoliel* eram naturais de *Rabat*, em Marrocos. Fixaram-se na *Boa Vista*."
+    },
+    {
+      "image": "mogador",
+      "kicker": "Brigham · Mogador → Santo Antão",
+      "text": "*Joseph Brigham*, 'hebreu, natural de *Mogador*', viveu em *Santo Antão*. Morreu em *1907* e foi sepultado na *Penha de França*."
+    },
+    {
+      "image": "tanger",
+      "kicker": "Auday · Tânger → Santo Antão",
+      "text": "Os *Auday* vieram de *Tânger* para *Santo Antão*. Em *1894*, *Marcos Auday*, 'natural de Tânger', tratou da morte de *Salomão Auday*, sepultado na *Ponta do Sol*."
+    },
+    {
+      "image": "praya-1884",
+      "kicker": "Benrós · Tânger → Santiago → Santo Antão",
+      "text": "Os *Benrós* vieram de *Tânger*. Chegaram primeiro à ilha de *Santiago* e depois fixaram-se em *Santo Antão*, onde *Isaac Benros* está sepultado na *Penha de França*."
+    },
+    {
+      "image": "assomada-2011",
+      "kicker": "Benchimol · Santa Catarina",
+      "text": "*Hillel Benchimol* nunca casou e foi enterrado na *sua própria terra*, em *Santa Catarina*, fora de qualquer cemitério. Veio de *Oran* (Argélia) ou de *Marrocos*, e morreu em *1902* ou *1903*: as fontes divergem."
+    },
+    {
+      "image": "cemiterio-ponta-do-sol",
+      "kicker": "Pinto · Santo Antão",
+      "text": "*Isaac Pinto* ficou em *Santo Antão* e está sepultado no cemitério judaico da *Ponta do Sol*. Nasceu em *Tânger* ou em *Gibraltar*? As fontes não concordam."
+    },
+    {
+      "kicker": "Resumo",
+      "text": "*Benoliel*: Rabat, Boa Vista. *Brigham*: Mogador, Santo Antão. *Auday*: Tânger, Santo Antão. *Benrós*: Tânger, Santiago e Santo Antão. *Benchimol*: Santa Catarina. *Pinto*: Santo Antão.",
+      "summary": true
+    },
+    {
+      "image": "ponta-do-sol-2024",
+      "kicker": "E tu?",
+      "text": "O teu *apelido* está aqui? De que *ilha* é a tua família? Partilha fotografias de *lápides* ou dos teus *avós*.",
+      "question": "Conta-nos nos comentários!"
+    }
+  ],
+  "question": {
+    "kea": "Bô apelidu sta li? Di kal ilha bô família é? Kontá-nu na komentáriu, i partilhá fotografia di lápide o di bô avôs!",
+    "pt": "O teu apelido está aqui? De que ilha é a tua família? Conta-nos nos comentários e partilha fotografias de lápides ou dos teus avós!",
+    "en": "Is your surname here? Which island is your family from? Tell us in the comments and share photos of tombstones or of your grandparents!"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "planItem": "p20261110",
+  "slides": [
+    {
+      "image": "porto-barcos",
+      "kicker": "Burela, Galiza",
+      "text": "Numa vila de pescadores da Galiza, *uma em cada dez pessoas* tem raízes em Cabo Verde!",
+      "big": true
+    },
+    {
+      "image": "porto-mosquito",
+      "kicker": "1978",
+      "text": "Os primeiros cabo-verdianos chegaram a Burela em *1978*. Um deles, o pai de Manuel Mendes, veio da *ilha de Santiago* para construir a fábrica da *Alúmina*."
+    },
+    {
+      "image": "fabrica-sancibrao",
+      "kicker": "Da fábrica ao mar",
+      "text": "Quando as obras da fábrica de San Cibrao acabaram, alguns ficaram em Burela e foram para a *pesca de altura*. O pai de Manuel *gostou do mar* e acabou na pesca."
+    },
+    {
+      "image": "barcos-burela",
+      "kicker": "Hoje",
+      "text": "Burela tem cerca de *10 mil habitantes*, e perto de *10%* são de origem cabo-verdiana, segundo a imprensa espanhola."
+    },
+    {
+      "image": "porto-2015",
+      "kicker": "Batuko Tabanka",
+      "text": "Também chegou o *batuko*: as Batuko Tabanka, mulheres cabo-verdianas de Burela, com Antonina Semedo, foram nomeadas *Mestras da Memória* pelos escritores galegos em 2020.",
+      "question": "Tens família em Burela ou na Galiza? Partilha memórias e fotografias!"
+    }
+  ],
+  "question": {
+    "kea": "Bô tem família na Burela? Kem ki foi d'primêrs, kem ki tem fotografia d'kes anos? Kontá-nu!",
+    "pt": "Tens família em Burela? Quem foi dos primeiros, quem tem fotografias desses anos? Conta-nos!",
+    "en": "Family in Burela? Who came first, who has photos from those years? Tell us!"
+  }
+}

@@ -1,0 +1,1072 @@
+{
+  "slug": "seminario-sao-nicolau-1866",
+  "title": "Quiz: em que ilha nasceu a primeira escola secundária de Cabo Verde (1866)?",
+  "status": "draft",
+  "event": {
+    "date": "1866-09-03",
+    "place": "Ribeira Brava, São Nicolau, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Quiz! Primer skola sekundária d'Kabu Verdi ka nasê na Praia nen na Mindelo: na kal ilha ki foi? 🇨🇻\n\n🇨🇻\nA) Santo Antão · B) São Nicolau · C) Fogo. Pasá pa bô odja resposta! Seminário-Liceu foi kriód na 1866 y fitxód na 1917, kantu liceu pasá pa Mindelo.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nQuiz! A primeira escola secundária de Cabo Verde não nasceu na Praia nem no Mindelo: em que ilha foi? A) Santo Antão · B) São Nicolau · C) Fogo. Passa os slides para ver a resposta! O Seminário-Liceu foi criado em 1866 e fechado em 1917, quando o liceu passou para o Mindelo."
+    },
+    "en": {
+      "text": "🇬🇧\nQuiz! Cape Verde's first secondary school was born neither in Praia nor in Mindelo: on which island? A) Santo Antão · B) São Nicolau · C) Fogo. Swipe for the answer! The Seminary-Lyceum was created in 1866 and closed in 1917, when the lyceum moved to Mindelo."
+    }
+  },
+  "question": {
+    "kea": "Algen d'bo família studá o dá aula na Seminário d'São Nicolau? Partilhá memória ku fotografia.",
+    "pt": "Alguém da tua família estudou ou deu aulas no Seminário de São Nicolau? Partilha memórias e fotografias.",
+    "en": "Did anyone in your family study or teach at the São Nicolau Seminary? Share memories and photos."
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "SaoNicolau",
+    "Quiz"
+  ],
+  "facts": [
+    {
+      "claim": "O Seminário-Liceu de São Nicolau foi criado por decreto de 3 de setembro de 1866.",
+      "sources": [
+        "viaspiritus",
+        "expresso-i",
+        "expresso-ii",
+        "santiagomag"
+      ]
+    },
+    {
+      "claim": "O seminário ficava na vila da Ribeira Brava, em São Nicolau.",
+      "sources": [
+        "vatican",
+        "expresso-i",
+        "lusa-2022",
+        "lusa-2025"
+      ]
+    },
+    {
+      "claim": "Até 1917, o ensino de 'segundo grau' (secundário) em Cabo Verde estava a cargo do seminário; a Lusa chama-lhe 'o primeiro liceu de Cabo Verde'.",
+      "sources": [
+        "anacao",
+        "lusa-2025",
+        "vatican"
+      ],
+      "notes": "Cuidado: A Nação também chama ao Liceu Nacional de 1917 'a primeira escola secundária deste arquipélago' e regista um Liceu Nacional da Praia em 1846, 'mas por pouco tempo'. O quiz diz 'primeira escola secundária' (a que durou) e o slide de resposta esclarece que o primeiro liceu público só abriu em 1917. A rever pelo Elton."
+    },
+    {
+      "claim": "O seminário formava padres, mas também recebia alunos 'destinados à vida civil', numa secção que funcionava como liceu.",
+      "sources": [
+        "viaspiritus",
+        "anacao",
+        "expresso-i",
+        "vatican",
+        "santiagomag"
+      ],
+      "detail": true
+    },
+    {
+      "claim": "O poeta José Lopes, nascido na Ribeira Brava em 1872, foi aluno do Seminário-Liceu.",
+      "sources": [
+        "fcsh",
+        "cvmusica",
+        "expresso-i"
+      ],
+      "notes": "A ficha do CHAM dá 15 de janeiro de 1872; o Cabo Verde & Its Music dá 1872-1962. O título da ficha diz '1871-1962', mas o corpo diz 1872: no post fica só 'nascido na Ribeira Brava'. 'Cinco anos lá passei' (verso citado no Expresso I) só tem 1 fonte e fica fora.",
+      "detail": true
+    },
+    {
+      "claim": "O seminário foi extinto pela Lei n.º 701, de 13 de junho de 1917.",
+      "sources": [
+        "viaspiritus",
+        "anacao",
+        "expresso-2017",
+        "expresso-ii"
+      ]
+    },
+    {
+      "claim": "O Liceu Nacional de Cabo Verde, criado em substituição do seminário, foi inaugurado no Mindelo a 19 de novembro de 1917.",
+      "sources": [
+        "anacao",
+        "expresso-2017",
+        "expresso-i",
+        "lusa-2017"
+      ]
+    },
+    {
+      "claim": "Em 1931 o edifício do antigo seminário serviu de presídio a deportados políticos vindos da Madeira.",
+      "sources": [
+        "lusa-2022",
+        "lusa-2025",
+        "expresso-ii"
+      ],
+      "notes": "As duas datas (1931; 1931 até final de 1932) e a origem madeirense vêm de dois artigos da Lusa (2022 e 2025). O Expresso das Ilhas (II) confirma o uso como 'presídio de deportados' antes de 1933, sem data. A ligação ao campo do Tarrafal (Santiago) só está na Lusa 2022 e fica fora.",
+      "detail": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "viaspiritus",
+      "author": "Vítor Rosa",
+      "title": "Cónego António Manuel da Costa Teixeira (1866-1919): um racionalista cristão e a transformação social",
+      "publisher": "Via Spiritus, n.º 29, Universidade do Porto",
+      "year": 2022,
+      "type": "académica",
+      "url": "https://ojs.letras.up.pt/index.php/vsp/article/download/12909/11776/45651",
+      "accessed": "2026-11-02",
+      "cite": "Vítor Rosa, Via Spiritus 29 (2022)"
+    },
+    {
+      "id": "anacao",
+      "author": "José Vicente Lopes",
+      "title": "A força de uma ideia (caderno 100 anos do Liceu Gil Eanes, A Nação n.º 533)",
+      "publisher": "A Nação",
+      "year": 2017,
+      "type": "imprensa",
+      "url": "https://www.anacao.cv//wp-content/uploads/2020/09/533-16112017-Caderno_Liceu-Gil-Eanes.pdf",
+      "accessed": "2026-11-02",
+      "cite": "A Nação, caderno 100 anos do Liceu (2017)"
+    },
+    {
+      "id": "expresso-i",
+      "author": "Adriana Carvalho",
+      "title": "O Seminário-Liceu foi criado há 160 anos (I): uma visita guiada pelo Poeta José Lopes",
+      "publisher": "Expresso das Ilhas (opinião)",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/opiniao/2026/09/07/o-seminario-liceu-foi-criado-ha-160-anos-i-uma-visita-guiada-pelo-poeta-jose-lopes/104458",
+      "accessed": "2026-11-02",
+      "cite": "Adriana Carvalho, Expresso das Ilhas (7/9/2026)"
+    },
+    {
+      "id": "expresso-ii",
+      "author": "Adriana Carvalho",
+      "title": "O Seminário-Liceu foi criado há 160 anos (II)",
+      "publisher": "Expresso das Ilhas (opinião)",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/opiniao/2026/09/14/o-seminario-liceu-foi-criado-ha-160-anos/104587",
+      "accessed": "2026-11-02",
+      "cite": "Adriana Carvalho, Expresso das Ilhas (14/9/2026)"
+    },
+    {
+      "id": "expresso-2017",
+      "author": "Expresso das Ilhas",
+      "title": "Esquina do Tempo: 100 Anos do Liceu em Cabo Verde",
+      "publisher": "Expresso das Ilhas",
+      "year": 2017,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2017/06/20/esquina-do-tempo-100-anos-do-liceu-em-cabo-verde/53617",
+      "accessed": "2026-11-02",
+      "cite": "Expresso das Ilhas (20/6/2017)"
+    },
+    {
+      "id": "lusa-2025",
+      "author": "Lusa",
+      "title": "Primeiro liceu de Cabo Verde guarda legado à espera de requalificação",
+      "publisher": "SAPO / Lusa",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://sapo.pt/artigo/primeiro-liceu-de-cabo-verde-guarda-legado-a-espera-de-requalificacao-6866e64bf1d62fd0b2432dc5",
+      "accessed": "2026-11-02",
+      "cite": "Lusa (14/6/2025)"
+    },
+    {
+      "id": "lusa-2022",
+      "author": "Lusa",
+      "title": "Primeiro campo de concentração em Cabo Verde que recebeu 400 deportados da Madeira à espera de ser museu",
+      "publisher": "DNoticias.pt / Lusa",
+      "year": 2022,
+      "type": "imprensa",
+      "url": "https://www.dnoticias.pt/2022/10/3/330399-primeiro-campo-de-concentracao-em-cabo-verde-que-recebeu-400-deportados-da-madeira-a-espera-de-ser-museu/",
+      "accessed": "2026-11-02",
+      "cite": "Lusa / DNoticias (3/10/2022)"
+    },
+    {
+      "id": "lusa-2017",
+      "author": "Lusa",
+      "title": "Liceu de São Vicente, o 'viveiro da inteligência' cabo-verdiana faz 100 anos",
+      "publisher": "Diário de Notícias / Lusa",
+      "year": 2017,
+      "type": "imprensa",
+      "url": "https://www.dn.pt/lusa/liceu-de-sao-vicente-o-viveiro-da-inteligencia-cabo-verdiana-faz-100-anos-8920869.html",
+      "accessed": "2026-11-02",
+      "cite": "Lusa / DN (16/11/2017)"
+    },
+    {
+      "id": "vatican",
+      "author": "Rádio Nova de Maria, Cabo Verde",
+      "title": "Ministro Caboverdiano da Educação visita São Nicolau",
+      "publisher": "Vatican News",
+      "year": 2022,
+      "type": "imprensa",
+      "url": "https://www.vaticannews.va/pt/africa/news/2022-03/ministro-caboverdiano-da-educacao-visita-sao-nicolau.html",
+      "accessed": "2026-11-02",
+      "cite": "Vatican News (15/3/2022)"
+    },
+    {
+      "id": "fcsh",
+      "author": "Grupo Internacional de Estudos da Imprensa Periódica Colonial (CHAM / NOVA FCSH)",
+      "title": "Silva, José Lopes da, 1871-1962",
+      "publisher": "Exposição Imprensa Colonial, NOVA FCSH",
+      "type": "académica",
+      "url": "https://expoimprensacolonial.fcsh.unl.pt/node/950",
+      "accessed": "2026-11-02",
+      "cite": "CHAM / NOVA FCSH, 'Silva, José Lopes da'"
+    },
+    {
+      "id": "cvmusica",
+      "author": "Cabo Verde & Its Music, A Virtual Museum",
+      "title": "Cape Verdean musical educators",
+      "publisher": "caboverdeamusica.online",
+      "year": 2023,
+      "type": "geral",
+      "url": "https://eng.caboverdeamusica.online/?p=2331",
+      "accessed": "2026-11-02",
+      "cite": "Cabo Verde & Its Music (2023)"
+    },
+    {
+      "id": "santiagomag",
+      "author": "Santiago Magazine (colunista)",
+      "title": "A Diocese de Cabo Verde, apesar dos aspetos negativos ligados à colonização, permitiu o desenvolvimento do ensino e da cultura",
+      "publisher": "Santiago Magazine",
+      "type": "imprensa",
+      "url": "https://santiagomagazine.cv/colunista/a-diocese-de-cabo-verde-apesar-dos-aspetos-negativos-ligados-a-colonizacao-permitiu-o-desenvolvimento-do-ensino-e-da-cultura",
+      "accessed": "2026-11-02",
+      "cite": "Santiago Magazine (coluna)"
+    }
+  ],
+  "images": [
+    {
+      "id": "vista",
+      "commons": "File:View Ribeira Brava São Nicolau, Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Panorâmica da vila da Ribeira Brava, São Nicolau (foto atual)",
+      "place": "Ribeira Brava, São Nicolau",
+      "date": "2023",
+      "focus": {
+        "x": 50,
+        "y": 55
+      },
+      "credit": {
+        "file": "vista.jpg",
+        "author": "Herbert wie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_Ribeira_Brava_S%C3%A3o_Nicolau,_Cabo_Verde.jpg",
+        "originalDate": "2023-02-23 11:40:05",
+        "fetchedAt": "2026-11-02",
+        "width": 2048,
+        "height": 1536
+      }
+    },
+    {
+      "id": "praca",
+      "commons": "File:Plaza Ribeira Brava.JPG",
+      "kind": "modern",
+      "depicts": "Praça da Ribeira Brava, São Nicolau (foto atual)",
+      "place": "Ribeira Brava, São Nicolau",
+      "date": "2012",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "praca.jpg",
+        "author": "Cuenqui",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_Ribeira_Brava.JPG",
+        "originalDate": "2012-11-15 07:17:22",
+        "fetchedAt": "2026-11-02",
+        "width": 2816,
+        "height": 2112
+      }
+    },
+    {
+      "id": "seminario",
+      "commons": "File:Seminary Ribeira Brava São Nicolau, Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Edifício do antigo Seminário-Liceu, Ribeira Brava, São Nicolau (foto atual; identificação segundo a descrição do Commons)",
+      "place": "Ribeira Brava, São Nicolau",
+      "date": "2023",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "seminario.jpg",
+        "author": "Herbert wie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seminary_Ribeira_Brava_S%C3%A3o_Nicolau,_Cabo_Verde.jpg",
+        "originalDate": "2023-02-24 11:34:36",
+        "fetchedAt": "2026-11-02",
+        "width": 2048,
+        "height": 1536
+      }
+    },
+    {
+      "id": "centro",
+      "commons": "File:Center Ribeira Brava São Nicolau, Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Centro histórico da Ribeira Brava, São Nicolau (foto atual)",
+      "place": "Ribeira Brava, São Nicolau",
+      "date": "2023",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "centro.jpg",
+        "author": "Herbert wie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Center_Ribeira_Brava_S%C3%A3o_Nicolau,_Cabo_Verde.jpg",
+        "originalDate": "2023-02-23 13:09:28",
+        "fetchedAt": "2026-11-02",
+        "width": 2048,
+        "height": 1536
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Primer skola sekundária d'Kabu Verdi ka nasê na Praia nen na Mindelo: el nasê na Ribeira Brava, na São Nicolau. Resposta: B, São Nicolau. Seminário-Liceu foi kriód pa dekretu d'3 d'setembru d'1866, pa formá padre, mas el tinha tanbê alunu 'destinód pa vida sivil', un parti ki ta funsioná kemá liceu. Poeta José Lopes, d'Ribeira Brava, studá la. Na 13 d'junhu d'1917, Lei n.º 701 fitxá seminário y kriá Liceu Nasional d'Kabu Verdi, ki abrí na Mindelo na 19 d'novembru d'kel anu. Y na 1931 kel prédiu d'seminário sirvi d'prizãu pa deportód polítiku ki ben d'Madeira.",
+    "pt": "A primeira escola secundária de Cabo Verde não nasceu na Praia nem no Mindelo: nasceu na Ribeira Brava, em São Nicolau. Resposta: B, São Nicolau. O Seminário-Liceu foi criado por decreto de 3 de setembro de 1866 para formar padres, mas tinha também alunos 'destinados à vida civil', numa secção que funcionava como liceu. O poeta José Lopes, da Ribeira Brava, estudou lá. A 13 de junho de 1917, a Lei n.º 701 fechou o seminário e criou o Liceu Nacional de Cabo Verde, inaugurado no Mindelo a 19 de novembro desse ano. E em 1931 o edifício do seminário serviu de presídio a deportados políticos vindos da Madeira.",
+    "invite": {
+      "kea": "Bo asertá? Algen d'bo família studá na Seminário d'São Nicolau, o foi profesor la? Bo tem fotografia antigu d'Ribeira Brava o d'kel prédiu? Partilhá ku nos na komentáriu.",
+      "pt": "Acertaste? Alguém da tua família estudou no Seminário de São Nicolau, ou foi lá professor? Tens fotografias antigas da Ribeira Brava ou do edifício? Partilha connosco nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Seminário nasê na ténpu kolonial y se prédiu sirvi d'prizãu polítika na ditadura: nu ta kontá es stória sem elojiá kes rejime.",
+    "pt": "O seminário nasceu no tempo colonial e o seu edifício serviu de prisão política à ditadura: contamos esta história sem elogiar esses regimes.",
+    "en": "The seminary was born in colonial times and its building later served as a political prison under the dictatorship: we tell this story without praising those regimes."
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 212,
+      "reach": 127,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 178,
+      "reach": 74,
+      "followersGained": 0,
+      "likes": 5,
+      "comments": 2,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 283,
+      "reach": 159,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 231,
+      "reach": 102,
+      "followersGained": 0,
+      "likes": 7,
+      "comments": 2,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 308,
+      "reach": 171,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 253,
+      "reach": 117,
+      "followersGained": 0,
+      "likes": 7,
+      "comments": 2,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 346,
+      "reach": 187,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 366,
+      "reach": 172,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 3,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 353,
+      "reach": 191,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 536,
+      "reach": 259,
+      "followersGained": 0,
+      "likes": 17,
+      "comments": 4,
+      "saves": 3,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 356,
+      "reach": 192,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 674,
+      "reach": 327,
+      "followersGained": 0,
+      "likes": 23,
+      "comments": 5,
+      "saves": 3,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 360,
+      "reach": 194,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 776,
+      "reach": 366,
+      "followersGained": 0,
+      "likes": 29,
+      "comments": 13,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 370,
+      "reach": 202,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 836,
+      "reach": 398,
+      "followersGained": 0,
+      "likes": 30,
+      "comments": 13,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 374,
+      "reach": 203,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 876,
+      "reach": 414,
+      "followersGained": 0,
+      "likes": 32,
+      "comments": 13,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 377,
+      "reach": 205,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 926,
+      "reach": 429,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 14,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 377,
+      "reach": 205,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 926,
+      "reach": 429,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 14,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 391,
+      "reach": 208,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 926,
+      "reach": 429,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 14,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 393,
+      "reach": 209,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 926,
+      "reach": 429,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 395,
+      "reach": 210,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 926,
+      "reach": 429,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 397,
+      "reach": 212,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 926,
+      "reach": 429,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 397,
+      "reach": 212,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 926,
+      "reach": 429,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 399,
+      "reach": 213,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 926,
+      "reach": 429,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 399,
+      "reach": 213,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 927,
+      "reach": 430,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 400,
+      "reach": 214,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 927,
+      "reach": 430,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 401,
+      "reach": 215,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 929,
+      "reach": 431,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 401,
+      "reach": 215,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 929,
+      "reach": 431,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 401,
+      "reach": 215,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 931,
+      "reach": 433,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 401,
+      "reach": 215,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 931,
+      "reach": 433,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 403,
+      "reach": 216,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 931,
+      "reach": 433,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 403,
+      "reach": 216,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 933,
+      "reach": 434,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 403,
+      "reach": 216,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 933,
+      "reach": 434,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122114644257510288",
+      "kind": "carousel",
+      "views": 404,
+      "reach": 217,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18501479032097376",
+      "kind": "carousel",
+      "views": 935,
+      "reach": 434,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 15,
+      "saves": 3,
+      "shares": 2
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122114644257510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122114644257510288",
+      "publishedAt": "2026-11-04T10:00:05+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18501479032097376",
+      "permalink": "https://www.instagram.com/p/DfUMVUsAaE1/",
+      "publishedAt": "2026-11-04T10:00:30+0000"
+    }
+  ]
+}

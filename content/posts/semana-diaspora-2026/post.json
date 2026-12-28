@@ -1,0 +1,1295 @@
+{
+  "slug": "semana-diaspora-2026",
+  "title": "Semana da Diáspora: 7 dias, 7 paragens (9 a 15 de novembro de 2026)",
+  "status": "draft",
+  "event": {
+    "date": "2026-11-08",
+    "place": "Cabo Verde e a diáspora"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] Há MAIS cabo-verdianos fora do que nas ilhas!",
+      "image": "katendrecht-1948",
+      "screenText": "Há MAIS cabo-verdianos fora do que nas ilhas!"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[amazed] Um milhão e meio fora e só QUINHENTOS mil nas ilhas: um em cada QUATRO!",
+        "image": "dakar-1929",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "QUATRO",
+            "text": "1 em cada 4"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "Em mais de QUARENTA países, e só agora o INE os conta!",
+        "image": "roma-1970",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "counter",
+            "at": "QUARENTA",
+            "to": 40,
+            "suffix": "+ países"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "[enthusiastic] Nos próximos dias, o Bô Sabia vai explorar a diáspora: SETE paragens: a SEMANA DA DIÁSPORA!",
+        "image": "dakar-1929",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "route",
+            "at": "SETE",
+            "route": "diaspora-2026",
+            "to": "buenos-aires",
+            "from": "praia"
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "text": "Roterdão tem uma praça com nome em CRIOULO: a Pracinha d'Quebrôd, dos bolsos vazios!",
+        "image": "katendrecht-1948",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "Roterdão",
+            "label": "Roterdão"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "[excited] E numa vila de pescadores em ESPANHA, uma em cada DEZ pessoas tem raízes em Cabo Verde! Qual? Terça-feira!",
+        "image": "burela-porto",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "DEZ",
+            "text": "1 em cada 10"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta onde vive a tua família e quem se lembra da partida!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Tem MÁS kabuverdianu fora d'Kabu Verdi di ki na ilha!\n\n🇨🇻\nGoverno ta stimá 1,5 milhãu d'kabuverdianu y desendent fora y só 500 mil na ilha: un en kada kuatu! D'9 té 15 d'novembru, Semana d'Diáspora: 7 parada, d'Roma té Dakar, y un vila na Spanha undê un en kada dez tem raiz na Kabu Verdi! Kal? Tersa-fera!",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nO Governo estima 1,5 milhões de cabo-verdianos e descendentes fora e só 500 mil nas ilhas: um em cada quatro! De 9 a 15 de novembro, Semana da Diáspora: 7 paragens, de Roma a Dakar, e uma vila em Espanha onde um em cada dez tem raízes em Cabo Verde! Qual? Na terça!"
+    },
+    "en": {
+      "text": "🇬🇧\nThe Government estimates 1.5 million Cape Verdeans and descendants abroad and only 500,000 on the islands: one in four! 9 to 15 November: Diaspora Week, 7 stops from Rome to Dakar, and a Spanish town where one in ten people has Cape Verdean roots! Which? Tuesday!"
+    }
+  },
+  "theme": {
+    "name": "diaspora"
+  },
+  "question": {
+    "kea": "Bô tem família fora? Kem ki lembrá d'despedida, kem ki tem fotografia? Kontá-nu.",
+    "pt": "Tens família fora? Quem se lembra das despedidas, quem tem fotos? Conta-nos.",
+    "en": "Family abroad? Who remembers the farewells, who has photos? Tell us."
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Diaspora",
+    "SemanaDaDiaspora"
+  ],
+  "facts": [
+    {
+      "claim": "Vivem mais cabo-verdianos e descendentes fora de Cabo Verde do que no arquipélago.",
+      "sources": [
+        "un-geneva-2022",
+        "rtp-lusa-2025",
+        "forbes-lusa-2024-eua",
+        "nam-lusa-2025"
+      ],
+      "notes": "Versões (regra 17): a ONU (2022) regista o ministro Fernando Elísio Freire a dizer 'around one million Cabo Verdeans and descendants lived abroad, or almost twice the total resident population'; o Governo, via Lusa (2023–2025), diz 1,5 milhões e 'o triplo'. As duas concordam em 'mais fora do que dentro', que é o que o gancho diz. A frase do ministro na ONU só tem a própria ONU como fonte (versões EN e FR do mesmo resumo), por isso não entra no texto publicado."
+    },
+    {
+      "claim": "O Governo estima 1,5 milhões de cabo-verdianos e descendentes na diáspora (75%) e cerca de 500 mil residentes no arquipélago (25%): só um em cada quatro vive nas ilhas.",
+      "sources": [
+        "forbes-lusa-2024-santos",
+        "rtp-lusa-2025",
+        "observador-lusa-2025",
+        "forbes-lusa-2024-eua"
+      ],
+      "notes": "Jorge Santos, ministro das Comunidades e do Mar, citado pela Lusa (dez. 2024): 'apenas 500 mil (25%) dos cabo-verdianos residem nas ilhas de Cabo Verde', 'enquanto 1,5 milhões (75%) residem na sua imensa diáspora'. RTP/Lusa (jul. 2025): 'Estima-se que vivam fora do país 1,5 milhões de cabo-verdianos e descendentes, cerca do triplo da população residente no arquipélago, que ronda os 500 mil habitantes'. Observador/Lusa (out. 2025), primeiro-ministro: 'Nós somos mais de 500 mil (população residente no arquipélago)'.",
+      "detail": true
+    },
+    {
+      "claim": "A diáspora cabo-verdiana está espalhada por mais de 40 países.",
+      "sources": [
+        "forbes-lusa-2024-eua",
+        "observador-lusa-2025"
+      ],
+      "notes": "Forbes/Lusa (dez. 2024): 'espalhada por mais de 40 países, explicou o Instituto Nacional de Estatística (INE)'. Observador/Lusa (out. 2025), comunicado do congresso da diáspora: 'estimada em mais de 1,5 milhões de pessoas, espalhadas por mais de 42 países'.",
+      "detail": true
+    },
+    {
+      "claim": "O Instituto Nacional de Estatística está a fazer o primeiro recenseamento (mapeamento) da diáspora, país a país, com apoio do Banco Mundial, para produzir estatísticas oficiais, com prazo até ao fim de 2026.",
+      "sources": [
+        "dnoticias-lusa-2023",
+        "forbes-lusa-2024-protocolo",
+        "forbes-lusa-2024-eua"
+      ],
+      "notes": "DN Madeira/Lusa (mar. 2023): o mapeamento 'vai ser conduzido pelo Instituto Nacional de Estatística de Cabo Verde', 'vai acontecer até o final do ano de 2026', para 'dados estatísticos oficiais', começando 'pelos países com as maiores comunidades cabo-verdianas'. Forbes/Lusa (jan. 2024): 'o primeiro recenseamento da diáspora pelo INE', previsto 'até 2026', protocolo de 15 milhões de dólares com apoio do Banco Mundial e da OIM. Forbes/Lusa (dez. 2024): o INE 'pretende saber onde estão os cabo-verdianos que decidiram emigrar', quantos são e como vivem. O resultado ainda não saiu: o guião diz 'só agora os está a contar', nunca que a diáspora 'foi contada'."
+    },
+    {
+      "claim": "Em Roterdão, o Heemraadsplein, ponto de encontro dos marinheiros cabo-verdianos desde o fim dos anos 1950, ficou conhecido como 'Pracinha d'Quebrôd', a praça dos marinheiros de bolsos vazios; em 2001 recebeu uma placa com esse nome.",
+      "sources": [
+        "stadsarchief-rotterdam",
+        "open-rotterdam-2025",
+        "leiden-2023"
+      ],
+      "notes": "Stadsarchief Rotterdam (lição no LessonUp): 'Vanaf de eind jaren '50 ontwikkelt het Heemraadsplein zich tot een ontmoetingsplek voor Kaapverdische zeelui'; 'Het komt snel bekend te staan als Pracinha d'Quebrod, Portugees voor Zeeman's Plattezakken Plein'; 'In 2001 wordt een straatnaambordje met de naam Pracinha d'Quebrôd op het plein onthuld'; os marinheiros chegavam 'blut aan, platzak' (sem dinheiro). OPEN Rotterdam (23-6-2025): 'In 2001 heeft het plein een Kaapverdiaans straatnaambordje gekregen: Pracinha d'Quebrôd', 'platzakkenplein', 'zeelieden die platzak, zonder geld, samenkwamen op het Heemraadsplein'; os marinheiros chegaram 'vanaf de jaren vijftig' pelos portos de Roterdão. Universiteit Leiden (2023): a história começa 'met de komst van de eerste zeelieden in de jaren vijftig'. O Stadsarchief escreve 'Portugees' (é crioulo); o reel diz crioulo, como o post de 11/11.",
+      "detail": true
+    },
+    {
+      "claim": "Em Dakar e no Senegal vivem dezenas de milhares de cabo-verdianos e descendentes (estimativas de 42 mil a 50 mil).",
+      "sources": [
+        "expresso-ilhas-2024-moniz",
+        "au-senegal-2024"
+      ],
+      "notes": "Expresso das Ilhas (23-6-2024), entrevista ao embaixador Hermínio Moniz: 'Na década de 80 já se falava em 35 mil cabo-verdianos', extrapolados hoje 'para 45 mil a 50 mil cabo-verdianos e descendentes'; o pico da emigração foi nos anos 1960. au-senegal.com (9-7-2024): 'On estime que plus de 42 000 Capverdiens vivent sur le sol sénégalais, essentiellement à Dakar' (número atribuído ao ministro Jorge Santos). Versões (regra 17): o texto do Facebook diz 'dezenas de milhares' e os dois números vão entre parênteses; a frase de Dakar saiu do reel a 2026-11-06 para caber nos 45 s (entrou o tease de Burela). 'Há mais de cem anos' ficou de fora: só o Expresso das Ilhas (Brito-Semedo, 2024: 'No início do século XX, Dakar tornou-se um destino importante') abriu; o Boletim Oficial de 2021 (boe.incv.cv/Bulletins/Download/3831) descarregou mas o texto não se extraiu nesta sessão.",
+      "detail": true
+    },
+    {
+      "claim": "Milhares de cabo-verdianos foram contratados para as roças de São Tomé a partir de 1903, numa emigração forçada rejeitada nas ilhas desde o início.",
+      "sources": [
+        "expresso-ilhas-2023-contratados",
+        "expresso-ilhas-2024-sul",
+        "anacao-2026-rocas"
+      ],
+      "notes": "Só no texto do Facebook e na descrição (teaser do post de 12/11). Expresso das Ilhas (Montezinho, 2023): 'O recrutamento de serviçais de Cabo Verde e de Moçambique começou apenas em 1903 e em 1908, respectivamente'. Expresso das Ilhas (Brito-Semedo, 2024): 'Durante as grandes levas de emigração em 1903 e 1904, mais de 4.700 cabo-verdianos foram enviados para a colónia', 'amplamente rejeitada desde o início pelos cabo-verdianos'. A Nação (Medina, 2026): 'milhares de cabo-verdianos', sistema que 'assentou na migração forçada e em formas de trabalho coercivo' (dossiê da UNESCO)."
+    },
+    {
+      "claim": "A emigração cabo-verdiana para Itália começou nos anos 1960 quase só com mulheres, que foram trabalhar como empregadas domésticas em casas de famílias de Roma.",
+      "sources": [
+        "silva-2015",
+        "tsimba-2024"
+      ],
+      "notes": "Só no texto do Facebook e na descrição (teaser do post de 9/11). Silva (2015): migração que 'started in the early sixties [...] as an exclusively female one'; 'In the late eighties [...] more than 90% of women'. Tsimba (2024): fluxo 'caratterizzato quasi esclusivamente da donne in giovane età', para 'famiglie italiane residenti a Roma, Napoli, Genova, Torino e Milano, che necessitavano di collaboratrici domestiche'. Contado no post cabo-verdianas-roma-1963."
+    },
+    {
+      "claim": "Em Burela, vila de pescadores da Galiza com cerca de 10 mil habitantes, cerca de 10% da população tem origem cabo-verdiana; os primeiros chegaram em 1978.",
+      "sources": [
+        "eldiario-2026-burela",
+        "xataka-2026-burela"
+      ],
+      "notes": "No reel (s6) entra como tease, sem dizer o nome ('uma vila de pescadores em Espanha, uma em cada dez pessoas'); na descrição e no Facebook também sem nome ('Galiza', '10 mil habitantes', '1978'). O nome Burela fica para o post de 10/11. elDiario.es (Pato, 14-6-2026): 'apenas llega a los 10.000 habitantes. De ellos, alrededor del 10% de la población es originaria de Cabo Verde'; 'Mi padre llegó en 1978 para trabajar en la construcción de la fábrica de Alúmina'. Xataka (Prego, 17-6-2026): 'En Burela el 10% de la población tiene raíces en el país africano'; 'vino en 1978 para trabajar en la construcción de Alúmina'.",
+      "detail": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "un-geneva-2022",
+      "author": "Nações Unidas (UN Geneva)",
+      "title": "In Dialogue with Cabo Verde, Experts of the Committee on the Rights of Migrant Workers Ask About Residence Permits and about Investment by the Diaspora (meeting summary)",
+      "publisher": "UN Geneva",
+      "year": 2022,
+      "type": "institucional",
+      "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2022/04/dialogue-cabo-verde-experts-committee-rights-migrant-workers-ask",
+      "accessed": "2026-11-05",
+      "notes": "Intervenção do ministro Fernando Elísio Freire, chefe da delegação de Cabo Verde, 1 de abril de 2022.",
+      "cite": "UN Geneva (2022)"
+    },
+    {
+      "id": "rtp-lusa-2025",
+      "author": "Lusa",
+      "title": "Cabo Verde firme no cuidado e defesa dos direitos da diáspora",
+      "publisher": "RTP Notícias",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/mundo/cabo-verde-firme-no-cuidado-e-defesa-dos-direitos-da-diaspora_n1666978",
+      "accessed": "2026-11-05",
+      "notes": "Notícia dos 50 anos da independência (julho de 2025).",
+      "cite": "Lusa/RTP (2025)"
+    },
+    {
+      "id": "forbes-lusa-2024-eua",
+      "author": "Pedro Mbinza / Lusa",
+      "title": "Projecto de mapeamento da diáspora cabo-verdiana chega aos EUA",
+      "publisher": "Forbes África Lusófona",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://forbesafricalusofona.com/?p=117300",
+      "accessed": "2026-11-05",
+      "cite": "Lusa/Forbes África Lusófona (8-12-2024)"
+    },
+    {
+      "id": "forbes-lusa-2024-santos",
+      "author": "Forbes Staff / Lusa",
+      "title": "Ministro cabo-verdiano defende em São Tomé políticas para inclusão e valorização da diáspora",
+      "publisher": "Forbes África Lusófona",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://forbesafricalusofona.com/?p=118018",
+      "accessed": "2026-11-05",
+      "notes": "Jorge Santos, ministro das Comunidades e do Mar, numa conferência da ACAS-STP em São Tomé.",
+      "cite": "Lusa/Forbes África Lusófona (16-12-2024)"
+    },
+    {
+      "id": "forbes-lusa-2024-protocolo",
+      "author": "Forbes Staff / Lusa",
+      "title": "Cabo Verde lança projecto de mapeamento da diáspora",
+      "publisher": "Forbes África Lusófona",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://forbesafricalusofona.com/?p=87145",
+      "accessed": "2026-11-05",
+      "cite": "Lusa/Forbes África Lusófona (28-1-2024)"
+    },
+    {
+      "id": "dnoticias-lusa-2023",
+      "author": "Lusa",
+      "title": "Cabo Verde vai mapear e contar comunidade emigrada até 2026",
+      "publisher": "Diário de Notícias da Madeira",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://www.dnoticias.pt/2023/3/29/354141-cabo-verde-vai-mapear-e-contar-comunidade-emigrada-ate-2026/",
+      "accessed": "2026-11-05",
+      "cite": "Lusa/DN Madeira (29-3-2023)"
+    },
+    {
+      "id": "nam-lusa-2025",
+      "author": "Lusa",
+      "title": "Cabo Verde constitui equipa para acompanhar políticas migratórias dos EUA",
+      "publisher": "Notícias ao Minuto",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://www.noticiasaominuto.com/mundo/2717999/cabo-verde-constitui-equipa-para-acompanhar-politicas-migratorias-dos-eua",
+      "accessed": "2026-11-05",
+      "cite": "Lusa/Notícias ao Minuto (30-1-2025)"
+    },
+    {
+      "id": "observador-lusa-2025",
+      "author": "Lusa",
+      "title": "Primeiro-ministro de Cabo Verde diz que apuramento da seleção do país para o Mundial 2026 mostra força da diáspora",
+      "publisher": "Observador",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://observador.pt/2025/10/15/primeiro-ministro-de-cabo-verde-diz-que-apuramento-da-selecao-do-pais-para-o-mundial-2026-mostra-forca-da-diaspora/",
+      "accessed": "2026-11-05",
+      "cite": "Lusa/Observador (15-10-2025)"
+    },
+    {
+      "id": "stadsarchief-rotterdam",
+      "author": "Stadsarchief Rotterdam",
+      "title": "Kaapverdianen in Rotterdam (lição do Stadsarchief Rotterdam no LessonUp)",
+      "publisher": "Stadsarchief Rotterdam / LessonUp",
+      "type": "institucional",
+      "url": "https://www.lessonup.com/nl/lesson/Lrou9KzKrwb5Z85Fr",
+      "accessed": "2026-11-06",
+      "cite": "Stadsarchief Rotterdam"
+    },
+    {
+      "id": "open-rotterdam-2025",
+      "author": "OPEN Rotterdam",
+      "title": "São João transformeert het Heemraadsplein in klein Kaapverdië: 'Het is gewoon feest'",
+      "publisher": "OPEN Rotterdam",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://openrotterdam.nl/sao-joao-transformeert-het-heemraadsplein-in-klein-kaapverdie-het-is-gewoon-feest/",
+      "accessed": "2026-11-06",
+      "cite": "OPEN Rotterdam (23-6-2025)"
+    },
+    {
+      "id": "leiden-2023",
+      "author": "Dagmar Aarts",
+      "title": "Hoe muziek een Kaapverdiaanse gemeenschap vormde in Rotterdam",
+      "publisher": "Universiteit Leiden",
+      "year": 2023,
+      "type": "académica",
+      "url": "https://www.universiteitleiden.nl/nieuws/2023/02/hoe-muziek-een-kaapverdiaanse-gemeenschap-vormde-in-rotterdam",
+      "accessed": "2026-11-06",
+      "cite": "Universiteit Leiden (2023)"
+    },
+    {
+      "id": "expresso-ilhas-2024-moniz",
+      "author": "Sara Almeida",
+      "title": "\"O Senegal é um dos países da CEDEAO que melhor compreende a nossa situação de insularidade\" (entrevista ao embaixador Hermínio Moniz)",
+      "publisher": "Expresso das Ilhas",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/pais/2024/06/23/o-senegal-e-um-dos-paises-da-cedeao-que-melhor-compreende-a-nossa-situacao-de-insularidade/92064",
+      "accessed": "2026-11-06",
+      "cite": "Expresso das Ilhas (23-6-2024)"
+    },
+    {
+      "id": "au-senegal-2024",
+      "author": "Aïda Ngom",
+      "title": "Les Capverdiens au Sénégal : l'histoire d'une grande migration !",
+      "publisher": "au-senegal.com",
+      "year": 2024,
+      "type": "geral",
+      "url": "https://au-senegal.com/les-capverdiens-au-senegal-l-histoire-d-une-grande-migration,17081.html",
+      "accessed": "2026-11-06",
+      "cite": "au-senegal.com (9-7-2024)"
+    },
+    {
+      "id": "expresso-ilhas-2023-contratados",
+      "author": "Jorge Montezinho",
+      "title": "Os contratados de São Tomé",
+      "publisher": "Expresso das Ilhas",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/pais/2023/08/06/os-contratados-de-sao-tome/87080",
+      "accessed": "2026-11-06",
+      "cite": "Expresso das Ilhas (6-8-2023)"
+    },
+    {
+      "id": "expresso-ilhas-2024-sul",
+      "author": "Manuel Brito-Semedo",
+      "title": "A emigração para o Sul",
+      "publisher": "Expresso das Ilhas",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/opiniao/2024/12/31/a-emigracao-para-o-sul/94907",
+      "accessed": "2026-11-06",
+      "cite": "Brito-Semedo, Expresso das Ilhas (31-12-2024)"
+    },
+    {
+      "id": "anacao-2026-rocas",
+      "author": "António Delgado Medina",
+      "title": "As Roças de São Tomé: quando a UNESCO também reconhece a memória de Cabo Verde",
+      "publisher": "A Nação",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.anacao.cv/noticia/2026/08/04/as-rocas-de-sao-tome-quando-a-unesco-tambem-reconhece-a-memoria-de-cabo-verde/",
+      "accessed": "2026-11-06",
+      "cite": "Medina, A Nação (4-8-2026)"
+    },
+    {
+      "id": "silva-2015",
+      "author": "Clara Silva",
+      "title": "Immigrants from Cabo Verde in Italy: History and Paths of Socio-educative Integration",
+      "publisher": "Journal of Cape Verdean Studies, vol. 2, n.º 1, Bridgewater State University",
+      "year": 2015,
+      "type": "académica",
+      "url": "https://vc.bridgew.edu/jcvs/vol2/iss1/4",
+      "accessed": "2026-11-06",
+      "notes": "Só o resumo abriu.",
+      "cite": "Silva (2015)"
+    },
+    {
+      "id": "tsimba-2024",
+      "author": "Neusa Tsimba",
+      "title": "Donne che abitano le distanze: modellare le identità nello spazio domestico",
+      "publisher": "L'Indiscreto (de Lares, 3-2023, Olschki)",
+      "year": 2024,
+      "type": "académica",
+      "url": "https://www.indiscreto.org/donne-che-abitano-le-distanze-modellare-le-identita-nello-spazio-domestico/",
+      "accessed": "2026-11-06",
+      "cite": "Tsimba (2024)"
+    },
+    {
+      "id": "eldiario-2026-burela",
+      "author": "Alfonso Pato",
+      "title": "España - Cabo Verde, casi un derbi en Burela",
+      "publisher": "elDiario.es",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.eldiario.es/mundial-2026/espana-cabo-verde-derbi-burela_1_13300895.html",
+      "accessed": "2026-11-06",
+      "cite": "elDiario.es (14-6-2026)"
+    },
+    {
+      "id": "xataka-2026-burela",
+      "author": "Carlos Prego",
+      "title": "España se estrena en el Mundial con un partido contra Cabo Verde. Hay un remoto pueblo de Galicia que se vive como un derbi",
+      "publisher": "Xataka / Magnet",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.xataka.com/magnet/espana-se-estrena-mundial-partido-cabo-verde-hay-remoto-pueblo-galicia-que-se-vive-como-derbi",
+      "accessed": "2026-11-06",
+      "cite": "Xataka (17-6-2026)"
+    }
+  ],
+  "images": [
+    {
+      "id": "katendrecht-1948",
+      "commons": "File:Rotterdam (Nederland) Op Katendrecht de Delistraat, SFA006008571.jpg",
+      "kind": "period",
+      "depicts": "A rua Delistraat em Katendrecht, o bairro do cais de Roterdão onde desembarcavam os marinheiros cabo-verdianos",
+      "place": "Katendrecht, Roterdão",
+      "date": "1948",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "katendrecht-1948.jpg",
+        "author": "Wiel van der Randen",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rotterdam_(Nederland)_Op_Katendrecht_de_Delistraat,_SFA006008571.jpg",
+        "originalDate": "1948-03-25",
+        "fetchedAt": "2026-11-05",
+        "width": 1712,
+        "height": 2448
+      }
+    },
+    {
+      "id": "dakar-1929",
+      "commons": "File:Le port de Dakar - btv1b10103360k.jpg",
+      "kind": "period",
+      "depicts": "O porto de Dakar",
+      "place": "Dakar, Senegal",
+      "date": "1929",
+      "focus": {
+        "x": 50,
+        "y": 55
+      },
+      "creditAs": "BnF / Gallica",
+      "credit": {
+        "file": "dakar-1929.jpg",
+        "author": "Bibliothèque nationale de France",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_port_de_Dakar_-_btv1b10103360k.jpg",
+        "originalDate": "1929",
+        "fetchedAt": "2026-11-05",
+        "width": 5603,
+        "height": 3980
+      }
+    },
+    {
+      "id": "roma-1970",
+      "commons": "File:Scalinata di Trinità dei Monti, 1970 - Archivio Accademia delle Scienze Torino, Millon 66 28 352.jpg",
+      "kind": "period",
+      "depicts": "Escadaria da Praça de Espanha (Trinità dei Monti), Roma, em 1970, a cidade das primeiras emigrantes cabo-verdianas em Itália",
+      "place": "Roma, Itália",
+      "date": "1970",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Henry A. Millon",
+      "credit": {
+        "file": "roma-1970.jpg",
+        "author": "Henry A. Millon",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scalinata_di_Trinit%C3%A0_dei_Monti,_1970_-_Archivio_Accademia_delle_Scienze_Torino,_Millon_66_28_352.jpg",
+        "originalDate": "1970",
+        "fetchedAt": "2026-11-05",
+        "width": 3712,
+        "height": 3775
+      }
+    },
+    {
+      "id": "burela-porto",
+      "commons": "File:Barcos.001 - Burela.jpg",
+      "kind": "modern",
+      "depicts": "Barcos de pesca no porto de Burela, Lugo, a vila galega onde uma em cada dez pessoas tem raízes em Cabo Verde (foto atual; o porto de pesca já existia em 1978)",
+      "place": "Burela, Galiza, Espanha",
+      "date": "2024",
+      "focus": {
+        "x": 70,
+        "y": 55
+      },
+      "credit": {
+        "file": "burela-porto.jpg",
+        "author": "Fernando Losada Rodríguez",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barcos.001_-_Burela.jpg",
+        "originalDate": "2024-07-12 18:25:34",
+        "fetchedAt": "2026-11-06",
+        "width": 6000,
+        "height": 4000
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 2659,
+      "avgWatchTimeSec": 12.1,
+      "followersGained": 10,
+      "likes": 39,
+      "comments": 2,
+      "shares": 17
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 4342,
+      "reach": 3463,
+      "avgWatchTimeSec": 17.9,
+      "retention3s": 54.3,
+      "likes": 188,
+      "comments": 8,
+      "saves": 26,
+      "shares": 97,
+      "skipRate": 45.7
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 4039,
+      "avgWatchTimeSec": 13.4,
+      "followersGained": 20,
+      "likes": 72,
+      "comments": 3,
+      "shares": 20
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 5487,
+      "reach": 4299,
+      "avgWatchTimeSec": 18.4,
+      "retention3s": 55.3,
+      "likes": 238,
+      "comments": 9,
+      "saves": 28,
+      "shares": 138,
+      "skipRate": 44.7
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 4877,
+      "avgWatchTimeSec": 13.7,
+      "followersGained": 22,
+      "likes": 103,
+      "comments": 5,
+      "shares": 24
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 5894,
+      "reach": 4569,
+      "avgWatchTimeSec": 18.4,
+      "retention3s": 55.4,
+      "likes": 262,
+      "comments": 9,
+      "saves": 32,
+      "shares": 146,
+      "skipRate": 44.6
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 5961,
+      "avgWatchTimeSec": 13.8,
+      "followersGained": 27,
+      "likes": 122,
+      "comments": 10,
+      "shares": 27
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 5965,
+      "reach": 4635,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 55.5,
+      "likes": 266,
+      "comments": 9,
+      "saves": 32,
+      "shares": 147,
+      "skipRate": 44.5
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 7684,
+      "avgWatchTimeSec": 13.9,
+      "followersGained": 36,
+      "likes": 163,
+      "comments": 14,
+      "shares": 40
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6019,
+      "reach": 4684,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 55.6,
+      "likes": 269,
+      "comments": 9,
+      "saves": 32,
+      "shares": 147,
+      "skipRate": 44.4
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 7850,
+      "avgWatchTimeSec": 14,
+      "followersGained": 37,
+      "likes": 165,
+      "comments": 15,
+      "shares": 40
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6027,
+      "reach": 4684,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 55.6,
+      "likes": 269,
+      "comments": 9,
+      "saves": 32,
+      "shares": 147,
+      "skipRate": 44.4
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 7897,
+      "avgWatchTimeSec": 14,
+      "followersGained": 37,
+      "likes": 166,
+      "comments": 16,
+      "shares": 40
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6037,
+      "reach": 4684,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 55.6,
+      "likes": 271,
+      "comments": 9,
+      "saves": 32,
+      "shares": 147,
+      "skipRate": 44.4
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 7926,
+      "avgWatchTimeSec": 14,
+      "followersGained": 37,
+      "likes": 167,
+      "comments": 16,
+      "shares": 40
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6050,
+      "reach": 4694,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 55.6,
+      "likes": 271,
+      "comments": 9,
+      "saves": 32,
+      "shares": 147,
+      "skipRate": 44.4
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8100,
+      "avgWatchTimeSec": 14.1,
+      "followersGained": 38,
+      "likes": 172,
+      "comments": 16,
+      "shares": 41
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6083,
+      "reach": 4694,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 55.5,
+      "likes": 271,
+      "comments": 9,
+      "saves": 32,
+      "shares": 147,
+      "skipRate": 44.5
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8112,
+      "avgWatchTimeSec": 14.1,
+      "retention3s": 95.8,
+      "retention10s": 56.4,
+      "followersGained": 38,
+      "likes": 172,
+      "comments": 16,
+      "shares": 41
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6088,
+      "reach": 4694,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 55.5,
+      "likes": 272,
+      "comments": 9,
+      "saves": 32,
+      "shares": 147,
+      "skipRate": 44.5
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8126,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.8,
+      "retention10s": 56.3,
+      "followersGained": 38,
+      "likes": 172,
+      "comments": 16,
+      "shares": 41
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6095,
+      "reach": 4694,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 55.5,
+      "likes": 273,
+      "comments": 11,
+      "saves": 32,
+      "shares": 147,
+      "skipRate": 44.5
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8136,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.8,
+      "retention10s": 56.2,
+      "followersGained": 38,
+      "likes": 172,
+      "comments": 16,
+      "shares": 41
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6098,
+      "reach": 4694,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 55.5,
+      "likes": 273,
+      "comments": 11,
+      "saves": 32,
+      "shares": 147,
+      "skipRate": 44.5
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8150,
+      "avgWatchTimeSec": 14,
+      "retention3s": 95.8,
+      "retention10s": 56.2,
+      "followersGained": 38,
+      "likes": 172,
+      "comments": 16,
+      "shares": 41
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6140,
+      "reach": 4744,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 55.2,
+      "likes": 275,
+      "comments": 11,
+      "saves": 32,
+      "shares": 148,
+      "skipRate": 44.8
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8159,
+      "avgWatchTimeSec": 14.1,
+      "retention3s": 95.8,
+      "retention10s": 56.3,
+      "followersGained": 38,
+      "likes": 172,
+      "comments": 16,
+      "shares": 41
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6170,
+      "reach": 4764,
+      "avgWatchTimeSec": 18.1,
+      "retention3s": 55,
+      "likes": 275,
+      "comments": 11,
+      "saves": 32,
+      "shares": 148,
+      "skipRate": 45
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8173,
+      "avgWatchTimeSec": 14.1,
+      "retention3s": 95.8,
+      "retention10s": 56.4,
+      "followersGained": 38,
+      "likes": 172,
+      "comments": 16,
+      "shares": 41
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6198,
+      "reach": 4795,
+      "avgWatchTimeSec": 18.1,
+      "retention3s": 55,
+      "likes": 276,
+      "comments": 11,
+      "saves": 32,
+      "shares": 148,
+      "skipRate": 45
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8242,
+      "avgWatchTimeSec": 14.1,
+      "retention3s": 95.8,
+      "retention10s": 56.5,
+      "followersGained": 38,
+      "likes": 173,
+      "comments": 16,
+      "shares": 42
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6204,
+      "reach": 4795,
+      "avgWatchTimeSec": 18.1,
+      "retention3s": 54.9,
+      "likes": 277,
+      "comments": 11,
+      "saves": 32,
+      "shares": 148,
+      "skipRate": 45.1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8293,
+      "avgWatchTimeSec": 14.1,
+      "retention3s": 95.8,
+      "retention10s": 56.5,
+      "followersGained": 38,
+      "likes": 173,
+      "comments": 16,
+      "shares": 42
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6216,
+      "reach": 4806,
+      "avgWatchTimeSec": 18.1,
+      "retention3s": 54.9,
+      "likes": 277,
+      "comments": 11,
+      "saves": 32,
+      "shares": 149,
+      "skipRate": 45.1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8310,
+      "avgWatchTimeSec": 14.1,
+      "retention3s": 95.8,
+      "retention10s": 56.4,
+      "followersGained": 38,
+      "likes": 174,
+      "comments": 16,
+      "shares": 42
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6227,
+      "reach": 4806,
+      "avgWatchTimeSec": 18.1,
+      "retention3s": 54.9,
+      "likes": 278,
+      "comments": 11,
+      "saves": 32,
+      "shares": 149,
+      "skipRate": 45.1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8333,
+      "avgWatchTimeSec": 14.1,
+      "retention3s": 95.8,
+      "retention10s": 56.5,
+      "followersGained": 38,
+      "likes": 175,
+      "comments": 16,
+      "shares": 42
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6235,
+      "reach": 4827,
+      "avgWatchTimeSec": 18,
+      "retention3s": 54.8,
+      "likes": 278,
+      "comments": 11,
+      "saves": 32,
+      "shares": 149,
+      "skipRate": 45.2
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8347,
+      "avgWatchTimeSec": 14.1,
+      "retention3s": 95.8,
+      "retention10s": 56.5,
+      "followersGained": 38,
+      "likes": 175,
+      "comments": 16,
+      "shares": 42
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6235,
+      "reach": 4827,
+      "avgWatchTimeSec": 18,
+      "retention3s": 54.8,
+      "likes": 278,
+      "comments": 11,
+      "saves": 32,
+      "shares": 149,
+      "skipRate": 45.2
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8352,
+      "avgWatchTimeSec": 14.2,
+      "retention3s": 95.8,
+      "retention10s": 56.5,
+      "followersGained": 38,
+      "likes": 175,
+      "comments": 16,
+      "shares": 42
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6240,
+      "reach": 4827,
+      "avgWatchTimeSec": 18,
+      "retention3s": 54.9,
+      "likes": 280,
+      "comments": 11,
+      "saves": 32,
+      "shares": 149,
+      "skipRate": 45.1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8403,
+      "avgWatchTimeSec": 14.1,
+      "retention3s": 95.8,
+      "retention10s": 56.6,
+      "followersGained": 38,
+      "likes": 175,
+      "comments": 16,
+      "shares": 42
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6260,
+      "reach": 4827,
+      "avgWatchTimeSec": 18,
+      "retention3s": 54.9,
+      "likes": 284,
+      "comments": 11,
+      "saves": 34,
+      "shares": 149,
+      "skipRate": 45.1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8410,
+      "avgWatchTimeSec": 14.2,
+      "retention3s": 95.8,
+      "retention10s": 56.6,
+      "followersGained": 38,
+      "likes": 175,
+      "comments": 16,
+      "shares": 42
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6260,
+      "reach": 4827,
+      "avgWatchTimeSec": 18,
+      "retention3s": 54.9,
+      "likes": 284,
+      "comments": 11,
+      "saves": 34,
+      "shares": 149,
+      "skipRate": 45.1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1854380039078932",
+      "kind": "reel",
+      "views": 8462,
+      "avgWatchTimeSec": 14.2,
+      "retention3s": 95.8,
+      "retention10s": 56.6,
+      "followersGained": 39,
+      "likes": 175,
+      "comments": 16,
+      "shares": 42
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17906597223670726",
+      "kind": "reel",
+      "views": 6329,
+      "reach": 4859,
+      "avgWatchTimeSec": 18,
+      "retention3s": 54.8,
+      "likes": 286,
+      "comments": 11,
+      "saves": 34,
+      "shares": 151,
+      "skipRate": 45.2
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "LviOMowkMEc",
+      "permalink": "https://www.youtube.com/shorts/LviOMowkMEc",
+      "publishedAt": "2026-11-17T13:59:43.825Z"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "1854380039078932",
+      "permalink": "https://www.facebook.com/reel/1854380039078932/",
+      "publishedAt": "2026-11-08T12:00:10+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "17906597223670726",
+      "permalink": "https://www.instagram.com/reel/DfetPaZjSY3/",
+      "publishedAt": "2026-11-08T12:00:55+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Tem MÁS kabuverdianu fora d'Kabu Verdi di ki na ilha!\nGoverno ta stimá 1,5 milhãu d'kabuverdianu y desendent na diáspora, spadjód pa más d'40 país, y só 500 mil na arkipélago: un en kada kuatu. Y nunka ningén kontá-s direito: INE sta fazê primer resenseamentu d'diáspora, país pa país, té fin d'2026, pa sabê undê ki nos gent sta, kantu ki é y komo ki es ta vivê.\nPur isso, na kes prósimu dia, nos, Bô Sabia?, nu ta bai explorá diáspora na nos Semana d'Diáspora (nom ki nos mesmo nu da-l): 7 dia, 7 parada, d'9 té 15 d'novembru.\nSegunda, Roma: na anos 60, emigrason pa Itália komesá kuaze só ku mdjer, ki bai trabadjá komo empregada na kaza d'família d'Roma.\nTersa, Spanha: un vila d'peskador na Galiza, ku serka d'10 mil pessoa, undê un en kada dez tem raiz na Kabu Verdi; kes primer txegá na 1978. Kal ki é? Tersa-fera nu ta fla.\nKuarta, Roterdão: dzd'fim d'anos 50, marinheru kabuverdianu ta junta na Heemraadsplein, ki fiká konxid komo Pracinha d'Quebrôd, prasa d'marinheru d'bolso vaziu; na 2001 prasa ganhá plaka ku es nom.\nKinta, São Tomé: dzd'1903, mil d'kabuverdianu foi kontratód pa rosa, un emigrason forsada ki ilha rejeitá dzd'komese.\nSesta, Dakar: parada más pert, undê ta vivê dezena d'milhar d'kabuverdianu y desendent (stimativa d'42 mil a 50 mil).\nSábadu, New Bedford: parada amerikana.\nY na domingo, un pergunta sobre Amérika di Sul.",
+    "pt": "Há MAIS cabo-verdianos fora de Cabo Verde do que nas ilhas!\nO Governo estima que vivam fora do país 1,5 milhões de cabo-verdianos e descendentes, espalhados por mais de 40 países, e só 500 mil no arquipélago: um em cada quatro. E ainda ninguém os contou a sério: o Instituto Nacional de Estatística está a fazer o primeiro recenseamento da diáspora, país a país, até ao fim de 2026, para saber onde estão os cabo-verdianos que emigraram, quantos são e como vivem.\nPor isso, nos próximos dias, nós, o Bô Sabia?, vamos explorar a diáspora na nossa Semana da Diáspora (o nome demos-lhe nós): 7 dias, 7 paragens, de 9 a 15 de novembro.\nSegunda, Roma: nos anos 1960, a emigração para Itália começou quase só com mulheres, que foram trabalhar como empregadas domésticas em casas de famílias de Roma.\nTerça, Espanha: uma vila de pescadores da Galiza, com cerca de 10 mil habitantes, onde uma em cada dez pessoas tem raízes em Cabo Verde; os primeiros chegaram em 1978. Qual é? Na terça-feira contamos.\nQuarta, Roterdão: desde o fim dos anos 1950, os marinheiros cabo-verdianos juntavam-se no Heemraadsplein, que ficou conhecido como Pracinha d'Quebrôd, a praça dos marinheiros de bolsos vazios; em 2001 a praça recebeu uma placa com esse nome.\nQuinta, São Tomé: a partir de 1903, milhares de cabo-verdianos foram contratados para as roças, numa emigração forçada que as ilhas rejeitaram desde o início.\nSexta, Dakar: a paragem mais próxima, onde vivem dezenas de milhares de cabo-verdianos e descendentes (as estimativas vão de 42 mil a 50 mil).\nSábado, New Bedford: a paragem americana.\nE no domingo, uma pergunta sobre a América do Sul.",
+    "invite": {
+      "kea": "Bô tem família fora? Na ki país? Kem ki emigrá, kem ki lembrá d'despedida na kais, kem ki tem karta o fotografia d'kes primer ano? Partilhá na komentáriu kes memória d'bo família, pa nu kontá es semana ku bzot.",
+      "pt": "Têm família fora? Em que país? Quem emigrou, quem se lembra das despedidas no cais, quem tem cartas ou fotografias dos primeiros anos? Partilhem nos comentários as memórias da vossa família, para contarmos esta semana convosco."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Es emigrasãu nasê d'seka, d'fome y d'pobreza d'tempu kolonial.",
+    "pt": "Esta emigração nasceu das secas, da fome e da pobreza do tempo colonial.",
+    "en": "This emigration was born of the droughts, hunger and poverty of colonial times."
+  }
+}

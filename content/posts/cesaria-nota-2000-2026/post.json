@@ -1,0 +1,345 @@
+{
+  "slug": "cesaria-nota-2000-2026",
+  "title": "15 anos sem Cesária: a nota de 2000 escudos que foi eleita a melhor de África",
+  "status": "draft",
+  "event": {
+    "date": "2011-12-17",
+    "place": "Mindelo, São Vicente, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Nota di 2000 skudu ku kara di Cesária Évora foi skodjida mijór nota di Áfrika! 🇨🇻\n\nNa 17 di dizenbru di 2011, Cize môre na Mindelu. Dja ten 15 anu. Nota di 2000 skudu ta onrá-l: un emison di 2014 y un versãu nobu di 2024. Na 2026, num konkursu internasional ku nota di 42 país afrikanu, el ganhá premiu Mijór Nota Afrikana na Sirkulason.",
+      "reviewed": false
+    },
+    "pt": {
+      "text": "🇵🇹\nA 17 de dezembro de 2011, a Cize morreu no Mindelo. Passaram 15 anos. A nota de 2000 escudos homenageia-a: há uma emissão de 2014 e uma versão nova, de 2024. Em 2026, num concurso internacional com notas de 42 países africanos, ganhou o prémio de Melhor Nota Africana em Circulação."
+    },
+    "en": {
+      "text": "🇬🇧\nOn 17 December 2011 Cize died in Mindelo. It has been 15 years. The 2,000-escudo note honours her: there is a 2014 issue and a new version from 2024. In 2026, in an international contest with notes from 42 African countries, it won Best African Circulating Banknote."
+    }
+  },
+  "question": {
+    "kea": "Algen di bo família odja Cize ta kantá na Mindelu? Partilha memória ku fotografia!",
+    "pt": "Alguém da tua família viu a Cize cantar no Mindelo? Partilha memórias e fotografias!",
+    "en": "Did anyone in your family see Cize sing in Mindelo? Share memories and photos!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "CesariaEvora",
+    "Mindelo"
+  ],
+  "facts": [
+    {
+      "claim": "Cesária Évora morreu a 17 de dezembro de 2011 (um sábado), aos 70 anos, no Mindelo, ilha de São Vicente.",
+      "sources": [
+        "ap",
+        "afp",
+        "brit",
+        "infopedia"
+      ],
+      "notes": "AP/CBS (17/12/2011): 'died Saturday. She was 70', no Hospital Baptista de Sousa, no Mindelo. AFP: 'died at the age of 70 Saturday', num hospital de São Vicente (não dá a data nem o Mindelo). Britannica e Infopédia: 17 de dezembro de 2011 (consultadas a 23 e 26/10/2026, ver calendar.yaml)."
+    },
+    {
+      "claim": "Era conhecida como a Diva dos Pés Descalços (cantava sem sapatos) e os amigos chamavam-lhe Cize.",
+      "sources": [
+        "bcv",
+        "ap",
+        "afp"
+      ],
+      "notes": "BCV: 'Conhecida como a Diva dos Pés Descalços, pela forma como se apresentava nos palcos', 'Cize, como era conhecida pelos amigos'. AP: 'always performed without shoes', amigos chamavam-lhe 'Cize'. AFP: 'habit of taking to the stage without shoes'.",
+      "detail": true
+    },
+    {
+      "claim": "O Banco de Cabo Verde tem uma nota de 2000 escudos dedicada a Cesária Évora, com emissão de 2014.",
+      "sources": [
+        "bcv",
+        "mindelinsite-2026",
+        "inforpress-2025"
+      ],
+      "notes": "BCV: legenda 'Nota de 2000 Escudos - Emissão 2014' e 'pretende enaltecer um dos expoentes máximos da cultura musical cabo-verdiana' (Cesária Évora, 1941-2011). Mindel Insite: a nota anterior, também dedicada à Cesária. Inforpress 2025: 'a última emissão foi há 11 anos'. A distinção da IACA em 2014 só aparece na Mindel Insite: não entra.",
+      "detail": true
+    },
+    {
+      "claim": "Em 2024 o BCV emitiu uma versão nova da nota de 2000 escudos, também em honra de Cesária Évora.",
+      "sources": [
+        "inforpress-2026",
+        "mindelinsite-2026",
+        "inforpress-2025"
+      ],
+      "notes": "Fases/versões (regra 17): Inforpress e Mindel Insite (2026) dizem 'emitida em 2024'; a Inforpress de 15/04/2025 conta que o BCV anunciou então que ia pôr em circulação as notas novas, ao mesmo tempo que as atuais. O texto diz 'emitida em 2024, segundo a imprensa' e não afirma a data de entrada em circulação."
+    },
+    {
+      "claim": "A nota de 2000 escudos de 2024 do Banco de Cabo Verde, em honra de Cesária Évora, ganhou em 2026 o prémio Melhor Nota Africana em Circulação de 2026, num concurso do IBNS Mosaic com notas de 42 países africanos.",
+      "sources": [
+        "inforpress-2026",
+        "mindelinsite-2026",
+        "tva-2026"
+      ],
+      "notes": "Inforpress: concurso do IBNS Mosaic (divisão da International Bank Note Society), 42 países, 80,85 pontos. TVA: 'notas de 42 países africanos'. Mindel Insite: 'Best African Circulating Banknote 2026', mas diz que a fase final teve 16 notas de 16 países (por isso o texto diz 42 países a concorrer, não 42 finalistas). Só imprensa: não se encontrou página oficial do IBNS.",
+      "detail": true
+    },
+    {
+      "claim": "A nota de 2000 escudos mais recente do Banco de Cabo Verde (emissão de 2024) homenageia Cesária Évora.",
+      "sources": [
+        "inforpress-2026",
+        "mindelinsite-2026",
+        "inforpress-2025"
+      ],
+      "notes": "Inforpress 2025: 'a nota de 2.000 a homenagear Cesária Évora'. Inforpress 2026: 'issued by BCV in 2024 in honor of singer Cesária Évora'.",
+      "presentLink": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "bcv",
+      "author": "Banco de Cabo Verde",
+      "title": "Nota de 2000 Escudos",
+      "publisher": "Banco de Cabo Verde",
+      "type": "institucional-cv",
+      "url": "https://www.bcv.cv/pt/Notas%20e%20Moedas/Notas/Paginas/20152000Escudos.aspx",
+      "accessed": "2026-12-11",
+      "cite": "Banco de Cabo Verde"
+    },
+    {
+      "id": "inforpress-2025",
+      "author": "Inforpress",
+      "title": "Cabo Verde vai ter notas de 1.000 e 2.000 escudos mais seguras e com detalhes inovadores (15-04-2025)",
+      "publisher": "Inforpress",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://inforpress.cv/en/article-3121",
+      "accessed": "2026-12-11",
+      "cite": "Inforpress (2025)"
+    },
+    {
+      "id": "inforpress-2026",
+      "author": "Inforpress",
+      "title": "2,000-Escudo Banknote Featuring Cesária Évora Named Africa's Best Banknote of 2026 (02-09-2026)",
+      "publisher": "Inforpress",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.inforpress.cv/en/2-000-escudo-banknote-featuring-cesaria-evora-named-africa-s-best-banknote-of-2026",
+      "accessed": "2026-12-11",
+      "cite": "Inforpress (2026)"
+    },
+    {
+      "id": "mindelinsite-2026",
+      "author": "Constanca Pina",
+      "title": "Nota de 2.000 escudos com Cesária Évora eleita “Melhor Cédula Africana em Circulação de 2026” (01-09-2026)",
+      "publisher": "Mindel Insite",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://mindelinsite.com/economia/nota-de-2-000-escudos-com-cesaria-evora-eleita-melhor-cedula-africana-em-circulacao-de-2026/",
+      "accessed": "2026-12-11",
+      "cite": "Mindel Insite (2026)"
+    },
+    {
+      "id": "tva-2026",
+      "author": "Redação TVA",
+      "title": "Nota de 2.000 escudos emitida em homenagem a Cesária Évora eleita a melhor nota africana em circulação (02-09-2026)",
+      "publisher": "TVA",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://tva.cv/index.php/2026/09/02/nota-de-2-000-escudos-emitida-em-homenagem-a-cesaria-evora-eleita-a-melhor-nota-africana-em-circulacao/",
+      "accessed": "2026-12-11",
+      "cite": "TVA (2026)"
+    },
+    {
+      "id": "ap",
+      "author": "Associated Press",
+      "title": "Cesaria Evora dies at 70",
+      "publisher": "CBS News",
+      "year": 2011,
+      "type": "imprensa",
+      "url": "https://www.cbsnews.com/news/barefoot-diva-cesaria-evora-dies-at-70",
+      "accessed": "2026-12-11",
+      "cite": "AP (2011)"
+    },
+    {
+      "id": "afp",
+      "author": "Agence France-Presse",
+      "title": "Cape Verde's 'barefoot diva' Cesaria Evora dies",
+      "publisher": "Hürriyet Daily News",
+      "year": 2011,
+      "type": "imprensa",
+      "url": "https://www.hurriyetdailynews.com/amp/cape-verdes-barefoot-diva-cesaria-evora-dies-9419",
+      "accessed": "2026-12-11",
+      "cite": "AFP (2011)"
+    },
+    {
+      "id": "brit",
+      "author": "Encyclopaedia Britannica",
+      "title": "Cesaria Evora",
+      "publisher": "Britannica",
+      "year": 2024,
+      "type": "académica",
+      "url": "https://www.britannica.com/biography/Cesaria-Evora",
+      "accessed": "2026-10-26",
+      "cite": "Britannica"
+    },
+    {
+      "id": "infopedia",
+      "author": "Porto Editora",
+      "title": "Cesária Évora",
+      "publisher": "Infopédia",
+      "type": "geral",
+      "url": "https://www.infopedia.pt/artigos/$cesaria-evora",
+      "accessed": "2026-10-23",
+      "cite": "Infopédia"
+    }
+  ],
+  "images": [
+    {
+      "id": "close-up",
+      "commons": "File:Cesária Évora (2458662088).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora a cantar, de olhos fechados (concerto em São Paulo)",
+      "place": "São Paulo, Brasil",
+      "date": "2008",
+      "creditAs": "Silvio Tanaka",
+      "credit": {
+        "file": "close-up.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2458662088).jpg",
+        "originalDate": "2008-04-26 19:33",
+        "fetchedAt": "2026-12-11",
+        "width": 3872,
+        "height": 2592
+      }
+    },
+    {
+      "id": "concerto-2",
+      "commons": "File:Cesária Évora (2457868427).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora em concerto, grande plano",
+      "place": "São Paulo, Brasil",
+      "date": "2008",
+      "creditAs": "Silvio Tanaka",
+      "credit": {
+        "file": "concerto-2.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2457868427).jpg",
+        "originalDate": "2008-04-26 19:34",
+        "fetchedAt": "2026-12-11",
+        "width": 2592,
+        "height": 3872
+      }
+    },
+    {
+      "id": "palco-musico",
+      "commons": "File:Cesária Évora (2458627860).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora em palco (concerto em São Paulo)",
+      "place": "São Paulo, Brasil",
+      "date": "2008",
+      "creditAs": "Silvio Tanaka",
+      "credit": {
+        "file": "palco-musico.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2458627860).jpg",
+        "originalDate": "2008-04-26 19:29",
+        "fetchedAt": "2026-12-11",
+        "width": 3872,
+        "height": 2592
+      }
+    },
+    {
+      "id": "concerto",
+      "commons": "File:Cesária Évora (2457851527).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora a cantar (concerto em São Paulo)",
+      "place": "São Paulo, Brasil",
+      "date": "2008",
+      "creditAs": "Silvio Tanaka",
+      "credit": {
+        "file": "concerto.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2457851527).jpg",
+        "originalDate": "2008-04-26 19:37",
+        "fetchedAt": "2026-12-11",
+        "width": 2592,
+        "height": 3872
+      }
+    },
+    {
+      "id": "palco-sao-joao",
+      "commons": "File:Cesária Évora, Palco São João (2445967397).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora no Palco São João (Virada Cultural, São Paulo)",
+      "place": "São Paulo, Brasil",
+      "date": "2008",
+      "creditAs": "Caio Paganotti",
+      "credit": {
+        "file": "palco-sao-joao.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora,_Palco_S%C3%A3o_Jo%C3%A3o_(2445967397).jpg",
+        "originalDate": "2008-04-26 18:31",
+        "fetchedAt": "2026-12-11",
+        "width": 1024,
+        "height": 684
+      }
+    },
+    {
+      "id": "porto-1973",
+      "commons": "File:J.G. Fichte 1973 Kap Verden.jpg",
+      "kind": "period",
+      "depicts": "Navios no cais do Mindelo, com o Monte Cara ao fundo",
+      "place": "Mindelo, São Vicente",
+      "date": "1973",
+      "creditAs": "Biberbaer",
+      "credit": {
+        "file": "porto-1973.jpg",
+        "author": "Biberbaer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:J.G._Fichte_1973_Kap_Verden.jpg",
+        "originalDate": "1973-08",
+        "fetchedAt": "2026-12-11",
+        "width": 4035,
+        "height": 2953
+      }
+    },
+    {
+      "id": "baia-por-do-sol",
+      "commons": "File:Mindelo - Hafenbucht nach Sonnenuntergang.JPG",
+      "kind": "modern",
+      "depicts": "Baía do Porto Grande, no Mindelo, depois do pôr do sol",
+      "place": "Mindelo, São Vicente",
+      "date": "2016",
+      "creditAs": "Franzfoto",
+      "credit": {
+        "file": "baia-por-do-sol.jpg",
+        "author": "Franzfoto",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mindelo_-_Hafenbucht_nach_Sonnenuntergang.JPG",
+        "originalDate": "2016-03",
+        "fetchedAt": "2026-12-11",
+        "width": 5472,
+        "height": 3080
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Nota di 2000 skudu ku kara di Cesária Évora foi skodjida mijór nota di Áfrika! Na 17 di dizenbru di 2011, Cize môre na Mindelu: dja ten 15 anu. Kel Diva di Pé Diskalsu ten un nota di 2000 skudu na se onra: un emison di 2014 y un versãu nobu, di 2024, segundu imprensa kabuverdianu. Na 2026, num konkursu internasional di IBNS Mosaic ku nota di 42 país afrikanu, el ganhá premiu Mijór Nota Afrikana na Sirkulason. Algen di bo família odja Cize ta kantá na Mindelu, o ta lembra-l? Tem fotografia? Kontá-nu na komentáriu!",
+    "pt": "Sabias que a nota de 2000 escudos com a cara de Cesária Évora foi eleita a melhor nota de África? A 17 de dezembro de 2011, a Cize morreu no Mindelo: passaram 15 anos. A Diva dos Pés Descalços tem uma nota de 2000 escudos em sua honra: uma emissão de 2014 e uma versão nova, de 2024, segundo a imprensa cabo-verdiana. Em 2026, num concurso internacional do IBNS Mosaic com notas de 42 países africanos, ganhou o prémio de Melhor Nota Africana em Circulação.",
+    "invite": {
+      "kea": "Algen di bo família odja Cize ta kantá na Mindelu, o ta lembra-l? Tem fotografia? Partilha ku nos na komentáriu.",
+      "pt": "Se alguém da tua família a viu cantar no Mindelo, se te lembras dela ou se tens fotografias, partilha connosco nos comentários."
+    },
+    "keaReviewed": false
+  }
+}

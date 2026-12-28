@@ -1,0 +1,163 @@
+{
+  "planItem": "p20261023",
+  "slides": [
+    {
+      "image": "i-amer",
+      "fit": "contain",
+      "kicker": "A origem",
+      "text": "O aeroporto do Sal nasceu de um projeto da Itália de *Mussolini*.",
+      "big": true
+    },
+    {
+      "image": "deserto-sal",
+      "kicker": "1939",
+      "text": "A LATI, companhia aérea ligada ao filho de Mussolini, queria voar de Roma ao Rio. O governo de Salazar deixou-a usar o Sal, a última paragem antes do oceano."
+    },
+    {
+      "image": "monte-grande",
+      "kicker": "Menos de 6 meses",
+      "text": "Foi o tempo que levaram a montar uma *pista, hangares e uma estação de rádio*."
+    },
+    {
+      "image": "i-alan",
+      "fit": "contain",
+      "kicker": "1941 → 1949",
+      "text": "Com a guerra, a ligação acabou em 1941. Depois, Portugal comprou o aeroporto e reabriu-o em 1949."
+    },
+    {
+      "kicker": "Anos 60 e 70",
+      "text": "Entre 1963 e 1966 ganhou uma *pista e um terminal novos*. Foi escala de voos entre a Europa, o Brasil e a África do Sul."
+    },
+    {
+      "image": "sal-satelite",
+      "kicker": "Hoje",
+      "text": "É um aeroporto *cabo-verdiano*, com o nome de *Amílcar Cabral*, e a principal porta de entrada do turismo, que vale cerca de 25% do PIB.",
+      "question": "Que histórias conheces do aeroporto do Sal? Comenta!"
+    }
+  ],
+  "question": {
+    "kea": "Ki stória bo konxê d'aeroporto d'Sal?",
+    "pt": "Que histórias conheces do aeroporto do Sal?",
+    "en": "What stories do you know about Sal airport?"
+  },
+  "descriptions": {
+    "kea": {
+      "reviewed": true,
+      "text": "Bô sabia? Aeroporto d'Sal nascê d'un projeto d'Itália d'Mussolini 🇨🇻\n\n🇨🇻\nAeroporto d'Sal nascê na 1939 kumu escala d'LATI, kompanhia italiana ligada a fidj d'Mussolini, ku autorizasãu d'Salazar. Voos kabá na 1941. Portugal kompra-l dpos d'guera e el torná abrí na 1949; entre 1963 e 1966 el ganhá pista e terminal nóv. Oxe el ê un aeroporto kabuverdiano, Amílcar Cabral, porta d'entrada d'turismu (kuaze 25% d'PIB). Na 1922, Gago Coutinho ku Sacadura Cabral dja tinha parod na Kabu Verdi."
+    },
+    "pt": {
+      "text": "🇵🇹\nO aeroporto do Sal nasceu em 1939 como escala da LATI, companhia italiana ligada ao filho de Mussolini, com autorização de Salazar. Os voos acabaram em 1941. Portugal comprou-o depois da guerra e reabriu-o em 1949; entre 1963 e 1966 ganhou pista e terminal novos. Hoje é um aeroporto cabo-verdiano, o Amílcar Cabral, porta de entrada do turismo (cerca de 25% do PIB). Em 1922, Gago Coutinho e Sacadura Cabral já tinham parado em Cabo Verde."
+    },
+    "en": {
+      "text": "🇬🇧\nSal airport began in 1939 as a stop for LATI, an Italian airline linked to Mussolini's son, with Salazar's permission. Flights ended in 1941. Portugal bought it after the war and reopened it in 1949; a new runway and terminal followed in 1963–66. Today it is a Cape Verdean airport, Amílcar Cabral International, the gateway for tourism (about 25% of GDP)."
+    }
+  },
+  "facebook": {
+    "kea": "Aeroporto d'Sal nascê d'un projeto d'Itália d'Mussolini. Na 1939, LATI, kompanhia ligada a fidj d'Mussolini, kria voá d'Roma pa Rio, e governu d'Salazar dxá-l uzá Sal, ultima paragem antes d'océano. Na menos d'sês mês es monta pista, hangar e stason d'rádio. Ku guera, ligasãu kabá na 1941; dpos, Portugal kompra aeroporto e el torná abrí na 1949. Entre 1963 e 1966 el ganhá pista e terminal nóv, e el bira escala d'voos entre Europa, Brasil e Áfrika d'Sul. Oxe el ê un aeroporto kabuverdiano, ku nom d'Amílcar Cabral, e prinsipal porta d'entrada d'turismu. Nos seguidores kontá-nu stória d'kem trabadjá e pousá la. E bo, ki stória bo konxê d'aeroporto d'Sal?",
+    "pt": "O aeroporto do Sal nasceu de um projeto da Itália de Mussolini. Em 1939, a LATI, companhia aérea ligada ao filho de Mussolini, queria voar de Roma ao Rio, e o governo de Salazar deixou-a usar o Sal, a última paragem antes do oceano. Em menos de seis meses montaram uma pista, hangares e uma estação de rádio. Com a guerra, a ligação acabou em 1941; depois, Portugal comprou o aeroporto e reabriu-o em 1949. Entre 1963 e 1966 ganhou uma pista e um terminal novos, e foi escala de voos entre a Europa, o Brasil e a África do Sul. Hoje é um aeroporto cabo-verdiano, com o nome de Amílcar Cabral, e a principal porta de entrada do turismo, que vale cerca de 25% do PIB. Os nossos seguidores contaram-nos histórias de quem lá trabalhou e pousou. E tu, que histórias conheces do aeroporto do Sal?"
+  },
+  "facts": [
+    {
+      "claim": "Entre 1963 e 1966 o aeroporto ganhou pista nova, caminhos de circulação, placa e terminal de passageiros.",
+      "sources": [
+        "asa-cva",
+        "anacao-saa-2021",
+        "pegorin-2023"
+      ],
+      "notes": "CVA e A Nação (texto de um antigo presidente da ASA) têm quase a mesma redação: não são independentes. Pegorin confirma que o aeroporto foi muito modificado depois da guerra, sem datas."
+    },
+    {
+      "claim": "Nos anos 60 e 70 o Sal foi escala de companhias portuguesas e brasileiras (Voos da Amizade TAP/Panair, depois Varig) e da SAA, impedida de sobrevoar a maior parte de África.",
+      "sources": [
+        "gov-cv",
+        "anacao-saa-2021",
+        "saho-1991",
+        "asa-cva"
+      ],
+      "notes": "'Obrigatória' não está nas fontes fiáveis."
+    },
+    {
+      "claim": "Depois da independência o aeroporto aparece nos documentos oficiais como Aeroporto Internacional Amílcar Cabral (pelo menos desde uma portaria de 20 de dezembro de 1975).",
+      "sources": [
+        "bo-1977",
+        "bo-1976"
+      ]
+    },
+    {
+      "claim": "O Sal recebe a maioria dos turistas e o seu aeroporto é o mais movimentado; o turismo vale cerca de 25% do PIB.",
+      "sources": [
+        "forbes-ine-2025",
+        "forbes-ine-2024",
+        "devdiscourse-wb-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "anacao-saa-2021",
+      "author": "A Nação",
+      "title": "Cabo Verde e a SAA – A história não se distorce",
+      "publisher": "A Nação",
+      "url": "https://www.anacao.cv/noticia/2021/04/10/cabo-verde-e-a-saa-a-historia-nao-se-distorce/",
+      "accessed": "2026-10-23",
+      "cite": "A Nação (2021)",
+      "year": 2021
+    },
+    {
+      "id": "saho-1991",
+      "author": "South African History Online",
+      "title": "South African Airways is given permission to fly over the bulge of Africa",
+      "publisher": "sahistory.org.za",
+      "url": "https://sahistory.org.za/dated-event/south-african-airways-given-permission-fly-over-bulge-africa-negotiations-end-apartheid",
+      "accessed": "2026-10-23",
+      "cite": "South African History Online"
+    },
+    {
+      "id": "bo-1976",
+      "author": "Imprensa Nacional de Cabo Verde",
+      "title": "Boletim Oficial n.º 27, 6 jul. 1976",
+      "publisher": "Boletim Oficial",
+      "url": "https://boe.incv.cv/Bulletins/Download/10113",
+      "accessed": "2026-10-23",
+      "cite": "Boletim Oficial (1976, 1977)",
+      "year": 1976
+    },
+    {
+      "id": "bo-1977",
+      "author": "Imprensa Nacional de Cabo Verde",
+      "title": "Boletim Oficial n.º 18, 30 abr. 1977 (Portaria 13/77)",
+      "publisher": "Boletim Oficial",
+      "url": "https://boe.incv.cv/Bulletins/Download/10155",
+      "accessed": "2026-10-23",
+      "cite": "Boletim Oficial (1976, 1977)",
+      "year": 1977
+    },
+    {
+      "id": "forbes-ine-2025",
+      "author": "Lusa / INE",
+      "title": "Preços da oferta turística em Cabo Verde sobem 6,9% no terceiro trimestre",
+      "publisher": "Forbes África Lusófona",
+      "url": "https://forbesafricalusofona.com/?p=164460",
+      "accessed": "2026-10-23",
+      "cite": "INE via Lusa"
+    },
+    {
+      "id": "forbes-ine-2024",
+      "author": "Lusa / INE",
+      "title": "Cabo Verde regista aumento de 6,7% em visitantes e 6,1% dormidas em 2024",
+      "publisher": "Forbes África Lusófona",
+      "url": "https://forbesafricalusofona.com/?p=119157",
+      "accessed": "2026-10-23",
+      "cite": "INE via Lusa"
+    },
+    {
+      "id": "devdiscourse-wb-2026",
+      "author": "Devdiscourse",
+      "title": "Cabo Verde eyes broader growth as World Bank calls for better connectivity",
+      "publisher": "Devdiscourse (Banco Mundial)",
+      "url": "https://www.devdiscourse.com/article/business/3950555-cabo-verde-eyes-broader-growth-as-world-bank-calls-for-better-connectivity",
+      "accessed": "2026-10-23",
+      "cite": "Banco Mundial"
+    }
+  ]
+}

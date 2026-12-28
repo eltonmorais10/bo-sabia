@@ -1,0 +1,434 @@
+start: 2026-11-22
+days: 5
+createdAt: 2026-11-16
+items:
+  - id: p20261123
+    date: 2026-11-23
+    status: published
+    title: O Porto Grande do Mindelo, a bomba de carvão do Atlântico (1850–anos 1950)
+    hook: Perto de 2000 navios por ano paravam no Mindelo só para se abastecerem de CARVÃO!
+    island: São Vicente
+    category: economia
+    era: séculos XIX–XX
+    year: 1850
+    format: story
+    production: auto
+    chain: cabo-submarino-mindelo-1874
+    sources:
+      - title: "S. Vicente: Prosperidade e Decadência (1850-1918) (Marília E. Lima Barros, WP/CEAUP #2008/03)"
+        publisher: CEAUP, Universidade do Porto
+        url: https://africanos.eu/images/publicacoes/working_papers/WP_2007_14.pdf
+        quote: Em 1850, a Royal Mail, a tão conhecida Mala Real Inglesa que se tornou a mais prestigiada companhia de navegação que escalou o Porto Grande, foi autorizada a estabelecer o primeiro depósito em terra [...] em 1885 se fundou outra companhia inglesa, a Wilson, Sons & Ca.., com um depósito em terra e se conservou por muitos anos. [...] "Há, pois, em alguns casos apenas dois transbordos, quando o carvão ficou nas lanchas mas em geral, são quatro esses transbordos; carvoeiro para as lanchas, destas para os depósitos, dos depósitos novamente para as lanchas e destas para bordo dos vapores". [...] chegando ao final do século com uma população de 9.000 almas, um movimento portuário que se aproximava do 1500/2000 barcos de longo curso por ano, uma importação de carvão de pedra de ordem dos 300.000 toneladas [...] a substituição do carvão de pedra pelos óleos combustíveis e o deflagrar da Grande Guerra de 1914-1918. [...] afluem de todas as ilhas para o serviço, trabalhadores em número muito considerável
+        accessed: 2026-11-16
+      - title: Génese e desenvolvimento da cidade do Mindelo; A preservação de uma identidade (dissertação de mestrado, Fred Yanick Fonseca Delgado)
+        publisher: Universidade de Évora, 2016
+        url: https://dspace.uevora.pt/rdpc/bitstream/10174/21556/1/Mestrado-%20Fred%20Delgado%20-%20G%C3%A9nese%20e%20desenvolvimento%20da%20cidade%20do%20Mindelo....pdf
+        quote: A Royal Mail Steam, em 1850, conseguiu a licença para estabelecimento da sua companhia de carvão na ilha, podendo importar o carvão, livre de impostos, para reabastecimento de navios em trânsito. [...] Em 1889, surgem os primeiros sinais da crise portuária [...] em 1900, quando o número de navios que deram entrada no porto atingiu o seu máximo, com cerca de 1882 navios [...] Simbolizado como "epidemia de riqueza", por João Martins (1891/88), em que o autor se refere a esta situação como sendo uma "febre de trabalho" [...] "dada a preferência dos navios para queimar o óleo em vez de carvão [...]"
+        accessed: 2026-11-16
+      - title: Cape Verde Islands (Peace Handbooks n.º 117)
+        publisher: Historical Section of the Foreign Office, Londres, 1920 (Internet Archive)
+        url: https://archive.org/details/capeverdeislands00grearich
+        quote: Mindello (pop. 8,500) on the Porto Grande in San Vicente, which has been a great coaling station since 1851 [...] More than 34,000 tons of Welsh coal are usually kept in stock, and of these 5,000 are always kept ready in lighters. [...] In the coaling industry of San Vicente, for instance, the average wage paid is 40 centavos per day (about Is. at the present rate of exchange) for a man and 24 centavos for a woman or a boy. [...] The coaling industry at San Vicente is in the hands of four firms, three of which are British, while the fourth, though nominally Portuguese, works with British capital.
+        accessed: 2026-11-16
+      - title: Madeira, Cabo-Verde e Guiné, pp. 85–88 (João Augusto Martins, Lisboa 1891; texto OCR a confirmar nas imagens)
+        publisher: Internet Archive
+        url: https://archive.org/details/madeiracaboverd00martgoog
+        quote: proporcionando não só trabalho a milhares de braços nos vastíssimos estabelecimentos de carvão [...] a febre do trabalho e do commercio que reinam em S. Vicente como uma epidemia de riqueza [...] Hoje, esta ilha verdadeiramente não é nossa, ou é-o apenas n'aquillo e pela maneira que os inglezes querem que ella seja.
+        accessed: 2026-11-16
+      - title: Mindelo (São Vicente)
+        publisher: HPIP – Património de Influência Portuguesa
+        url: https://hpip.org/pt/Contents/Place/211
+        quote: dada a perda de importância da cidade como ponto de passagem obrigatório da navegação a vapor para abastecimento carvoeiro, perda que o advento dos combustíveis líquidos veio a confirmar.
+        accessed: 2026-11-16
+      - title: Africa, vol. III (Saint Vincent) (Élisée Reclus, trad. A. H. Keane, 1892)
+        publisher: Wikisource
+        url: https://en.wikisource.org/wiki/Page:Africa_by_%C3%89lis%C3%A9e_Reclus,_Volume_3.djvu/119
+        quote: The future commercial importance of this harbour had already been foreseen in 1851, when an English speculator here established a coaling station for passing steamers. [...] In the foreign trade of the archipelago the first position is taken by the English, who import all the coal.
+        accessed: 2026-11-16
+    images:
+      checkedAt: 2026-11-16
+      verdict: ok
+      files:
+        - commons: File:AFR V3 D117 General View of Porto-Grande St Vincent Island.jpg
+          depicts: Gravura do Porto Grande com dezenas de navios fundeados e os depósitos, Reclus (época; 3492x2391)
+          date: "1892"
+          license: Public domain
+        - commons: File:Planta incompleta da cidade do Mindello na ilha de S. Vicente - btv1b8439925m.jpg
+          depicts: Planta do Mindelo com a 'Casa Miller' e o 'Deposito de Cory' (época; 8530x7053)
+          date: "1888"
+          license: Public domain
+        - commons: File:IMRAY(1884) p0173 CAPE VERDES, PORTO GRANDE.jpg
+          depicts: Carta náutica do Porto Grande, Imray (época; vertical, 1603x2664)
+          date: "1884"
+          license: Public domain
+        - commons: File:Admiralty Chart No 370 Porto Grande, Published 1874.jpg
+          depicts: Carta do Almirantado do Porto Grande (época; 11278x8243; já usada no post do cabo submarino, só de reserva)
+          date: "1874"
+          license: Public domain
+    facebook:
+      kea: "Bô sabia? Na fim de século XIX, quasi 2000 navio pa ano tava ta pará na Porto Grande só pa atestá de carvão! Desde 1850, companhias inglês, Royal Mail, Miller, Cory, Wilson, montá depósito de carvão na Mindelo, e São Vicente bem ser 'bomba de gasolina' de Atlântico. Carvão tava ta mudá de barco até quatro vez: de carvoeiro pa lancha, de lancha pa depósito, e despôs pa vapor. Gente de tud ilha bem trabalhá na carvão; na 1920 um home tava ta ganhá 40 centavo pa dia, e um mulher ou um rapaz 24. Um médico na 1891 chamá-l 'epidemia de riqueza' e escrevê: 'esta ilha verdadeiramente não é nossa'. Despôs petróleo bem e carvão acabá. Na bô família, alguém trabalhá na carvão ou na porto? Quem lembrá dês lancha, quem tem fotografia, contá-nos!"
+      pt: "Sabias que, no fim do século XIX, perto de 2000 navios por ano paravam no Porto Grande do Mindelo só para se abastecerem de carvão? Desde 1850, companhias inglesas, a Royal Mail, a Miller, a Cory e a Wilson, Sons & Co., montaram depósitos de carvão no Mindelo, e São Vicente tornou-se a 'bomba de gasolina' do Atlântico, a carvão. O carvão mudava de barco até quatro vezes: do navio carvoeiro para as lanchas, das lanchas para os depósitos, outra vez para as lanchas e daí para os vapores. Vinha gente de todas as ilhas trabalhar no carvão; em 1920, um homem ganhava em média 40 centavos por dia, e uma mulher ou um rapaz 24. Em 1891, o médico João Augusto Martins falou numa 'epidemia de riqueza' e escreveu: 'esta ilha verdadeiramente não é nossa'. O porto, o carvão e o dinheiro estavam nas mãos de companhias estrangeiras, sob o domínio colonial português; quando os navios passaram a queimar petróleo, o carvão do Mindelo acabou. Na tua família, alguém trabalhou no carvão ou no porto? Quem se lembra das lanchas, quem tem fotografias desse tempo, conte-nos nos comentários."
+      keaReviewed: true
+    why: "Segue o post do cabo submarino (29 mil no Facebook) e o padrão dos estrangeiros em Cabo Verde, com os ingleses no Mindelo. Estava no backlog desde 2026-11-02; agora com as fontes reabertas e citadas. Correções face à nota do backlog: não há '2000 navios em 1889' (1889 é o início da crise; o máximo foi em 1900, cerca de 1882 navios; diz-se 'perto de 2000 navios por ano no fim do século XIX'); não houve 'crise de 1891' (em 1891 nasceu a Companhia Nacional, que baixou o preço); 1958 só tem uma fonte (Delgado) e fica fora do título ('o petróleo acabou com o carvão' tem 3 fontes). 'Andrade/IST 2016' não foi encontrado: substituído por Delgado, Évora 2016. Não repete o telégrafo nem o críquete e o golfe. Leva framing (domínio colonial e porto nas mãos de companhias inglesas). Não há foto livre de época de carvoeiros: imagens são gravura, planta e cartas; a capa (regra de 2026-11-14) é a gravura do Reclus com os navios."
+    details:
+      - "O carvão mudava de barco até quatro vezes: do carvoeiro para as lanchas, das lanchas para os depósitos, de novo para as lanchas e daí para os vapores; havia sempre 5 mil toneladas prontas nas lanchas (Barros, citando João de Almeida; Foreign Office 1920)."
+      - Em 1920 um homem nas carvoeiras de São Vicente ganhava em média 40 centavos por dia, e uma mulher ou um rapaz 24 (Foreign Office 1920; Barros confirma o pagamento em dinheiro).
+      - "Em 1891 o médico João Augusto Martins chamou-lhe 'febre do trabalho' e 'epidemia de riqueza', e escreveu: 'esta ilha verdadeiramente não é nossa' (Martins 1891; Delgado 2016)."
+      - "Vinham trabalhadores de todas as ilhas para o carvão do Mindelo (Barros; Martins: 'milhares de braços')."
+    slug: porto-grande-carvao-1850
+  - id: p20261125
+    date: 2026-11-25
+    status: published
+    title: Ildo Lobo, a voz d'Os Tubarões (nasceu a 25 de novembro de 1953)
+    hook: Tinha só 19 anos quando se tornou a VOZ d'Os Tubarões, a banda que cantou a INDEPENDÊNCIA!
+    island: Sal
+    category: música
+    era: século XX
+    year: 1953
+    format: date
+    production: manual
+    calendar: nascimento-ildo-lobo
+    sources:
+      - title: Ildo Lobo
+        publisher: Cabo Verde & a Música – Museu Virtual (Gláucia Nogueira)
+        url: https://caboverdeamusica.online/ildo-lobo/
+        quote: Ildo Neves de Sousa Lobo Pedra de Lume, Sal, 1953 – Praia, Santiago, 2004 [...] Ildo Lobo entrou para Os Tubarões em 1973, substituindo o seu primo Luís Lobo como vocalista. [...] na Praia, para onde se transferiu em 1970 para prosseguir os estudos [...] Três anos depois do fim d’Os Tubarões, Ildo Lobo iniciou a sua carreira a solo com um álbum só de mornas, que dedica à memória do pai, Antoninho Lobo , afamado cantor de serenatas no seu tempo. A seguir vem Intelectual, em 2001. [...] Após a sua morte, o Palácio da Cultura da cidade da Praia [...] passou a denominar-se Palácio da Cultura Ildo Lobo.
+        accessed: 2026-11-16
+      - title: Os Tubarões
+        publisher: Cabo Verde & a Música – Museu Virtual (Gláucia Nogueira)
+        url: https://caboverdeamusica.online/tubaroes/
+        quote: "Em 1973, entra Ildo Lobo , cuja voz será uma das marcas características d’Os Tubarões. [...] Em 1976, os Tubarões gravam os seus dois primeiros LP, na Holanda: Pepe Lope e Tchon de Morgado . [...] músicas com letras de conteúdo político explícito como “Labanta braço” ( Alcides Spencer Brito ), “Cabral ca mori” ( Daniel Rendall ) [...] fazem furor [...] Ildo Lobo, vocalista d’Os Tubarões de 1973 a 1994."
+        accessed: 2026-11-16
+      - title: "Ildo Lobo: Há 20 anos silenciava uma das maiores vozes da música de Cabo Verde"
+        publisher: Inforpress
+        url: https://inforpress.cv/en/ildoloboh20anossilenciavaumadasmaioresvozesdamsicadecaboverde
+        quote: Nascido a 25 de Novembro de 1953, na ilha do Sal, Ildo de Sousa Lobo, veio a falecer a 20 de Outubro de 2004, aos seus 50 anos de idade [...] mais de duas mil pessoas marcaram presença nas cerimónias fúnebres do cantor e compositor cabo-verdiano Ildo Lobo, na cidade da Praia. [...] Nôs morna (1996), Intelectual (2001) e Incondicional (2004). [...] várias homenagens, como a do Palácio da Cultura Ildo Lobo e a silhueta em frente à casa onde cresceu.
+        accessed: 2026-11-16
+      - title: "Ildo Lobo: 20 anos da partida de uma voz eterna"
+        publisher: Forbes África Lusófona
+        url: https://forbesafricalusofona.com/?p=113080
+        quote: Ildo Lobo nasceu a 25 de novembro de 1953 em Pedra de Lume na Ilha do Sal e sofreu a influência musical do pai que era um conceituado cantor da ilha. [...] O grupo foi conhecido por ter um importante papel na mobilização para a causa da independência de Cabo Verde, sendo Ildo Lobo a voz de canções como “Porton di Nos Ilha”, “Cabral ka Morri”, ou “Labanta Brasu”. [...] Ildo Lobo faleceu a 20 de outubro de 2004
+        accessed: 2026-11-16
+      - title: As Noites do Kilimanjaro – Ildo Lobo (ep. 22)
+        publisher: RTP África / RTP Play
+        url: https://www.rtp.pt/play/p5435/e933384/as-noites-do-kilimandjaro
+        quote: Nascido em Pedra Lume, na Ilha do Sal, Ildo Lobo viria a tornar-se, com apenas 19 anos de idade, vocalista do grupo “Os Tubarões”. Esta relação, que iria durar mais de vinte anos, viria a marcar-lhe a carreira.
+        accessed: 2026-11-16
+      - title: Cantor Ildo Lobo faleceu há 17 anos (citação via WebFetch, a confirmar no browser)
+        publisher: RTC (com RCV)
+        url: https://www.rtc.cv/noticia/noticia-details/cantor-ildo-lobo-faleceu-ha-17-anos-8292
+        quote: Ildo Lobo nasceu a 25 de Novembro de 1953, na localidade de Pedra de Lume, ilha do Sal. [...] Em 1970, aos 17 anos, mudou-se para a cidade da Praia para frequentar o liceu.
+        accessed: 2026-11-16
+      - title: Cidade da Praia recebe 14.ª edição do Cabo Verde Music Awards
+        publisher: RTP Notícias
+        url: https://www.rtp.pt/noticias/cultura/cidade-da-praia-recebe-14a-edicao-do-cabo-verde-music-awards_n1659337
+        quote: Palácio da Cultura Ildo Lobo, centro histórico da Praia.
+        accessed: 2026-11-16
+    images:
+      checkedAt: 2026-11-16
+      verdict: ok
+      files:
+        - commons: File:Pedra Lume CV.jpg
+          depicts: Aldeia de Pedra de Lume, Sal, onde Ildo Lobo nasceu (foto atual; 2592x1944)
+          date: 2007-10-05
+          license: Public domain (Ingo Wölbern)
+        - commons: File:Praia-Palácio da Cultura Ildo Lobo.jpg
+          depicts: Palácio da Cultura Ildo Lobo, Plateau, Praia (foto atual; 3648x2736)
+          date: 2012-02-25
+          license: CC BY-SA 3.0 (Ji-Elle)
+        - commons: File:2014 Cape Verde. Sal. Saltkratern (1).JPEG
+          depicts: Cratera das salinas de Pedra de Lume (foto atual; 4800x3200)
+          date: 2014-02-22
+          license: CC BY-SA 3.0 (Daniel Åhs Karlsson)
+    facebook:
+      kea: "Hoje Ildo Lobo tava ta fazê 73 ano. Ele nascê na 25 de novembro de 1953 na Pedra de Lume, na ilha do Sal, fidjo de Antoninho Lobo, cantor de serenata. Na 1970 ele bá Praia pa estudá na liceu, e na 1973, ma só 19 ano, ele entrá na Os Tubarões na lugar de sê primo Luís Lobo. Durante mas de vinte ano ele foi voz de banda que cantá independência: 'Labanta braço', 'Cabral ca mori'... Despôs ele gravá a solo um disco só de morna, dedicod a sê pai, e despôs 'Intelectual' e 'Incondicional'. Ele morrê na Praia na 20 de outubro de 2004, ma 50 ano. Hoje Palácio da Cultura de Praia tem sê nome. Qual é bô música de Ildo Lobo preferida? Bô conhecê-l, bô oiá-l cantá ao vivo? Quem tem fotografia de Ildo ou d'Os Tubarões, partilhá ma nós!"
+      pt: "Hoje, Ildo Lobo faria 73 anos. Nasceu a 25 de novembro de 1953 em Pedra de Lume, na ilha do Sal, filho de Antoninho Lobo, cantor de serenatas. Em 1970 foi para a Praia estudar no liceu e, em 1973, com apenas 19 anos, entrou n'Os Tubarões para o lugar do primo, Luís Lobo. Durante mais de vinte anos foi a voz da banda que cantou a independência: 'Labanta braço', 'Cabral ca mori'... Mais tarde gravou a solo um disco só de mornas, dedicado ao pai, e depois 'Intelectual' e 'Incondicional'. Morreu na Praia a 20 de outubro de 2004, com 50 anos, e hoje o Palácio da Cultura da Praia tem o seu nome. Qual é a tua música preferida de Ildo Lobo? Conheceste-o, ouviste-o cantar ao vivo? Quem tiver fotografias de Ildo ou d'Os Tubarões, partilhe connosco nos comentários."
+      keaReviewed: true
+    why: "Pedido do Elton: um post de referência a Ildo Lobo no dia em que faria 73 anos (calendário: nascimento-ildo-lobo), à porta da Semana da Morna. Post de data (uma imagem, 1080x1350) e não reel: não há nenhuma foto de Ildo Lobo com licença livre (as que existem são do Arquivo Nacional, de Francisco Fontes, da Artiletra e da Lusafrica; as do Commons d'Os Tubarões são de 2017, com outro vocalista). Imagem: Pedra de Lume, onde nasceu, ou o Palácio da Cultura Ildo Lobo. Factos: nasceu em Pedra de Lume, Sal, a 25-11-1953; foi para a Praia em 1970 para o liceu; entrou n'Os Tubarões em 1973, com 19 anos, no lugar do primo Luís Lobo, e foi a voz da banda até 1994 ('Labanta braço', 'Cabral ca mori'); a solo, um disco só de mornas dedicado ao pai, Antoninho Lobo, cantor de serenatas, depois Intelectual (2001) e Incondicional (2004); morreu na Praia a 20-10-2004, com 50 anos; o Palácio da Cultura da Praia tem o seu nome. Ficam de fora ou só no Facebook atribuídos (uma fonte): os mais de dois mil no funeral (Inforpress), a origem do nome 'Os Tubarões' (um livro sobre tubarões), a Rua Pedonal Ildo Lobo no Sal (2020). Datas que variam: 1.º disco a solo 1996 ou 1997 (não se diz o ano); idade 50 (Inforpress) ou 51 (Forbes): 50 está certo pelas datas. Se o Elton conseguir licença de uma foto dele (por exemplo do Arquivo Nacional), passa a ser a imagem do post. Liga-se à Semana da Morna (anúncio no dia seguinte)."
+    slug: ildo-lobo-1953
+    collab:
+      - name: Câmara Municipal do Sal
+        instagram: "@camaramunicipalsal"
+        facebook: CamaradoMunicipiodoSal
+        invitedAt: 2026-11-16
+        via: Instagram DM
+        status: no_answer
+        note: "Sem resposta até 2026-11-24 (Elton); o post sai sem colaboração. Pedido de fotos ao Museu Virtual Cabo Verde & a Música (Gláucia Nogueira) a 2026-11-24, pelo Facebook pessoal do Elton: foto do Ildo em atuação nos anos 1980 (Arquivo Nacional de Cabo Verde) e foto de Francisco Fontes à porta do escritório; à espera de resposta. Pedimos também uma foto de Ildo Lobo com crédito; se chegar, passa a ser a imagem do post. Evitar facebook.com/camaramunicipaldosal (não é oficial)."
+  - id: p20261126
+    date: 2026-11-26
+    status: published
+    title: "Anúncio: Semana da Morna, 7 dias de música cabo-verdiana (27 de novembro a 3 de dezembro)"
+    hook: A morna tem um DIA NACIONAL, e nós vamos chegar lá com uma semana inteira de MÚSICA!
+    island: Cabo Verde
+    category: cultura
+    era: séculos XVIII–XXI
+    year: 2019
+    format: carousel
+    style: historia
+    production: manual
+    chain: semana-diaspora-2026
+    sources:
+      - title: Morna – Património Cultural Imaterial da Humanidade
+        publisher: Instituto do Património Cultural
+        url: https://ipc.cv/patromonio-imaterial/morna-patrimonio-cultural-imaterial-da-humanidade/
+        quote: a 27 de fevereiro de 2018, a casa magna nacional, instituiu o dia 3 de dezembro como o Dia Nacional da Morna. A data escolhida é uma homenagem a um dos mais ilustres compositores de Cabo Verde, Francisco Xavier da Cruz – B.Leza. [...] 11 de dezembro de 2019, fica marcado na história da nação cabo-verdiana como o dia da consagração da Morna como Património do Mundo.
+        accessed: 2026-11-16
+      - title: Morna de Cabo Verde e Bumba-meu-boi do Brasil são Patrimônio Imaterial da Humanidade da Unesco (12-12-2019)
+        publisher: ONU News
+        url: https://news.un.org/pt/story/2019/12/1697661
+        quote: A Organização das Nações Unidas para Educação, Ciência e Cultura, Unesco, inscreveu a morna de Cabo Verde e a tradição brasileira Bumba-meu-boi na lista de Patrimônio Imaterial da Humanidade.
+        accessed: 2026-11-16
+      - title: Morna, musical practice of Cabo Verde
+        publisher: UNESCO – Intangible Cultural Heritage
+        url: https://ich.unesco.org/en/RL/morna-musical-practice-of-cabo-verde-01469
+        quote: Inscribed in 2019 (14.COM) on the Representative List of the Intangible Cultural Heritage of Humanity
+        accessed: 2026-11-16
+    images:
+      checkedAt: 2026-11-16
+      verdict: ok
+      files:
+        - commons: File:Cesária Évora (2457851527).jpg
+          depicts: Cesária Évora em concerto, São Paulo (foto atual de 2008; 2592x3872)
+          date: 2008-04-26
+          license: CC BY-SA 2.0 (Silvio Tanaka)
+        - commons: File:Morna group.jpg
+          depicts: Grupo de música cabo-verdiano com violino e violões (foto atual; 1000x665)
+          date: 2005-11
+          license: CC BY-SA 3.0 (Henryk Kotowski)
+        - commons: File:Iduino 01.JPG
+          depicts: Iduino, dos Ferro Gaita, a tocar gaita (foto atual; 5184x3456)
+          date: 2015-07-03
+          license: CC BY-SA 4.0 (Schorle)
+        - commons: File:Batukaderas deltacultura.jpg
+          depicts: Batucadeiras em Santiago (foto atual; 900x600)
+          date: 2008-02-17
+          license: CC BY-SA 2.0 de (Jennifer Jane Smith)
+        - commons: File:Cimboa.jpg
+          depicts: Cimboa, Praia (foto atual; 2448x3264)
+          date: 2008-09-04
+          license: Public domain (Xandu)
+        - commons: File:V SDC10206.JPG
+          depicts: "Instrumentos antigos no Museu Etnográfico da Praia: violas, cavaquinhos e cimboa (foto atual; 3264x2448)"
+          date: 2008-09-05
+          license: Public domain (Xandu)
+    facebook:
+      kea: "Semana da Morna! De 27 de novembro a 3 de dezembro, Bô Sabia vai passá sete dia na música de Cabo Verde: música que foi proibida, ritmos de cada ilha, história de 'Sodade', Cesária, Eugénio Tavares, um quiz... e na 3 de dezembro, Dia Nacional de Morna, aniversário de B.Léza. Desde 11 de dezembro de 2019 morna é Património Cultural Imaterial de Humanidade. Qual morna ta lembrá-bo de bô família? Quem tocava, quem cantava, quem tem fotografia ou gravação antiga? Contá-nos e acompanhá ês semana ma nós!"
+      pt: "Semana da Morna! De 27 de novembro a 3 de dezembro, o Bô Sabia vai passar sete dias na música de Cabo Verde: a música que foi proibida, os ritmos de cada ilha, a história de 'Sodade', Cesária, Eugénio Tavares, um quiz... e, a 3 de dezembro, o Dia Nacional da Morna, aniversário de B.Léza. Desde 11 de dezembro de 2019, a morna é Património Cultural Imaterial da Humanidade. Que morna te lembra a tua família? Quem tocava, quem cantava, quem tem fotografias ou gravações antigas? Conte-nos nos comentários e acompanhe esta semana connosco!"
+      keaReviewed: true
+    why: "Abre a Semana da Morna, como o anúncio da Semana da Diáspora (8/11; 7,7 mil no Facebook e 6 mil no Instagram, com 156 comentários e partilhas no Instagram). Em carrossel e não em reel, para manter 48 h entre o reel de 25/11 e o de 27/11. Um slide por dia da semana (27 batuku e funaná proibidos; 28 os ritmos de Cabo Verde; 29 'Sodade'; 30 Cesária; 1/12 Eugénio Tavares; 2/12 quiz; 3/12 B.Léza e o Dia Nacional da Morna), a fechar em 3 de dezembro, Dia Nacional da Morna, instituído a 27-2-2018 em homenagem a B.Léza, e a lembrar a morna Património da Humanidade desde 11-12-2019. Os títulos do anúncio acertam-se depois de aprovados os temas da semana (plano 2026-11-27). Tema visual: decidir no /produce se se faz um selo 'Semana da Morna' como o da diáspora (precisa de código em video/src)."
+    slug: semana-da-morna-2026
+    collab:
+      - name: Cabo Verde & a Música – Museu Virtual (Gláucia Nogueira)
+        facebook: caboverdeamusica
+        status: tag_only
+        note: Sem convite (a página não aceita mensagens no Facebook e o Elton prefere contactos só pelas redes sociais, sem email). Identificar facebook.com/caboverdeamusica em todos os posts da Semana da Morna (27/11–3/12) que o citem como fonte.
+  - id: p20261124
+    date: 2026-12-04
+    status: published
+    title: Porque é que as ilhas de Cabo Verde têm nomes de santos?
+    hook: Quatro ilhas de Cabo Verde têm um CALENDÁRIO escondido no nome!
+    island: Cabo Verde
+    category: navegação
+    era: século XV
+    year: 1462
+    format: carousel
+    style: lista
+    production: manual
+    sources:
+      - title: "S. Vicente: Prosperidade e Decadência (1850-1918) (Marília E. Lima Barros, WP/CEAUP #2008/03)"
+        publisher: CEAUP, Universidade do Porto
+        url: https://africanos.eu/images/publicacoes/working_papers/WP_2007_14.pdf
+        quote: "Em carta régia de 3 de Dezembro de 1460, D. Afonso V faz mercê a D. Fernando, seu irmão, de diversas ilhas, entre elas: Sam Jacobo (Santiago), Sam Filipe (Fogo), Maias (Maio), Sam Cristovam (Boa Vista) e Lana (Sal). [...] adita à mercê concedida mais as seguintes: Brava, S. Nicolau, S. Vicente, Ilhéu Raso, Ilhéu Branco, Sta, Luzia e Santo António. [...] Os nomes dados às várias ilhas do grupo de Barlavento ou ocidental, pela primeira vez referidas na aludida carta de 1462, tendo em vista os antropónimos do hagiológio cristão, fazem supor que teriam sido achadas num inverno: o de 1460/61 ou o de 1461/62, com maior hipótese para este último [...] Os nomes das ilhas sugerem claramente a ordem do seu descobrimento: S, Nicolau, com festa em 6 de Dezembro, Santa Luzia em 13 de Dezembro, Santo Antão a 17 de Janeiro e S. Vicente a 22 de Janeiro."
+        accessed: 2026-11-16
+      - title: "Boletim Oficial II Série n.º 16, 25-1-2023: Deliberação n.º 8/2022 da Assembleia Municipal da Ribeira Grande de Santo Antão"
+        publisher: Boletim Oficial da República de Cabo Verde (INCV)
+        url: https://boe.incv.cv/Bulletins/Download/4602
+        quote: Segundo a tradição oral, a ilha de Santo Antão teria sido descoberta no dia 17 de janeiro de 1462, tendo recebido, como era tradição, o nome do Santo do calendário religioso, Santo Antão.
+        accessed: 2026-11-16
+      - title: "Boletim Oficial I Série n.º 6, 16-1-2024: Resolução n.º 8/2024"
+        publisher: Boletim Oficial da República de Cabo Verde (INCV), Conselho de Ministros
+        url: https://boe.incv.cv/Bulletins/Download/5577
+        quote: Reza a tradição oral que a ilha de Santo Antão foi descoberta no dia 17 de janeiro de 1462, cujo nome Santo atribuído resulta do calendário religioso.
+        accessed: 2026-11-16
+      - title: São Vicente
+        publisher: Embaixada da República de Cabo Verde no Brasil
+        url: https://www.embcv.org.br/portal/sao-vicente/
+        quote: Descoberta no dia de São Vicente, a 22 de Janeiro de 1462, foi praticamente desabitada até meados do século XIX.
+        accessed: 2026-11-16
+      - title: Santo Antão
+        publisher: Embaixada da República de Cabo Verde no Brasil
+        url: https://www.embcv.org.br/portal/santo-antao/
+        quote: "O nome foi dado por seus descobridores antes de 1500, em consonância com o santo do dia da descoberta, da mesma forma que ocorreu com as outras ilhas do grupo: São Vicente, São Nicolau e Santa Luzia."
+        accessed: 2026-11-16
+      - title: Fogo
+        publisher: Embaixada da República de Cabo Verde no Brasil
+        url: https://www.embcv.org.br/portal/fogo/
+        quote: Inicialmente denominada São Filipe, a ilha foi descoberta em 1460 e foi a segunda ilha de Cabo Verde a ser povoada
+        accessed: 2026-11-16
+      - title: History
+        publisher: Cape Verdean Museum (Pawtucket, RI, EUA)
+        url: https://capeverdeanmuseum.org/history
+        quote: "Afonso named the islands after the saint for each date of the discovery: São Nicolau on 6 December 1461, Santa Luzia on 13 December 1461, Santo António on 17 January 1462 and São Vicente on 22 January 1462."
+        accessed: 2026-11-16
+      - title: São Filipe (Ilha do Fogo)
+        publisher: HPIP – Património de Influência Portuguesa
+        url: https://hpip.org/pt/Contents/Place/219
+        quote: São Filipe foi também o primeiro nome dado à Ilha do Fogo, descoberta a 01.05.1460, dia de São Tiago e São Filipe, tendo mantido o nome até à erupção de 1675.
+        accessed: 2026-11-16
+      - title: Avaliação do potencial do turismo marítimo-desportivo em Cabo Verde (dissertação, Mirian Semedo, cap. 2.1.1, citando Albuquerque e Santos, História Geral de Cabo Verde, 1991)
+        publisher: Politécnico de Coimbra, 2015
+        url: https://comum.rcaap.pt/server/api/core/bitstreams/ecbacf0b-772d-43dd-b354-0d47c99bc212/content
+        quote: S. Jacobo (Santiago), S. Filipe (Fogo), das Maias (Maio), S. Cristóvão (Boavista) e Lhana (Sal). O descobrimento das primeiras ilhas, Santiago e Fogo, teria sido precisamente "no dia 1 de Maio de 1460, pois se sabe que ele ocorreu quando D. Henrique ainda vivia, e só com o descobrimento naquele dia se justifica o nome dado à massa insular encontrada" (Albuquerque & Santos, 1991, p. 36).
+        accessed: 2026-11-16
+      - title: "Martin Behaim: his life and his globe, pp. 76–77 (E. G. Ravenstein, Londres 1908)"
+        publisher: Universitätsbibliothek Freiburg (digital)
+        url: https://dl.ub.uni-freiburg.de/diglit/ravenstein1908/0090/ocr
+        quote: Ilha do Sal (1462), originally (1460) called ilha de lana (" wool island "). [...] The Ilha da boavista of Cadamosto, called Christovao in 1460 and 1462. Jnsula de majo (C 16), Ilha do Maio, called Ilha das majaes, " Daisy-island," in 1460. [...] The seven western islands, to jvidge by the names they bear, were discovered between December 6, 1461, and January 22, 1462, by Diogo Affonso
+        accessed: 2026-11-16
+    images:
+      checkedAt: 2026-11-16
+      verdict: ok
+      files:
+        - commons: File:Atlas Van der Hagen-KW1049B13 069-INSULAE PROMONTORII VIRIDIS Hispanis = ISLAS DE CABO VERDE, Belgis DE SOUTE EYLANDEN.jpeg
+          depicts: Mapa holandês das ilhas de Cabo Verde com os nomes antigos (S. Antonio, S. Lucia, S. Nicolao…) (época; 5500x4310; bom para recortes por ilha)
+          date: "1667"
+          license: Public domain
+        - commons: File:Carte des isles du Cap-Verd... - par Mr. d'Après de Mannevillette... - btv1b8446212x.jpg
+          depicts: Carta francesa das ilhas de Cabo Verde, d'Après de Mannevillette (época; vertical, 6551x9393)
+          date: "1763"
+          license: Public domain
+        - commons: File:Carte des isles du cap Verd - Bellin - btv1b531685932.jpg
+          depicts: Carta das ilhas de Cabo Verde, Bellin (época; 4124x3308)
+          date: "1746"
+          license: Public domain
+        - commons: File:Cape Verde Pico do Fogo wide.jpg
+          depicts: Pico do Fogo (foto atual; 4256x2832)
+          date: "2011"
+          license: CC BY-SA 3.0 (Cayambe)
+        - commons: File:MONTE CARA 6989.jpg
+          depicts: Monte Cara, São Vicente (foto atual; 4817x3212)
+          date: "2025"
+          license: CC BY-SA 4.0 (Ein Dahmer)
+        - commons: File:Santo Antão, Cabo Verde 2017-04 --2.jpg
+          depicts: Paisagem de Santo Antão (foto atual; 5184x3456)
+          date: "2017"
+          license: CC BY-SA 3.0 (Zinneke)
+        - commons: File:Pedra Lume, Salinas 2007.jpg
+          depicts: Salinas de Pedra de Lume, Sal (foto atual; 2592x1944)
+          date: "2007"
+          license: Public domain (Ingo Wölbern)
+        - commons: File:Sand dune at Praia de Cruz, Boa Vista, Cape Verde, 2010 December.jpg
+          depicts: Duna na Boa Vista (foto atual; 3000x2000)
+          date: "2010"
+          license: CC BY-SA 4.0 (Simo Räsänen)
+    facebook:
+      kea: "Bô sabia? Quatro ilha de Cabo Verde tem um calendário escondido na nome! Diz tradição que São Nicolau foi achod na dia de sê santo, 6 de dezembro; Santa Luzia na 13 de dezembro; Santo Antão na 17 de janeiro de 1462; e São Vicente na 22 de janeiro de 1462. Santiago ma Fogo tava ta chamá São Tiago ma São Filipe, dia 1 de maio de 1460. Ma nem tud ilha tem santo: Boa Vista tava ta chamá São Cristóvão, Sal era 'Lana', Maio era 'das Maias' e Brava já era Brava na 1462. Guardá ês post! E bô, sabia porque bô ilha tem ês nome? Na bô família contá algum história de nome de bô ilha ou de bô zona? Contá-nos!"
+      pt: "Sabias que quatro ilhas de Cabo Verde têm um calendário escondido no nome? Diz a tradição, e a ordem dos nomes sugere, que São Nicolau foi achada no dia do seu santo, 6 de dezembro; Santa Luzia, a 13 de dezembro; Santo Antão, a 17 de janeiro de 1462 (o Boletim Oficial fixou esse dia como Dia da ilha); e São Vicente, a 22 de janeiro de 1462. Santiago e o Fogo terão sido achados a 1 de maio de 1460, dia de São Tiago e São Filipe, e o Fogo chamou-se primeiro São Filipe. Mas nem todas têm santo: a Boa Vista chamava-se São Cristóvão, o Sal era 'Lana' (lã), o Maio era 'das Maias', e a Brava já se chamava Brava em 1462. Guarda este post! E tu, sabias porque é que a tua ilha tem esse nome? Na tua família conta-se alguma história sobre o nome da tua ilha ou da tua zona? Conte-nos nos comentários."
+      keaReviewed: true
+    why: "Carrossel para guardar (lista): toca a identidade de cada ilha, o que no Facebook dá comentários (cada um procura a sua). Slides: Santiago e Fogo (1 de maio de 1460, dia de São Tiago Menor e São Filipe; o Fogo chamou-se São Filipe); São Nicolau (6 de dezembro); Santa Luzia (13 de dezembro); Santo Antão (17 de janeiro de 1462; nos mapas antigos 'Santo António'); São Vicente (22 de janeiro de 1462); as ilhas sem santo (Boa Vista era São Cristóvão, o Sal era 'Lana', o Maio 'das Maias', a Brava já era Brava em 1462); resumo; pergunta 'Sabias porque é que a tua ilha tem esse nome?'. IMPORTANTE: as datas das quatro ilhas do ocidente são deduzidas dos nomes, não estão escritas em documentos da época: os slides dizem 'diz a tradição' ou 'a ordem dos nomes sugere' (Barros: 'fazem supor'; Boletim Oficial: 'segundo a tradição oral'). Não se diz quem descobriu as ilhas de leste (Noli, Diogo Gomes e Cadamosto disputam). Sem a história do Maio a 1 de maio nem da Brava 'São João' (fontes fracas). Santiago é São Tiago Menor (1 de maio), não Santiago Maior. Segundo gancho: 'São Nicolau, Santa Luzia, Santo Antão e São Vicente: segundo a tradição, cada uma foi achada no DIA do seu santo.' Sem foto livre de São Nicolau e Santa Luzia: recortes do mapa de 1667."
+    slug: ilhas-nomes-santos-1462
+  - id: p20261122
+    date: 2026-12-10
+    status: published
+    title: "Cabo Verde e a Guiné: o projeto de um só país (1956–1981)"
+    hook: Durante cinco anos, Cabo Verde e a Guiné-Bissau foram governados pelo MESMO partido, que queria uni-los num só país!
+    island: Santiago
+    category: política
+    era: século XX
+    year: 1975
+    format: carousel
+    style: cronologia
+    production: manual
+    sources:
+      - title: "Os dirigentes do PAIGC: da fundação à rutura (1956-1980) (Ângela Sofia Benoliel Coutinho)"
+        publisher: Imprensa da Universidade de Coimbra, 2017
+        url: https://dl.uc.pt/bitstream/10316.2/79492/1/os_dirigentes_do_paigc.pdf
+        quote: "De acordo com as fontes oficiais, o PAIGC foi fundado na clandestinidade na cidade de Bissau, no dia 19 de Setembro de 1956. [...] A 20 de Janeiro de 1973, Amílcar Cabral foi assassinado em Conakry, em frente à sua residência [...] Assim, a 24 de Setembro de 1973, o PAIGC declarou a independência da Guiné-Bissau [...] O Estado de Cabo Verde nasceu a 5 de Julho de 1975. A partir de então, o PAIGC tornou-se o único partido existente nos dois países, que tinham, no entanto, dois governos, chefes de Estado e parlamentos distintos. Assim sendo, a atividade do PAIGC cessou, no entanto, após o golpe de Estado militar de 14 de Novembro de 1980 em Bissau e como consequência desta ação, foi criado um novo partido em Cabo Verde em Janeiro de 1981: o PAICV."
+        accessed: 2026-11-16
+      - title: "Da luta de libertação nacional ao governo da República de Cabo Verde: as trajectórias dos membros de governo de 1975 a 1991 (Ângela Sofia Benoliel Coutinho, 7.º Congresso Ibérico de Estudos Africanos)"
+        publisher: ISCTE-IUL, Repositório, 2010
+        url: https://repositorio.iscte-iul.pt/bitstream/10071/2228/1/CIEA7_13_COUTINHO_Da%20luta%20de%20liberta%c3%a7%c3%a3o%20nacional%20ao%20governo%20da%20Rep%c3%bablica%20de%20Cabo%20Verde.pdf
+        quote: "A partir de 5 de Julho de 1975, portanto, o arquipélago passou a viver sob um regime de partido único que apresentava uma originalidade: o mesmo partido dirigia a vida política de dois estados independentes, Cabo Verde e a Guiné-Bissau. Esta situação manteve-se até 1980. No dia 14 de Novembro desse ano, houve um golpe de Estado militar na cidade de Bissau, que acabou por levar à ruptura do PAIGC. A partir de 20 de Janeiro de 1981, a República de Cabo Verde passou a ser dirigida por um novo partido – o PAICV [...] A luta armada teve início no ano de 1963 e prolongou-se até 1974."
+        accessed: 2026-11-16
+      - title: História da Guiné-Bissau
+        publisher: Assembleia Nacional Popular da Guiné-Bissau
+        url: https://www.parlamento.gw/institucional/historia/historia-guine-bissau/historia-da-guine-bissau
+        quote: em 1956, Amílcar Cabral criava o Partido Africano para a Independência da Guiné e Cabo Verde (PAIGC). [...] o PAIGC decide optar pela luta armada a qual começou efectivamente em 1963. [...] declarara unilateralmente a independência da Guiné-Bissau o 24 de Setembro de 1973. [...] a 10 de Setembro de 1974 reconheceu a independência do País. [...] os dois países mantiveram o PAIGC como partido político comum durante cinco anos. Vindo Cabo a transformar o PAIGC, em PAICV, após o golpe de estado de 14 de Novembro de 1980 na Guiné-Bissau, na sequência da qual caiu por terra o projecto e a política de unidade dos dois países e povos.
+        accessed: 2026-11-16
+      - title: Boletim Oficial n.º 7 (suplemento), 14 de fevereiro de 1981 – Lei n.º 2/81 (texto por OCR, a confirmar no PDF)
+        publisher: Imprensa Nacional de Cabo Verde
+        url: https://boe.incv.cv/Bulletins/Download/10443
+        quote: A Conferência Nacional dos militantes do Partido, erigida em Congresso, que se realizou de 16 a 20 de Janeiro, reconheceu que a alteração da ordem institucional ocorrida na Guiné-Bissau em 14 de Novembro de 1980, acarretou de facto o termo da existência do Partido Africano da Independência da Guiné e Cabo Verde como organização política binacional.
+        accessed: 2026-11-16
+      - title: Boletim Oficial n.º 51 (suplemento), 17 de dezembro de 1988 – Constituição da República (preâmbulo)
+        publisher: Imprensa Nacional de Cabo Verde
+        url: https://boe.incv.cv/Bulletins/Download/13029
+        quote: A 5 de Julho de 1975, coroando uma resistência popular de secúlos e uma heróica luta de libertação nacional de vários anos, vitoriosamente conduzida pelo PAIGC, o povo de Cabo Verde proclamou solenemente a sua Independência
+        accessed: 2026-11-16
+      - title: PAIGC celebra 70 anos com eventos em Lisboa e outros locais fora do país (Lusa, 19-9-2026)
+        publisher: RTP Notícias
+        url: https://www.rtp.pt/noticias/mundo/paigc-celebra-70-anos-com-eventos-em-lisboa-e-outros-locais-fora-do-pais_n1766447
+        quote: Fundado em 19 de setembro de 1956 por "figuras pioneiras e visionárias" como Amílcar Cabral, Aristides Pereira, Luís Cabral, Elisée Turpin, Fernando Fortes e Júlio Almeida
+        accessed: 2026-11-16
+      - title: Dia dos que fizeram a luta com queixas de ex-combatentes e do PAIGC na Guiné-Bissau (Lusa, 2025)
+        publisher: RTP Notícias
+        url: https://www.rtp.pt/noticias/mundo/dia-dos-que-fizeram-a-luta-com-queixas-de-ex-combatentes-e-do-paigc-na-guine-bissau_n1629457
+        quote: A 23 de janeiro de 1963, há 62 anos, teve início a luta armada pela independência da Guiné-Bissau de Portugal
+        accessed: 2026-11-16
+      - title: Em Conacri, a PIDE ainda matou Amílcar Cabral (20-1-2023)
+        publisher: Diário de Notícias
+        url: https://www.dn.pt/internacional/em-conacri-a-pide-ainda-matou-amilcar-cabral-15688173.html
+        quote: Cabral foi morto a 20 de janeiro de 1973 junto à sua residência, onde funcionava o secretariado-geral do PAIGC, que é hoje a embaixada da Guiné-Bissau em Conacri.
+        accessed: 2026-11-16
+      - title: O homem que Nino Vieira derrubou (31-5-2009)
+        publisher: Diário de Notícias
+        url: https://www.dn.pt/arquivo/diario-de-noticias/o-homem-que-nino-vieira-derrubou.html
+        quote: nunca perdoou a João Bernardo "Nino" Vieira o golpe de Estado de 14 de Novembro de 1980, localmente conhecido por "Movimento Reajustador" [...] A unidade entre a Guiné e Cabo Verde [...] era um dos ideais subjacentes à própria criação do PAIGC, que nunca acabou por ir por diante, projecto que morreu definitivamente com o golpe de Estado de 1980.
+        accessed: 2026-11-16
+      - title: "TRINTA ANOS DE INDEPENDÊNCIA: do Estado unipartidário ao Estado democrático (opinião, José Leitão da Graça, 27-1-2025)"
+        publisher: Expresso das Ilhas
+        url: https://expressodasilhas.cv/opiniao/2025/01/27/trinta-anos-de-independencia-do-estado-unipartidario-ao-estado-democratico/95320
+        quote: Na análise de Cláudio Furtado “o golpe de Estado na Guiné-Bissau [em Novembro de 1980] viria a fazer cair o projecto de unidade em meio à acusação de desrespeito pelos direitos humanos por parte dos dirigentes do PAIGC (…)” [...] devido à sua posição contra a “unidade forçada” de Cabo Verde com a Guiné-Bissau
+        accessed: 2026-11-16
+    images:
+      checkedAt: 2026-11-16
+      verdict: ok
+      files:
+        - commons: File:Cabral 2.png
+          depicts: Amílcar Cabral, provavelmente no Congresso de Cassacá (época; 1834x1337)
+          date: "1964"
+          license: Public domain (confirmar a justificação no Commons)
+        - commons: File:ASC Leiden - Coutinho Collection - 5 02 - PAIGC soldiers in Guinea-Bissau - Guerrillas at school - 1974.tif
+          depicts: Guerrilheiros do PAIGC a estudar ao ar livre, Guiné (época; 4804x3213)
+          date: "1974"
+          license: CC BY-SA 4.0 (Roel Coutinho / ASC Leiden)
+        - commons: File:DemoCabral-1973NL.jpg
+          depicts: Manifestação em Haia pela morte de Amílcar Cabral, 23-1-1973 (época; 3566x2399)
+          date: 1973-01-23
+          license: CC BY 4.0 (Rob Mieremet / Anefo)
+        - commons: File:ASC Leiden - Coutinho Collection - 10 07 - Luís Cabral at Chico Mendes' marriage in Ziguinchor, Senegal - 1973.tiff
+          depicts: Luís Cabral, futuro 1.º presidente da Guiné-Bissau (época; 4796x3219)
+          date: "1973"
+          license: CC BY-SA 4.0 (Roel Coutinho / ASC Leiden)
+        - commons: File:De minister (rechts) met de delegatie, Bestanddeelnr 926-9928.jpg
+          depicts: Delegação do PAIGC recebida pelo ministro neerlandês Van der Stoel (época; 3709x2442)
+          date: 1974-02-09
+          license: CC0 (Anefo / Nationaal Archief)
+        - commons: File:DF-SC-84-10021.jpg
+          depicts: Aristides Pereira, presidente de Cabo Verde 1975–1991 (retrato; 3041x1988)
+          date: 1983-10-04
+          license: Public domain (US DoD)
+        - commons: File:Memorial building independence Guinea-Bissau Madina de Boé.jpg
+          depicts: Memorial da declaração de independência em Madina do Boé (foto de 1984; 1692x1132)
+          date: "1984"
+          license: CC BY-SA 4.0 (Gadogado123)
+        - commons: File:Cape Verde-Guinea-Bissau Locator.png
+          depicts: Mapa de localização de Cabo Verde e da Guiné-Bissau (mapa; 1036x1096)
+          date: "2015"
+          license: CC BY-SA 4.0
+    facebook:
+      kea: "Bô sabia? Durante cinco anos, Cabo Verde ma Guiné-Bissau foi governod pa mesmo partido, PAIGC, que tava ta querê junta-s num só país. Segundo versão oficial, partido nascê na Bissau na 1956. Na 1963 luta armada começá na Guiné. Amílcar Cabral foi assassinod na Conacri na 20 de janeiro de 1973. Guiné proclamá sê independência na 1973, e Cabo Verde ficá independente na 5 de julho de 1975: um partido, dôs Estado, cada um ma sê governo e sê parlamento. Ma na noite de 14 de novembro de 1980, um golpe militar na Bissau acabá ma ês projeto, e na 1981 nascê PAICV na Cabo Verde. Contamos ês história pa lembrá-l, sem elogiá nenhum regime: de 1975 a 1990 Cabo Verde vivê na partido único, e nem tud gente tava ta querê unidade. Na bô família, quem lembrá dês tempo? Quem tava na Guiné, quem tem fotografia ou história, contá-nos!"
+      pt: "Sabias que, durante cinco anos, Cabo Verde e a Guiné-Bissau foram governados pelo mesmo partido, o PAIGC, que queria uni-los num só país? Segundo a versão oficial, o partido nasceu em Bissau a 19 de setembro de 1956 (a data é discutida pelos historiadores). Em 1963 começou a luta armada na Guiné. Amílcar Cabral foi assassinado em Conacri a 20 de janeiro de 1973. A Guiné-Bissau proclamou a independência em setembro de 1973 e Cabo Verde ficou independente a 5 de julho de 1975: o mesmo partido passou a dirigir dois Estados, cada um com o seu governo e o seu parlamento. Mas a 14 de novembro de 1980 um golpe militar em Bissau acabou com o projeto de unidade, e em janeiro de 1981 nasceu em Cabo Verde o PAICV. Contamos esta história para a lembrar, sem elogiar nenhum regime: de 1975 a 1990 Cabo Verde viveu em partido único, e nem todos os cabo-verdianos queriam a unidade com a Guiné. Na tua família, quem se lembra desses anos? Quem esteve na Guiné, quem tem fotografias ou histórias desse tempo, conte-nos nos comentários."
+      keaReviewed: true
+    why: "Carrossel para guardar (cronologia) da semana. A política deu 17,8 mil visualizações médias no Facebook (União Ibérica 35 mil). Tema que quase ninguém conhece e que liga duas comunidades. Slides: 1956 (fundação do PAIGC, 'segundo a versão oficial': Coutinho chama-lhe incerta, e Aristides Pereira contou que a data foi escolhida depois), 1963 (luta armada na Guiné), 20-1-1973 (Cabral assassinado em Conacri, sem dizer quem: as versões divergem), 24-9-1973 e 10-9-1974 (independência da Guiné e reconhecimento por Portugal), 5-7-1975 (o mesmo partido a dirigir dois Estados, com governos e parlamentos separados), 14-11-1980 (golpe de Nino Vieira em Bissau; os golpistas acusaram 'desvios' na unidade, dito como acusação), janeiro de 1981 (PAICV; resumo). Título mudado de 'o país que quase foi um só' para 'o projeto de um só país': as fontes falam de projeto de unidade e partido binacional, não de fusão. Segundo gancho: 'Bastou um GOLPE numa noite em Bissau, a 14 de novembro de 1980, para acabar com esse projeto.' Leva framing: 'Contamos esta história para a lembrar, sem elogiar nenhum regime: de 1975 a 1990 Cabo Verde viveu em partido único, e nem todos os cabo-verdianos queriam a unidade com a Guiné.' Não há foto livre do golpe nem de Nino Vieira em 1980: usar o mapa."
+    slug: paigc-guine-cabo-verde-1975

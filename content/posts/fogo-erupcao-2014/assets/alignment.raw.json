@@ -1,0 +1,193 @@
+{
+  "textHash": "0395b929c9a45762",
+  "duration": 17.601,
+  "words": [
+    {
+      "text": "Um",
+      "start": 0.139,
+      "end": 0.16
+    },
+    {
+      "text": "vulcão",
+      "start": 0.24,
+      "end": 0.8
+    },
+    {
+      "text": "ENGOLIU",
+      "start": 0.9,
+      "end": 1.6
+    },
+    {
+      "text": "duas",
+      "start": 1.68,
+      "end": 2
+    },
+    {
+      "text": "aldeias",
+      "start": 2.08,
+      "end": 2.56
+    },
+    {
+      "text": "em",
+      "start": 2.587,
+      "end": 2.64
+    },
+    {
+      "text": "Cabo",
+      "start": 2.7,
+      "end": 2.96
+    },
+    {
+      "text": "Verde,",
+      "start": 3.04,
+      "end": 4
+    },
+    {
+      "text": "e",
+      "start": 4.04,
+      "end": 4.08
+    },
+    {
+      "text": "ninguém",
+      "start": 4.12,
+      "end": 4.4
+    },
+    {
+      "text": "morreu!",
+      "start": 4.46,
+      "end": 4.96
+    },
+    {
+      "text": "A",
+      "start": 6.07,
+      "end": 6.08
+    },
+    {
+      "text": "lava",
+      "start": 6.176,
+      "end": 6.56
+    },
+    {
+      "text": "soterrou",
+      "start": 6.68,
+      "end": 7.2
+    },
+    {
+      "text": "Portela",
+      "start": 7.28,
+      "end": 7.92
+    },
+    {
+      "text": "e",
+      "start": 8.04,
+      "end": 8.16
+    },
+    {
+      "text": "Bangaeira,",
+      "start": 8.24,
+      "end": 9.44
+    },
+    {
+      "text": "no",
+      "start": 9.493,
+      "end": 9.6
+    },
+    {
+      "text": "Fogo!",
+      "start": 9.72,
+      "end": 10.32
+    },
+    {
+      "text": "Quase",
+      "start": 11.431,
+      "end": 11.68
+    },
+    {
+      "text": "mil",
+      "start": 11.76,
+      "end": 12
+    },
+    {
+      "text": "e",
+      "start": 12.04,
+      "end": 12.08
+    },
+    {
+      "text": "quinhentas",
+      "start": 12.107,
+      "end": 12.56
+    },
+    {
+      "text": "pessoas",
+      "start": 12.63,
+      "end": 13.12
+    },
+    {
+      "text": "saíram",
+      "start": 13.333,
+      "end": 13.92
+    },
+    {
+      "text": "a",
+      "start": 13.96,
+      "end": 14
+    },
+    {
+      "text": "tempo!",
+      "start": 14.08,
+      "end": 14.56
+    },
+    {
+      "text": "Partilha",
+      "start": 15.697,
+      "end": 16.001
+    },
+    {
+      "text": "com",
+      "start": 16.161,
+      "end": 16.641
+    },
+    {
+      "text": "quem",
+      "start": 16.689,
+      "end": 16.881
+    },
+    {
+      "text": "é",
+      "start": 16.921,
+      "end": 16.961
+    },
+    {
+      "text": "do",
+      "start": 17.014,
+      "end": 17.121
+    },
+    {
+      "text": "Fogo!",
+      "start": 17.201,
+      "end": 17.601
+    }
+  ],
+  "segments": [
+    {
+      "id": "hook",
+      "start": 0.139,
+      "end": 4.96
+    },
+    {
+      "id": "s1",
+      "start": 6.07,
+      "end": 10.32
+    },
+    {
+      "id": "s2",
+      "start": 11.431,
+      "end": 14.56
+    },
+    {
+      "id": "cta",
+      "start": 15.697,
+      "end": 17.601
+    }
+  ]
+}

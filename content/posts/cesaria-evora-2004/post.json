@@ -1,0 +1,2181 @@
+{
+  "slug": "cesaria-evora-2004",
+  "title": "Cesária Évora, a diva dos pés descalços",
+  "status": "draft",
+  "event": {
+    "date": "2004-02-08",
+    "place": "Mindelo, São Vicente, Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] A cantora DESCALÇA do Mindelo ganhou um GRAMMY, e fê-lo aos sessenta e dois anos!",
+      "image": "close-up",
+      "screenText": "A cantora DESCALÇA do Mindelo ganhou um GRAMMY, e fê-lo aos 62 anos!"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[warmly] No Mindelo chamavam-lhe Cize. Aos dezasseis anos, já cantava nos bares cheios de marinheiros.",
+        "image": "porto-1973",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "Mindelo",
+            "label": "Mindelo"
+          },
+          {
+            "type": "badge",
+            "at": "dezasseis",
+            "text": "16 anos"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "[serious] Depois, quase dez anos de silêncio: dificuldades e álcool, os seus anos negros.",
+        "image": "baia-por-do-sol",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "dez",
+            "text": "~10 anos"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "[warmly] Em Lisboa, um ferroviário cabo-verdiano, José da Silva, ouviu-a e levou-a para Paris.",
+        "image": "palco-musico",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "Paris",
+            "label": "Paris"
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "text": "[enthusiastic] Em mil novecentos e oitenta e oito saiu o primeiro disco: La Diva aux pieds nus.",
+        "image": "concerto",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "mil",
+            "text": "1988"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "[excited] Sodade correu o mundo, e em dois mil e quatro ganhou o GRAMMY!",
+        "image": "concerto-2",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "icon",
+            "at": "GRAMMY",
+            "name": "star",
+            "label": "Grammy 2004"
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "text": "[proudly] Hoje, o aeroporto de São Vicente tem o seu nome!",
+        "image": "estatua",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "aeroporto",
+            "label": "Aeroporto Cesária Évora"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[warmly] Comenta se tu ou alguém da tua família ouviu a Cize cantar no Mindelo!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Cantora d'pé na tchon d'Mindelo ganhá un Grammy e só ku 62 ano 🇨🇻\n\n🇨🇻\nNa Mindelo es ta txmál Cize. K 16 ano jal tava kantá na bar xei d'marinher. Dpos, kuaze dez ano d'silénsiu, d'difikuldade e d'álkool. Na Lisboa, un ferroviáriu kabuverdiano, José da Silva, ovil e el levál pa Paris; na 1988 saí se primer disku, 'La Diva aux pieds nus'. 'Sodade' korrê mundu e na 2004 el ganhá Grammy. Oxe aeroporto d'Soncente ten se nom.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nNo Mindelo chamavam-lhe Cize. Aos 16 anos já cantava nos bares cheios de marinheiros; depois vieram quase dez anos de silêncio, de dificuldades e de álcool. Em Lisboa, um ferroviário cabo-verdiano, José da Silva, ouviu-a e levou-a para Paris: em 1988 saiu o primeiro disco, \"La Diva aux pieds nus\". \"Sodade\" correu o mundo e, em 2004, ganhou o Grammy. Hoje o aeroporto de São Vicente tem o seu nome."
+    },
+    "en": {
+      "text": "🇬🇧\nIn Mindelo they called her Cize. At 16 she was singing in bars full of sailors; then came almost ten years of silence, hardship and alcohol. In Lisbon, a Cape Verdean railway worker, José da Silva, heard her and took her to Paris: her first album, \"La Diva aux pieds nus\", came out in 1988. \"Sodade\" travelled the world and in 2004 she won a Grammy. Today São Vicente's airport bears her name."
+    }
+  },
+  "question": {
+    "kea": "Bo o algen d'bo família ovi Cize ta kantá na Mindelo? Partilhá memória ku fotografia.",
+    "pt": "Tu ou alguém da tua família ouviu a Cize cantar no Mindelo? Partilha memórias e fotografias.",
+    "en": "Did you or anyone in your family hear Cize sing in Mindelo? Share memories and photos."
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "CesariaEvora",
+    "Mindelo"
+  ],
+  "facts": [
+    {
+      "claim": "Nasceu a 27 de agosto de 1941 no Mindelo.",
+      "sources": [
+        "brit",
+        "guardian"
+      ]
+    },
+    {
+      "claim": "No Mindelo chamavam-lhe Cize.",
+      "sources": [
+        "ap",
+        "dn1999",
+        "rtpaero"
+      ],
+      "detail": true
+    },
+    {
+      "claim": "Aos 16 anos já cantava nos bares do Mindelo frequentados por marinheiros.",
+      "sources": [
+        "ap",
+        "afp",
+        "npr"
+      ],
+      "notes": "Cantar nos navios fundeados e ser paga em bebidas: só AP.",
+      "detail": true
+    },
+    {
+      "claim": "Cantava descalça: cresceu sem sapatos e isso tornou-se a sua marca.",
+      "sources": [
+        "guardian",
+        "npr"
+      ],
+      "detail": true
+    },
+    {
+      "claim": "Deixou de cantar quase dez anos a partir de meados dos anos 70 (dificuldades e álcool, os 'anos negros') e voltou em 1985.",
+      "sources": [
+        "brit",
+        "afp",
+        "efe"
+      ]
+    },
+    {
+      "claim": "Em Lisboa, José da Silva, ferroviário cabo-verdiano que trabalhava em França, ouviu-a e levou-a para Paris.",
+      "sources": [
+        "lusafrica",
+        "pam",
+        "brit"
+      ],
+      "notes": "Britannica chama-lhe promotor de concertos; a Lusafrica é a editora dele.",
+      "detail": true
+    },
+    {
+      "claim": "O primeiro disco internacional, La Diva aux pieds nus, saiu em 1988.",
+      "sources": [
+        "grammy-news",
+        "brit",
+        "afp"
+      ],
+      "detail": true
+    },
+    {
+      "claim": "Miss Perfumado (1992) vendeu mais de 300 mil cópias e Sodade tornou-se uma espécie de hino de Cabo Verde.",
+      "sources": [
+        "afp",
+        "guardian",
+        "dnsodade",
+        "pam"
+      ],
+      "notes": "AFP: mais de 300 mil no mundo; Guardian: 300 mil em França."
+    },
+    {
+      "claim": "Ganhou o Grammy de Melhor Álbum de World Music Contemporânea na 46.ª cerimónia (2004), com Voz d'Amor, aos 62 anos.",
+      "sources": [
+        "grammy-artist",
+        "npr"
+      ],
+      "notes": "62 anos: cálculo a partir do nascimento (27/08/1941) e da cerimónia em 2004 (janeiro/fevereiro). Grammy.com e Britannica chamam-lhe 'Grammy de 2003' (ano de elegibilidade)."
+    },
+    {
+      "claim": "Quando morreu, em dezembro de 2011, Cabo Verde decretou dois dias de luto nacional e funeral de Estado.",
+      "sources": [
+        "bo56",
+        "afp"
+      ]
+    },
+    {
+      "claim": "Hoje o aeroporto de São Vicente chama-se Aeroporto Internacional Cesária Évora (nome aprovado pelo Governo em dezembro de 2011).",
+      "sources": [
+        "dnaero",
+        "cmaero",
+        "bo91"
+      ],
+      "notes": "A resolução de 2012 não foi encontrada no BO; a cerimónia de 8/3/2012 só aparece como prevista.",
+      "presentLink": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "brit",
+      "author": "Encyclopaedia Britannica",
+      "title": "Cesaria Evora",
+      "publisher": "Britannica",
+      "year": 2024,
+      "type": "académica",
+      "url": "https://www.britannica.com/biography/Cesaria-Evora",
+      "accessed": "2026-10-26",
+      "cite": "Britannica"
+    },
+    {
+      "id": "guardian",
+      "author": "Garth Cartwright",
+      "title": "Cesária Évora obituary",
+      "publisher": "The Guardian",
+      "year": 2011,
+      "type": "imprensa",
+      "url": "https://www.theguardian.com/music/2011/dec/17/cesaria-evora",
+      "accessed": "2026-10-26",
+      "cite": "The Guardian (2011)"
+    },
+    {
+      "id": "ap",
+      "author": "Associated Press",
+      "title": "Cesaria Evora dies at 70",
+      "publisher": "CBS News",
+      "year": 2011,
+      "type": "imprensa",
+      "url": "https://www.cbsnews.com/news/barefoot-diva-cesaria-evora-dies-at-70",
+      "accessed": "2026-10-26",
+      "cite": "AP (2011)"
+    },
+    {
+      "id": "afp",
+      "author": "Agence France-Presse",
+      "title": "Cape Verde's 'barefoot diva' Cesaria Evora dies",
+      "publisher": "Hürriyet Daily News",
+      "year": 2011,
+      "type": "imprensa",
+      "url": "https://www.hurriyetdailynews.com/amp/cape-verdes-barefoot-diva-cesaria-evora-dies-9419",
+      "accessed": "2026-10-26",
+      "cite": "AFP (2011)"
+    },
+    {
+      "id": "npr",
+      "author": "NPR",
+      "title": "All Things Considered (transcrição 143898438)",
+      "publisher": "NPR",
+      "year": 2011,
+      "type": "imprensa",
+      "url": "https://www.npr.org/transcripts/143898438",
+      "accessed": "2026-10-26",
+      "cite": "NPR (2011)"
+    },
+    {
+      "id": "efe",
+      "author": "Mario Roehrich / EFE",
+      "title": "Se apaga la diva",
+      "publisher": "La Opinión",
+      "year": 2011,
+      "type": "imprensa",
+      "url": "https://laopinion.com/?p=154344",
+      "accessed": "2026-10-26",
+      "cite": "EFE (2011)"
+    },
+    {
+      "id": "lusafrica",
+      "author": "Lusafrica",
+      "title": "Who we are",
+      "publisher": "Lusafrica",
+      "type": "geral",
+      "url": "https://www.lusafrica.com/en/who-we-are",
+      "accessed": "2026-10-26",
+      "cite": "Lusafrica"
+    },
+    {
+      "id": "pam",
+      "author": "PAM",
+      "title": "Cesária Évora: memories of a journey",
+      "publisher": "Pan African Music",
+      "type": "imprensa",
+      "url": "https://pan-african-music.com/en/?p=95099",
+      "accessed": "2026-10-26",
+      "cite": "Pan African Music"
+    },
+    {
+      "id": "grammy-news",
+      "author": "Recording Academy",
+      "title": "Cesaria Evora Dies",
+      "publisher": "GRAMMY.com",
+      "year": 2011,
+      "type": "institucional",
+      "url": "https://www.grammy.com/news/cesaria-evora-dies/",
+      "accessed": "2026-10-26",
+      "cite": "GRAMMY.com"
+    },
+    {
+      "id": "grammy-artist",
+      "author": "Recording Academy",
+      "title": "Cesaria Evora | Artist",
+      "publisher": "GRAMMY.com",
+      "type": "institucional",
+      "url": "https://www.grammy.com/artists/cesaria-evora/9690",
+      "accessed": "2026-10-26",
+      "cite": "GRAMMY.com"
+    },
+    {
+      "id": "dn1999",
+      "author": "Diário de Notícias",
+      "title": "Cesária Évora: \"Minha mãe dizia que eu não era de brincadeira\"",
+      "publisher": "Diário de Notícias",
+      "year": 1999,
+      "type": "imprensa",
+      "url": "https://www.dn.pt/arquivo/diario-de-noticias/cesaria-evora-minha-mae-dizia-que-eu-nao-era-de-brincadeira-11607963.html",
+      "accessed": "2026-10-26",
+      "cite": "Diário de Notícias"
+    },
+    {
+      "id": "dnsodade",
+      "author": "Diário de Notícias",
+      "title": "\"Sodades\" de Cesária",
+      "publisher": "Diário de Notícias",
+      "type": "imprensa",
+      "url": "https://www.dn.pt/cultura/sodades-de-cesaria--14390287.html",
+      "accessed": "2026-10-26",
+      "cite": "Diário de Notícias"
+    },
+    {
+      "id": "rtpaero",
+      "author": "Lusa",
+      "title": "Estátua de três metros de Cesária Évora vai embelezar aeroporto de São Vicente",
+      "publisher": "RTP",
+      "year": 2012,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/cultura/estatua-de-tres-metros-de-cesaria-evora-vai-embelezar-aeroporto-de-sao-vicente_n521646",
+      "accessed": "2026-10-26",
+      "cite": "Lusa (2011, 2012)"
+    },
+    {
+      "id": "dnaero",
+      "author": "Lusa",
+      "title": "Atribuído nome de Cesária Évora ao aeroporto de São Vicente",
+      "publisher": "Diário de Notícias",
+      "year": 2011,
+      "type": "imprensa",
+      "url": "https://www.dn.pt/arquivo/diario-de-noticias/atribuido-nome-de-cesaria-evora-ao-aeroporto-de-sao-vicente.html",
+      "accessed": "2026-10-26",
+      "cite": "Lusa (2011, 2012)"
+    },
+    {
+      "id": "cmaero",
+      "author": "Correio da Manhã",
+      "title": "Governo dá nome de Cesária Évora a aeroporto de São Vicente",
+      "publisher": "Correio da Manhã",
+      "year": 2011,
+      "type": "imprensa",
+      "url": "https://www.cmjornal.pt/cultura/detalhe/governo-da-nome-de-cesaria-evora-a-aeroporto-de-sao-vicente",
+      "accessed": "2026-10-26",
+      "cite": "Correio da Manhã (2011)"
+    },
+    {
+      "id": "bo56",
+      "author": "Conselho de Ministros",
+      "title": "Resolução n.º 56/2011 (luto nacional)",
+      "publisher": "Boletim Oficial, I Série, n.º 41",
+      "year": 2011,
+      "type": "institucional-cv",
+      "url": "https://boe.incv.cv/Bulletins/Download/1437",
+      "accessed": "2026-10-26",
+      "cite": "Boletim Oficial (2011, 2014)"
+    },
+    {
+      "id": "bo91",
+      "author": "Conselho de Ministros",
+      "title": "Resolução n.º 91/2014 (Plano Director do Aeroporto Internacional Cesária Évora)",
+      "publisher": "Boletim Oficial, I Série, n.º 65",
+      "year": 2014,
+      "type": "institucional-cv",
+      "url": "https://boe.incv.cv/Bulletins/Download/1920",
+      "accessed": "2026-10-26",
+      "cite": "Boletim Oficial (2011, 2014)"
+    }
+  ],
+  "images": [
+    {
+      "id": "close-up",
+      "commons": "File:Cesária Évora (2458662088).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora a cantar, de olhos fechados (concerto em São Paulo)",
+      "place": "São Paulo",
+      "date": "2008",
+      "crop": {
+        "x": 10,
+        "y": 0,
+        "w": 37.7,
+        "h": 100
+      },
+      "focus": {
+        "x": 50,
+        "y": 35
+      },
+      "credit": {
+        "file": "close-up.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2458662088).jpg",
+        "originalDate": "2008-04-26 19:33",
+        "fetchedAt": "2026-10-26",
+        "width": 1460,
+        "height": 2592
+      }
+    },
+    {
+      "id": "porto-1973",
+      "commons": "File:J.G. Fichte 1973 Kap Verden.jpg",
+      "kind": "period",
+      "depicts": "Navios no cais do Mindelo, com o Monte Cara ao fundo",
+      "place": "Mindelo, São Vicente",
+      "date": "1973",
+      "crop": {
+        "x": 35,
+        "y": 0,
+        "w": 41.2,
+        "h": 100
+      },
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Biberbaer",
+      "credit": {
+        "file": "porto-1973.jpg",
+        "author": "Biberbaer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:J.G._Fichte_1973_Kap_Verden.jpg",
+        "originalDate": "1973-08",
+        "fetchedAt": "2026-10-26",
+        "width": 1662,
+        "height": 2953
+      }
+    },
+    {
+      "id": "baia-por-do-sol",
+      "commons": "File:Mindelo - Hafenbucht nach Sonnenuntergang.JPG",
+      "kind": "modern",
+      "depicts": "Baía do Porto Grande depois do pôr do sol",
+      "place": "Mindelo, São Vicente",
+      "date": "2016",
+      "crop": {
+        "x": 46,
+        "y": 0,
+        "w": 31.7,
+        "h": 100
+      },
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Franzfoto",
+      "credit": {
+        "file": "baia-por-do-sol.jpg",
+        "author": "Franzfoto",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mindelo_-_Hafenbucht_nach_Sonnenuntergang.JPG",
+        "originalDate": "2016-03",
+        "fetchedAt": "2026-10-26",
+        "width": 1735,
+        "height": 3080
+      }
+    },
+    {
+      "id": "palco-musico",
+      "commons": "File:Cesária Évora (2458627860).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora em palco (concerto em São Paulo)",
+      "place": "São Paulo",
+      "date": "2008",
+      "crop": {
+        "x": 38,
+        "y": 0,
+        "w": 37.7,
+        "h": 100
+      },
+      "focus": {
+        "x": 50,
+        "y": 40
+      },
+      "credit": {
+        "file": "palco-musico.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2458627860).jpg",
+        "originalDate": "2008-04-26 19:29",
+        "fetchedAt": "2026-10-26",
+        "width": 1460,
+        "height": 2592
+      }
+    },
+    {
+      "id": "concerto",
+      "commons": "File:Cesária Évora (2457851527).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora a cantar (concerto em São Paulo)",
+      "place": "São Paulo",
+      "date": "2008",
+      "focus": {
+        "x": 50,
+        "y": 35
+      },
+      "credit": {
+        "file": "concerto.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2457851527).jpg",
+        "originalDate": "2008-04-26 19:37",
+        "fetchedAt": "2026-10-26",
+        "width": 2592,
+        "height": 3872
+      }
+    },
+    {
+      "id": "concerto-2",
+      "commons": "File:Cesária Évora (2457868427).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora em concerto, grande plano",
+      "place": "São Paulo",
+      "date": "2008",
+      "focus": {
+        "x": 50,
+        "y": 35
+      },
+      "credit": {
+        "file": "concerto-2.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2457868427).jpg",
+        "originalDate": "2008-04-26 19:34",
+        "fetchedAt": "2026-10-26",
+        "width": 2592,
+        "height": 3872
+      }
+    },
+    {
+      "id": "estatua",
+      "commons": "File:StatueCesariaEvoraMindelo.jpg",
+      "kind": "modern",
+      "depicts": "Estátua de Cesária Évora, descalça, no Aeroporto Internacional Cesária Évora",
+      "place": "São Vicente",
+      "date": "2026",
+      "crop": {
+        "x": 12.5,
+        "y": 0,
+        "w": 75,
+        "h": 100
+      },
+      "focus": {
+        "x": 50,
+        "y": 45
+      },
+      "creditAs": "Tomtom24",
+      "credit": {
+        "file": "estatua.jpg",
+        "author": "Tomtom24",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:StatueCesariaEvoraMindelo.jpg",
+        "originalDate": "2026-02-07 16:50:40",
+        "fetchedAt": "2026-10-26",
+        "width": 2268,
+        "height": 4032
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 714,
+      "reach": 559,
+      "avgWatchTimeSec": 18,
+      "retention3s": 53.8,
+      "likes": 40,
+      "comments": 4,
+      "saves": 5,
+      "shares": 1,
+      "skipRate": 46.2
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 8782,
+      "avgWatchTimeSec": 11.6,
+      "followersGained": 13,
+      "likes": 272,
+      "comments": 53,
+      "shares": 36
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 589,
+      "reach": 368,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 344,
+      "reach": 217,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 757,
+      "reach": 591,
+      "avgWatchTimeSec": 18,
+      "retention3s": 53.8,
+      "likes": 43,
+      "comments": 4,
+      "saves": 5,
+      "shares": 3,
+      "skipRate": 46.2
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 8811,
+      "avgWatchTimeSec": 11.6,
+      "followersGained": 13,
+      "likes": 274,
+      "comments": 53,
+      "shares": 36
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 597,
+      "reach": 374,
+      "likes": 4,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 368,
+      "reach": 230,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 764,
+      "reach": 593,
+      "avgWatchTimeSec": 18.1,
+      "retention3s": 54,
+      "likes": 44,
+      "comments": 4,
+      "saves": 5,
+      "shares": 3,
+      "skipRate": 46
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 8872,
+      "avgWatchTimeSec": 11.7,
+      "followersGained": 13,
+      "likes": 276,
+      "comments": 53,
+      "shares": 37
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 607,
+      "reach": 380,
+      "likes": 4,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 380,
+      "reach": 235,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 820,
+      "reach": 643,
+      "avgWatchTimeSec": 18,
+      "retention3s": 54.5,
+      "likes": 47,
+      "comments": 4,
+      "saves": 5,
+      "shares": 3,
+      "skipRate": 45.5
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9032,
+      "avgWatchTimeSec": 11.9,
+      "followersGained": 13,
+      "likes": 282,
+      "comments": 53,
+      "shares": 38
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 634,
+      "reach": 393,
+      "likes": 4,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 434,
+      "reach": 258,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 927,
+      "reach": 717,
+      "avgWatchTimeSec": 18.4,
+      "retention3s": 55.3,
+      "likes": 54,
+      "comments": 4,
+      "saves": 5,
+      "shares": 4,
+      "skipRate": 44.7
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9099,
+      "avgWatchTimeSec": 12,
+      "followersGained": 13,
+      "likes": 288,
+      "comments": 54,
+      "shares": 38
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 640,
+      "reach": 397,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 499,
+      "reach": 287,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 974,
+      "reach": 759,
+      "avgWatchTimeSec": 18.6,
+      "retention3s": 55.8,
+      "likes": 59,
+      "comments": 4,
+      "saves": 5,
+      "shares": 4,
+      "skipRate": 44.2
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9138,
+      "avgWatchTimeSec": 12,
+      "followersGained": 14,
+      "likes": 292,
+      "comments": 54,
+      "shares": 38
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 641,
+      "reach": 397,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 561,
+      "reach": 309,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 989,
+      "reach": 767,
+      "avgWatchTimeSec": 18.5,
+      "retention3s": 55.6,
+      "likes": 61,
+      "comments": 4,
+      "saves": 5,
+      "shares": 4,
+      "skipRate": 44.4
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9163,
+      "avgWatchTimeSec": 12,
+      "followersGained": 14,
+      "likes": 292,
+      "comments": 54,
+      "shares": 38
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 641,
+      "reach": 397,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 603,
+      "reach": 326,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1004,
+      "reach": 782,
+      "avgWatchTimeSec": 18.4,
+      "retention3s": 55.5,
+      "likes": 62,
+      "comments": 4,
+      "saves": 5,
+      "shares": 4,
+      "skipRate": 44.5
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9253,
+      "avgWatchTimeSec": 12.1,
+      "followersGained": 14,
+      "likes": 294,
+      "comments": 54,
+      "shares": 38
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 650,
+      "reach": 402,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 627,
+      "reach": 341,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1008,
+      "reach": 783,
+      "avgWatchTimeSec": 18.4,
+      "retention3s": 55.4,
+      "likes": 62,
+      "comments": 4,
+      "saves": 6,
+      "shares": 4,
+      "skipRate": 44.6
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9267,
+      "avgWatchTimeSec": 12.1,
+      "followersGained": 14,
+      "likes": 294,
+      "comments": 54,
+      "shares": 38
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 650,
+      "reach": 402,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 627,
+      "reach": 341,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1013,
+      "reach": 783,
+      "avgWatchTimeSec": 18.4,
+      "retention3s": 55.2,
+      "likes": 62,
+      "comments": 4,
+      "saves": 6,
+      "shares": 4,
+      "skipRate": 44.8
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9279,
+      "avgWatchTimeSec": 12.1,
+      "followersGained": 14,
+      "likes": 294,
+      "comments": 54,
+      "shares": 38
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 651,
+      "reach": 403,
+      "likes": 4,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 627,
+      "reach": 341,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1014,
+      "reach": 785,
+      "avgWatchTimeSec": 18.4,
+      "retention3s": 55.3,
+      "likes": 62,
+      "comments": 4,
+      "saves": 6,
+      "shares": 4,
+      "skipRate": 44.7
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9298,
+      "avgWatchTimeSec": 12.1,
+      "followersGained": 14,
+      "likes": 294,
+      "comments": 54,
+      "shares": 38
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 651,
+      "reach": 403,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 627,
+      "reach": 341,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1034,
+      "reach": 801,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 55,
+      "likes": 63,
+      "comments": 4,
+      "saves": 6,
+      "shares": 4,
+      "skipRate": 45
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9414,
+      "avgWatchTimeSec": 12.1,
+      "followersGained": 14,
+      "likes": 298,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 662,
+      "reach": 406,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 627,
+      "reach": 342,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1038,
+      "reach": 804,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 55.1,
+      "likes": 63,
+      "comments": 4,
+      "saves": 6,
+      "shares": 4,
+      "skipRate": 44.9
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9427,
+      "avgWatchTimeSec": 12.1,
+      "retention3s": 96.8,
+      "retention10s": 47.5,
+      "followersGained": 14,
+      "likes": 298,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 662,
+      "reach": 406,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 627,
+      "reach": 342,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1038,
+      "reach": 804,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 55.1,
+      "likes": 63,
+      "comments": 4,
+      "saves": 6,
+      "shares": 4,
+      "skipRate": 44.9
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9442,
+      "avgWatchTimeSec": 12.1,
+      "retention3s": 96.8,
+      "retention10s": 47.4,
+      "followersGained": 14,
+      "likes": 299,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 664,
+      "reach": 406,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 627,
+      "reach": 342,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1040,
+      "reach": 806,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 55.2,
+      "likes": 63,
+      "comments": 4,
+      "saves": 6,
+      "shares": 4,
+      "skipRate": 44.8
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9446,
+      "avgWatchTimeSec": 12.2,
+      "retention3s": 96.8,
+      "retention10s": 47.4,
+      "followersGained": 16,
+      "likes": 299,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 665,
+      "reach": 407,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 627,
+      "reach": 342,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1046,
+      "reach": 807,
+      "avgWatchTimeSec": 18.4,
+      "retention3s": 55.4,
+      "likes": 64,
+      "comments": 4,
+      "saves": 6,
+      "shares": 4,
+      "skipRate": 44.6
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9456,
+      "avgWatchTimeSec": 12.1,
+      "retention3s": 96.8,
+      "retention10s": 47.4,
+      "followersGained": 16,
+      "likes": 299,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 665,
+      "reach": 407,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 627,
+      "reach": 342,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1048,
+      "reach": 810,
+      "avgWatchTimeSec": 18.4,
+      "retention3s": 55.4,
+      "likes": 64,
+      "comments": 4,
+      "saves": 6,
+      "shares": 4,
+      "skipRate": 44.6
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9464,
+      "avgWatchTimeSec": 12.2,
+      "retention3s": 96.8,
+      "retention10s": 47.4,
+      "followersGained": 16,
+      "likes": 299,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 666,
+      "reach": 407,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 629,
+      "reach": 343,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1053,
+      "reach": 816,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 55.2,
+      "likes": 64,
+      "comments": 4,
+      "saves": 6,
+      "shares": 4,
+      "skipRate": 44.8
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9477,
+      "avgWatchTimeSec": 12.2,
+      "retention3s": 96.8,
+      "retention10s": 47.5,
+      "followersGained": 16,
+      "likes": 300,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 666,
+      "reach": 407,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 630,
+      "reach": 346,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1061,
+      "reach": 820,
+      "avgWatchTimeSec": 18.6,
+      "retention3s": 55.3,
+      "likes": 64,
+      "comments": 4,
+      "saves": 7,
+      "shares": 4,
+      "skipRate": 44.7
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9489,
+      "avgWatchTimeSec": 12.2,
+      "retention3s": 96.8,
+      "retention10s": 47.5,
+      "followersGained": 16,
+      "likes": 300,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 669,
+      "reach": 408,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 631,
+      "reach": 347,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1061,
+      "reach": 820,
+      "avgWatchTimeSec": 18.6,
+      "retention3s": 55.3,
+      "likes": 64,
+      "comments": 4,
+      "saves": 7,
+      "shares": 4,
+      "skipRate": 44.7
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9491,
+      "avgWatchTimeSec": 12.2,
+      "retention3s": 96.8,
+      "retention10s": 47.5,
+      "followersGained": 16,
+      "likes": 300,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 670,
+      "reach": 409,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 634,
+      "reach": 347,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1061,
+      "reach": 820,
+      "avgWatchTimeSec": 18.6,
+      "retention3s": 55.3,
+      "likes": 64,
+      "comments": 4,
+      "saves": 7,
+      "shares": 4,
+      "skipRate": 44.7
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9491,
+      "avgWatchTimeSec": 12.2,
+      "retention3s": 96.8,
+      "retention10s": 47.5,
+      "followersGained": 16,
+      "likes": 300,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 670,
+      "reach": 409,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 634,
+      "reach": 347,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1065,
+      "reach": 825,
+      "avgWatchTimeSec": 18.6,
+      "retention3s": 55.4,
+      "likes": 64,
+      "comments": 4,
+      "saves": 7,
+      "shares": 4,
+      "skipRate": 44.6
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9495,
+      "avgWatchTimeSec": 12.2,
+      "retention3s": 96.8,
+      "retention10s": 47.5,
+      "followersGained": 16,
+      "likes": 301,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 670,
+      "reach": 409,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 635,
+      "reach": 348,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1065,
+      "reach": 825,
+      "avgWatchTimeSec": 18.6,
+      "retention3s": 55.4,
+      "likes": 64,
+      "comments": 4,
+      "saves": 7,
+      "shares": 4,
+      "skipRate": 44.6
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9497,
+      "avgWatchTimeSec": 12.2,
+      "retention3s": 96.8,
+      "retention10s": 47.5,
+      "followersGained": 16,
+      "likes": 301,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 670,
+      "reach": 409,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 635,
+      "reach": 348,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1066,
+      "reach": 825,
+      "avgWatchTimeSec": 18.6,
+      "retention3s": 55.4,
+      "likes": 64,
+      "comments": 4,
+      "saves": 7,
+      "shares": 4,
+      "skipRate": 44.6
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9498,
+      "avgWatchTimeSec": 12.2,
+      "retention3s": 96.8,
+      "retention10s": 47.5,
+      "followersGained": 16,
+      "likes": 301,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 671,
+      "reach": 409,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 635,
+      "reach": 348,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1072,
+      "reach": 829,
+      "avgWatchTimeSec": 18.6,
+      "retention3s": 55.3,
+      "likes": 64,
+      "comments": 4,
+      "saves": 7,
+      "shares": 5,
+      "skipRate": 44.7
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9506,
+      "avgWatchTimeSec": 12.2,
+      "retention3s": 96.8,
+      "retention10s": 47.5,
+      "followersGained": 16,
+      "likes": 301,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 671,
+      "reach": 409,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 637,
+      "reach": 348,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1076,
+      "reach": 829,
+      "avgWatchTimeSec": 18.8,
+      "retention3s": 55.4,
+      "likes": 64,
+      "comments": 4,
+      "saves": 7,
+      "shares": 5,
+      "skipRate": 44.6
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9510,
+      "avgWatchTimeSec": 12.2,
+      "retention3s": 96.8,
+      "retention10s": 47.6,
+      "followersGained": 16,
+      "likes": 301,
+      "comments": 54,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 671,
+      "reach": 409,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 637,
+      "reach": 348,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136477594641704",
+      "kind": "reel",
+      "views": 1087,
+      "reach": 840,
+      "avgWatchTimeSec": 18.6,
+      "retention3s": 55.2,
+      "likes": 64,
+      "comments": 4,
+      "saves": 7,
+      "shares": 5,
+      "skipRate": 44.8
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1840261990346632",
+      "kind": "reel",
+      "views": 9576,
+      "avgWatchTimeSec": 12.2,
+      "retention3s": 96.8,
+      "retention10s": 47.5,
+      "followersGained": 16,
+      "likes": 301,
+      "comments": 54,
+      "shares": 42
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113210785510288",
+      "kind": "carousel",
+      "views": 672,
+      "reach": 411,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18156666220520877",
+      "kind": "carousel",
+      "views": 638,
+      "reach": 349,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "3BTe_D5NZBM",
+      "permalink": "https://www.youtube.com/shorts/3BTe_D5NZBM",
+      "publishedAt": "2026-11-17T13:00:09.294Z"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "18136477594641704",
+      "permalink": "https://www.instagram.com/reel/De9iv2Mgrkp/",
+      "publishedAt": "2026-10-26T14:55:22+0000"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "1840261990346632",
+      "permalink": "https://www.facebook.com/reel/1840261990346632/",
+      "publishedAt": "2026-10-26T14:55:38+0000"
+    },
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122113210785510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122113210785510288",
+      "publishedAt": "2026-10-31T19:00:44+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18156666220520877",
+      "permalink": "https://www.instagram.com/p/DfK2_HRDBMt/",
+      "publishedAt": "2026-10-31T19:00:48+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Na Mindelo es ta txomál Cize. Cesária Évora nascê na 27 d'agostu d'1941 e k 16 ano jal ta kantá na bar d'Mindelo, xei d'marinher. El ta kantá sempre d'pé na tchon: el kriá sem sapatu, e kel li vra se marka. Na meiu d'anus 70 el dxá d'kantá kuaze dez ano, ano d'difikuldade e d'álkool, ki el mesmu ta txomá se 'anus negru'. El torná kantá na 1985. Na Lisboa, José da Silva, un ferroviáriu kabuverdiano ki ta trabadjá na Fransa, ovi-l e el lebá-l pa Paris; na 1988 saí 'La Diva aux pieds nus'. 'Miss Perfumado' (1992) vendê más d'300 mil kópia e 'Sodade' vrá kuaze un ino d'Kabu Verd. Na 2004 el ganhá Grammy, k 62 ano. Ora k'el morrê, na dezembre d'2011, Kabu Verd dkretá dôs dia d'lutu nasional e funeral d'Estado, e aeroporto d'Soncente passá ta txomá Aeroporto Internacional Cesária Évora.",
+    "pt": "No Mindelo chamavam-lhe Cize. Cesária Évora nasceu a 27 de agosto de 1941 e aos 16 anos já cantava nos bares do Mindelo, cheios de marinheiros. Cantava sempre descalça: tinha crescido sem sapatos, e isso tornou-se a sua marca. A meio dos anos 70 deixou de cantar durante quase dez anos, anos de dificuldades e de álcool, a que ela própria chamou os seus \"anos negros\". Voltou a cantar em 1985. Em Lisboa, José da Silva, um ferroviário cabo-verdiano que trabalhava em França, ouviu-a e levou-a para Paris; em 1988 saiu \"La Diva aux pieds nus\". \"Miss Perfumado\" (1992) vendeu mais de 300 mil cópias e \"Sodade\" tornou-se uma espécie de hino de Cabo Verde. Em 2004 ganhou o Grammy, aos 62 anos. Quando morreu, em dezembro de 2011, Cabo Verde decretou dois dias de luto nacional e funeral de Estado, e o aeroporto de São Vicente passou a chamar-se Aeroporto Internacional Cesária Évora.",
+    "invite": {
+      "kea": "Si bo o algen d'bo família ovi-l ta kantá na bar d'Mindelo, si konxê-l o si ta guardá fotografia d'kel tempu, partilhá ku nos na komentáriu.",
+      "pt": "Se tu ou alguém da tua família a ouviu cantar nos bares do Mindelo, se a conheceu ou se guarda fotografias desse tempo, partilha connosco nos comentários."
+    },
+    "keaReviewed": true
+  }
+}

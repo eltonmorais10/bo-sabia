@@ -1,0 +1,63 @@
+{
+  "planItem": "p20261202",
+  "slides": [
+    {
+      "image": "nova-sintra",
+      "kicker": "QUIZ",
+      "text": "Em que *ilha* de Cabo Verde nasceu a *MORNA*?",
+      "big": true
+    },
+    {
+      "image": "mindelo-postal",
+      "kicker": "Desliza →",
+      "text": "Boa Vista, Brava ou São Vicente? A resposta *não é tão simples* como parece.",
+      "big": true
+    },
+    {
+      "image": "furna",
+      "kicker": "Escolhe",
+      "text": "*A)* Boa Vista\n*B)* Brava\n*C)* São Vicente"
+    },
+    {
+      "kicker": "Comenta primeiro!",
+      "text": "Escreve a tua resposta nos comentários antes de passar para o slide seguinte. *A, B ou C?*"
+    },
+    {
+      "image": "salrei-1888",
+      "kicker": "Resposta: A",
+      "text": "*Boa Vista*, segundo a tradição. As memórias mais antigas levam lá: a morna era feita sobretudo por *mulheres do povo*, as cantadeiras, em tom *satírico*."
+    },
+    {
+      "image": "nova-sintra",
+      "kicker": "Mas a Brava…",
+      "text": "Eugénio Tavares, poeta da Brava, escreveu que foi lá que a morna *\"fixou os olhos no mar\"* e ganhou a *linha sentimental* que hoje conhecemos."
+    },
+    {
+      "image": "mindelo-postal",
+      "kicker": "E São Vicente?",
+      "text": "Não é a resposta, mas também tem parte: foi no Mindelo que *B.Léza* deu à morna o *meio-tom*."
+    },
+    {
+      "image": "povoacao-velha",
+      "kicker": "Uma questão em aberto",
+      "text": "Os investigadores *não estão de acordo* e há *muito pouca documentação*: a origem exata da morna continua *incerta*."
+    },
+    {
+      "image": "salrei-1888",
+      "kicker": "Resumo",
+      "text": "*Resposta: A, Boa Vista*, segundo a tradição. A Brava deu-lhe o *tom sentimental*. Património da Humanidade desde *11 de dezembro de 2019*.",
+      "summary": true
+    },
+    {
+      "image": "furna",
+      "kicker": "E tu?",
+      "text": "Acertaste? Qual é a morna mais antiga de que a tua família se lembra? Quem tem gravações ou fotografias? Partilha!",
+      "question": "Guarda para mais tarde"
+    }
+  ],
+  "question": {
+    "kea": "Bô asertá? Kal ê morna mas antigu ki bô família ta lembrá? Kem ki tem gravasãu o fotografia? Partilhá ku nos!",
+    "pt": "Acertaste? Qual é a morna mais antiga de que a tua família se lembra? Quem tem gravações ou fotografias? Partilha connosco!",
+    "en": "Did you get it right? What is the oldest morna your family remembers? Who has recordings or photos? Share with us!"
+  }
+}

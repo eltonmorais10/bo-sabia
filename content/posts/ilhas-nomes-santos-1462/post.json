@@ -1,0 +1,659 @@
+{
+  "slug": "ilhas-nomes-santos-1462",
+  "title": "Porque é que as ilhas de Cabo Verde têm nomes de santos?",
+  "status": "draft",
+  "event": {
+    "date": "1462",
+    "place": "Ilhas de Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Quatro ilha de Cabo Verde tem un kalendáriu skondid na nome! 🇨🇻\n\nSão Nicolau (6 de dezembre), Santa Luzia (13 de dezembre), Santo Antão (17 de janeiro) ku São Vicente (22 de janeiro): diz tradison ma kada um foi atxod na dia de sê sant, na inverne de 1461–62. Santiago ku Fogo, dia 1 de maio de 1460: Fogo tava txmá São Filipe.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "São Nicolau (6 de dezembro), Santa Luzia (13 de dezembro), Santo Antão (17 de janeiro) e São Vicente (22 de janeiro): segundo a tradição, cada uma terá sido achada no dia do seu santo, no inverno de 1461–62. Santiago e o Fogo, a 1 de maio de 1460, dia de São Tiago e São Filipe: o Fogo chamou-se primeiro São Filipe. As datas deduzem-se dos nomes, não de documentos da época."
+    },
+    "en": {
+      "text": "São Nicolau (6 December), Santa Luzia (13 December), Santo Antão (17 January) and São Vicente (22 January): by tradition, each was found on its saint's day, in the winter of 1461–62. Santiago and Fogo on 1 May 1460, the day of Saints James and Philip: Fogo was first called São Filipe. The dates come from the names, not from documents of the time."
+    }
+  },
+  "question": {
+    "kea": "Bô sabia pamód ki bô ilha tem ês nome? Na bô família ta kontá algun stória sobre nome de bô ilha o de bô zona? Kontá-nu!",
+    "pt": "Sabias porque é que a tua ilha tem esse nome? Na tua família conta-se alguma história sobre o nome da tua ilha ou da tua zona? Conta-nos!",
+    "en": "Did you know why your island has its name? Does your family tell any story about the name of your island or your village? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "HistoriaDeCaboVerde",
+    "IlhasDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "Os nomes das ilhas de São Nicolau, Santa Luzia, Santo Antão e São Vicente seguem o calendário dos santos (6 de dezembro, 13 de dezembro, 17 de janeiro, 22 de janeiro), e daí se deduz que foram achadas por essa ordem, num inverno: o de 1460/61 ou, mais provavelmente, o de 1461/62.",
+      "sources": [
+        "barros-2008",
+        "ravenstein-1908",
+        "cvmuseum-history",
+        "embcv-santo-antao"
+      ],
+      "notes": "Barros (p. 9): os nomes \"fazem supor que teriam sido achadas num inverno: o de 1460/61 ou o de 1461/62, com maior hipótese para este último\"; \"Os nomes das ilhas sugerem claramente a ordem do seu descobrimento\". Ravenstein (pp. 76–77): \"to judge by the names they bear, were discovered between December 6, 1461, and January 22, 1462, by Diogo Affonso\". Cape Verdean Museum: \"named the islands after the saint for each date of the discovery\". Embaixada (Santo Antão): nome dado \"em consonância com o santo do dia da descoberta\". Regra 17: as datas são deduzidas dos nomes, não vêm de um documento da época; o ano é 1460/61 ou 1461/62 (maioria: 1461/62). Os slides dizem 'diz a tradição', 'terá sido'."
+    },
+    {
+      "claim": "As primeiras ilhas, Santiago e o Fogo, terão sido achadas a 1 de maio de 1460, dia de São Tiago e São Filipe, o que explica os seus nomes.",
+      "sources": [
+        "semedo-2015",
+        "hpip-sao-filipe"
+      ],
+      "notes": "Semedo (p. 11–12 do PDF, cap. 2.1.1) cita Albuquerque & Santos (1991, p. 36): \"no dia 1 de Maio de 1460, pois se sabe que ele ocorreu quando D. Henrique ainda vivia, e só com o descobrimento naquele dia se justifica o nome dado\". HPIP: \"descoberta a 01.05.1460, dia de São Tiago e São Filipe\". Também é dedução a partir dos nomes. Não se diz quem as achou (Noli, Diogo Gomes e Cadamosto disputam; Barros p. 6–7)."
+    },
+    {
+      "claim": "O Fogo chamou-se primeiro São Filipe (Sam Filipe na carta régia de 3 de dezembro de 1460).",
+      "sources": [
+        "hpip-sao-filipe",
+        "embcv-fogo",
+        "barros-2008",
+        "ravenstein-1908"
+      ],
+      "notes": "HPIP: \"São Filipe foi também o primeiro nome dado à Ilha do Fogo\". Embaixada: \"Inicialmente denominada São Filipe\". Barros (p. 6–7): carta régia de 3/12/1460, \"Sam Filipe (Fogo)\". Ravenstein: \"S. Felippe, soon after its discovery known as Ilha do Fogo, because of its volcano\". O nome Fogo não se data no post (o HPIP diz que São Filipe se manteve até à erupção de 1675; uma só fonte, não usado)."
+    },
+    {
+      "claim": "São Nicolau tem festa a 6 de dezembro; pela ordem dos nomes, terá sido a primeira das quatro ilhas do ocidente a ser achada.",
+      "sources": [
+        "barros-2008",
+        "cvmuseum-history",
+        "ravenstein-1908"
+      ],
+      "notes": "Barros: \"S, Nicolau, com festa em 6 de Dezembro\". Museum: \"São Nicolau on 6 December 1461\". Ravenstein: \"between December 6, 1461, and January 22, 1462\"."
+    },
+    {
+      "claim": "Santa Luzia tem festa a 13 de dezembro, data que a tradição dá ao seu achamento.",
+      "sources": [
+        "barros-2008",
+        "cvmuseum-history"
+      ],
+      "notes": "Barros: \"Santa Luzia em 13 de Dezembro\". Museum: \"Santa Luzia on 13 December 1461\"."
+    },
+    {
+      "claim": "Segundo a tradição oral, Santo Antão foi achada a 17 de janeiro de 1462, dia de Santo Antão; esse dia é hoje o Dia da ilha de Santo Antão, feriado municipal.",
+      "sources": [
+        "bo-2023",
+        "bo-2024",
+        "barros-2008",
+        "cvmuseum-history"
+      ],
+      "notes": "BO II Série n.º 16 (2023): \"Segundo a tradição oral, a ilha de Santo Antão teria sido descoberta no dia 17 de janeiro de 1462\"; Deliberação n.º 8/2022 fixa o 17 de janeiro como feriado municipal da Ribeira Grande. BO I Série n.º 6 (2024): \"Reza a tradição oral que a ilha de Santo Antão foi descoberta no dia 17 de janeiro de 1462\"; a Associação dos Municípios elegeu o dia como \"Dia da ilha de Santo Antão\"; Ribeira Grande e Paul fizeram-no feriado municipal, o Porto Novo ainda não (em 2024 teve tolerância de ponto). O slide diz só 'Dia da ilha'.",
+      "presentLink": true
+    },
+    {
+      "claim": "Na carta régia de 19 de setembro de 1462, Santo Antão aparece com o nome de Santo António (e no globo de Martin Behaim, de 1492, como 'Sat antonio').",
+      "sources": [
+        "barros-2008",
+        "cvmuseum-history",
+        "ravenstein-1908"
+      ],
+      "notes": "Barros (p. 7): a carta de 1462 \"adita à mercê concedida mais as seguintes: Brava, S. Nicolau, S. Vicente, Ilhéu Raso, Ilhéu Branco, Sta, Luzia e Santo António\". Museum: \"Santo António on 17 January 1462\". Ravenstein (p. 76): \"Sat antonio (C 17), I. de S. Antao\". Os mapas de 1667 e 1746 do post também dizem S. Antonio / St Antoine.",
+      "detail": true
+    },
+    {
+      "claim": "São Vicente terá sido achada a 22 de janeiro de 1462, dia de São Vicente; foi a última das quatro, mais de um mês depois de São Nicolau.",
+      "sources": [
+        "barros-2008",
+        "embcv-sao-vicente",
+        "cvmuseum-history"
+      ],
+      "notes": "Barros (p. 9): \"Até prova em contrário podemos admitir corno mais possível a data da 22 de Janeiro de 1462\"; \"causa estranheza o período superior a um mês\" e admite uma viagem de exploração. Embaixada: \"Descoberta no dia de São Vicente, a 22 de Janeiro de 1462\". Museum: \"São Vicente on 22 January 1462\"."
+    },
+    {
+      "claim": "Na carta régia de 3 de dezembro de 1460, as ilhas de leste tinham outros nomes: a Boa Vista era São Cristóvão (Sam Cristovam), o Sal era Lana (ou Lhana) e o Maio era das Maias.",
+      "sources": [
+        "barros-2008",
+        "semedo-2015",
+        "ravenstein-1908"
+      ],
+      "notes": "Barros (p. 6–7): \"Maias (Maio), Sam Cristovam (Boa Vista) e Lana (Sal)\". Semedo: \"das Maias (Maio), S. Cristóvão (Boavista) e Lhana (Sal)\". Ravenstein: \"ilha de lana\" (1460), Boa Vista \"called Christovao in 1460 and 1462\", Maio \"called Ilha das majaes\" (1460). O significado de 'Lana' não se traduz no post: Ravenstein lê 'lã' (wool), outras leituras dão 'plana'; não confirmado com 2 fontes. A Boa Vista também teve nome de santo (São Cristóvão), que perdeu.",
+      "detail": true
+    },
+    {
+      "claim": "Em 1462 a ilha Lana já aparece como ilha do Sal.",
+      "sources": [
+        "barros-2008",
+        "ravenstein-1908"
+      ],
+      "notes": "Barros (p. 9): \"a mudança de nome de ilha Lana para ilha do Sal\" na viagem de 1461/62. Ravenstein: \"Ilha do Sal (1462), originally (1460) called ilha de lana\"."
+    },
+    {
+      "claim": "A Brava nunca teve nome de santo nos documentos mais antigos: aparece como Brava na carta régia de 1462 e como 'brava' no globo de Martin Behaim (1492).",
+      "sources": [
+        "barros-2008",
+        "ravenstein-1908"
+      ],
+      "notes": "Barros (p. 7 e 9): a carta de 1462 junta \"Brava, S. Nicolau...\" e é \"a primeira referência à ilha Brava\". Ravenstein (p. 76): \"Jnfula brava (C 12), Savage Island\" (globo de 1492). Cada fonte confirma uma parte (1462 e 1492). A história de a Brava se ter chamado São João (o mapa de Bellin de 1746 diz \"Isle de St Jean ou Brava\") fica de fora: sem fontes fortes."
+    },
+    {
+      "claim": "As sete ilhas e ilhéus do ocidente juntados em 1462 (Brava, São Nicolau, São Vicente, Raso, Branco, Santa Luzia e Santo António) terão sido achados por Diogo Afonso.",
+      "sources": [
+        "barros-2008",
+        "ravenstein-1908",
+        "cvmuseum-history"
+      ],
+      "notes": "Barros (p. 7): \"Estas sete ilhas teriam sido achadas por Diogo Afonso, como em carta posterior do mesmo rei se confirma\". Ravenstein: \"by Diogo Affonso\". Museum: credita o nome das ilhas a Diego Afonso. Só no texto do Facebook."
+    }
+  ],
+  "sources": [
+    {
+      "id": "barros-2008",
+      "author": "Marília E. Lima Barros",
+      "title": "S. Vicente: Prosperidade e Decadência (1850-1918)",
+      "publisher": "CEAUP, Universidade do Porto (Working Paper WP/CEAUP #2008/03)",
+      "year": 2008,
+      "type": "académica",
+      "url": "https://africanos.eu/images/publicacoes/working_papers/WP_2007_14.pdf",
+      "pages": "6–7, 9",
+      "accessed": "2026-11-20",
+      "cite": "Marília Lima Barros (CEAUP, 2008)"
+    },
+    {
+      "id": "ravenstein-1908",
+      "author": "E. G. Ravenstein",
+      "title": "Martin Behaim: his life and his globe",
+      "publisher": "George Philip & Son, Londres (Universitätsbibliothek Freiburg, digital)",
+      "year": 1908,
+      "type": "académica",
+      "url": "https://dl.ub.uni-freiburg.de/diglit/ravenstein1908/0090/ocr",
+      "pages": "76–77",
+      "accessed": "2026-11-20",
+      "notes": "A frase das datas continua na página seguinte: https://dl.ub.uni-freiburg.de/diglit/ravenstein1908/0091/ocr",
+      "cite": "Ravenstein, Martin Behaim (1908)"
+    },
+    {
+      "id": "cvmuseum-history",
+      "author": "Cape Verdean Museum",
+      "title": "History",
+      "publisher": "Cape Verdean Museum (Pawtucket, RI, EUA)",
+      "type": "institucional",
+      "url": "https://capeverdeanmuseum.org/history",
+      "accessed": "2026-11-20",
+      "cite": "Cape Verdean Museum"
+    },
+    {
+      "id": "embcv-santo-antao",
+      "author": "Embaixada da República de Cabo Verde no Brasil",
+      "title": "Santo Antão",
+      "publisher": "embcv.org.br",
+      "type": "institucional-cv",
+      "url": "https://www.embcv.org.br/portal/santo-antao/",
+      "accessed": "2026-11-20",
+      "cite": "Embaixada de CV no Brasil (Santo Antão)"
+    },
+    {
+      "id": "embcv-sao-vicente",
+      "author": "Embaixada da República de Cabo Verde no Brasil",
+      "title": "São Vicente",
+      "publisher": "embcv.org.br",
+      "type": "institucional-cv",
+      "url": "https://www.embcv.org.br/portal/sao-vicente/",
+      "accessed": "2026-11-20",
+      "cite": "Embaixada de CV no Brasil (São Vicente)"
+    },
+    {
+      "id": "embcv-fogo",
+      "author": "Embaixada da República de Cabo Verde no Brasil",
+      "title": "Fogo",
+      "publisher": "embcv.org.br",
+      "type": "institucional-cv",
+      "url": "https://www.embcv.org.br/portal/fogo/",
+      "accessed": "2026-11-20",
+      "cite": "Embaixada de CV no Brasil (Fogo)"
+    },
+    {
+      "id": "bo-2023",
+      "author": "Assembleia Municipal da Ribeira Grande de Santo Antão",
+      "title": "Deliberação n.º 8/2022 (Boletim Oficial, II Série, n.º 16, 25 de janeiro de 2023)",
+      "publisher": "Boletim Oficial da República de Cabo Verde (INCV)",
+      "year": 2023,
+      "type": "institucional-cv",
+      "url": "https://boe.incv.cv/Bulletins/Download/4602",
+      "pages": "98",
+      "accessed": "2026-11-20",
+      "cite": "Boletim Oficial, II Série n.º 16 (2023)"
+    },
+    {
+      "id": "bo-2024",
+      "author": "Conselho de Ministros",
+      "title": "Resolução n.º 8/2024 (Boletim Oficial, I Série, n.º 6, 16 de janeiro de 2024)",
+      "publisher": "Boletim Oficial da República de Cabo Verde (INCV)",
+      "year": 2024,
+      "type": "institucional-cv",
+      "url": "https://boe.incv.cv/Bulletins/Download/5577",
+      "pages": "108",
+      "accessed": "2026-11-20",
+      "cite": "Boletim Oficial, I Série n.º 6 (2024)"
+    },
+    {
+      "id": "hpip-sao-filipe",
+      "author": "HPIP – Património de Influência Portuguesa",
+      "title": "São Filipe (Ilha do Fogo)",
+      "publisher": "hpip.org (Fundação Calouste Gulbenkian)",
+      "type": "institucional",
+      "url": "https://hpip.org/pt/Contents/Place/219",
+      "accessed": "2026-11-20",
+      "cite": "HPIP (São Filipe)"
+    },
+    {
+      "id": "semedo-2015",
+      "author": "Mirian Semedo",
+      "title": "Avaliação do potencial do turismo marítimo-desportivo em Cabo Verde (dissertação; cap. 2.1.1, citando Albuquerque e Santos, História Geral de Cabo Verde, 1991)",
+      "publisher": "Escola Superior de Educação, Politécnico de Coimbra",
+      "year": 2015,
+      "type": "académica",
+      "url": "https://comum.rcaap.pt/server/api/core/bitstreams/ecbacf0b-772d-43dd-b354-0d47c99bc212/content",
+      "pages": "11–12",
+      "accessed": "2026-11-20",
+      "cite": "Semedo (2015), citando Albuquerque e Santos (1991)"
+    }
+  ],
+  "images": [
+    {
+      "id": "mapa-1667",
+      "commons": "File:Atlas Van der Hagen-KW1049B13 069-INSULAE PROMONTORII VIRIDIS Hispanis = ISLAS DE CABO VERDE, Belgis DE SOUTE EYLANDEN.jpeg",
+      "kind": "period",
+      "depicts": "Mapa holandês das ilhas de Cabo Verde (Blaeu, colorido por Dirk Jansz van Santen), com os nomes antigos",
+      "place": "Ilhas de Cabo Verde",
+      "date": "1667",
+      "focus": {
+        "x": 0,
+        "y": 40
+      },
+      "creditAs": "Dirk Jansz van Santen (Atlas Van der Hagen)",
+      "credit": {
+        "file": "mapa-1667.jpg",
+        "author": "Dirk Jansz van Santen",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B13_069-INSULAE_PROMONTORII_VIRIDIS_Hispanis_%3D_ISLAS_DE_CABO_VERDE,_Belgis_DE_SOUTE_EYLANDEN.jpeg",
+        "originalDate": "1667",
+        "fetchedAt": "2026-11-20",
+        "width": 5500,
+        "height": 4310
+      }
+    },
+    {
+      "id": "oeste-1667",
+      "commons": "File:Insulae Promontorii Viridis (IA dr insulae-promontorii-viridis-108521100).jpg",
+      "kind": "period",
+      "depicts": "Ilhas do ocidente (S. Antonio, S. Vincente, S. Lucia, S. Nicolao) no mapa de Joan Blaeu",
+      "place": "Santo Antão, São Vicente, Santa Luzia e São Nicolau",
+      "date": "1667",
+      "crop": {
+        "x": 24,
+        "y": 11,
+        "w": 29,
+        "h": 31
+      },
+      "creditAs": "Joan Blaeu",
+      "credit": {
+        "file": "oeste-1667.jpg",
+        "author": "Blaeu, Joan, 1596-1673",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Insulae_Promontorii_Viridis_(IA_dr_insulae-promontorii-viridis-108521100).jpg",
+        "fetchedAt": "2026-11-20",
+        "width": 2579,
+        "height": 2079
+      }
+    },
+    {
+      "id": "santiago-fogo-1746",
+      "commons": "File:Carte des isles du cap Verd - Bellin - btv1b531685932.jpg",
+      "kind": "period",
+      "depicts": "Fogo ('Isle de St Philippe ou de Fuego') e Santiago ('Isle de St Yago') na carta de Bellin",
+      "place": "Fogo e Santiago",
+      "date": "1746",
+      "crop": {
+        "x": 37,
+        "y": 58,
+        "w": 32,
+        "h": 34
+      },
+      "creditAs": "Jacques-Nicolas Bellin",
+      "credit": {
+        "file": "santiago-fogo-1746.jpg",
+        "author": "Bellin, Jacques-Nicolas (1703-1772). Cartographe",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carte_des_isles_du_cap_Verd_-_Bellin_-_btv1b531685932.jpg",
+        "originalDate": "1746",
+        "fetchedAt": "2026-11-20",
+        "width": 1320,
+        "height": 1125
+      }
+    },
+    {
+      "id": "nicolau-1667",
+      "commons": "File:Atlas Van der Hagen-KW1049B13 069-INSULAE PROMONTORII VIRIDIS Hispanis = ISLAS DE CABO VERDE, Belgis DE SOUTE EYLANDEN.jpeg",
+      "kind": "period",
+      "depicts": "São Nicolau ('Insª de S. Nicolao') no mapa holandês de 1667",
+      "place": "São Nicolau",
+      "date": "1667",
+      "crop": {
+        "x": 32,
+        "y": 16,
+        "w": 27,
+        "h": 28
+      },
+      "creditAs": "Dirk Jansz van Santen (Atlas Van der Hagen)",
+      "credit": {
+        "file": "nicolau-1667.jpg",
+        "author": "Dirk Jansz van Santen",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B13_069-INSULAE_PROMONTORII_VIRIDIS_Hispanis_%3D_ISLAS_DE_CABO_VERDE,_Belgis_DE_SOUTE_EYLANDEN.jpeg",
+        "originalDate": "1667",
+        "fetchedAt": "2026-11-20",
+        "width": 1485,
+        "height": 1207
+      }
+    },
+    {
+      "id": "luzia-1667",
+      "commons": "File:Atlas Van der Hagen-KW1049B13 069-INSULAE PROMONTORII VIRIDIS Hispanis = ISLAS DE CABO VERDE, Belgis DE SOUTE EYLANDEN.jpeg",
+      "kind": "period",
+      "depicts": "Santa Luzia ('I. de S. Lucia') no mapa holandês de 1667",
+      "place": "Santa Luzia",
+      "date": "1667",
+      "crop": {
+        "x": 22,
+        "y": 13,
+        "w": 23,
+        "h": 23
+      },
+      "creditAs": "Dirk Jansz van Santen (Atlas Van der Hagen)",
+      "credit": {
+        "file": "luzia-1667.jpg",
+        "author": "Dirk Jansz van Santen",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B13_069-INSULAE_PROMONTORII_VIRIDIS_Hispanis_%3D_ISLAS_DE_CABO_VERDE,_Belgis_DE_SOUTE_EYLANDEN.jpeg",
+        "originalDate": "1667",
+        "fetchedAt": "2026-11-20",
+        "width": 1265,
+        "height": 991
+      }
+    },
+    {
+      "id": "antao-1667",
+      "commons": "File:Atlas Van der Hagen-KW1049B13 069-INSULAE PROMONTORII VIRIDIS Hispanis = ISLAS DE CABO VERDE, Belgis DE SOUTE EYLANDEN.jpeg",
+      "kind": "period",
+      "depicts": "Santo Antão ('Insª de S. Antonio') no mapa holandês de 1667",
+      "place": "Santo Antão",
+      "date": "1667",
+      "crop": {
+        "x": 8,
+        "y": 3,
+        "w": 26,
+        "h": 24
+      },
+      "creditAs": "Dirk Jansz van Santen (Atlas Van der Hagen)",
+      "credit": {
+        "file": "antao-1667.jpg",
+        "author": "Dirk Jansz van Santen",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B13_069-INSULAE_PROMONTORII_VIRIDIS_Hispanis_%3D_ISLAS_DE_CABO_VERDE,_Belgis_DE_SOUTE_EYLANDEN.jpeg",
+        "originalDate": "1667",
+        "fetchedAt": "2026-11-20",
+        "width": 1430,
+        "height": 1034
+      }
+    },
+    {
+      "id": "vicente-1667",
+      "commons": "File:Atlas Van der Hagen-KW1049B13 069-INSULAE PROMONTORII VIRIDIS Hispanis = ISLAS DE CABO VERDE, Belgis DE SOUTE EYLANDEN.jpeg",
+      "kind": "period",
+      "depicts": "São Vicente ('I. de S. Vincente') no mapa holandês de 1667",
+      "place": "São Vicente",
+      "date": "1667",
+      "crop": {
+        "x": 13,
+        "y": 12,
+        "w": 23,
+        "h": 23
+      },
+      "creditAs": "Dirk Jansz van Santen (Atlas Van der Hagen)",
+      "credit": {
+        "file": "vicente-1667.jpg",
+        "author": "Dirk Jansz van Santen",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B13_069-INSULAE_PROMONTORII_VIRIDIS_Hispanis_%3D_ISLAS_DE_CABO_VERDE,_Belgis_DE_SOUTE_EYLANDEN.jpeg",
+        "originalDate": "1667",
+        "fetchedAt": "2026-11-20",
+        "width": 1265,
+        "height": 991
+      }
+    },
+    {
+      "id": "leste-1667",
+      "commons": "File:Atlas Van der Hagen-KW1049B13 069-INSULAE PROMONTORII VIRIDIS Hispanis = ISLAS DE CABO VERDE, Belgis DE SOUTE EYLANDEN.jpeg",
+      "kind": "period",
+      "depicts": "Sal, Boa Vista e Maio no mapa holandês de 1667",
+      "place": "Sal, Boa Vista e Maio",
+      "date": "1667",
+      "crop": {
+        "x": 70,
+        "y": 22,
+        "w": 28,
+        "h": 60
+      },
+      "creditAs": "Dirk Jansz van Santen (Atlas Van der Hagen)",
+      "credit": {
+        "file": "leste-1667.jpg",
+        "author": "Dirk Jansz van Santen",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Van_der_Hagen-KW1049B13_069-INSULAE_PROMONTORII_VIRIDIS_Hispanis_%3D_ISLAS_DE_CABO_VERDE,_Belgis_DE_SOUTE_EYLANDEN.jpeg",
+        "originalDate": "1667",
+        "fetchedAt": "2026-11-20",
+        "width": 1540,
+        "height": 2586
+      }
+    },
+    {
+      "id": "blaeu-1667",
+      "commons": "File:Insulae Promontorii Viridis (IA dr insulae-promontorii-viridis-108521100).jpg",
+      "kind": "period",
+      "depicts": "O atlas aberto no mapa das ilhas de Cabo Verde de Joan Blaeu",
+      "place": "Ilhas de Cabo Verde",
+      "date": "1667",
+      "creditAs": "Joan Blaeu",
+      "credit": {
+        "file": "blaeu-1667.jpg",
+        "author": "Blaeu, Joan, 1596-1673",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Insulae_Promontorii_Viridis_(IA_dr_insulae-promontorii-viridis-108521100).jpg",
+        "fetchedAt": "2026-11-20",
+        "width": 8892,
+        "height": 6705
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Quatro ilha de Cabo Verde tem un kalendáriu skondid na nome! São Nicolau tem fésta na 6 de dezembre, Santa Luzia na 13 de dezembre, Santo Antão na 17 de janeiro e São Vicente na 22 de janeiro. Diz tradison, e órdem de nomes ta dzê, ma kada ilha foi atxod na dia de sê sant, na inverne de 1461–62. Na karta de rei de 1462, Santo Antão inda ta txmá 'Santo António'. Hoje, 17 de janeiro é Dia de ilha de Santo Antão. Santiago ku Fogo terá foi atxod na 1 de maio de 1460, dia de São Tiago ku São Filipe: Fogo kmesá ta txmá São Filipe. Ma nem tud ilha tem sant: na 1460, Boa Vista era São Cristóvão, Sal era 'Lana' e Maio era 'das Maias'; Brava dja era Brava na 1462. Kes data li ta tirá de nome: ka tem un dokumentu de kel tenp ku dia. Guardá ês post!",
+    "pt": "Sabias que quatro ilhas de Cabo Verde têm um calendário escondido no nome? São Nicolau tem festa a 6 de dezembro, Santa Luzia a 13 de dezembro, Santo Antão a 17 de janeiro e São Vicente a 22 de janeiro. Diz a tradição, e a ordem dos nomes sugere, que cada uma foi achada no dia do seu santo, num inverno: o de 1461–62, para a maioria dos historiadores (há quem aponte 1460–61). Terão sido achadas por Diogo Afonso. Na carta régia de 19 de setembro de 1462, Santo Antão ainda aparece como 'Santo António', e o 17 de janeiro é hoje o Dia da ilha de Santo Antão. Santiago e o Fogo terão sido achados a 1 de maio de 1460, dia de São Tiago e São Filipe, e o Fogo chamou-se primeiro São Filipe. Mas nem todas têm santo: na carta régia de 3 de dezembro de 1460, a Boa Vista era São Cristóvão, o Sal era 'Lana' e o Maio era 'das Maias'; em 1462, o Sal já era Sal e a Brava aparece já como Brava. Atenção: estas datas deduzem-se dos nomes, não há documento da época que diga o dia. Guarda este post!",
+    "invite": {
+      "kea": "E bô, sabia pamód ki bô ilha tem ês nome? Na bô família ta kontá algun stória sobre nome de bô ilha o de bô zona? Kontá-nu na komentáriu!",
+      "pt": "E tu, sabias porque é que a tua ilha tem esse nome? Na tua família conta-se alguma história sobre o nome da tua ilha ou da tua zona? Conta-nos nos comentários!"
+    },
+    "keaReviewed": true
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124849807510288",
+      "kind": "carousel",
+      "views": 487,
+      "reach": 409,
+      "likes": 6,
+      "comments": 1,
+      "shares": 4
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132276703866791",
+      "kind": "carousel",
+      "views": 190,
+      "reach": 87,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124849807510288",
+      "kind": "carousel",
+      "views": 7910,
+      "reach": 5110,
+      "likes": 40,
+      "comments": 5,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132276703866791",
+      "kind": "carousel",
+      "views": 556,
+      "reach": 240,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 3,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124849807510288",
+      "kind": "carousel",
+      "views": 8391,
+      "reach": 5376,
+      "likes": 46,
+      "comments": 7,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132276703866791",
+      "kind": "carousel",
+      "views": 584,
+      "reach": 250,
+      "followersGained": 1,
+      "likes": 14,
+      "comments": 0,
+      "saves": 3,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124849807510288",
+      "kind": "carousel",
+      "views": 11044,
+      "reach": 6808,
+      "likes": 60,
+      "comments": 8,
+      "shares": 14
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132276703866791",
+      "kind": "carousel",
+      "views": 681,
+      "reach": 290,
+      "followersGained": 1,
+      "likes": 18,
+      "comments": 0,
+      "saves": 3,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124849807510288",
+      "kind": "carousel",
+      "views": 11284,
+      "reach": 6986,
+      "likes": 63,
+      "comments": 8,
+      "shares": 14
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132276703866791",
+      "kind": "carousel",
+      "views": 690,
+      "reach": 292,
+      "followersGained": 1,
+      "likes": 19,
+      "comments": 0,
+      "saves": 3,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124849807510288",
+      "kind": "carousel",
+      "views": 11859,
+      "reach": 7230,
+      "likes": 63,
+      "comments": 8,
+      "shares": 14
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132276703866791",
+      "kind": "carousel",
+      "views": 729,
+      "reach": 316,
+      "followersGained": 1,
+      "likes": 20,
+      "comments": 0,
+      "saves": 5,
+      "shares": 1
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122124849807510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122124849807510288",
+      "publishedAt": "2026-12-04T15:48:50+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18132276703866791",
+      "permalink": "https://www.instagram.com/p/DgiEDajlltt/",
+      "publishedAt": "2026-12-04T15:48:54+0000"
+    }
+  ]
+}

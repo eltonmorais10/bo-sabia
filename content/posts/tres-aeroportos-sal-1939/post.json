@@ -1,0 +1,1117 @@
+{
+  "slug": "tres-aeroportos-sal-1939",
+  "title": "Os três aeroportos do Sal (1939, 1949, 1963–66)",
+  "status": "draft",
+  "event": {
+    "date": "1939-12-15",
+    "place": "Espargos, ilha do Sal, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Aeroporto d'Sal ka nascê un vez: el nascê TRÊS vez! 🇨🇻\n\n🇨🇻\nNa 1939, kompanhia italiana LATI fazê na Espargos pista, hangar e rádiu na poku mês, ku 300 a 800 trabadjador. Ku guera, voos kabá na 1941. Portugal kumprál (1947 o 1948, konforme fonte) e torná abríl na 1949. Na 1963-66 el ganhá pista, plaka e terminal nóv. Desde 1975 dokumentu ofisial ta txomál Aeroporto Internacional Amílcar Cabral.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nEm 1939, a companhia italiana LATI fez em Espargos pista, hangares e rádio em poucos meses, com 300 a 800 trabalhadores. Com a guerra, os voos acabaram em 1941. Portugal comprou-o (1947 ou 1948, conforme a fonte) e reabriu-o em 1949. Em 1963–66 ganhou pista, placa e terminal novos. Desde 1975 os documentos oficiais chamam-lhe Aeroporto Internacional Amílcar Cabral."
+    },
+    "en": {
+      "text": "🇬🇧\nIn 1939 the Italian airline LATI built a runway, hangars and a radio post at Espargos within months, with 300 to 800 workers. The war ended the flights in 1941. Portugal bought it (1947 or 1948; sources differ) and reopened it in 1949. A new runway, apron and terminal came in 1963–66. Since 1975 official documents call it Amílcar Cabral International."
+    }
+  },
+  "question": {
+    "kea": "Algen d'bo família trabadjá na aeroporto d'Sal? Partilhá memória ku fotografia!",
+    "pt": "Alguém da tua família trabalhou no aeroporto do Sal? Partilha memórias e fotografias!",
+    "en": "Did anyone in your family work at Sal airport? Share memories and photos!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "IlhaDoSal",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "O aeródromo do Sal foi um projeto italiano de 1939, da companhia LATI, no Lajedo de Espargos, como escala dos aviões entre Roma e a América do Sul.",
+      "sources": [
+        "gov-cv",
+        "asa-cva",
+        "pegorin-2023",
+        "mindelinsite-2019",
+        "asa-2009"
+      ],
+      "notes": "Governo de CV: \"Construído em 1939, o então Aeródromo Internacional da Ilha do Sal foi um projecto italiano\". Mindel Insite: \"a pista do Lajedo de Espargos, ainda em construção\" (voo de ensaio de 7 de outubro de 1939)."
+    },
+    {
+      "claim": "Em poucos meses montaram uma pista de terra batida, dois hangares e um posto de rádio: cerca de quatro meses, segundo a ASA; menos de seis (180 dias), segundo Pegorin.",
+      "sources": [
+        "asa-2009",
+        "pegorin-2023",
+        "mindelinsite-2019"
+      ],
+      "notes": "Versões diferentes (regra 17): ASA p. 17 'demoraram cerca de quatro meses'; Pegorin 180 dias; Mindel Insite 'menos de meia dúzia de meses'.",
+      "detail": true
+    },
+    {
+      "claim": "Na construção da base trabalharam entre cerca de 300 e cerca de 800 pessoas, conforme a fonte; segundo a ASA, a maioria vinha de São Nicolau.",
+      "sources": [
+        "asa-2009",
+        "pegorin-2023"
+      ],
+      "detail": true,
+      "notes": "ASA p. 17: 'a proveniência da maioria dos trabalhadores que neles tomaram parte, à volta de 8oo, era da Ilha de São Nicolau' ('8oo' é gralha de 800). Pegorin: 'about 300 people', vindos do Sal e de outras ilhas (nota 24: de todas as ilhas). A origem de São Nicolau só está na ASA, por isso vai atribuída."
+    },
+    {
+      "claim": "As instalações eram pré-fabricadas, sobretudo de madeira; a revista da ASA conta que lhe chamavam o \"aeroporto de papelão\".",
+      "sources": [
+        "asa-2009",
+        "mindelinsite-2019"
+      ],
+      "detail": true,
+      "notes": "A alcunha só está na ASA (p. 17), por isso vai sempre atribuída à revista. A Mindel Insite confirma as 'edificações pre-fabricadas'."
+    },
+    {
+      "claim": "O aeroporto ficou fechado durante a guerra; a ligação da LATI acabou em dezembro de 1941.",
+      "sources": [
+        "pezzillo-2014",
+        "pegorin-2023",
+        "asa-cva",
+        "anacao-saa-2021",
+        "asa-2009"
+      ],
+      "notes": "Cabo Verde Airports: \"Closed during World War II (1939–1945)\". A Nação: \"Encerrado durante o tempo que durou o conflito (de 1939 a 1945)\"."
+    },
+    {
+      "claim": "Depois da guerra, Portugal comprou as instalações italianas: em 1947 (Governo de Cabo Verde) ou em 1948 (Pegorin).",
+      "sources": [
+        "gov-cv",
+        "pegorin-2023",
+        "mindelinsite-2019",
+        "asa-2009"
+      ],
+      "notes": "Governo de CV: \"A infraestrutura mudaria de mãos em 1947, comprada pelo governo colonial português\". Pegorin: \"In 1948, Portugal permanently acquired all the Italian installations\". Mindel Insite não dá o ano. O carrossel diz as duas versões. ASA p. 17: a construção do aeroporto ficou na lei n.º 36585, de 12 de dezembro de 1947; Portugal adquiriu-o depois da guerra."
+    },
+    {
+      "claim": "O aeroporto foi reabilitado e reaberto em 1949.",
+      "sources": [
+        "asa-cva",
+        "anacao-saa-2021",
+        "mindelinsite-2019",
+        "asa-2009"
+      ],
+      "notes": "Dia: 15 de junho de 1949 (Cabo Verde Airports e A Nação, com o mesmo texto) ou 15 de maio de 1949 (Mindel Insite). Por isso o carrossel diz só \"1949\". Dia: 15 de maio de 1949 (ASA p. 17, Pegorin, Mindel Insite) ou 15 de junho (Cabo Verde Airports, A Nação); o texto diz só 1949."
+    },
+    {
+      "claim": "Entre 1963 e 1966 o aeroporto teve grandes obras de remodelação: pista nova, caminhos de circulação, placa de estacionamento e novas instalações da aerogare (terminal).",
+      "sources": [
+        "asa-2009",
+        "asa-cva",
+        "anacao-saa-2021"
+      ],
+      "notes": "ASA p. 18: 'importantes obras de remodelação foram feitas durante o período compreendido entre 1963 e 1966, tendo o aeroporto ganho pista nova, caminhos de circulação e plataforma de estacionamento, assim como novas instalações da aerogare'. Nenhuma fonte diz 'reconstrução quase total'. Entre 1971 e 1973 houve mais investimentos (ASA p. 18).",
+      "detail": true
+    },
+    {
+      "claim": "Desde 1975 os documentos oficiais chamam-lhe Aeroporto Internacional Amílcar Cabral (pelo menos desde uma portaria de 20 de dezembro de 1975).",
+      "sources": [
+        "bo-1977",
+        "bo-1976"
+      ],
+      "notes": "BO n.º 18 de 1977 cita a \"Portaria n.° 36/75, de 20 de Dezembro, que aprovou a tabela de taxas de tráfego … no Aeroporto Internacional «Amílcar Cabral»\". Não se encontrou o ato que deu o nome."
+    },
+    {
+      "claim": "O Aeroporto Internacional Amílcar Cabral de hoje não é a base italiana de 1939 tal como era: foi comprado e reaberto por Portugal em 1949 e remodelado em 1963–66 (pista nova, caminhos de circulação, placa e aerogare).",
+      "sources": [
+        "gov-cv",
+        "asa-cva",
+        "pegorin-2023",
+        "asa-2009"
+      ],
+      "notes": "Correção de 24/10/2026 (content/corrections.md).",
+      "presentLink": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "gov-cv",
+      "author": "Governo de Cabo Verde",
+      "title": "Aeroporto Internacional Amílcar Cabral (Sal)",
+      "publisher": "governo.cv",
+      "type": "institucional-cv",
+      "url": "https://www.governo.cv/cidadao/transportes/aeroporto-internacional-amilcar-cabral-sal/",
+      "accessed": "2026-10-29",
+      "cite": "Governo de Cabo Verde"
+    },
+    {
+      "id": "asa-cva",
+      "author": "Cabo Verde Airports",
+      "title": "Amilcar Cabral International Airport",
+      "publisher": "caboverde-airports.cv",
+      "type": "institucional-cv",
+      "url": "https://www.caboverde-airports.cv/?p=1637",
+      "accessed": "2026-10-29",
+      "cite": "Cabo Verde Airports"
+    },
+    {
+      "id": "bo-1976",
+      "author": "Imprensa Nacional de Cabo Verde",
+      "title": "Boletim Oficial n.º 27, 6 jul. 1976 (Acordo de Assistência Técnica Cabo Verde–Portugal, Aeroporto Internacional Amílcar Cabral)",
+      "publisher": "Boletim Oficial",
+      "year": 1976,
+      "type": "institucional-cv",
+      "url": "https://boe.incv.cv/Bulletins/Download/10113",
+      "accessed": "2026-10-26",
+      "cite": "Boletim Oficial (1976, 1977)"
+    },
+    {
+      "id": "bo-1977",
+      "author": "Imprensa Nacional de Cabo Verde",
+      "title": "Boletim Oficial n.º 18, 30 abr. 1977 (Portaria 13/77)",
+      "publisher": "Boletim Oficial",
+      "year": 1977,
+      "type": "institucional-cv",
+      "url": "https://boe.incv.cv/Bulletins/Download/10155",
+      "accessed": "2026-10-26",
+      "cite": "Boletim Oficial (1976, 1977)"
+    },
+    {
+      "id": "pegorin-2023",
+      "author": "Elisa Pegorin",
+      "title": "The War for the Air. Ilha do Sal airport, between Fascism and Estado Novo",
+      "publisher": "Histories of Postwar Architecture n.º 13, Universidade de Bolonha",
+      "year": 2023,
+      "type": "académica",
+      "url": "https://web.archive.org/web/2025id_/https://hpa.unibo.it/article/download/19250/18959/87806",
+      "accessed": "2026-10-26",
+      "cite": "Pegorin (2023)"
+    },
+    {
+      "id": "pezzillo-2014",
+      "author": "Samuel J. Pezzillo",
+      "title": "The Italian Air Service to South America, December 1939–December 1941",
+      "publisher": "Smithsonian Postal History Seminar / American Philatelic Society",
+      "year": 2014,
+      "type": "académica",
+      "url": "https://stamps.org/Portals/0/Symposium/PezzilloPaper.pdf",
+      "accessed": "2026-10-21",
+      "cite": "Pezzillo (2014)"
+    },
+    {
+      "id": "anacao-saa-2021",
+      "author": "Mário Paixão",
+      "title": "Cabo Verde e a SAA – A história não se distorce",
+      "publisher": "A Nação",
+      "year": 2021,
+      "type": "imprensa",
+      "url": "https://www.anacao.cv/noticia/2021/04/10/cabo-verde-e-a-saa-a-historia-nao-se-distorce/",
+      "accessed": "2026-10-29",
+      "cite": "A Nação (2021)"
+    },
+    {
+      "id": "mindelinsite-2019",
+      "author": "Ildo Rocha Fortes",
+      "title": "80 anos da aterragem do primeiro avião no Sal (opinião)",
+      "publisher": "Mindel Insite",
+      "year": 2019,
+      "type": "imprensa",
+      "url": "https://mindelinsite.com/opiniao/80-anos-da-aterragem-do-primeiro-aviao-no-sal/",
+      "accessed": "2026-10-29",
+      "cite": "Mindel Insite (2019)"
+    },
+    {
+      "id": "asa-2009",
+      "author": "ASA – Aeroportos e Segurança Aérea de Cabo Verde",
+      "title": "Do Aeroporto à asa: Uma história de vontade e paixões",
+      "publisher": "Revista da ASA n.º 7, especial 25 anos",
+      "year": 2009,
+      "type": "institucional-cv",
+      "url": "",
+      "file": "aeroporto-sal/asa-25anos-p17.jpg",
+      "pages": "14, 16, 17, 18, 19",
+      "accessed": "2026-10-30",
+      "cite": "ASA (2009)",
+      "notes": "Fotografias das páginas guardadas em content/sources/aeroporto-sal/ (p14, p16, p17, p18, p19)."
+    }
+  ],
+  "images": [
+    {
+      "id": "i-amer",
+      "commons": "File:Savoia Marchetti SM.83 I-AMER.jpg",
+      "kind": "period",
+      "depicts": "Savoia-Marchetti SM.83 I-AMER da Ala Littoria Linee Atlantiche, antecessora da LATI",
+      "place": "em voo (local desconhecido)",
+      "date": "antes de 1945",
+      "creditAs": "autor desconhecido",
+      "credit": {
+        "file": "i-amer.jpg",
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Savoia_Marchetti_SM.83_I-AMER.jpg",
+        "originalDate": "before 1945",
+        "fetchedAt": "2026-10-29",
+        "width": 960,
+        "height": 590
+      }
+    },
+    {
+      "id": "deserto-sal",
+      "commons": "File:Desert on Sal Island.jpg",
+      "kind": "modern",
+      "depicts": "Planície deserta da ilha do Sal",
+      "place": "Ilha do Sal",
+      "date": "2019",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 75,
+        "h": 100
+      },
+      "focus": {
+        "x": 40,
+        "y": 60
+      },
+      "creditAs": "TheSokks",
+      "credit": {
+        "file": "deserto-sal.jpg",
+        "author": "TheSokks",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desert_on_Sal_Island.jpg",
+        "originalDate": "2019-12-28 13:26:47",
+        "fetchedAt": "2026-10-29",
+        "width": 2268,
+        "height": 4032
+      }
+    },
+    {
+      "id": "monte-grande",
+      "commons": "File:Monte Grande, Sal.jpg",
+      "kind": "modern",
+      "depicts": "Monte Grande e a planície do Sal",
+      "place": "Ilha do Sal",
+      "date": "2007",
+      "focus": {
+        "x": 55,
+        "y": 50
+      },
+      "creditAs": "Ingo Wölbern",
+      "credit": {
+        "file": "monte-grande.jpg",
+        "author": "Ingo Wölbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Grande,_Sal.jpg",
+        "originalDate": "2007-10-05",
+        "fetchedAt": "2026-10-29",
+        "width": 2592,
+        "height": 1944
+      }
+    },
+    {
+      "id": "espargos-descolagem",
+      "commons": "File:Espargos - airport.JPG",
+      "kind": "modern",
+      "depicts": "Avião a descolar do aeroporto do Sal, visto de Espargos",
+      "place": "Espargos, ilha do Sal",
+      "date": "2012",
+      "focus": {
+        "x": 50,
+        "y": 55
+      },
+      "creditAs": "Ladislav Luppa",
+      "credit": {
+        "file": "espargos-descolagem.jpg",
+        "author": "Ladislav Luppa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Espargos_-_airport.JPG",
+        "originalDate": "2012-03-24",
+        "fetchedAt": "2026-10-29",
+        "width": 4259,
+        "height": 2739
+      }
+    },
+    {
+      "id": "terminal-torre",
+      "commons": "File:Amilcar Cabral Int Airport.jpg",
+      "kind": "modern",
+      "depicts": "Terminal e torre do Aeroporto Internacional Amílcar Cabral vistos de Espargos",
+      "place": "Espargos, ilha do Sal",
+      "date": "2007",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Ingo Wölbern",
+      "credit": {
+        "file": "terminal-torre.jpg",
+        "author": "Iwoelbern",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amilcar_Cabral_Int_Airport.jpg",
+        "originalDate": "2007-10-08",
+        "fetchedAt": "2026-10-29",
+        "width": 2592,
+        "height": 1944
+      }
+    },
+    {
+      "id": "terminal-letreiro",
+      "commons": "File:Aeroportoamilcarcabral.jpg",
+      "kind": "modern",
+      "depicts": "Terminal com o letreiro Aeroporto Internacional Amílcar Cabral",
+      "place": "Espargos, ilha do Sal",
+      "date": "2008",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Montek",
+      "credit": {
+        "file": "terminal-letreiro.jpg",
+        "author": "Montek",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeroportoamilcarcabral.jpg",
+        "originalDate": "2008-01",
+        "fetchedAt": "2026-10-29",
+        "width": 3264,
+        "height": 2448
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Aeroporto d'Sal ka nascê un vez: el nascê três vez. Na 1939 kompanhia italiana LATI fazê un pista na Lajedo d'Espargos, ku pista d'terra batida, dôs hangar e un postu d'rádiu, pa avion ki ta bai d'Roma pa Brazil. Kes obra levá poku mês (uns kuatu, pa revista d'ASA; menos d'sês, pa otu fonte) e trabadjá la entre 300 e 800 pesoa, konforme fonte; pa ASA, más ké tud ta ben d'Son Nikolau. Kes instalasãu era pré-fabrikadu, kuaze tud d'madera, e revista ta kontá ma es ta txomá-l \"aeroporto d'papelão\"; kel ligasãu kabá na 1941, ku gera. Purtugal kumprá kes instalasãu (na 1947 o 1948, konforme fonte) e el torná abrí aeroporto na 1949 (na 15 d'maio, pa ASA). Entre 1963 e 1966 el ganhá pista nova, kaminhu d'cirkulasãu, plaka e un terminal d'pasajer. E desdê 1975 kes dokumentu ofisial dja ta txomá-l Aeroporto Internacional Amílcar Cabral. Es karosel ta izisti pamód bôs korrijí-nu dipôs d'reel d'aeroporto d'Sal: obrigadu!",
+    "pt": "O aeroporto do Sal não nasceu uma vez: nasceu três vezes. Em 1939, a companhia italiana LATI fez uma pista no Lajedo de Espargos, com pista de terra batida, dois hangares e um posto de rádio, para os aviões entre Roma e o Brasil. As obras levaram poucos meses (cerca de quatro, segundo a revista da ASA; menos de seis, segundo outras fontes) e nelas trabalharam entre 300 e 800 pessoas, conforme a fonte; segundo a ASA, a maioria vinha de São Nicolau. As instalações eram pré-fabricadas, quase todas de madeira, e a revista conta que lhe chamavam o \"aeroporto de papelão\"; a ligação acabou em 1941, com a guerra. Portugal comprou as instalações (em 1947 ou 1948, conforme a fonte) e reabriu o aeroporto em 1949 (a 15 de maio, segundo a ASA). Entre 1963 e 1966 ganhou pista nova, caminhos de circulação, placa e um terminal de passageiros. E desde 1975 os documentos oficiais já lhe chamam Aeroporto Internacional Amílcar Cabral. Este carrossel existe porque vocês nos corrigiram depois do reel sobre o aeroporto do Sal: obrigado!",
+    "invite": {
+      "kea": "Si algen d'bo família trabadjá na aeroporto d'Sal, si bo ta lembrá o si bo ten fotografia d'kel tempu, partilhá ku nos na komentáriu.",
+      "pt": "Se alguém da tua família trabalhou no aeroporto do Sal, se te lembras ou se tens fotografias desse tempo, partilha connosco nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Sem elojiu a kes rejime d'kel tempu: oxe el ê un aeroporto kabuverdianu.",
+    "pt": "Sem elogio aos regimes de então: hoje é um aeroporto cabo-verdiano.",
+    "en": "No praise for the regimes of the time: today it is a Cape Verdean airport."
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2109,
+      "reach": 1328,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 112,
+      "reach": 61,
+      "followersGained": 0,
+      "likes": 3,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2115,
+      "reach": 1330,
+      "likes": 1,
+      "comments": 1,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 137,
+      "reach": 78,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2124,
+      "reach": 1333,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 145,
+      "reach": 82,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2144,
+      "reach": 1341,
+      "likes": 1,
+      "comments": 1,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 178,
+      "reach": 98,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2152,
+      "reach": 1345,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 234,
+      "reach": 126,
+      "followersGained": 0,
+      "likes": 6,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2153,
+      "reach": 1345,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 312,
+      "reach": 163,
+      "followersGained": 0,
+      "likes": 10,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2153,
+      "reach": 1345,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 358,
+      "reach": 180,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2162,
+      "reach": 1353,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 396,
+      "reach": 193,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2162,
+      "reach": 1353,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 396,
+      "reach": 193,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2164,
+      "reach": 1355,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 396,
+      "reach": 193,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2164,
+      "reach": 1355,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 396,
+      "reach": 193,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2172,
+      "reach": 1357,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 396,
+      "reach": 193,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2172,
+      "reach": 1357,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 396,
+      "reach": 193,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2174,
+      "reach": 1358,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 396,
+      "reach": 193,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2175,
+      "reach": 1358,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 396,
+      "reach": 193,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2175,
+      "reach": 1358,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 396,
+      "reach": 193,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2176,
+      "reach": 1358,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 397,
+      "reach": 194,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2176,
+      "reach": 1358,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 398,
+      "reach": 195,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2176,
+      "reach": 1358,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 399,
+      "reach": 196,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2177,
+      "reach": 1360,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 399,
+      "reach": 196,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2177,
+      "reach": 1360,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 399,
+      "reach": 196,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2177,
+      "reach": 1360,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 400,
+      "reach": 197,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2177,
+      "reach": 1360,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 400,
+      "reach": 197,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2178,
+      "reach": 1360,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 400,
+      "reach": 197,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2178,
+      "reach": 1360,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 402,
+      "reach": 198,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2178,
+      "reach": 1360,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 402,
+      "reach": 198,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122113061247510288",
+      "kind": "carousel",
+      "views": 2179,
+      "reach": 1360,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18121449619976981",
+      "kind": "carousel",
+      "views": 402,
+      "reach": 198,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122113061247510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122113061247510288",
+      "publishedAt": "2026-10-31T11:00:47+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18121449619976981",
+      "permalink": "https://www.instagram.com/p/DfKAGrsDCJN/",
+      "publishedAt": "2026-10-31T11:01:14+0000"
+    }
+  ]
+}

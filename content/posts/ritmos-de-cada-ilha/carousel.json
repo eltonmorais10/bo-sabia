@@ -1,0 +1,68 @@
+{
+  "planItem": "p20261128",
+  "style": "lista",
+  "slides": [
+    {
+      "image": "batukaderas",
+      "kicker": "Semana da Morna · os ritmos das ilhas",
+      "text": "Cabo Verde tem mais *RITMOS* do que se pensa, e quase cada ilha tem o *SEU*!",
+      "big": true
+    },
+    {
+      "image": "grupo-musica",
+      "kicker": "De que ilha vem?",
+      "text": "Sabes de que ilha vem a *coladeira*? E o *funaná*? E a *contradança*?",
+      "big": true
+    },
+    {
+      "image": "cesaria-2008",
+      "kicker": "Morna · o país inteiro",
+      "text": "A *morna* é a canção *nacional* e Património da Humanidade desde *2019*. O rei é o *violão*, com violino e cavaquinho. De que ilha veio? Fica para o *quiz* desta semana!",
+      "focus": {
+        "x": 50,
+        "y": 5
+      }
+    },
+    {
+      "image": "festa-sao-vicente",
+      "kicker": "Coladeira · São Vicente",
+      "text": "A *coladeira* nasceu entre os anos *1930 e 1950* e firmou-se em *São Vicente*, com *Ti Goy*, *Frank Cavaquinho* e *Manuel d'Novas*: letras de *sátira* ao dia a dia. Santiago também a fez sua."
+    },
+    {
+      "image": "gaita",
+      "kicker": "Funaná · interior de Santiago",
+      "text": "O *funaná* nasceu no *interior de Santiago*, com a *gaita* (um acordeão) e o *ferrinho*, uma barra de ferro. Desde *2024* é Património Cultural Imaterial de Cabo Verde."
+    },
+    {
+      "image": "batuque-cidade-velha",
+      "kicker": "Batuku e finaçon · Santiago",
+      "text": "O *batuku* nasceu em *Santiago* e é das *mulheres*, que batucam num *pano*. No *finaçon* improvisam-se provérbios: *Nha Nácia Gomi* ficou como a 'Rainha do Finason'."
+    },
+    {
+      "image": "tabanka",
+      "kicker": "Tabanka · Santiago e Maio",
+      "text": "A *tabanka* sai à rua em *Santiago* e no *Maio*: um cortejo com *tambores*, *cornetas* e *búzios*, na festa do santo. É Património nacional desde *2019*."
+    },
+    {
+      "image": "terreiro-santo-antao",
+      "kicker": "Contradança e mazurka",
+      "text": "A *contradança* e a *mazurka* vieram da *Europa* no século XIX. A contradança guarda-se sobretudo em *Santo Antão* e *São Nicolau*; a mazurka dança-se em quase todas as ilhas."
+    },
+    {
+      "kicker": "Resumo",
+      "text": "*Morna*: o país inteiro. *Coladeira*: São Vicente. *Funaná*, *batuku* e *finaçon*: Santiago. *Tabanka*: Santiago e Maio. *Contradança*: Santo Antão e São Nicolau. *Mazurka*: quase todas as ilhas.",
+      "summary": true
+    },
+    {
+      "image": "instrumentos-praia",
+      "kicker": "E tu?",
+      "text": "Qual é o ritmo da *tua ilha*? Na tua família, quem tocava, quem dançava, quem guarda discos ou fotografias antigas?",
+      "question": "Conta-nos nos comentários!"
+    }
+  ],
+  "question": {
+    "kea": "Kal é ritmu de bô ilha? Na bô família, kenha ki ta tokaba, kenha ki ta dansaba? Kontá-nu!",
+    "pt": "Qual é o ritmo da tua ilha? Na tua família, quem tocava, quem dançava? Conta-nos!",
+    "en": "What is your island's rhythm? In your family, who played, who danced? Tell us!"
+  }
+}

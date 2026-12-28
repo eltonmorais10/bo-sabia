@@ -1,0 +1,562 @@
+{
+  "slug": "cidade-velha-quiz",
+  "title": "Quiz: em que ano a Cidade Velha foi declarada Património Mundial da UNESCO?",
+  "status": "draft",
+  "event": {
+    "date": "2009",
+    "place": "Cidade Velha (Ribeira Grande de Santiago), Santiago, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Quiz! Na ki ANU Cidade Velha bira Patrimóniu Mundial da UNESCO? 🇨🇻\n\nA) 1999 · B) 2009 · C) 2019. Pasá pa bô odja resposta! Resposta: B! Dsd 26 di junhu di 2009, Cidade Velha (Ribeira Grande), na ilha d'Santiago, ê Patrimóniu Mundial da UNESCO.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nQuiz! Em que ANO a Cidade Velha foi declarada Património Mundial da UNESCO? A) 1999 · B) 2009 · C) 2019. Passa os slides para ver a resposta! Resposta: B! Desde 26 de junho de 2009, a Cidade Velha (Ribeira Grande), na ilha de Santiago, é Património Mundial da UNESCO."
+    },
+    "en": {
+      "text": "🇬🇧\nQuiz! In which YEAR was Cidade Velha declared a UNESCO World Heritage Site? A) 1999 · B) 2009 · C) 2019. Swipe for the answer! Answer: B! Since 26 June 2009, Cidade Velha (Ribeira Grande), on the island of Santiago, has been a UNESCO World Heritage Site."
+    }
+  },
+  "question": {
+    "kea": "Bô asertá? Bô tem família na Cidade Velha? Kem ki lembrá, kem ki tem fotografia? Partilhá ku nos!",
+    "pt": "Acertaste? Tens família na Cidade Velha? Quem se lembra, quem tem fotografias? Partilha connosco!",
+    "en": "Did you get it right? Do you have family in Cidade Velha? Who remembers, who has photos? Share with us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Quiz",
+    "CidadeVelha"
+  ],
+  "facts": [
+    {
+      "claim": "A Cidade Velha (Ribeira Grande, ilha de Santiago) foi declarada Património Mundial da UNESCO em 2009 (26 de junho de 2009).",
+      "sources": [
+        "cyark-cidade-velha",
+        "inforpress-cidade-velha-2025"
+      ],
+      "notes": "CyArk: 'It became a UNESCO World Heritage Site in 2009'. Inforpress (25-6-2025): 'declared on 26 June 2009'. Ambos reabertos a 2026-11-20. A página da UNESCO (whc.unesco.org/en/list/1310) deu 403 e não está citada."
+    },
+    {
+      "claim": "A Ribeira Grande cresceu com o ouro e com o tráfico de pessoas escravizadas, e foi um dos primeiros e mais importantes pontos do tráfico transatlântico.",
+      "sources": [
+        "cyark-cidade-velha",
+        "diariopara-cidade-velha",
+        "barcelo-cidade-velha"
+      ],
+      "notes": "CyArk: 'over the next century it grew rich on gold and the slave trade, becoming a hub of the transatlantic slave trade'. Diário do Pará: 'um dos primeiros e mais importantes pontos do tráfico transatlântico de pessoas escravizadas'. Barceló: 'The city emerged due to the trade of slaves'. Base do enquadramento (regra 18). Centrada nas pessoas escravizadas e na memória, sem narrativa de fundação europeia."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cyark-cidade-velha",
+      "author": "CyArk",
+      "title": "Cidade Velha, Cabo Verde",
+      "publisher": "CyArk",
+      "type": "institucional",
+      "url": "https://cyark.org/projects/cidade-velha",
+      "accessed": "2026-11-20",
+      "cite": "CyArk"
+    },
+    {
+      "id": "diariopara-cidade-velha",
+      "author": "Diário do Pará",
+      "title": "Cidade Velha: o lugar onde Europa, África e Américas se encontraram",
+      "publisher": "Diário do Pará",
+      "type": "imprensa",
+      "url": "https://diariodopara.com.br/cotidiano/cidade-velha-o-lugar-onde-europa-africa-e-americas-se-encontraram/",
+      "accessed": "2026-11-16",
+      "cite": "Diário do Pará"
+    },
+    {
+      "id": "barcelo-cidade-velha",
+      "author": "Barceló",
+      "title": "Cidade Velha",
+      "publisher": "Barceló (guia de turismo)",
+      "type": "geral",
+      "url": "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/cidade-velha/",
+      "accessed": "2026-11-16",
+      "cite": "Barceló"
+    },
+    {
+      "id": "inforpress-cidade-velha-2025",
+      "author": "Inforpress",
+      "title": "Cidade Velha with remarkable gains in tourism after 16 years as a Unesco World Heritage Site – IPC",
+      "publisher": "Inforpress",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://www.inforpress.cv/en/cidade-velha-with-remarkable-gains-in-tourism-after-16-years-as-a-unesco-world-heritage-site-ipc",
+      "accessed": "2026-11-20",
+      "cite": "Inforpress (25-6-2025)"
+    }
+  ],
+  "images": [
+    {
+      "id": "planta-1655",
+      "commons": "File:Planta de la Ciudade Cabo Verde.jpg",
+      "kind": "period",
+      "depicts": "Planta aguarelada da Ribeira Grande (Cidade Velha), Atlas de Leonardo de Ferrari, 1655",
+      "place": "Ribeira Grande (Cidade Velha), Santiago, Cabo Verde",
+      "date": "1655",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "planta-1655.jpg",
+        "author": "Leonardo de Ferrari",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Planta_de_la_Ciudade_Cabo_Verde.jpg",
+        "originalDate": "1655",
+        "fetchedAt": "2026-11-16",
+        "width": 7970,
+        "height": 5749
+      }
+    },
+    {
+      "id": "pelourinho",
+      "commons": "File:Cidade Velha-Pelourinho (4).jpg",
+      "kind": "modern",
+      "depicts": "Pelourinho da Cidade Velha (foto atual)",
+      "place": "Cidade Velha, Santiago, Cabo Verde",
+      "date": "2012",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "pelourinho.jpg",
+        "author": "Ji-Elle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cidade_Velha-Pelourinho_(4).jpg",
+        "originalDate": "Taken on 21 February 2012",
+        "fetchedAt": "2026-11-16",
+        "width": 2736,
+        "height": 3648
+      }
+    },
+    {
+      "id": "igreja-rosario",
+      "commons": "File:Cidade Velha Nossa Senhora do Rosário ext 2011.jpg",
+      "kind": "modern",
+      "depicts": "Igreja de Nossa Senhora do Rosário, Cidade Velha (foto atual)",
+      "place": "Cidade Velha, Santiago, Cabo Verde",
+      "date": "2011",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "igreja-rosario.jpg",
+        "author": "Cayambe",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cidade_Velha_Nossa_Senhora_do_Ros%C3%A1rio_ext_2011.jpg",
+        "originalDate": "2011-01-14",
+        "fetchedAt": "2026-11-16",
+        "width": 4168,
+        "height": 2320
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "QUIZ! Na ki ANU Cidade Velha bira Patrimóniu Mundial da UNESCO? A) 1999, B) 2009, C) 2019. Komentá bô resposta antes d'odjá!\n\nResposta: B, 2009! Dsd 26 di junhu di 2009, Cidade Velha (Ribeira Grande), na ilha d'Santiago, ê Patrimóniu Mundial da UNESCO. Ma es stória tem un lado duru: sidade krexê ku oru y ku tráfiku d'jenti iskravizadu, y nu ta kontá-l pa el ka skesê.",
+    "pt": "QUIZ! Em que ANO a Cidade Velha foi declarada Património Mundial da UNESCO? A) 1999, B) 2009, C) 2019. Comenta a tua resposta antes de veres a solução!\n\nResposta: B, 2009! Desde 26 de junho de 2009, a Cidade Velha (Ribeira Grande), na ilha de Santiago, é Património Mundial da UNESCO. Mas esta história tem um lado duro: a cidade cresceu com o ouro e com o tráfico de pessoas escravizadas, e contamo-la para que não se esqueça.",
+    "invite": {
+      "kea": "Bô tem família na Cidade Velha? Kem ki lembrá, kem ki tem fotografia o storia di kel tempu? Kontá-nu na komentáriu!",
+      "pt": "Tens família na Cidade Velha? Quem se lembra, quem tem fotografias ou histórias de lá? Partilhem as vossas memórias nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Es sidade krexê ku oru y ku tráfiku d'jenti iskravizadu na tempu kolonial; nu ta kontá-l pa el ka skesê.",
+    "pt": "Esta cidade cresceu com o ouro e com o tráfico de pessoas escravizadas no tempo colonial; contamos esta história para que não se esqueça.",
+    "en": "This city grew rich on gold and the trade in enslaved people in colonial times; we tell this story so it is not forgotten."
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 109,
+      "reach": 76,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 242,
+      "reach": 91,
+      "followersGained": 0,
+      "likes": 7,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 138,
+      "reach": 88,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 282,
+      "reach": 102,
+      "followersGained": 0,
+      "likes": 9,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 144,
+      "reach": 91,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 310,
+      "reach": 115,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 146,
+      "reach": 93,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 327,
+      "reach": 122,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 150,
+      "reach": 97,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 349,
+      "reach": 133,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 162,
+      "reach": 106,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 375,
+      "reach": 141,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 167,
+      "reach": 108,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 381,
+      "reach": 144,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 168,
+      "reach": 109,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 387,
+      "reach": 145,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 168,
+      "reach": 109,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 391,
+      "reach": 146,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 173,
+      "reach": 113,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 398,
+      "reach": 147,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 174,
+      "reach": 114,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 399,
+      "reach": 148,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 176,
+      "reach": 115,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 402,
+      "reach": 151,
+      "followersGained": 0,
+      "likes": 14,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 177,
+      "reach": 116,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 402,
+      "reach": 151,
+      "followersGained": 0,
+      "likes": 14,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122121981729510288",
+      "kind": "carousel",
+      "views": 195,
+      "reach": 128,
+      "likes": 2,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18132819715845062",
+      "kind": "carousel",
+      "views": 404,
+      "reach": 154,
+      "followersGained": 0,
+      "likes": 14,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122121981729510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122121981729510288",
+      "publishedAt": "2026-11-24T10:00:04+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18132819715845062",
+      "permalink": "https://www.instagram.com/p/DgHsMdbjtZs/",
+      "publishedAt": "2026-11-24T10:00:10+0000"
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "slug": "tarrafal-sao-nicolau-1931",
+  "title": "O outro Tarrafal: os deportados da Madeira em São Nicolau (1931)",
+  "status": "draft",
+  "event": {
+    "date": "1931-06-07",
+    "place": "Ribeira Brava e Tarrafal, ilha de São Nicolau, Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[amazed] Houve OUTRO Tarrafal: um campo de presos políticos em SÃO NICOLAU, em 1931!",
+      "image": "junta-1931",
+      "screenText": "Houve OUTRO Tarrafal: um campo de presos políticos em SÃO NICOLAU, em 1931!",
+      "textAt": "bottom"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "Revoltosos da MADEIRA contra a ditadura foram deportados para Cabo Verde!",
+        "image": "lazareto-1931",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "Revoltosos",
+            "text": "abril de 1931"
+          },
+          {
+            "type": "pin",
+            "at": "MADEIRA",
+            "label": "Funchal, Madeira"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "Uns 170, com o general SOUSA DIAS, ficaram presos no velho seminário da Ribeira Brava!",
+        "image": "seminario",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "counter",
+            "at": "Uns",
+            "to": 170,
+            "suffix": " presos"
+          },
+          {
+            "type": "pin",
+            "at": "Ribeira",
+            "label": "Ribeira Brava, São Nicolau"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "[amazed] Guardava-os uma força de ANGOLA e uns 40 guardas-civis!",
+        "image": "vista-rb",
+        "transition": "zoom"
+      },
+      {
+        "id": "s4",
+        "text": "No Tarrafal, armaram casas DESMONTÁVEIS, compradas lá fora!",
+        "image": "tarrafal-sn",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "Tarrafal",
+            "label": "Tarrafal de São Nicolau"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "O oleiro Afonso de Moura morreu lá, seis meses após chegar.",
+        "image": "seminario-janelas",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "morreu",
+            "text": "7 dez. 1931"
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "text": "[amazed] Em 1932 veio a amnistia, e em 1936 as casas foram para o TARRAFAL de Santiago!",
+        "image": "portao-santiago",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "amnistia",
+            "text": "amnistia · dez. 1932"
+          },
+          {
+            "type": "badge",
+            "at": "1936",
+            "text": "1936"
+          },
+          {
+            "type": "pin",
+            "at": "Santiago",
+            "label": "Tarrafal, Santiago"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta se a tua família se lembra!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Teve ôte Tarrafal: na 1931, ditadura tentá monta un kampu pa prezu pulítiku na SÃO NICOLAU! 🇨🇻\n\n🇨🇻\nRevoltozu de Madeira (abril de 1931) bai deportadu pa Kabu Verdi. Uns 170, ku jeneral Sousa Dias, fká prezu na antigu siminári de Ribeira Brava. Na Tarrafal de São Nicolau es arma kaza dizmontável, ma kampu ka pasa de fundason: ku amnistia de dezenbru de 1932 el fká pa kaba, i na 1936 kes kaza bai pa Tarrafal de Santiago.",
+      "reviewed": false
+    },
+    "pt": {
+      "text": "🇵🇹\nOs revoltosos da Madeira (abril de 1931) foram deportados para Cabo Verde. Cerca de 170, com o general Sousa Dias, ficaram presos no antigo Seminário-Liceu da Ribeira Brava. No Tarrafal de São Nicolau armaram-se casas desmontáveis, mas o campo não passou das fundações: com a amnistia de dezembro de 1932 parou, e em 1936 as casas foram para o Tarrafal de Santiago."
+    },
+    "en": {
+      "text": "🇬🇧\nRebels of the April 1931 Madeira revolt were deported to Cape Verde. About 170, including General Sousa Dias, were held in the old seminary of Ribeira Brava. At Tarrafal de São Nicolau prefabricated huts were put up, but the camp never went beyond its foundations: after the December 1932 amnesty it stopped, and in 1936 the huts went to the Tarrafal camp on Santiago."
+    }
+  },
+  "question": {
+    "kea": "Algen de bô família ta lenbra de kes prezu de 1931? Bô ten fotografia? Konta-nu!",
+    "pt": "Alguém da tua família se lembra dos presos de 1931? Tens fotografias? Conta-nos!",
+    "en": "Does anyone in your family remember the prisoners of 1931? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "SaoNicolau",
+    "Tarrafal"
+  ],
+  "facts": [
+    {
+      "claim": "Em abril de 1931 deu-se a revolta da Madeira contra a ditadura; o general Sousa Dias foi nomeado governador militar da Madeira pela Junta revolucionária.",
+      "sources": [
+        "aljube-sousa-dias",
+        "times-madeira-2025",
+        "barros-2009"
+      ],
+      "notes": "Times of Madeira: começou a 4 de abril de 1931 e foi vencida até 2 de maio. Aljube: Sousa Dias, 'military governor of Madeira'. Barros: 'revolta da Madeira de 1931', 'novas investidas contra o regime'. Em 1931 era a Ditadura Militar (o Estado Novo é de 1933): o guião diz só 'a ditadura'."
+    },
+    {
+      "claim": "Vencida a revolta, os revoltosos foram deportados para Cabo Verde (primeiro para o lazareto da Praia, em meados de maio de 1931; depois para São Nicolau, no princípio de junho).",
+      "sources": [
+        "barros-2009",
+        "aljube-sousa-dias",
+        "times-madeira-2025",
+        "dnoticias-sousa-dias-2026"
+      ],
+      "notes": "Barros pp. 72–73; DNOTICIAS 2026: Sousa Dias 'em 6 de Junho de 1931, embarcou para S. Nicolau, onde chegou no dia seguinte'. A imagem do lazareto é a do Funchal (5/5/1931), antes da partida."
+    },
+    {
+      "claim": "A partir de junho de 1931, os deportados ficaram presos no edifício do antigo Seminário-Liceu, na vila da Ribeira Brava, até ao final de 1932.",
+      "sources": [
+        "barros-2009",
+        "lusa-2022-campo",
+        "lusa-2025-liceu",
+        "dnoticias-sousa-dias-2026"
+      ]
+    },
+    {
+      "claim": "Chegaram a estar presos no seminário cerca de 170 presos políticos, entre eles o general Sousa Dias, chefe da revolta.",
+      "sources": [
+        "barros-2009",
+        "dnoticias-sousa-dias-2026",
+        "aljube-sousa-dias"
+      ],
+      "notes": "Os 170 vêm dos registos do próprio Sousa Dias (Barros p. 80; DNOTICIAS 2026 cita-o: 'cerca de 170 presos políticos'): as duas fontes partem da mesma testemunha da época. A Lusa 2022 fala em 'cerca de 400 deportados' para Cabo Verde (metade em São Nicolau), número de uma só fonte, que fica fora. Barros dá 334 deportados em Cabo Verde em 1931.",
+      "detail": true
+    },
+    {
+      "claim": "Os presos eram guardados por uma força indígena vinda de Angola e por um destacamento de Lisboa de cerca de 40 guardas-civis, com dois subchefes e um chefe.",
+      "sources": [
+        "barros-2009",
+        "dnoticias-sousa-dias-2026"
+      ],
+      "notes": "As duas fontes citam as cartas de Sousa Dias (Marques, 1975, p. 141).",
+      "detail": true
+    },
+    {
+      "claim": "No Tarrafal de São Nicolau começou a montar-se um campo de concentração com casas de madeira desmontáveis compradas no estrangeiro; as obras não passaram das fundações e de poucas casas.",
+      "sources": [
+        "barros-2009",
+        "lusa-2022-campo"
+      ],
+      "notes": "Barros pp. 78–79 e 83: '4 casas desmontáveis, adquiridas no estrangeiro'; 'ficaram pelas obras de fundação'. Lusa 2022 (historiador José Cabral): 'pré-fabricados de madeira, de origem alemã'. Versões: a Lusa 2025 diz que o seminário e o campo do Tarrafal de São Nicolau serviram de presídio até ao final de 1932; Barros diz que os presos ficaram no seminário e o campo do Tarrafal ficou por acabar. Por isso o post diz 'tentou montar'.",
+      "detail": true
+    },
+    {
+      "claim": "Depois da amnistia de 5 de dezembro de 1932, o campo de São Nicolau ficou por acabar e foi abandonado.",
+      "sources": [
+        "lusa-2022-campo",
+        "barros-2009"
+      ],
+      "notes": "Lusa 2022: o campo 'desapareceu' depois da amnistia de 5/12/1932, embora a maioria ficasse proibida de sair da ilha. Barros p. 83 (nota 77, Decreto n.º 21:943, de 5/12/1932) dá a amnistia parcial como causa provável ('talvez')."
+    },
+    {
+      "claim": "As casas desmontáveis de São Nicolau foram levadas para Santiago, para o campo do Tarrafal fundado em 1936.",
+      "sources": [
+        "barros-2009",
+        "lusa-2022-campo"
+      ],
+      "notes": "Barros pp. 79 e 83; Lusa 2022: as casernas 'foram desmontadas e transportadas para Santiago'. Coerente com o post tarrafal-1936 (campo criado em 1936, primeiros presos a 29/10/1936)."
+    },
+    {
+      "claim": "O deportado Afonso de Moura, oleiro (ceramista) e escultor nascido em Coimbra, morreu em São Nicolau a 7 de dezembro de 1931, seis meses depois de chegar.",
+      "sources": [
+        "aljube-afonso-moura",
+        "esteves-2018"
+      ],
+      "notes": "Não era um revoltoso da Madeira: foi preso em Coimbra a 23/12/1930 e deportado a 6/6/1931 no vapor Pedro Gomes (Aljube; Esteves). Causa: Aljube, más condições de higiene e febres altas; Esteves (certidão de óbito, ANTT Cadastro Político 2551): septicemia após furunculose. Ano de nascimento: 1897 (Aljube) ou 1898 (Esteves, lápide); não entra. O Memória Comum repete o texto do Aljube e não conta como fonte independente.",
+      "detail": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "barros-2009",
+      "author": "Victor Barros",
+      "title": "Campos de concentração em Cabo Verde: as ilhas como espaços de deportação e de prisão no Estado Novo",
+      "publisher": "Imprensa da Universidade de Coimbra",
+      "year": 2009,
+      "type": "académica",
+      "url": "https://dl.uc.pt/bitstream/10316.2/2578/1/os_campos_de_concentra_o_de_cabo_verde_2009.pdf",
+      "pages": "70–83",
+      "accessed": "2026-12-04",
+      "cite": "V. Barros, Campos de concentração em Cabo Verde (2009)"
+    },
+    {
+      "id": "lusa-2022-campo",
+      "author": "Lusa",
+      "title": "Primeiro campo de concentração em Cabo Verde, que recebeu 400 deportados da Madeira, à espera de ser museu",
+      "publisher": "DNOTICIAS.PT",
+      "year": 2022,
+      "type": "imprensa",
+      "url": "https://www.dnoticias.pt/2022/10/3/330399-primeiro-campo-de-concentracao-em-cabo-verde-que-recebeu-400-deportados-da-madeira-a-espera-de-ser-museu/",
+      "accessed": "2026-12-04",
+      "cite": "Lusa (2022, 2025)"
+    },
+    {
+      "id": "lusa-2025-liceu",
+      "author": "Lusa",
+      "title": "Primeiro liceu de Cabo Verde guarda legado à espera de requalificação",
+      "publisher": "SAPO",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://sapo.pt/artigo/primeiro-liceu-de-cabo-verde-guarda-legado-a-espera-de-requalificacao-6866e64bf1d62fd0b2432dc5",
+      "accessed": "2026-12-04",
+      "cite": "Lusa (2022, 2025)"
+    },
+    {
+      "id": "dnoticias-sousa-dias-2026",
+      "author": "DNOTICIAS.PT (opinião)",
+      "title": "General Sousa Dias deportado para S. Tomé, Açores, Madeira e Cabo Verde",
+      "publisher": "DNOTICIAS.PT",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.dnoticias.pt/2026/9/22/506373-general-sousa-dias-deportado-para-s-tome-acores-madeira-e-cabo-verde/",
+      "accessed": "2026-12-04",
+      "cite": "DNOTICIAS (2026)"
+    },
+    {
+      "id": "aljube-sousa-dias",
+      "author": "Museu do Aljube",
+      "title": "Adalberto Gastão de Sousa Dias",
+      "publisher": "Museu do Aljube – Resistência e Liberdade",
+      "type": "institucional",
+      "url": "https://www.museudoaljube.pt/en/doc/adalberto-gastao-de-sousa-dias-2/",
+      "accessed": "2026-12-04",
+      "cite": "Museu do Aljube"
+    },
+    {
+      "id": "aljube-afonso-moura",
+      "author": "Museu do Aljube",
+      "title": "Afonso de Moura",
+      "publisher": "Museu do Aljube – Resistência e Liberdade",
+      "type": "institucional",
+      "url": "https://www.museudoaljube.pt/en/doc/afonso-de-moura-2/",
+      "accessed": "2026-12-04",
+      "cite": "Museu do Aljube"
+    },
+    {
+      "id": "esteves-2018",
+      "author": "João Esteves",
+      "title": "Afonso de Moura [I] || A morte na deportação (1898–1931)",
+      "publisher": "Silêncios e Memórias (blogue)",
+      "year": 2018,
+      "type": "geral",
+      "url": "https://silenciosememorias.blogspot.com/2018/04/1793-afonso-de-moura-i.html",
+      "accessed": "2026-12-04",
+      "notes": "Cita a certidão de óbito (ANTT, Cadastro Político 2551) e uma fotografia da campa cedida por José J. Cabral.",
+      "cite": "J. Esteves, Silêncios e Memórias (2018)"
+    },
+    {
+      "id": "times-madeira-2025",
+      "author": "Times of Madeira",
+      "title": "The Madeira Uprising of 1931: From Flour Revolt to Rebellion",
+      "publisher": "Times of Madeira",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://www.timesofmadeira.com/madeira-uprising-started-93-years-ago",
+      "accessed": "2026-12-04",
+      "cite": "Times of Madeira (2025)"
+    }
+  ],
+  "images": [
+    {
+      "id": "junta-1931",
+      "commons": "File:Junta Governativa Militar da Revolta da Madeira - 1931-04-04 - Image 225509.jpg",
+      "kind": "period",
+      "depicts": "Junta Governativa Militar da Revolta da Madeira, com o general Sousa Dias (5.º a contar da esquerda), Funchal",
+      "place": "Funchal, Madeira",
+      "date": "1931-04-04",
+      "focus": {
+        "x": 50,
+        "y": 45
+      },
+      "creditAs": "Perestrellos Photographos",
+      "credit": {
+        "file": "junta-1931.jpg",
+        "author": "Perestellos Photographos",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junta_Governativa_Militar_da_Revolta_da_Madeira_-_1931-04-04_-_Image_225509.jpg",
+        "originalDate": "1931-04-04",
+        "fetchedAt": "2026-12-04",
+        "width": 2048,
+        "height": 1152
+      }
+    },
+    {
+      "id": "lazareto-1931",
+      "commons": "File:Deportados da Revolta da Madeira no Lazareto - 1931-05-05 - Image 225517.jpg",
+      "kind": "period",
+      "depicts": "Deportados da Revolta da Madeira no Lazareto Gonçalo Aires, Funchal, antes da partida",
+      "place": "Funchal, Madeira",
+      "date": "c. 1931-05-05",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "lazareto-1931.jpg",
+        "author": "Não identificado",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deportados_da_Revolta_da_Madeira_no_Lazareto_-_1931-05-05_-_Image_225517.jpg",
+        "originalDate": "1931-05-05",
+        "fetchedAt": "2026-12-04",
+        "width": 765,
+        "height": 491
+      }
+    },
+    {
+      "id": "seminario",
+      "commons": "File:Seminary Ribeira Brava São Nicolau, Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Edifício do antigo Seminário-Liceu da Ribeira Brava, presídio dos deportados em 1931–1932 (foto atual)",
+      "place": "Ribeira Brava, São Nicolau",
+      "date": "2023",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "seminario.jpg",
+        "author": "Herbert wie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seminary_Ribeira_Brava_S%C3%A3o_Nicolau,_Cabo_Verde.jpg",
+        "originalDate": "2023-02-24 11:34:36",
+        "fetchedAt": "2026-12-04",
+        "width": 2048,
+        "height": 1536
+      }
+    },
+    {
+      "id": "seminario-janelas",
+      "commons": "File:Seminary Ribeira Brava São Nicolau, Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Janelas do antigo Seminário-Liceu da Ribeira Brava, onde os deportados estiveram presos (foto atual)",
+      "place": "Ribeira Brava, São Nicolau",
+      "date": "2023",
+      "focus": {
+        "x": 20,
+        "y": 40
+      },
+      "credit": {
+        "file": "seminario.jpg",
+        "author": "Herbert wie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seminary_Ribeira_Brava_S%C3%A3o_Nicolau,_Cabo_Verde.jpg",
+        "originalDate": "2023-02-24 11:34:36",
+        "fetchedAt": "2026-12-04",
+        "width": 2048,
+        "height": 1536
+      }
+    },
+    {
+      "id": "vista-rb",
+      "commons": "File:View Ribeira Brava São Nicolau, Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Panorâmica da Ribeira Brava (foto atual)",
+      "place": "Ribeira Brava, São Nicolau",
+      "date": "2023",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "vista-rb.jpg",
+        "author": "Herbert wie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_Ribeira_Brava_S%C3%A3o_Nicolau,_Cabo_Verde.jpg",
+        "originalDate": "2023-02-23 11:40:05",
+        "fetchedAt": "2026-12-04",
+        "width": 2048,
+        "height": 1536
+      }
+    },
+    {
+      "id": "tarrafal-sn",
+      "commons": "File:Panorama Tarrafal São Nicolau, Cabo Verd.jpg",
+      "kind": "modern",
+      "depicts": "Vila do Tarrafal de São Nicolau (foto atual; o sítio exato do campo não está identificado)",
+      "place": "Tarrafal, São Nicolau",
+      "date": "2023",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "tarrafal-sn.jpg",
+        "author": "Herbert wie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_Tarrafal_S%C3%A3o_Nicolau,_Cabo_Verd.jpg",
+        "originalDate": "2023-02-26 08:58:42",
+        "fetchedAt": "2026-12-04",
+        "width": 2048,
+        "height": 1536
+      }
+    },
+    {
+      "id": "portao-santiago",
+      "commons": "File:Campo de Concentração do Tarrafal - Portão.jpg",
+      "kind": "modern",
+      "depicts": "Pátio interior com as casernas e o portão do campo do Tarrafal, Santiago (foto atual)",
+      "place": "Tarrafal, Santiago",
+      "date": "2009",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Gagum",
+      "credit": {
+        "file": "portao-santiago.jpg",
+        "author": "Gagum",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campo_de_Concentra%C3%A7%C3%A3o_do_Tarrafal_-_Port%C3%A3o.jpg",
+        "originalDate": "2009-06-26 12:45:33",
+        "fetchedAt": "2026-12-04",
+        "width": 3648,
+        "height": 2736
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18433305715151422",
+      "kind": "reel",
+      "views": 1,
+      "reach": 0,
+      "avgWatchTimeSec": 0,
+      "retention3s": 100,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "skipRate": 0
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4570290413291221",
+      "kind": "reel",
+      "views": 0,
+      "avgWatchTimeSec": 0,
+      "followersGained": 0,
+      "likes": 0
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18433305715151422",
+      "kind": "reel",
+      "views": 397,
+      "reach": 259,
+      "avgWatchTimeSec": 13.6,
+      "retention3s": 52.7,
+      "likes": 12,
+      "comments": 0,
+      "saves": 4,
+      "shares": 2,
+      "skipRate": 47.3
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4570290413291221",
+      "kind": "reel",
+      "views": 1382,
+      "avgWatchTimeSec": 10.8,
+      "retention3s": 98.9,
+      "retention10s": 48.2,
+      "followersGained": 0,
+      "likes": 17,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18433305715151422",
+      "kind": "reel",
+      "views": 749,
+      "reach": 502,
+      "avgWatchTimeSec": 14.2,
+      "retention3s": 55.1,
+      "likes": 35,
+      "comments": 0,
+      "saves": 10,
+      "shares": 13,
+      "skipRate": 44.9
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4570290413291221",
+      "kind": "reel",
+      "views": 6722,
+      "avgWatchTimeSec": 16,
+      "retention3s": 99,
+      "retention10s": 57.7,
+      "followersGained": 2,
+      "likes": 100,
+      "comments": 6,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18433305715151422",
+      "kind": "reel",
+      "views": 770,
+      "reach": 522,
+      "avgWatchTimeSec": 14.1,
+      "retention3s": 55.5,
+      "likes": 37,
+      "comments": 0,
+      "saves": 10,
+      "shares": 13,
+      "skipRate": 44.5
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4570290413291221",
+      "kind": "reel",
+      "views": 7135,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 98.9,
+      "retention10s": 57.9,
+      "followersGained": 3,
+      "likes": 109,
+      "comments": 6,
+      "shares": 42
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18433305715151422",
+      "kind": "reel",
+      "views": 970,
+      "reach": 647,
+      "avgWatchTimeSec": 15.3,
+      "retention3s": 58.3,
+      "likes": 46,
+      "comments": 0,
+      "saves": 16,
+      "shares": 30,
+      "skipRate": 41.7
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "4570290413291221",
+      "kind": "reel",
+      "views": 10302,
+      "avgWatchTimeSec": 16.8,
+      "retention3s": 99,
+      "retention10s": 58.3,
+      "followersGained": 13,
+      "likes": 153,
+      "comments": 13,
+      "shares": 57
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "gYFU9XxHJXw",
+      "permalink": "https://www.youtube.com/shorts/gYFU9XxHJXw",
+      "publishedAt": "2026-12-06T09:16:59.552Z"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "18433305715151422",
+      "permalink": "https://www.instagram.com/reel/DglQ87uusNZ/",
+      "publishedAt": "2026-12-05T21:40:00+0000"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "4570290413291221",
+      "permalink": "https://www.facebook.com/reel/4570290413291221/",
+      "publishedAt": "2026-12-05T21:40:10+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Antes de campo de Tarrafal na Santiago, ditadura tentá montá um campo de preso político na ôte Tarrafal: na São Nicolau! Despôs de revolta de Madeira, na abril de 1931, revoltoso foi deportod pa Cabo Verde. Na junho de 1931, uns 170 preso ficá fechod na antigo Seminário de Ribeira Brava, entre ês general Sousa Dias. Na Tarrafal de São Nicolau ês armá casa de madeira desmontável, comprod na estrangeiro. Ma ma amnistia de 5 de dezembro de 1932 campo foi abandonod, e na 1936 ês casa foi levod pa campo de Tarrafal na Santiago. Um dês deportod, oleiro Afonso de Moura, morrê na São Nicolau sês mês despôs de chegá.",
+    "pt": "Sabias que, antes do campo do Tarrafal em Santiago, a ditadura portuguesa tentou montar um campo de presos políticos noutro Tarrafal, em São Nicolau? Depois da revolta da Madeira, em abril de 1931, os revoltosos foram deportados para Cabo Verde. Em junho de 1931, cerca de 170 presos políticos ficaram fechados no antigo Seminário-Liceu da Ribeira Brava, entre eles o general Sousa Dias, chefe da revolta, guardados por uma força vinda de Angola e por cerca de 40 guardas-civis de Lisboa. No Tarrafal de São Nicolau levantaram-se casas de madeira desmontáveis, compradas no estrangeiro. Com a amnistia de 5 de dezembro de 1932 o campo foi abandonado, e em 1936 essas casas foram levadas para o novo campo do Tarrafal, em Santiago. Segundo o Museu do Aljube, o oleiro e escultor Afonso de Moura morreu em São Nicolau seis meses depois de chegar.",
+    "invite": {
+      "kea": "Na bô família, alguém lembrá dês preso de 1931? Quem é de Ribeira Brava ou de Tarrafal, contá-nos!",
+      "pt": "Na tua família, alguém se lembra dos presos de 1931? Quem é da Ribeira Brava ou do Tarrafal, quem ouviu os avós contar, quem tem fotografias, conte-nos nos comentários."
+    },
+    "keaReviewed": false
+  },
+  "framing": {
+    "kea": "Contamos ês história pa lembrá quem ditadura prendê, sem elogiá ês regime.",
+    "pt": "Contamos esta história para lembrar quem a ditadura prendeu e deportou, sem qualquer elogio a esse regime.",
+    "en": "We tell this story to remember those the dictatorship jailed, without praising that regime."
+  }
+}

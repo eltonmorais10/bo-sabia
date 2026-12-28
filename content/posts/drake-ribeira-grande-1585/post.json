@@ -1,0 +1,1221 @@
+{
+  "slug": "drake-ribeira-grande-1585",
+  "title": "Francis Drake ataca a Ribeira Grande (1585)",
+  "status": "draft",
+  "event": {
+    "date": "1585-11-17",
+    "place": "Ribeira Grande (Cidade Velha), Santiago, Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.25,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] O pirata mais famoso de INGLATERRA atacou Cabo Verde!",
+      "image": "drake"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[enthusiastic] Francis Drake chegou com mais de vinte navios!",
+        "image": "boazio-santiago",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "Francis",
+            "text": "nov. 1585"
+          },
+          {
+            "type": "badge",
+            "at": "vinte",
+            "text": "+20 navios"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "[amazed] Ficou duas semanas e INCENDIOU a Ribeira Grande, então a capital!",
+        "image": "ribeira-grande",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "icon",
+            "at": "incendiou",
+            "name": "fire"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[excited] Partilha com quem já visitou a Cidade Velha!"
+    }
+  },
+  "format": "short",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Pirata más famoso d'Inglaterra atacá Kabu Verd 🇨🇻\n\n🇨🇻\nNa novembre d'1585, frota d'Francis Drake, ku más d'20 navio, txegá na Santiago e el tomá Ribeira Grande, oxe Cidade Velha, ki era kapital d'Kabu Verdi e un porto xave d'tráfico atlântico d'escravizado. Inglês fká kuaze dos semana e, antes d'es bai pa Caraíbas, es pô fogo na cidade. Dpos d'ataque, Portugal fazê Fortaleza Real d'São Filipe (1587–1593).",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nEm novembro de 1585, a frota de Francis Drake, com mais de 20 navios, chegou a Santiago e tomou a Ribeira Grande, hoje Cidade Velha, então capital de Cabo Verde e porto-chave do tráfico atlântico de escravizados. Os ingleses ficaram cerca de duas semanas e, antes de seguirem para as Caraíbas, incendiaram a cidade. Depois do ataque, Portugal construiu a Fortaleza Real de São Filipe (1587–1593)."
+    },
+    "en": {
+      "text": "🇬🇧\nIn November 1585, Francis Drake's fleet of more than 20 ships reached Santiago and took Ribeira Grande, today's Cidade Velha, then the capital of Cape Verde and a key port of the Atlantic slave trade. The English stayed about two weeks and burned the town before sailing for the Caribbean. After the attack, Portugal built the Fortaleza Real de São Filipe (1587–1593)."
+    }
+  },
+  "question": {
+    "kea": "Bo dja bai Cidade Velha?",
+    "pt": "Já visitaste a Cidade Velha?",
+    "en": "Have you been to Cidade Velha?"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "CidadeVelha",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "Em novembro de 1585 a frota de Francis Drake chegou a Santiago (16 nov., calendário juliano) e tomou a Ribeira Grande (17 nov.).",
+      "sources": [
+        "bigges-1589",
+        "loc-caribbean-raid",
+        "icomos-2009"
+      ],
+      "notes": "Bigges usa o calendário juliano (inglês); no gregoriano, 26–27 de novembro. Continua a ser novembro."
+    },
+    {
+      "claim": "A frota tinha mais de 20 navios.",
+      "sources": [
+        "bigges-1589",
+        "loc-caribbean-raid",
+        "loc-boazio-blog"
+      ],
+      "notes": "Bigges: 25 navios e pinaças; LoC: 7 grandes + 22 pequenos (29); Boazio: 23 navios e barcas."
+    },
+    {
+      "claim": "Os ingleses ficaram cerca de duas semanas na cidade.",
+      "sources": [
+        "bigges-1589",
+        "loc-caribbean-raid"
+      ],
+      "notes": "Bigges: 14 dias; LoC: de 17 a 29 de novembro."
+    },
+    {
+      "claim": "Drake incendiou a Ribeira Grande antes de seguir para as Caraíbas.",
+      "sources": [
+        "bigges-1589",
+        "loc-caribbean-raid",
+        "uta-boazio"
+      ]
+    },
+    {
+      "claim": "A Ribeira Grande era então a capital de Cabo Verde (até à mudança para a Praia, concluída em 1770).",
+      "sources": [
+        "britannica-praia-students",
+        "unesco-tentative-praia"
+      ]
+    },
+    {
+      "claim": "A Ribeira Grande era um porto-chave do tráfico atlântico de escravizados e concentrava muita riqueza.",
+      "sources": [
+        "unesco-1310",
+        "icomos-2009"
+      ]
+    },
+    {
+      "claim": "Drake é chamado pirata: tinha uma comissão de corso da rainha, 'uma licença para saquear', e é o marinheiro mais célebre da era isabelina.",
+      "sources": [
+        "britannica-drake",
+        "historynet-kelsey"
+      ],
+      "notes": "Rigorosamente era corsário; 'pirata' é o termo de Kelsey (The Queen's Pirate) e dos espanhóis/portugueses."
+    },
+    {
+      "claim": "Depois do ataque, Portugal construiu a Fortaleza Real de São Filipe (1587–1593).",
+      "sources": [
+        "hpip-sao-filipe",
+        "visit-cidade-velha-fort",
+        "icomos-2009"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bigges-1589",
+      "author": "Walter Bigges e Thomas Cates",
+      "title": "A Summarie and True Discourse of Sir Francis Drakes West Indian Voyage",
+      "publisher": "Project Gutenberg #3334",
+      "year": "1589",
+      "type": "académica",
+      "url": "https://gutenberg.org/cache/epub/3334/pg3334.txt",
+      "accessed": "2026-10-22",
+      "cite": "Bigges (1589)"
+    },
+    {
+      "id": "loc-caribbean-raid",
+      "author": "Library of Congress",
+      "title": "The Caribbean Raid (Kraus Sir Francis Drake Collection)",
+      "publisher": "Library of Congress",
+      "type": "institucional",
+      "url": "https://web.archive.org/web/20241214011714/https://www.loc.gov/collections/sir-francis-drake/articles-and-essays/drake-biography/the-caribbean-raid/",
+      "accessed": "2026-10-22",
+      "cite": "Library of Congress"
+    },
+    {
+      "id": "loc-boazio-blog",
+      "author": "Sara Suiter",
+      "title": "Drake's West Indian Voyage: Primary Source Highlight",
+      "publisher": "Library of Congress Teaching blog",
+      "year": "2011",
+      "type": "institucional",
+      "url": "https://blogs.loc.gov/teachers/2011/06/drake%E2%80%99s-west-indian-voyage-primary-source-highlight/",
+      "accessed": "2026-10-22",
+      "cite": "Library of Congress"
+    },
+    {
+      "id": "icomos-2009",
+      "author": "ICOMOS",
+      "title": "Advisory Body Evaluation: Cidade Velha (No 1310)",
+      "publisher": "UNESCO World Heritage Centre",
+      "year": "2009",
+      "type": "institucional",
+      "url": "https://whc.unesco.org/archive/advisory_body_evaluation/1310.pdf",
+      "accessed": "2026-10-22",
+      "cite": "UNESCO/ICOMOS (2009)"
+    },
+    {
+      "id": "unesco-1310",
+      "author": "UNESCO World Heritage Centre",
+      "title": "Cidade Velha, Historic Centre of Ribeira Grande",
+      "publisher": "UNESCO",
+      "year": "2009",
+      "type": "institucional",
+      "url": "https://web.archive.org/web/20241218063034/https://whc.unesco.org/en/list/1310/",
+      "accessed": "2026-10-22",
+      "cite": "UNESCO/ICOMOS (2009)"
+    },
+    {
+      "id": "britannica-praia-students",
+      "author": "Encyclopaedia Britannica",
+      "title": "Praia (Britannica Students)",
+      "publisher": "Britannica",
+      "type": "geral",
+      "url": "https://web.archive.org/web/20241214050638/https://kids.britannica.com/students/article/Praia/333670",
+      "accessed": "2026-10-22",
+      "cite": "Britannica"
+    },
+    {
+      "id": "unesco-tentative-praia",
+      "author": "Ministério da Cultura de Cabo Verde",
+      "title": "Centre historique de Praia (Lista indicativa)",
+      "publisher": "UNESCO",
+      "year": "2016",
+      "type": "institucional-cv",
+      "url": "https://web.archive.org/web/20241203144916/https://whc.unesco.org/fr/listesindicatives/6103/",
+      "accessed": "2026-10-22",
+      "cite": "UNESCO (2016)"
+    },
+    {
+      "id": "britannica-drake",
+      "author": "Encyclopaedia Britannica",
+      "title": "Sir Francis Drake",
+      "publisher": "Britannica",
+      "type": "geral",
+      "url": "https://web.archive.org/web/20241230164355/https://www.britannica.com/biography/Francis-Drake",
+      "accessed": "2026-10-22",
+      "cite": "Britannica"
+    },
+    {
+      "id": "historynet-kelsey",
+      "author": "Judy Sopronyi",
+      "title": "Book Review: Sir Francis Drake: The Queen's Pirate (Harry Kelsey)",
+      "publisher": "HistoryNet",
+      "year": "2001",
+      "type": "imprensa",
+      "url": "https://historynet.com/book-review-sir-francis-drake-the-queens-pirate-by-harry-kelsey-bh/",
+      "accessed": "2026-10-22",
+      "cite": "Kelsey, The Queen's Pirate"
+    },
+    {
+      "id": "hpip-sao-filipe",
+      "author": "HPIP – Património de Influência Portuguesa",
+      "title": "Fortaleza Real de São Filipe e Sistema de Fortificação",
+      "publisher": "HPIP / Fundação Calouste Gulbenkian",
+      "type": "académica",
+      "url": "https://hpip.org/pt/heritage/details/165",
+      "accessed": "2026-10-22",
+      "cite": "HPIP"
+    },
+    {
+      "id": "visit-cidade-velha-fort",
+      "author": "Visit Cidade Velha",
+      "title": "Fortaleza Real de São Filipe",
+      "publisher": "visitcidadevelha.cv",
+      "type": "geral",
+      "url": "https://visitcidadevelha.cv/en/tms/places/fortaleza-real-de-sao-filipe-4",
+      "accessed": "2026-10-22",
+      "cite": "Visit Cidade Velha"
+    },
+    {
+      "id": "uta-boazio",
+      "author": "UTA Libraries Special Collections",
+      "title": "[Sir Francis Drake's Attack on Santiago, Cape Verde Islands]",
+      "publisher": "University of Texas at Arlington",
+      "type": "institucional",
+      "url": "https://mavmatrix.uta.edu/specialcollections_cartography_mapsofafrica/54",
+      "accessed": "2026-10-22",
+      "cite": "UTA Libraries"
+    }
+  ],
+  "images": [
+    {
+      "id": "drake",
+      "commons": "File:Sir Francis Drake, 1540-96 RMG BHC2662.tiff",
+      "kind": "portrait",
+      "depicts": "Retrato de Sir Francis Drake, por Marcus Gheeraerts, o Jovem",
+      "place": "Inglaterra",
+      "date": "1591",
+      "crop": {
+        "x": 21,
+        "y": 2,
+        "w": 68,
+        "h": 96
+      },
+      "focus": {
+        "x": 50,
+        "y": 25
+      },
+      "creditAs": "Marcus Gheeraerts, o Jovem (Royal Museums Greenwich)",
+      "credit": {
+        "file": "drake.jpg",
+        "author": "Marcus Gheeraerts the Younger",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_Francis_Drake,_1540-96_RMG_BHC2662.tiff",
+        "originalDate": "1591",
+        "fetchedAt": "2026-10-22",
+        "width": 3401,
+        "height": 6064
+      }
+    },
+    {
+      "id": "boazio-santiago",
+      "commons": "File:Map and views illustrating Sir Francis Drake's West Indian voyage, 1585-6 LOC 2007626708-3.jpg",
+      "kind": "period",
+      "depicts": "Ataque de Drake a Santiago, gravura de Baptista Boazio",
+      "place": "Ribeira Grande, Santiago",
+      "date": "1588–1589",
+      "crop": {
+        "x": 20,
+        "y": 1.5,
+        "w": 42,
+        "h": 97
+      },
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Baptista Boazio (Library of Congress)",
+      "credit": {
+        "file": "boazio-santiago.jpg",
+        "author": "Boazio, Baptista; Bigges, Walter; Croftes; Jay I. Kislak Collection (Library Of Congress)",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_and_views_illustrating_Sir_Francis_Drake%27s_West_Indian_voyage,_1585-6_LOC_2007626708-3.jpg",
+        "originalDate": "158509 d158607",
+        "fetchedAt": "2026-10-22",
+        "width": 2804,
+        "height": 4991
+      }
+    },
+    {
+      "id": "ribeira-grande",
+      "commons": "File:Ribeira Grande de Santiago-Vallée (5).jpg",
+      "kind": "modern",
+      "depicts": "Vale da Ribeira Grande, Cidade Velha",
+      "place": "Cidade Velha, Santiago",
+      "date": "2012",
+      "crop": {
+        "x": 12.5,
+        "y": 0,
+        "w": 75,
+        "h": 100
+      },
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Ji-Elle",
+      "credit": {
+        "file": "ribeira-grande.jpg",
+        "author": "Ji-Elle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ribeira_Grande_de_Santiago-Vall%C3%A9e_(5).jpg",
+        "originalDate": "Taken on 21 February 2012",
+        "fetchedAt": "2026-10-22",
+        "width": 2052,
+        "height": 3648
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-10-23",
+      "platform": "instagram",
+      "views": 1685,
+      "reach": 1091,
+      "avgWatchTimeSec": 3,
+      "retention3s": 26.1,
+      "followersGained": 0,
+      "likes": 10,
+      "comments": 0,
+      "saves": 3,
+      "skipRate": 73.9,
+      "notes": "Publicação cruzada no Facebook (o ecrã não mostra a divisão por plataforma)."
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 1853,
+      "reach": 1480,
+      "avgWatchTimeSec": 4.7,
+      "retention3s": 30.3,
+      "likes": 16,
+      "comments": 1,
+      "saves": 4,
+      "shares": 11,
+      "skipRate": 69.7
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 37832,
+      "avgWatchTimeSec": 12.8,
+      "followersGained": 201,
+      "likes": 542,
+      "comments": 38,
+      "shares": 117
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 1891,
+      "reach": 1507,
+      "avgWatchTimeSec": 4.9,
+      "retention3s": 31,
+      "likes": 17,
+      "comments": 1,
+      "saves": 4,
+      "shares": 12,
+      "skipRate": 69
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 38023,
+      "avgWatchTimeSec": 12.8,
+      "followersGained": 201,
+      "likes": 546,
+      "comments": 38,
+      "shares": 117
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 1897,
+      "reach": 1507,
+      "avgWatchTimeSec": 4.9,
+      "retention3s": 31.2,
+      "likes": 18,
+      "comments": 1,
+      "saves": 4,
+      "shares": 12,
+      "skipRate": 68.8
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 38544,
+      "avgWatchTimeSec": 12.8,
+      "followersGained": 205,
+      "likes": 556,
+      "comments": 38,
+      "shares": 117
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 1941,
+      "reach": 1535,
+      "avgWatchTimeSec": 5,
+      "retention3s": 32.1,
+      "likes": 19,
+      "comments": 1,
+      "saves": 4,
+      "shares": 12,
+      "skipRate": 67.9
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 41138,
+      "avgWatchTimeSec": 12.9,
+      "followersGained": 220,
+      "likes": 607,
+      "comments": 38,
+      "shares": 125
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2035,
+      "reach": 1604,
+      "avgWatchTimeSec": 5.3,
+      "retention3s": 34,
+      "likes": 21,
+      "comments": 1,
+      "saves": 4,
+      "shares": 12,
+      "skipRate": 66
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 42183,
+      "avgWatchTimeSec": 12.9,
+      "followersGained": 222,
+      "likes": 623,
+      "comments": 38,
+      "shares": 127
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2085,
+      "reach": 1632,
+      "avgWatchTimeSec": 5.5,
+      "retention3s": 34.9,
+      "likes": 22,
+      "comments": 1,
+      "saves": 4,
+      "shares": 12,
+      "skipRate": 65.1
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 43134,
+      "avgWatchTimeSec": 13,
+      "followersGained": 227,
+      "likes": 648,
+      "comments": 39,
+      "shares": 129
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2102,
+      "reach": 1655,
+      "avgWatchTimeSec": 5.6,
+      "retention3s": 35.2,
+      "likes": 23,
+      "comments": 1,
+      "saves": 4,
+      "shares": 12,
+      "skipRate": 64.8
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 44048,
+      "avgWatchTimeSec": 13,
+      "followersGained": 231,
+      "likes": 671,
+      "comments": 40,
+      "shares": 130
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2123,
+      "reach": 1668,
+      "avgWatchTimeSec": 5.6,
+      "retention3s": 35.4,
+      "likes": 24,
+      "comments": 1,
+      "saves": 4,
+      "shares": 12,
+      "skipRate": 64.6
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 45675,
+      "avgWatchTimeSec": 13,
+      "followersGained": 241,
+      "likes": 710,
+      "comments": 40,
+      "shares": 132
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2125,
+      "reach": 1668,
+      "avgWatchTimeSec": 5.6,
+      "retention3s": 35.4,
+      "likes": 24,
+      "comments": 1,
+      "saves": 4,
+      "shares": 12,
+      "skipRate": 64.6
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 45989,
+      "avgWatchTimeSec": 13,
+      "followersGained": 244,
+      "likes": 719,
+      "comments": 40,
+      "shares": 132
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2125,
+      "reach": 1668,
+      "avgWatchTimeSec": 5.6,
+      "retention3s": 35.4,
+      "likes": 24,
+      "comments": 1,
+      "saves": 4,
+      "shares": 12,
+      "skipRate": 64.6
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 46244,
+      "avgWatchTimeSec": 13.1,
+      "followersGained": 244,
+      "likes": 724,
+      "comments": 40,
+      "shares": 133
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2126,
+      "reach": 1668,
+      "avgWatchTimeSec": 5.6,
+      "retention3s": 35.4,
+      "likes": 24,
+      "comments": 1,
+      "saves": 4,
+      "shares": 12,
+      "skipRate": 64.6
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 46439,
+      "avgWatchTimeSec": 13.1,
+      "followersGained": 245,
+      "likes": 728,
+      "comments": 40,
+      "shares": 133
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2144,
+      "reach": 1675,
+      "avgWatchTimeSec": 5.7,
+      "retention3s": 35.7,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.3
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 47682,
+      "avgWatchTimeSec": 13.1,
+      "followersGained": 253,
+      "likes": 756,
+      "comments": 40,
+      "shares": 138
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2149,
+      "reach": 1679,
+      "avgWatchTimeSec": 5.7,
+      "retention3s": 35.7,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.3
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 47781,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 254,
+      "likes": 756,
+      "comments": 40,
+      "shares": 138
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2149,
+      "reach": 1679,
+      "avgWatchTimeSec": 5.7,
+      "retention3s": 35.7,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.3
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 47868,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 254,
+      "likes": 762,
+      "comments": 40,
+      "shares": 138
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2149,
+      "reach": 1679,
+      "avgWatchTimeSec": 5.7,
+      "retention3s": 35.7,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.3
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 47956,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 254,
+      "likes": 763,
+      "comments": 40,
+      "shares": 138
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2157,
+      "reach": 1679,
+      "avgWatchTimeSec": 5.7,
+      "retention3s": 35.8,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.2
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 48084,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 256,
+      "likes": 768,
+      "comments": 42,
+      "shares": 138
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2157,
+      "reach": 1682,
+      "avgWatchTimeSec": 5.8,
+      "retention3s": 35.8,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.2
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 48170,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 256,
+      "likes": 768,
+      "comments": 42,
+      "shares": 138
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2159,
+      "reach": 1684,
+      "avgWatchTimeSec": 5.8,
+      "retention3s": 35.8,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.2
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 48360,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.2,
+      "followersGained": 257,
+      "likes": 773,
+      "comments": 42,
+      "shares": 139
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2160,
+      "reach": 1686,
+      "avgWatchTimeSec": 5.8,
+      "retention3s": 35.8,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.2
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 48579,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 258,
+      "likes": 777,
+      "comments": 42,
+      "shares": 139
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2160,
+      "reach": 1686,
+      "avgWatchTimeSec": 5.8,
+      "retention3s": 35.8,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.2
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 48596,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 258,
+      "likes": 777,
+      "comments": 42,
+      "shares": 139
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2161,
+      "reach": 1686,
+      "avgWatchTimeSec": 5.8,
+      "retention3s": 35.8,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.2
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 48601,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 258,
+      "likes": 777,
+      "comments": 42,
+      "shares": 139
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2165,
+      "reach": 1688,
+      "avgWatchTimeSec": 5.8,
+      "retention3s": 35.8,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.2
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 48613,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 258,
+      "likes": 777,
+      "comments": 42,
+      "shares": 139
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2165,
+      "reach": 1688,
+      "avgWatchTimeSec": 5.8,
+      "retention3s": 35.8,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.2
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 48620,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 258,
+      "likes": 777,
+      "comments": 42,
+      "shares": 139
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2165,
+      "reach": 1688,
+      "avgWatchTimeSec": 5.8,
+      "retention3s": 35.8,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.2
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 48621,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 258,
+      "likes": 777,
+      "comments": 42,
+      "shares": 139
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2170,
+      "reach": 1693,
+      "avgWatchTimeSec": 5.8,
+      "retention3s": 35.8,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.2
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 48650,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 258,
+      "likes": 777,
+      "comments": 42,
+      "shares": 139
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2175,
+      "reach": 1693,
+      "avgWatchTimeSec": 5.8,
+      "retention3s": 35.8,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.2
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 48656,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 258,
+      "likes": 777,
+      "comments": 42,
+      "shares": 139
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18123061427066266",
+      "kind": "reel",
+      "views": 2186,
+      "reach": 1695,
+      "avgWatchTimeSec": 5.8,
+      "retention3s": 35.8,
+      "likes": 24,
+      "comments": 1,
+      "saves": 5,
+      "shares": 12,
+      "skipRate": 64.2
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1685434672997795",
+      "kind": "reel",
+      "views": 48900,
+      "avgWatchTimeSec": 13.1,
+      "retention3s": 98.8,
+      "retention10s": 76.1,
+      "followersGained": 259,
+      "likes": 783,
+      "comments": 42,
+      "shares": 139
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "Np1Ig5G1dJA",
+      "permalink": "https://www.youtube.com/shorts/Np1Ig5G1dJA",
+      "publishedAt": "2026-11-17T13:00:00.365Z"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "18123061427066266",
+      "permalink": "https://www.instagram.com/reel/DezXuckgHv-/",
+      "publishedAt": "2026-10-22T16:07:21+0000"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "1685434672997795",
+      "permalink": "https://www.facebook.com/reel/1685434672997795/",
+      "publishedAt": "2026-10-22T16:07:33+0000"
+    }
+  ]
+}

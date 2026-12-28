@@ -1,0 +1,1171 @@
+{
+  "slug": "baleeiros-brava-1847",
+  "title": "Os baleeiros da Brava: como começou a emigração cabo-verdiana para a América",
+  "status": "draft",
+  "event": {
+    "date": "1847",
+    "place": "Brava, Cabo Verde, e New Bedford, Massachusetts, Estados Unidos"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] Os primeiros cabo-verdianos chegaram à AMÉRICA a caçar BALEIAS!",
+      "image": "botes-ashley",
+      "en": "The first Cape Verdeans reached AMERICA hunting WHALES!",
+      "screenText": "Os primeiros cabo-verdianos chegaram à AMÉRICA a caçar BALEIAS!"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[enthusiastic] No fim do século dezoito, os baleeiros americanos já paravam na BRAVA para levar água e HOMENS!",
+        "image": "furna",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "BRAVA",
+            "label": "Brava"
+          }
+        ],
+        "en": "By the late 1700s, American whaleships were already stopping at Brava for water and men!"
+      },
+      {
+        "id": "s2",
+        "text": "[warmly] Os rapazes fugiam da seca e da fome, muitas vezes pela parte MAIS PEQUENA do lucro.",
+        "image": "faja",
+        "transition": "slide",
+        "en": "Fleeing drought and hunger, young men signed on, often for the smallest share of the profits."
+      },
+      {
+        "id": "s3",
+        "text": "[excited] Ficaram famosos como ARPOADORES, e alguns chegaram a capitães!",
+        "image": "botes-ashley",
+        "transition": "zoom",
+        "en": "They became famed harpooners, and some rose to captain!"
+      },
+      {
+        "id": "s4",
+        "text": "[amazed] John Gonsalves, da Brava, começou como MOÇO de bordo e foi capitão do Charles W. Morgan na sua ÚLTIMA viagem!",
+        "image": "morgan-1900",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "ÚLTIMA",
+            "text": "1920–21"
+          }
+        ],
+        "en": "John Gonsalves of Brava started as a cabin boy and captained the Charles W. Morgan on her last voyage!"
+      },
+      {
+        "id": "s5",
+        "text": "[proudly] No início do século vinte, eram a ESPINHA DORSAL da baleação de New Bedford!",
+        "image": "fitting-out",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "New",
+            "label": "New Bedford"
+          }
+        ],
+        "en": "By the early 1900s, they were the backbone of New Bedford whaling!"
+      },
+      {
+        "id": "s6",
+        "text": "[warmly] Foi assim que nasceu a comunidade cabo-verdiana da América, muito antes da Ernestina.",
+        "image": "two-whalers",
+        "transition": "slide",
+        "en": "That is how the Cape Verdean community in America was born, long before the Ernestina."
+      }
+    ],
+    "cta": {
+      "text": "[warmly] Comenta se alguém da tua família andou na baleia!",
+      "en": "Comment if someone in your family went whaling!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Primer kabuverdian ki txegá na Amérika, es bá ta kaçá baleia! 🇨🇻\n\n🇨🇻\nDsd fim d'sékulu XVIII, baleer amerikan ta paraba na Brava pa lebá ómi. Es fká famozu kmé arpoador, y John T. Gonsalves, d'Brava, kmesá kmé mosu d'bordu y foi kapitãu d'última viajen d'Charles W. Morgan (1920–21).",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nDesde o fim do século XVIII, os baleeiros americanos levavam homens da Brava. Ficaram famosos como arpoadores, e John T. Gonsalves, da Brava, começou como moço de bordo e foi capitão da última viagem do Charles W. Morgan (1920–21)."
+    },
+    "en": {
+      "text": "🇬🇧\nThe whalers of Brava: where the Cape Verdean-American story began. From the late 18th century, American whaleships took on men from Brava. They became famed harpooners, and John T. Gonsalves of Brava rose from cabin boy to captain of the Charles W. Morgan's last voyage (1920–21).\nIn collaboration with @capeverdeanmuseumdotorg and @whalingmuseum"
+    }
+  },
+  "question": {
+    "kea": "Algen d'bo família andá na baleia? Konta-nu, partilhá memória y fotografia.",
+    "pt": "Alguém da tua família andou na baleia? Conta-nos, partilha memórias e fotografias.",
+    "en": "Did anyone in your family go whaling? Share memories and photos."
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Brava",
+    "NewBedford"
+  ],
+  "facts": [
+    {
+      "claim": "Desde o fim do século XVIII, os baleeiros americanos paravam em Cabo Verde, sobretudo na Brava, e levavam homens das ilhas nas tripulações.",
+      "sources": [
+        "zoologia-2011",
+        "smithsonian-1995",
+        "nbwm-communities",
+        "nps-nebe"
+      ],
+      "notes": "Zoologia Caboverdiana: 'From the late 18th century onwards, many male inhabitants of the islands, especially those from Brava, Fogo and São Nicolau, [...] embarked on American whaling ships'. Smithsonian: 'As early as the 1750s, Yankee whaling ships regularly called at Cape Verde'. NBWM: 'Beginning around 1800, increasing numbers of whalemen from the Azores and Cape Verdes [...] joined the crews'. As fontes vão de 1750 a 1800: diz-se 'desde o fim do século XVIII'. NPS (p. 304): o Exchange comprou provisões e homens na Brava em 1847."
+    },
+    {
+      "claim": "Os rapazes embarcavam para fugir às secas, à fome e à pobreza das ilhas.",
+      "sources": [
+        "zoologia-2011",
+        "smithsonian-1995",
+        "globalboston"
+      ],
+      "notes": "Zoologia: 'fled the droughts and epidemics that haunted their land'. Smithsonian: 'opportunities for young men from poor families'. Global Boston: secas e pobreza."
+    },
+    {
+      "claim": "Os cabo-verdianos recebiam muitas vezes a parte mais pequena do lucro da viagem (o 'lay').",
+      "sources": [
+        "nps-nebe",
+        "nbwm-communities"
+      ],
+      "notes": "NPS (p. 305): um dos seis cabo-verdianos do Exchange (Brava, 1847) assinou por 1/400, 'an extremely low rate of compensation'; (p. 308) 'were routinely allotted the lowest rates in the division of profits'. NBWM: 'often willing to accept the lowest shares of the profits of a whaling voyage'. O episódio do Exchange (3 americanos desertam na Brava, entram 6 cabo-verdianos) só tem o NPS: fica fora do guião.",
+      "detail": true
+    },
+    {
+      "claim": "Os cabo-verdianos ganharam fama como arpoadores, e alguns chegaram a imediatos e capitães de baleeiros.",
+      "sources": [
+        "zoologia-2011",
+        "nbwm-communities",
+        "nps-nebe"
+      ],
+      "notes": "Zoologia: 'much sought after as expert harponeers, with some eventually becoming mates or captains'. NBWM: 'a significant number of Portuguese immigrants became mates or masters of whaleships'. NPS (p. 308): Severino D. Pierce, nascido na Brava em 1817, 'the first Cape Verdean to command an American whaling vessel' (só uma fonte: fora do guião)."
+    },
+    {
+      "claim": "John T. Gonsalves, nascido na Brava, começou como moço de bordo num baleeiro de New London (c. 1869) e foi o capitão da última viagem baleeira do Charles W. Morgan, em 1920–21.",
+      "sources": [
+        "nps-nebe",
+        "cthistory-2022",
+        "maritime-exec"
+      ],
+      "notes": "NPS (p. 325): 'born on Brava in 1854, left his native place as a cabin boy on the New London whaling bark Roman, probably on its 1869 voyage'; (p. 345) master of the Charles W. Morgan 'its final voyage in 1920–21'. CT History (Finlay 2022): de Brava, 'an 11-year-old cabin boy' c. 1869, capitão 'on her last whaling voyage in 1920-1921'. A idade varia (11 segundo o neto; c. 15 pela data de nascimento de 1854): o guião não diz a idade. Maritime Executive: 'Captain John T. Gonsalves - who, with his entire crew of 24, were men of color from Cape Verde' (só imprensa: fica de fora).",
+      "detail": true
+    },
+    {
+      "claim": "No início do século XX, os cabo-verdianos eram a espinha dorsal da baleação de New Bedford: em 1910, a grande maioria dos tripulantes de origem portuguesa eram cabo-verdianos.",
+      "sources": [
+        "nbwm-communities",
+        "nps-nebe"
+      ],
+      "notes": "NBWM: 'after the turn of the twentieth century, Cape Verdeans became the backbone of the whaling industry'. NPS (p. 335–336): em 1900, 72 cabo-verdianos e 7 açorianos (o texto diz também 'Seventy-one of seventy-eight'; os números não batem certo, por isso não se usam); 'By 1910 virtually one-half or more of the crews were Portuguese—and of those, the great majority were Cape Verdean' (109 cabo-verdianos)."
+    },
+    {
+      "claim": "Os pioneiros da emigração cabo-verdiana para os Estados Unidos vieram sobretudo da Brava, por causa da baleação, e fixaram-se em New Bedford.",
+      "sources": [
+        "nps-nebe",
+        "globalboston",
+        "smithsonian-1995"
+      ],
+      "notes": "NPS (p. 301): 'Virtually all of the pioneering emigrants to the United States came from the island of Brava, the direct result of the connections made in the nineteenth century through the whaling industry'. Global Boston: 'Some later settled in the whaling port of New Bedford'."
+    },
+    {
+      "claim": "O Charles W. Morgan (1841) está preservado no Mystic Seaport, no Connecticut, desde 1941, e é o único baleeiro de madeira que resta no mundo.",
+      "sources": [
+        "noaa-2014",
+        "mystic-2014"
+      ],
+      "notes": "NOAA (2014): 'the world's only remaining wooden whaler', em Mystic Seaport desde 1941; a última viagem baleeira 'ended in 1921', 37 viagens. Mystic Seaport (2014): 'the 1841 whaleship', chegou a Mystic a 8-11-1941. Só no texto do Facebook.",
+      "presentLink": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "nps-nebe",
+      "author": "Russell G. Handsman, Kathryn Grover e Donald Warrin",
+      "title": "New Bedford Communities of Whaling: People of Wampanoag, African, and Portuguese Island Descent, 1825–1925 (Special Ethnographic Report)",
+      "publisher": "National Park Service (New Bedford Whaling NHP)",
+      "year": 2021,
+      "type": "institucional",
+      "url": "https://www.nps.gov/nebe/learn/historyculture/upload/NEBE_Ethnographic_1825-1925_FY22_508.pdf",
+      "pages": "301, 304–305, 308, 325, 335–336, 345",
+      "accessed": "2026-11-16",
+      "cite": "NPS, New Bedford Communities of Whaling (2021)"
+    },
+    {
+      "id": "zoologia-2011",
+      "author": "J. Cabral e C. J. Hazevoet",
+      "title": "The last whale: rise and demise of shore-based whaling in the Cape Verde Islands",
+      "publisher": "Zoologia Caboverdiana 2(1): 30–36",
+      "year": 2011,
+      "type": "académica",
+      "url": "https://macaronesian.org/assets/files/file-4487d29423d008.pdf",
+      "accessed": "2026-11-16",
+      "cite": "Cabral e Hazevoet, Zoologia Caboverdiana (2011)"
+    },
+    {
+      "id": "smithsonian-1995",
+      "author": "Raymond A. Almeida",
+      "title": "Nos Ku Nos: A Transnational Cape Verdean Community",
+      "publisher": "Smithsonian Institution, Festival of American Folklife",
+      "year": 1995,
+      "type": "institucional",
+      "url": "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1995_05.pdf",
+      "accessed": "2026-11-16",
+      "cite": "Almeida, Smithsonian (1995)"
+    },
+    {
+      "id": "nbwm-communities",
+      "author": "New Bedford Whaling Museum",
+      "title": "Cultural Communities",
+      "publisher": "New Bedford Whaling Museum",
+      "type": "institucional",
+      "url": "https://www.whalingmuseum.org/research/research-resources/regional-history/cultural-communities/",
+      "accessed": "2026-11-16",
+      "cite": "New Bedford Whaling Museum"
+    },
+    {
+      "id": "globalboston",
+      "author": "Boston College",
+      "title": "Cape Verdeans (Global Boston)",
+      "publisher": "Boston College",
+      "type": "académica",
+      "url": "https://globalboston.bc.edu/?p=673",
+      "accessed": "2026-11-16",
+      "cite": "Global Boston (Boston College)"
+    },
+    {
+      "id": "cthistory-2022",
+      "author": "Nancy Finlay",
+      "title": "Africans in Search of the American Dream: Cape Verdean Whalers and Sealers",
+      "publisher": "Connecticut History (CT Humanities)",
+      "year": 2022,
+      "type": "institucional",
+      "url": "https://connecticuthistory.org/?p=55455",
+      "accessed": "2026-11-16",
+      "cite": "Finlay, Connecticut History (2022)"
+    },
+    {
+      "id": "maritime-exec",
+      "author": "The Maritime Executive",
+      "title": "The Charles W. Morgan and Whaling Captains of Color",
+      "publisher": "The Maritime Executive",
+      "type": "imprensa",
+      "url": "https://www.maritime-executive.com/editorials/the-charles-w-morgan-and-whaling-captains-of-color-1",
+      "accessed": "2026-11-16",
+      "cite": "The Maritime Executive"
+    },
+    {
+      "id": "noaa-2014",
+      "author": "NOAA National Ocean Service",
+      "title": "The Charles W. Morgan's 38th Voyage",
+      "publisher": "NOAA",
+      "year": 2014,
+      "type": "institucional",
+      "url": "https://oceanservice.noaa.gov/news/jul14/morgan.html",
+      "accessed": "2026-11-16",
+      "cite": "NOAA (2014)"
+    },
+    {
+      "id": "mystic-2014",
+      "author": "Mystic Seaport Museum",
+      "title": "Charles W. Morgan",
+      "publisher": "Mystic Seaport Museum",
+      "year": 2014,
+      "type": "institucional",
+      "url": "https://mysticseaport.org/explore/vessels/charles-w-morgan/",
+      "accessed": "2026-11-16",
+      "cite": "Mystic Seaport Museum"
+    }
+  ],
+  "images": [
+    {
+      "id": "botes-ashley",
+      "commons": "File:Lowering Boats 01.jpg",
+      "kind": "period",
+      "depicts": "Baleeiros a arriar os botes para a caça, pintura de Clifford W. Ashley",
+      "place": "Baleeiro de New Bedford, no mar",
+      "date": "1927",
+      "credit": {
+        "file": "botes-ashley.jpg",
+        "author": "Clifford Warren Ashley",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lowering_Boats_01.jpg",
+        "originalDate": "1927",
+        "fetchedAt": "2026-11-16",
+        "width": 3831,
+        "height": 2256
+      }
+    },
+    {
+      "id": "morgan-1900",
+      "commons": "File:Charles W. Morgan (built 1841; ship, 3m- whaler) pierside, 1900 Nov 05 (3f2cca42-5639-4fd4-96be-695f9d446c96).tif",
+      "kind": "period",
+      "depicts": "O baleeiro Charles W. Morgan no cais",
+      "place": "New Bedford, Massachusetts",
+      "date": "1900",
+      "crop": {
+        "x": 7.5,
+        "y": 12.5,
+        "w": 85,
+        "h": 74
+      },
+      "credit": {
+        "file": "morgan-1900.jpg",
+        "author": "Slevin, L. S. (Louis Stanislas)",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charles_W._Morgan_(built_1841;_ship,_3m-_whaler)_pierside,_1900_Nov_05_(3f2cca42-5639-4fd4-96be-695f9d446c96).tif",
+        "originalDate": "Taken on 5 November 1900",
+        "fetchedAt": "2026-11-16",
+        "width": 3670,
+        "height": 4440
+      }
+    },
+    {
+      "id": "fitting-out",
+      "commons": "File:Whalers Fitting Out, New Bedford, Mass (NYPL b12647398-66464).tiff",
+      "kind": "period",
+      "depicts": "Baleeiros a aparelhar no cais de New Bedford",
+      "place": "New Bedford, Massachusetts",
+      "date": "c. 1903",
+      "credit": {
+        "file": "fitting-out.jpg",
+        "author": "Detroit Publishing Company",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Whalers_Fitting_Out,_New_Bedford,_Mass_(NYPL_b12647398-66464).tiff",
+        "originalDate": "after 1898",
+        "fetchedAt": "2026-11-16",
+        "width": 2464,
+        "height": 1634
+      }
+    },
+    {
+      "id": "two-whalers",
+      "commons": "File:Two Famous Whalers, New Bedford, Mass (NYPL b12647398-66463).tiff",
+      "kind": "period",
+      "depicts": "Dois baleeiros famosos no porto de New Bedford",
+      "place": "New Bedford, Massachusetts",
+      "date": "c. 1903",
+      "credit": {
+        "file": "two-whalers.jpg",
+        "author": "Detroit Publishing Company",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Famous_Whalers,_New_Bedford,_Mass_(NYPL_b12647398-66463).tiff",
+        "originalDate": "after 1898",
+        "fetchedAt": "2026-11-16",
+        "width": 2464,
+        "height": 1590
+      }
+    },
+    {
+      "id": "furna",
+      "commons": "File:Furna Cape Verde.jpg",
+      "kind": "modern",
+      "depicts": "A baía da Furna, Brava (foto atual; o porto já existia no século XIX)",
+      "place": "Furna, Brava",
+      "date": "2007",
+      "credit": {
+        "file": "furna.jpg",
+        "author": "Ingo Wölbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furna_Cape_Verde.jpg",
+        "originalDate": "2007-11-27",
+        "fetchedAt": "2026-11-16",
+        "width": 2592,
+        "height": 1944
+      }
+    },
+    {
+      "id": "faja",
+      "commons": "File:Fajã de Água.jpg",
+      "kind": "modern",
+      "depicts": "Fajã de Água, Brava, baía onde paravam os baleeiros (foto atual)",
+      "place": "Fajã de Água, Brava",
+      "date": "2008",
+      "credit": {
+        "file": "faja.jpg",
+        "author": "Iwoelbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faj%C3%A3_de_%C3%81gua.jpg",
+        "originalDate": "2008-09-10",
+        "fetchedAt": "2026-11-16",
+        "width": 2592,
+        "height": 1944
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 11515,
+      "reach": 9229,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 53.9,
+      "likes": 502,
+      "comments": 5,
+      "saves": 97,
+      "shares": 200,
+      "skipRate": 46.1
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 1852,
+      "avgWatchTimeSec": 7.4,
+      "followersGained": 1,
+      "likes": 24,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 49535,
+      "avgWatchTimeSec": 18.3,
+      "followersGained": 153,
+      "likes": 978,
+      "comments": 62,
+      "shares": 268
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 11892,
+      "reach": 9575,
+      "avgWatchTimeSec": 16.5,
+      "retention3s": 53.6,
+      "likes": 512,
+      "comments": 6,
+      "saves": 100,
+      "shares": 206,
+      "skipRate": 46.4
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 1872,
+      "avgWatchTimeSec": 7.5,
+      "retention3s": 95.3,
+      "retention10s": 36.7,
+      "followersGained": 1,
+      "likes": 25,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 53186,
+      "avgWatchTimeSec": 18.4,
+      "retention3s": 97.1,
+      "retention10s": 60,
+      "followersGained": 174,
+      "likes": 1053,
+      "comments": 84,
+      "shares": 274
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 12445,
+      "reach": 9963,
+      "avgWatchTimeSec": 16.2,
+      "retention3s": 53.1,
+      "likes": 522,
+      "comments": 7,
+      "saves": 101,
+      "shares": 212,
+      "skipRate": 46.9
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 1898,
+      "avgWatchTimeSec": 7.5,
+      "retention3s": 95.2,
+      "retention10s": 36.7,
+      "followersGained": 1,
+      "likes": 25,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 56108,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 97.1,
+      "retention10s": 59.8,
+      "followersGained": 186,
+      "likes": 1123,
+      "comments": 86,
+      "shares": 287
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 12615,
+      "reach": 10058,
+      "avgWatchTimeSec": 16.2,
+      "retention3s": 53,
+      "likes": 530,
+      "comments": 10,
+      "saves": 103,
+      "shares": 213,
+      "skipRate": 47
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 1909,
+      "avgWatchTimeSec": 7.5,
+      "retention3s": 95.3,
+      "retention10s": 36.7,
+      "followersGained": 1,
+      "likes": 25,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 57563,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 97.1,
+      "retention10s": 59.8,
+      "followersGained": 193,
+      "likes": 1166,
+      "comments": 92,
+      "shares": 293
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 12821,
+      "reach": 10163,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 53,
+      "likes": 539,
+      "comments": 10,
+      "saves": 105,
+      "shares": 213,
+      "skipRate": 47
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 1926,
+      "avgWatchTimeSec": 7.5,
+      "retention3s": 95.3,
+      "retention10s": 36.8,
+      "followersGained": 1,
+      "likes": 25,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 61197,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 97.1,
+      "retention10s": 59.9,
+      "followersGained": 219,
+      "likes": 1269,
+      "comments": 94,
+      "shares": 311
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 12881,
+      "reach": 10218,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 53,
+      "likes": 544,
+      "comments": 10,
+      "saves": 106,
+      "shares": 214,
+      "skipRate": 47
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 1940,
+      "avgWatchTimeSec": 7.7,
+      "retention3s": 95.3,
+      "retention10s": 37.1,
+      "followersGained": 1,
+      "likes": 25,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 62283,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 97.1,
+      "retention10s": 59.9,
+      "followersGained": 225,
+      "likes": 1302,
+      "comments": 95,
+      "shares": 313
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 13098,
+      "reach": 10386,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 52.9,
+      "likes": 552,
+      "comments": 11,
+      "saves": 107,
+      "shares": 218,
+      "skipRate": 47.1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 1954,
+      "avgWatchTimeSec": 7.7,
+      "retention3s": 95.3,
+      "retention10s": 37.2,
+      "followersGained": 1,
+      "likes": 25,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 64877,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 97.1,
+      "retention10s": 59.9,
+      "followersGained": 237,
+      "likes": 1376,
+      "comments": 96,
+      "shares": 319
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 13260,
+      "reach": 10485,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 52.9,
+      "likes": 562,
+      "comments": 12,
+      "saves": 110,
+      "shares": 220,
+      "skipRate": 47.1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 1973,
+      "avgWatchTimeSec": 7.7,
+      "retention3s": 95.4,
+      "retention10s": 37.4,
+      "followersGained": 1,
+      "likes": 25,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 65759,
+      "avgWatchTimeSec": 18.3,
+      "retention3s": 97.1,
+      "retention10s": 59.8,
+      "followersGained": 243,
+      "likes": 1397,
+      "comments": 142,
+      "shares": 323
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 13315,
+      "reach": 10508,
+      "avgWatchTimeSec": 16,
+      "retention3s": 52.8,
+      "likes": 566,
+      "comments": 12,
+      "saves": 112,
+      "shares": 220,
+      "skipRate": 47.2
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 1979,
+      "avgWatchTimeSec": 7.7,
+      "retention3s": 95.4,
+      "retention10s": 37.4,
+      "followersGained": 1,
+      "likes": 25,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 66056,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 97.1,
+      "retention10s": 59.8,
+      "followersGained": 243,
+      "likes": 1403,
+      "comments": 143,
+      "shares": 325
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 13395,
+      "reach": 10554,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 52.8,
+      "likes": 571,
+      "comments": 12,
+      "saves": 112,
+      "shares": 223,
+      "skipRate": 47.2
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 1980,
+      "avgWatchTimeSec": 7.7,
+      "retention3s": 95.4,
+      "retention10s": 37.4,
+      "followersGained": 1,
+      "likes": 25,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 66253,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 97.1,
+      "retention10s": 59.8,
+      "followersGained": 246,
+      "likes": 1406,
+      "comments": 143,
+      "shares": 325
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 13460,
+      "reach": 10572,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 52.8,
+      "likes": 574,
+      "comments": 14,
+      "saves": 114,
+      "shares": 224,
+      "skipRate": 47.2
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 1983,
+      "avgWatchTimeSec": 7.7,
+      "retention3s": 95.4,
+      "retention10s": 37.5,
+      "followersGained": 1,
+      "likes": 25,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 66329,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 97.1,
+      "retention10s": 59.7,
+      "followersGained": 246,
+      "likes": 1408,
+      "comments": 143,
+      "shares": 325
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 13543,
+      "reach": 10642,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 52.9,
+      "likes": 578,
+      "comments": 16,
+      "saves": 115,
+      "shares": 224,
+      "skipRate": 47.1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 1989,
+      "avgWatchTimeSec": 7.7,
+      "retention3s": 95.4,
+      "retention10s": 37.5,
+      "followersGained": 1,
+      "likes": 26,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 66407,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 97.1,
+      "retention10s": 59.7,
+      "followersGained": 246,
+      "likes": 1409,
+      "comments": 143,
+      "shares": 325
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 13559,
+      "reach": 10642,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 52.9,
+      "likes": 579,
+      "comments": 16,
+      "saves": 115,
+      "shares": 224,
+      "skipRate": 47.1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 1991,
+      "avgWatchTimeSec": 7.7,
+      "retention3s": 95.4,
+      "retention10s": 37.4,
+      "followersGained": 1,
+      "likes": 26,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 66426,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 97.1,
+      "retention10s": 59.7,
+      "followersGained": 246,
+      "likes": 1409,
+      "comments": 143,
+      "shares": 325
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 13722,
+      "reach": 10788,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 52.9,
+      "likes": 588,
+      "comments": 16,
+      "saves": 118,
+      "shares": 225,
+      "skipRate": 47.1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 2020,
+      "avgWatchTimeSec": 7.7,
+      "retention3s": 95.5,
+      "retention10s": 37.5,
+      "followersGained": 1,
+      "likes": 26,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 66570,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 97.1,
+      "retention10s": 59.7,
+      "followersGained": 248,
+      "likes": 1413,
+      "comments": 146,
+      "shares": 325
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 13748,
+      "reach": 10828,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 52.9,
+      "likes": 589,
+      "comments": 16,
+      "saves": 119,
+      "shares": 225,
+      "skipRate": 47.1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 2035,
+      "avgWatchTimeSec": 7.8,
+      "retention3s": 95.4,
+      "retention10s": 37.5,
+      "followersGained": 1,
+      "likes": 27,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 66601,
+      "avgWatchTimeSec": 18.2,
+      "retention3s": 97.1,
+      "retention10s": 59.7,
+      "followersGained": 248,
+      "likes": 1413,
+      "comments": 146,
+      "shares": 326
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18083436848380998",
+      "kind": "reel",
+      "views": 13980,
+      "reach": 10967,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 52.9,
+      "likes": 595,
+      "comments": 16,
+      "saves": 121,
+      "shares": 225,
+      "skipRate": 47.1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2375608823269314",
+      "kind": "reel",
+      "views": 2083,
+      "avgWatchTimeSec": 7.8,
+      "retention3s": 95.5,
+      "retention10s": 37.9,
+      "followersGained": 1,
+      "likes": 28,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2571343079943757",
+      "kind": "reel",
+      "views": 66972,
+      "avgWatchTimeSec": 18.1,
+      "retention3s": 97.1,
+      "retention10s": 59.7,
+      "followersGained": 248,
+      "likes": 1432,
+      "comments": 146,
+      "shares": 326
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "ZOxhTaWC8JY",
+      "permalink": "https://www.youtube.com/shorts/ZOxhTaWC8JY",
+      "publishedAt": "2026-11-23T16:31:00.105Z"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "18083436848380998",
+      "permalink": "https://www.instagram.com/reel/Df-HNuIArNn/",
+      "publishedAt": "2026-11-20T16:44:39+0000"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "2375608823269314",
+      "permalink": "https://www.facebook.com/reel/2375608823269314/",
+      "publishedAt": "2026-11-20T16:44:41+0000"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "2571343079943757",
+      "permalink": "https://www.facebook.com/reel/2571343079943757/",
+      "publishedAt": "2026-11-20T17:00:51+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Primer kabuverdian ki txegá na Amérika, es bá ta kaçá baleia!\nDsd fim d'sékulu XVIII, baleer amerikan d'Nantucket y d'New Bedford ta paraba na Brava, na Fogo y na Son Nikolau pa lebá agu, mantimentu... y rapaz. Pa fugí d'seka y d'fomi, txeu rapaz d'Brava ta embarkaba na kes naviu, txeu bes pa más pikinin parti d'lukru d'viajen. Kabuverdian fká famozu kmé arpoador, y uns txegá a imediatu y kapitãu.\nUn d'es era John T. Gonsalves, nasid na Brava. El kmesá kmé mosu d'bordu nun baleer d'New London, la pa 1869, y na 1920–21 el foi kapitãu d'última viajen d'Charles W. Morgan. Kel naviu inda ta la, na muzeu d'Mystic Seaport: é úniku baleer d'madera ki fká na mundu.\nNa kumesu d'sékulu XX, kabuverdian era spinha dorsal d'baleaçon d'New Bedford. Foi asin, na bordu d'baleer, ki naxê komunidade kabuverdian d'Amérika, txeu antes d'Ernestina.",
+    "pt": "Sabias que os primeiros cabo-verdianos a chegar à América foram caçar baleias?\nDesde o fim do século XVIII, os baleeiros americanos de Nantucket e New Bedford paravam na Brava, no Fogo e em São Nicolau para levar água e mantimentos, e também homens. Para fugir às secas e à fome, muitos rapazes da Brava embarcavam nesses navios, muitas vezes pela parte mais pequena do lucro da viagem. Os cabo-verdianos ganharam fama de grandes arpoadores, e alguns chegaram a imediatos e capitães.\nUm deles foi John T. Gonsalves, nascido na Brava. Começou como moço de bordo num baleeiro de New London, por volta de 1869, e em 1920–21 foi o capitão da última viagem do Charles W. Morgan. Esse navio ainda existe, no museu de Mystic Seaport: é o único baleeiro de madeira que resta no mundo.\nNo início do século XX, os cabo-verdianos eram a espinha dorsal da baleação de New Bedford. Foi assim, a bordo dos baleeiros, que nasceu a comunidade cabo-verdiana da América, muito antes da Ernestina.\nEm colaboração com o Cape Verdean Museum e o New Bedford Whaling Museum.",
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Kes ómi ta fugiba d'pobreza y d'fomi na ilhas sob dumíniu kolonial, y na baleer es ta resebeba más pikinin parti.",
+    "pt": "Estes homens fugiam da pobreza e da fome nas ilhas sob domínio colonial, e a bordo recebiam as partes mais baixas do lucro.",
+    "en": "These men fled poverty and hunger on islands under colonial rule, and on board they were given the lowest shares."
+  },
+  "cover": {
+    "image": "botes-ashley"
+  }
+}

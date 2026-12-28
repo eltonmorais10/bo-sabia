@@ -1,0 +1,384 @@
+{
+  "slug": "maes-escondiam-filhos-italia-1970",
+  "title": "As mães que tinham de esconder os filhos para trabalhar em Itália",
+  "status": "draft",
+  "event": {
+    "date": "1970",
+    "place": "Itália (a partir de São Nicolau, Boa Vista e outras ilhas de Cabo Verde)"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] Para trabalhar em ITÁLIA, muitas mães cabo-verdianas tiveram de esconder que tinham FILHOS!",
+      "image": "trinita-1970",
+      "screenText": "Mães cabo-verdianas escondiam os FILHOS para trabalhar em ITÁLIA!",
+      "textAt": "bottom"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[enthusiastic] Para não assustar os patrões, muitas diziam-se solteiras!",
+        "image": "colonna-1970",
+        "transition": "whip"
+      },
+      {
+        "id": "s2",
+        "text": "Os filhos ficavam nas ilhas, sobretudo com a avó e, às vezes, com uma tia.",
+        "image": "ribeira-brava",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "ilhas",
+            "label": "São Nicolau"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "[amazed] Eram empregadas internas, com apenas UM dia de folga por semana!",
+        "image": "sal-rei",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "UM",
+            "text": "1 dia de folga"
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "text": "Na terra, chamavam-lhes \"as italianas\".",
+        "image": "colonna-1970",
+        "transition": "flash"
+      },
+      {
+        "id": "s5",
+        "text": "Só em 1990 uma lei abriu o reagrupamento familiar.",
+        "image": "ribeira-brava",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "1990",
+            "text": "1990"
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "text": "[amazed] E muitos filhos chegaram já crescidos, criados pelas avós!",
+        "image": "sal-rei",
+        "transition": "slide"
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta se foste criado pela tua avó, e partilha as fotografias da tua família!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Pa traba na Itália, txeu mãe kabuverdiana tevi ki skonde ma es tinha fidju!\n\n🇨🇻\nPa ka spanta patron, txeu ta diklara-s solteira. Fidju ta fika na ilha, sobretudu ku avó, y txeu bês ku tia. Es ta traba komu mpregada interna, ku un dia di folga pa simana. Na tera, es ta txomadu \"italiana\". Só ku lei di 1990 es konsegi traze fidju pa Itália, y txeu fidju txiga dja grandi, kriadu pa avó.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nPara não assustar os patrões, muitas cabo-verdianas que foram trabalhar para Itália diziam-se solteiras e escondiam que tinham filhos. Os filhos ficavam nas ilhas, sobretudo com a avó e, às vezes, com uma tia. Eram empregadas internas, com apenas um dia de folga por semana. Na terra, chamavam-lhes \"as italianas\". Só a lei de 1990 abriu o reagrupamento familiar, e muitos filhos chegaram já crescidos, depois de criados pelas avós."
+    },
+    "en": {
+      "text": "🇬🇧\nTo avoid frightening their employers, many Cabo Verdean women who went to work in Italy called themselves single and hid that they had children. The children stayed on the islands, mostly with their grandmother and sometimes an aunt. The women were live-in maids with just one day off a week. Back home, they were called \"the Italians\". Only a 1990 law opened family reunification, and many children arrived already grown up, raised by their grandmothers."
+    }
+  },
+  "question": {
+    "kea": "Bô ta kriadu pa bô avó inkuantu bô mãe tava na Itália? Kontá-nu y mandá fotografia!",
+    "pt": "Foste criado pela tua avó enquanto a tua mãe estava em Itália? Conta-nos e partilha fotografias!",
+    "en": "Were you raised by your grandmother while your mother was in Italy? Tell us and share photographs!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Diaspora",
+    "Italia"
+  ],
+  "facts": [
+    {
+      "claim": "Para não assustar os patrões, muitas mulheres cabo-verdianas em Itália diziam-se solteiras e escondiam que tinham filhos.",
+      "sources": [
+        "laurent-2015",
+        "bongianino-2012",
+        "lobo-2006"
+      ],
+      "notes": "Laurent 2015 (pp. 142-143): \"Le lavoratrici domestiche immigravano sole, preferendo dichiararsi nubili per non spaventare il datore di lavoro.\" Bongianino 2012 (pp. 262-266): \"fazendo com que muitas mulheres escondessem de seus patrões a existência de seus filhos.\" Lobo 2006 (pp. 103-106): \"Há relatos de que era necessário esconder destes o fato de ser mãe solteira, sob risco de perda de trabalho.\" Citações copiadas das páginas no plano (2026-11-24); não foi possível reabri-las nesta sessão (PDFs).",
+      "detail": true
+    },
+    {
+      "claim": "Os filhos ficavam em Cabo Verde, sobretudo com a avó materna e, na adolescência, muitas vezes com uma tia.",
+      "sources": [
+        "silva-2017",
+        "bongianino-2012",
+        "laurent-2015"
+      ],
+      "notes": "Silva 2017 (p. 382): \"the daughters who came for family reunification were brought up mostly by their maternal grandmothers\"; pp. 380-382 para as tias. Bongianino 2012 (p. 266) e Laurent 2015 (p. 143) segundo as notas do plano (2026-11-24).",
+      "detail": true
+    },
+    {
+      "claim": "Eram empregadas internas, com um só dia de folga por semana e sem horário fixo.",
+      "sources": [
+        "lobo-2006",
+        "laurent-2015"
+      ],
+      "notes": "Lobo 2006 (p. 106): \"só têm um dia de folga por semana, trabalhando aos sábados, domingos e feriados\". Laurent 2015 (p. 142): horários sem regra (nota do plano). O guião diz só 'um dia de folga por semana'.",
+      "detail": true
+    },
+    {
+      "claim": "Em Cabo Verde chamavam-lhes \"as italianas\".",
+      "sources": [
+        "laurent-2015",
+        "lobo-2006"
+      ],
+      "notes": "Laurent 2015 (p. 143): \"le 'italiane' come vengono ancora oggi chiamate a Capo Verde\". Lobo 2006 (p. 128), segundo a nota do plano.",
+      "detail": true
+    },
+    {
+      "claim": "A lei de 1990 abriu o reagrupamento familiar; até então, para entrar em Itália com 'chamada' para trabalho interno, os filhos menores tinham de ficar no arquipélago.",
+      "sources": [
+        "silva-2015",
+        "bongianino-2012"
+      ],
+      "notes": "Silva 2015 (resumo, aberto a 2026-12-04): \"In 1990, the introduction of a legislation setting forth the right to family reunification allowed many women to reunite with their husbands and children remained in their homeland.\" Bongianino 2012 (p. 262), segundo a nota do plano. O guião só diz que a lei de 1990 abriu o reagrupamento."
+    },
+    {
+      "claim": "Muitos filhos chegaram a Itália já crescidos, depois de criados pelas avós.",
+      "sources": [
+        "silva-2017",
+        "silva-2015"
+      ],
+      "notes": "Silva 2017 (p. 382): as filhas que chegaram por reagrupamento familiar foram criadas sobretudo pelas avós maternas. Silva 2015 (resumo): o reagrupamento de 1990 reuniu as mulheres com os filhos que ficaram na terra. As duas fontes são da mesma autora."
+    },
+    {
+      "claim": "A maioria vinha de São Nicolau e da Boa Vista, mas também de São Vicente e do Sal.",
+      "sources": [
+        "laurent-2015",
+        "lobo-2006"
+      ],
+      "notes": "Laurent 2015 (p. 142); Lobo 2006 (pp. 104-105), segundo as notas do plano. Só no texto do Facebook."
+    }
+  ],
+  "sources": [
+    {
+      "id": "laurent-2015",
+      "author": "Pierre-Joseph Laurent",
+      "title": "Fare famiglia a distanza. Itinerari migratori da Capo Verde verso gli Stati Uniti e l'Italia",
+      "publisher": "AM – Rivista della Società italiana di antropologia medica, 39-40",
+      "year": 2015,
+      "type": "académica",
+      "url": "https://www.amantropologiamedica.unipg.it/index.php/am/article/download/379/365",
+      "accessed": "2026-11-24",
+      "cite": "Laurent (2015)"
+    },
+    {
+      "id": "bongianino-2012",
+      "author": "Claudia Fioreti Bongianino",
+      "title": "Malas de sonhos e saudade: família e mobilidade entre cabo-verdianos na Itália",
+      "publisher": "MÉTIS: história & cultura, v. 11, n. 22, Universidade de Caxias do Sul",
+      "year": 2012,
+      "type": "académica",
+      "url": "https://sou.ucs.br/etc/revistas/index.php/metis/article/download/1519/1254/6868",
+      "accessed": "2026-11-24",
+      "cite": "Bongianino (2012)"
+    },
+    {
+      "id": "lobo-2006",
+      "author": "Andréa de Souza Lobo",
+      "title": "Tão longe, tão perto: organização familiar e emigração feminina na Ilha da Boa Vista",
+      "publisher": "Tese, Universidade de Brasília",
+      "year": 2006,
+      "type": "académica",
+      "url": "https://www.repositorio.unb.br/bitstream/10482/2968/1/2007_AndreadeSouzaLobo.PDF",
+      "accessed": "2026-11-24",
+      "cite": "Lobo (2006)"
+    },
+    {
+      "id": "silva-2017",
+      "author": "Clara Silva",
+      "title": "Donne capoverdiane immigrate in Italia / Cape Verdean immigrant women in Italy",
+      "publisher": "Pedagogia Oggi (Rivista SIPED), anno XV, n. 1, Pensa MultiMedia",
+      "year": 2017,
+      "type": "académica",
+      "url": "https://ojs.pensamultimedia.it/index.php/siped/article/download/1961/1858/7304",
+      "accessed": "2026-11-24",
+      "cite": "Silva (2017)"
+    },
+    {
+      "id": "silva-2015",
+      "author": "Clara Silva",
+      "title": "Immigrants from Cabo Verde in Italy: History and Paths of Socio-educative Integration",
+      "publisher": "Journal of Cape Verdean Studies, vol. 2, n.º 1, Bridgewater State University",
+      "year": 2015,
+      "type": "académica",
+      "url": "https://vc.bridgew.edu/jcvs/vol2/iss1/4",
+      "accessed": "2026-12-04",
+      "notes": "Só o resumo.",
+      "cite": "Silva (2015)"
+    }
+  ],
+  "images": [
+    {
+      "id": "trinita-1970",
+      "commons": "File:Scalinata di Trinità dei Monti, 1970 - Archivio Accademia delle Scienze Torino, Millon 66 28 353.jpg",
+      "kind": "period",
+      "depicts": "Escadaria da Trinità dei Monti, Roma, em 1970",
+      "place": "Roma, Itália",
+      "date": "1970",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "trinita-1970.jpg",
+        "author": "Henry A. Millon",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scalinata_di_Trinit%C3%A0_dei_Monti,_1970_-_Archivio_Accademia_delle_Scienze_Torino,_Millon_66_28_353.jpg",
+        "originalDate": "1970",
+        "fetchedAt": "2026-12-04",
+        "width": 3267,
+        "height": 3411
+      }
+    },
+    {
+      "id": "colonna-1970",
+      "commons": "File:Interno di Palazzo Colonna, 1970 - Archivio Accademia delle Scienze Torino, Millon 66 28 372.jpg",
+      "kind": "period",
+      "depicts": "Interior do Palazzo Colonna, Roma, em 1970 (como as casas ricas onde trabalhavam)",
+      "place": "Roma, Itália",
+      "date": "1970",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "colonna-1970.jpg",
+        "author": "Henry A. Millon",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interno_di_Palazzo_Colonna,_1970_-_Archivio_Accademia_delle_Scienze_Torino,_Millon_66_28_372.jpg",
+        "originalDate": "1970",
+        "fetchedAt": "2026-12-04",
+        "width": 4430,
+        "height": 3720
+      }
+    },
+    {
+      "id": "ribeira-brava",
+      "commons": "File:Plaza Ribeira Brava.JPG",
+      "kind": "modern",
+      "depicts": "Praça da Ribeira Brava, São Nicolau (foto atual)",
+      "place": "Ribeira Brava, São Nicolau",
+      "date": "2012",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "ribeira-brava.jpg",
+        "author": "Cuenqui",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_Ribeira_Brava.JPG",
+        "originalDate": "2012-11-15 07:17:22",
+        "fetchedAt": "2026-12-04",
+        "width": 2816,
+        "height": 2112
+      }
+    },
+    {
+      "id": "sal-rei",
+      "commons": "File:Sal Rei, Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Sal Rei, Boa Vista (foto atual)",
+      "place": "Sal Rei, Boa Vista",
+      "date": "2007",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "sal-rei.jpg",
+        "author": "Ingo Wölbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sal_Rei,_Cabo_Verde.jpg",
+        "originalDate": "2007-10-10",
+        "fetchedAt": "2026-12-04",
+        "width": 2592,
+        "height": 1944
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Pa traba na Itália, txeu mãe kabuverdiana tevi ki skonde ma es tinha fidju. Patron ka kria mpregada ku fidju, i pur isu txeu ta diklara-s solteira. Fidju ta fika na Kabu Verdi ku avó (sobretudu avó di parti di mãe) o ku tia. Mpregada interna, ku un dia di folga pa simana. Na tera, es ta txomadu \"italiana\". Só ku lei di 1990 txeu mãe konsegi traze fidju pa Itália, ma txeu fidju txiga dja grandi, kriadu pa avó. Bô kria ku bô avó pamodi bô mãe tava na Itália? O bô ê un di kes mãe? Kontá-nu y mandá fotografia, pa nu ka skeci kes storia.",
+    "pt": "Sabias que, para trabalhar em Itália, muitas mães cabo-verdianas tiveram de esconder que tinham filhos? Para não assustar os patrões, muitas diziam-se solteiras, e as que tinham filhos arriscavam perder o trabalho se se soubesse. Os filhos ficavam nas ilhas, sobretudo com a avó materna, às vezes com uma tia. Eram empregadas internas, com um dia de folga por semana. Na terra chamavam-lhes \"as italianas\". Só a lei de 1990 abriu o reagrupamento familiar, e muitas crianças chegaram já crescidas, depois de terem sido criadas pelas avós. Foste criado pela tua avó enquanto a tua mãe estava em Itália? Foste uma dessas mães? Conta-nos nos comentários e partilha fotografias.",
+    "invite": {
+      "kea": "Kem ki ta lembra? Kem ki trabadja la, kem ki fika, kem ki tem fotografia: partilhá na komentáriu!",
+      "pt": "Quem se lembra? Quem lá trabalhou, quem ficou, quem tem fotografias: partilhem nos comentários!"
+    },
+    "keaReviewed": true
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1565570895595913",
+      "kind": "reel",
+      "views": 21159,
+      "avgWatchTimeSec": 15.8,
+      "retention3s": 99.8,
+      "retention10s": 60,
+      "followersGained": 47,
+      "likes": 280,
+      "comments": 30,
+      "shares": 46
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18013306121783156",
+      "kind": "reel",
+      "views": 3131,
+      "reach": 2395,
+      "avgWatchTimeSec": 14.3,
+      "retention3s": 58.5,
+      "likes": 126,
+      "comments": 2,
+      "saves": 29,
+      "shares": 71,
+      "skipRate": 41.5
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "1565570895595913",
+      "permalink": "https://www.facebook.com/reel/1565570895595913/",
+      "publishedAt": "2026-12-11T15:00:29+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "18013306121783156",
+      "permalink": "https://www.instagram.com/reel/Dg0AFSFD72l/",
+      "publishedAt": "2026-12-11T15:01:05+0000"
+    }
+  ]
+}

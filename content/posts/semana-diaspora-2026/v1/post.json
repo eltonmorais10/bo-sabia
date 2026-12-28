@@ -1,0 +1,302 @@
+{
+  "slug": "semana-diaspora-2026",
+  "title": "Semana da Diáspora: 7 dias, 7 paragens (9 a 15 de novembro de 2026)",
+  "status": "draft",
+  "event": {
+    "date": "2026-11-08",
+    "place": "Cabo Verde e a diáspora"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] Há MAIS cabo-verdianos fora do que nas ilhas!",
+      "image": "ernestina-vela"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[amazed] Só UM em cada QUATRO vive em Cabo Verde!",
+        "image": "katendrecht-1948",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "UM",
+            "text": "1 em cada 4"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "[enthusiastic] Esta semana, SETE paragens: de Dakar a New Bedford!",
+        "image": "dakar-1929",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "route",
+            "at": "Dakar",
+            "route": "diaspora-2026",
+            "to": "buenos-aires",
+            "from": "praia"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta onde vive a tua família!"
+    }
+  },
+  "format": "short",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Tem MÁS kabuverdianu fora d'Kabu Verdi di ki na ilha! 🇨🇻\n\n🇨🇻\nGoverno ta stimá 1,5 milhãu d'kabuverdianu y desendent na diáspora, na más d'40 país, kuaze trez vez kes 500 mil ki ta vivê na ilha: só un en kada kuatu! INE sta fazê primer resenseamentu d'diáspora, té fin d'2026.\nEs semana, 7 dia, 7 parada: Dakar, São Tomé, Roma, Roterdão, Burela, New Bedford y un pergunta sobre Arjentina.",
+      "reviewed": false
+    },
+    "pt": {
+      "text": "🇵🇹\nO Governo estima 1,5 milhões de cabo-verdianos e descendentes na diáspora, em mais de 40 países, quase o triplo dos 500 mil que vivem nas ilhas: só um em cada quatro! O INE está a fazer o primeiro recenseamento da diáspora, até ao fim de 2026.\nEsta semana, 7 dias, 7 paragens: Dakar, São Tomé, Roma, Roterdão, Burela, New Bedford e uma pergunta sobre a Argentina."
+    },
+    "en": {
+      "text": "🇬🇧\nThe Government estimates 1.5 million Cape Verdeans and descendants in the diaspora, in more than 40 countries, almost three times the 500,000 living on the islands: only one in four! The first census of the diaspora is under way, due by the end of 2026.\nThis week, 7 days, 7 stops: Dakar, São Tomé, Rome, Rotterdam, Burela, New Bedford and a question about Argentina."
+    }
+  },
+  "theme": {
+    "name": "diaspora"
+  },
+  "question": {
+    "kea": "Bô tem família fora? Kem ki lembrá d'despedida na kais, kem ki tem fotografia? Kontá-nu na komentáriu.",
+    "pt": "Tens família fora? Quem se lembra das despedidas no cais, quem tem fotografias? Conta-nos nos comentários.",
+    "en": "Do you have family abroad? Who remembers the farewells on the quay, who keeps photographs? Tell us in the comments."
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Diaspora",
+    "SemanaDaDiaspora"
+  ],
+  "facts": [
+    {
+      "claim": "Vivem mais cabo-verdianos e descendentes fora de Cabo Verde do que no arquipélago.",
+      "sources": [
+        "un-geneva-2022",
+        "rtp-lusa-2025",
+        "forbes-lusa-2024-eua",
+        "nam-lusa-2025"
+      ],
+      "notes": "Versões (regra 17): a ONU (2022) regista o ministro Fernando Elísio Freire a dizer 'around one million Cabo Verdeans and descendants lived abroad, or almost twice the total resident population'; o Governo, via Lusa (2023–2025), diz 1,5 milhões e 'o triplo'. As duas concordam em 'mais fora do que dentro', que é o que o gancho diz. A frase do ministro na ONU só tem a própria ONU como fonte (versões EN e FR do mesmo resumo), por isso não entra no texto publicado."
+    },
+    {
+      "claim": "O Governo estima 1,5 milhões de cabo-verdianos e descendentes na diáspora (75%) e cerca de 500 mil residentes no arquipélago (25%): só um em cada quatro vive nas ilhas.",
+      "sources": [
+        "forbes-lusa-2024-santos",
+        "rtp-lusa-2025",
+        "observador-lusa-2025",
+        "forbes-lusa-2024-eua"
+      ],
+      "notes": "Jorge Santos, ministro das Comunidades e do Mar, citado pela Lusa (dez. 2024): 'apenas 500 mil (25%) dos cabo-verdianos residem nas ilhas de Cabo Verde', 'enquanto 1,5 milhões (75%) residem na sua imensa diáspora'. RTP/Lusa (jul. 2025): 'Estima-se que vivam fora do país 1,5 milhões de cabo-verdianos e descendentes, cerca do triplo da população residente no arquipélago, que ronda os 500 mil habitantes'. Observador/Lusa (out. 2025), primeiro-ministro: 'Nós somos mais de 500 mil (população residente no arquipélago)'.",
+      "detail": true
+    },
+    {
+      "claim": "A diáspora cabo-verdiana está espalhada por mais de 40 países.",
+      "sources": [
+        "forbes-lusa-2024-eua",
+        "observador-lusa-2025"
+      ],
+      "notes": "Forbes/Lusa (dez. 2024): 'espalhada por mais de 40 países, explicou o Instituto Nacional de Estatística (INE)'. Observador/Lusa (out. 2025), comunicado do congresso da diáspora: 'estimada em mais de 1,5 milhões de pessoas, espalhadas por mais de 42 países'.",
+      "detail": true
+    },
+    {
+      "claim": "O Instituto Nacional de Estatística está a fazer o primeiro recenseamento (mapeamento) da diáspora, país a país, com apoio do Banco Mundial, para produzir estatísticas oficiais, com prazo até ao fim de 2026.",
+      "sources": [
+        "dnoticias-lusa-2023",
+        "forbes-lusa-2024-protocolo",
+        "forbes-lusa-2024-eua"
+      ],
+      "notes": "DN Madeira/Lusa (mar. 2023): o mapeamento 'vai ser conduzido pelo Instituto Nacional de Estatística de Cabo Verde', 'vai acontecer até o final do ano de 2026', para 'dados estatísticos oficiais', começando 'pelos países com as maiores comunidades cabo-verdianas'. Forbes/Lusa (jan. 2024): 'o primeiro recenseamento da diáspora pelo INE', previsto 'até 2026', protocolo de 15 milhões de dólares com apoio do Banco Mundial e da OIM. Forbes/Lusa (dez. 2024): o INE 'pretende saber onde estão os cabo-verdianos que decidiram emigrar', quantos são e como vivem. O resultado ainda não saiu: não dizer que a diáspora 'foi contada'."
+    }
+  ],
+  "sources": [
+    {
+      "id": "un-geneva-2022",
+      "author": "Nações Unidas (UN Geneva)",
+      "title": "In Dialogue with Cabo Verde, Experts of the Committee on the Rights of Migrant Workers Ask About Residence Permits and about Investment by the Diaspora (meeting summary)",
+      "publisher": "UN Geneva",
+      "year": 2022,
+      "type": "institucional",
+      "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2022/04/dialogue-cabo-verde-experts-committee-rights-migrant-workers-ask",
+      "accessed": "2026-11-05",
+      "notes": "Intervenção do ministro Fernando Elísio Freire, chefe da delegação de Cabo Verde, 1 de abril de 2022.",
+      "cite": "UN Geneva (2022)"
+    },
+    {
+      "id": "rtp-lusa-2025",
+      "author": "Lusa",
+      "title": "Cabo Verde firme no cuidado e defesa dos direitos da diáspora",
+      "publisher": "RTP Notícias",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/mundo/cabo-verde-firme-no-cuidado-e-defesa-dos-direitos-da-diaspora_n1666978",
+      "accessed": "2026-11-05",
+      "notes": "Notícia dos 50 anos da independência (julho de 2025).",
+      "cite": "Lusa/RTP (2025)"
+    },
+    {
+      "id": "forbes-lusa-2024-eua",
+      "author": "Pedro Mbinza / Lusa",
+      "title": "Projecto de mapeamento da diáspora cabo-verdiana chega aos EUA",
+      "publisher": "Forbes África Lusófona",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://forbesafricalusofona.com/?p=117300",
+      "accessed": "2026-11-05",
+      "cite": "Lusa/Forbes África Lusófona (8-12-2024)"
+    },
+    {
+      "id": "forbes-lusa-2024-santos",
+      "author": "Forbes Staff / Lusa",
+      "title": "Ministro cabo-verdiano defende em São Tomé políticas para inclusão e valorização da diáspora",
+      "publisher": "Forbes África Lusófona",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://forbesafricalusofona.com/?p=118018",
+      "accessed": "2026-11-05",
+      "notes": "Jorge Santos, ministro das Comunidades e do Mar, numa conferência da ACAS-STP em São Tomé.",
+      "cite": "Lusa/Forbes África Lusófona (16-12-2024)"
+    },
+    {
+      "id": "forbes-lusa-2024-protocolo",
+      "author": "Forbes Staff / Lusa",
+      "title": "Cabo Verde lança projecto de mapeamento da diáspora",
+      "publisher": "Forbes África Lusófona",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://forbesafricalusofona.com/?p=87145",
+      "accessed": "2026-11-05",
+      "cite": "Lusa/Forbes África Lusófona (28-1-2024)"
+    },
+    {
+      "id": "dnoticias-lusa-2023",
+      "author": "Lusa",
+      "title": "Cabo Verde vai mapear e contar comunidade emigrada até 2026",
+      "publisher": "Diário de Notícias da Madeira",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://www.dnoticias.pt/2023/3/29/354141-cabo-verde-vai-mapear-e-contar-comunidade-emigrada-ate-2026/",
+      "accessed": "2026-11-05",
+      "cite": "Lusa/DN Madeira (29-3-2023)"
+    },
+    {
+      "id": "nam-lusa-2025",
+      "author": "Lusa",
+      "title": "Cabo Verde constitui equipa para acompanhar políticas migratórias dos EUA",
+      "publisher": "Notícias ao Minuto",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://www.noticiasaominuto.com/mundo/2717999/cabo-verde-constitui-equipa-para-acompanhar-politicas-migratorias-dos-eua",
+      "accessed": "2026-11-05",
+      "cite": "Lusa/Notícias ao Minuto (30-1-2025)"
+    },
+    {
+      "id": "observador-lusa-2025",
+      "author": "Lusa",
+      "title": "Primeiro-ministro de Cabo Verde diz que apuramento da seleção do país para o Mundial 2026 mostra força da diáspora",
+      "publisher": "Observador",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://observador.pt/2025/10/15/primeiro-ministro-de-cabo-verde-diz-que-apuramento-da-selecao-do-pais-para-o-mundial-2026-mostra-forca-da-diaspora/",
+      "accessed": "2026-11-05",
+      "cite": "Lusa/Observador (15-10-2025)"
+    }
+  ],
+  "images": [
+    {
+      "id": "ernestina-vela",
+      "commons": "File:Ernestina at sail in the New Bedford Harbor (1b653be7-155d-451f-67f2-2c246a7bc791).jpg",
+      "kind": "modern",
+      "depicts": "A Ernestina à vela no porto de New Bedford, o navio dos emigrantes cabo-verdianos (foto atual)",
+      "place": "New Bedford, Massachusetts",
+      "date": "2010",
+      "focus": {
+        "x": 50,
+        "y": 45
+      },
+      "credit": {
+        "file": "ernestina-vela.jpg",
+        "author": "NPS",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ernestina_at_sail_in_the_New_Bedford_Harbor_(1b653be7-155d-451f-67f2-2c246a7bc791).jpg",
+        "originalDate": "Taken on 16 July 2010",
+        "fetchedAt": "2026-11-05",
+        "width": 2160,
+        "height": 1440
+      }
+    },
+    {
+      "id": "katendrecht-1948",
+      "commons": "File:Rotterdam (Nederland) Op Katendrecht de Delistraat, SFA006008571.jpg",
+      "kind": "period",
+      "depicts": "A rua Delistraat em Katendrecht, o bairro do cais de Roterdão onde desembarcavam os marinheiros cabo-verdianos",
+      "place": "Katendrecht, Roterdão",
+      "date": "1948",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "katendrecht-1948.jpg",
+        "author": "Wiel van der Randen",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rotterdam_(Nederland)_Op_Katendrecht_de_Delistraat,_SFA006008571.jpg",
+        "originalDate": "1948-03-25",
+        "fetchedAt": "2026-11-05",
+        "width": 1712,
+        "height": 2448
+      }
+    },
+    {
+      "id": "dakar-1929",
+      "commons": "File:Le port de Dakar - btv1b10103360k.jpg",
+      "kind": "period",
+      "depicts": "O porto de Dakar",
+      "place": "Dakar, Senegal",
+      "creditAs": "BnF / Gallica",
+      "date": "1929",
+      "focus": {
+        "x": 50,
+        "y": 55
+      },
+      "credit": {
+        "file": "dakar-1929.jpg",
+        "author": "Bibliothèque nationale de France",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_port_de_Dakar_-_btv1b10103360k.jpg",
+        "originalDate": "1929",
+        "fetchedAt": "2026-11-05",
+        "width": 5603,
+        "height": 3980
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Tem MÁS kabuverdianu fora d'Kabu Verdi di ki na ilha!\nGoverno ta stimá 1,5 milhãu d'kabuverdianu y desendent spadjód pa más d'40 país, kuaze trez vez kes 500 mil ki ta vivê na arkipélago: só un en kada kuatu ta vivê na ilha. Y nunka ningén kontá-s direito: INE sta fazê primer resenseamentu d'diáspora, país pa país, té fin d'2026, pa sabê undê ki nos gent sta, kantu ki é y komo ki es ta vivê.\nPur isso, es semana nu ta bai viajá ku bzot: 7 dia, 7 parada d'diáspora. Dakar, diáspora más pert y ku más d'sem ano; São Tomé y kes kontratód d'rosa; Roma y kes mdjer ki bai trabadjá na kaza d'rikus na anos 60; Roterdão y se prasa ku nom en kriol; Burela, un vila d'peskador na Galiza undê un en kada dez pessoa tem raiz na Kabu Verdi; New Bedford y Ernestina; y un pergunta sobre Arjentina.",
+    "pt": "Há MAIS cabo-verdianos fora de Cabo Verde do que nas ilhas!\nO Governo estima que vivam fora do país 1,5 milhões de cabo-verdianos e descendentes, espalhados por mais de 40 países, cerca do triplo dos 500 mil que vivem no arquipélago: só um em cada quatro cabo-verdianos vive nas ilhas. E ainda ninguém os contou a sério: o Instituto Nacional de Estatística está a fazer o primeiro recenseamento da diáspora, país a país, até ao fim de 2026, para saber onde estão os cabo-verdianos que emigraram, quantos são e como vivem.\nPor isso, esta semana vamos viajar convosco: 7 dias, 7 paragens da diáspora. Dakar, a diáspora mais próxima, com mais de cem anos; São Tomé e os contratados das roças; Roma e as mulheres que foram trabalhar nas casas dos ricos nos anos 1960; Roterdão e a praça com nome em crioulo; Burela, a vila de pescadores da Galiza onde uma em cada dez pessoas tem raízes em Cabo Verde; New Bedford e a Ernestina; e uma pergunta sobre a Argentina.",
+    "invite": {
+      "kea": "Bô tem família fora? Na ki país? Kem ki emigrá, kem ki lembrá d'despedida na kais, kem ki tem karta o fotografia d'kes primer ano? Partilhá na komentáriu kes memória d'bo família, pa nu kontá es semana ku bzot.",
+      "pt": "Têm família fora? Em que país? Quem emigrou, quem se lembra das despedidas no cais, quem tem cartas ou fotografias dos primeiros anos? Partilhem nos comentários as memórias da vossa família, para contarmos esta semana convosco."
+    },
+    "keaReviewed": false
+  },
+  "framing": {
+    "kea": "Es emigrasãu nasê d'seka, d'fome y d'pobreza d'tempu kolonial.",
+    "pt": "Esta emigração nasceu das secas, da fome e da pobreza do tempo colonial.",
+    "en": "This emigration was born of the droughts, hunger and poverty of colonial times."
+  }
+}

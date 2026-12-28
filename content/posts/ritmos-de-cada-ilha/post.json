@@ -1,0 +1,927 @@
+{
+  "slug": "ritmos-de-cada-ilha",
+  "title": "Os ritmos de Cabo Verde: de que ilha vem cada um",
+  "status": "draft",
+  "event": {
+    "date": "2019",
+    "place": "Ilhas de Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Cabo Verde tem mas RITMU do que bô ta pensá, e quasi kada ilha tem sê! 🇨🇻\n\nMorna é kanson nasional. Koladera firmá na São Visent. Funaná ku batuku ta bem de Santiago, tabanka de Santiago ku Maio, kontradansa ku mazurka de Sontont ku São Nikolau.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "Morna: a canção nacional, Património da Humanidade desde 2019. Coladeira: São Vicente. Funaná e batuku: Santiago. Tabanka: Santiago e Maio. Contradança e mazurka: sobretudo Santo Antão e São Nicolau."
+    },
+    "en": {
+      "text": "Morna: the national song, World Heritage since 2019. Coladeira: São Vicente. Funaná and batuku: Santiago. Tabanka: Santiago and Maio. Contradança and mazurka: mostly Santo Antão and São Nicolau."
+    }
+  },
+  "question": {
+    "kea": "Kal é ritmu de bô ilha? Na bô família, kenha ki ta tokaba, kenha ki ta dansaba? Kontá-nu!",
+    "pt": "Qual é o ritmo da tua ilha? Na tua família, quem tocava, quem dançava? Conta-nos!",
+    "en": "What is your island's rhythm? In your family, who played, who danced? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "MusicaCaboVerdiana",
+    "SemanaDaMorna"
+  ],
+  "facts": [
+    {
+      "claim": "A morna é considerada a canção nacional / a música emblemática de Cabo Verde, e foi inscrita pela UNESCO em 2019 na Lista Representativa do Património Cultural Imaterial da Humanidade.",
+      "sources": [
+        "unesco-morna",
+        "ipc-morna",
+        "museu-morna",
+        "smithsonian-1995"
+      ],
+      "notes": "UNESCO: 'Inscribed in 2019 (14.COM) on the Representative List'. IPC: '11 de dezembro de 2019 [...] a Morna entrou para a Lista Representativa da UNESCO'. Museu Virtual: 'it is still considered, at least institutionally, the emblematic music of Cabo Verde'. Smithsonian (1995): 'The morna is regarded as the national form of song'. Regra do plano: o slide NÃO diz a ilha de origem (quiz de 2/12; as fontes dividem-se entre Boa Vista e Brava). Nenhuma das fontes abertas diz literalmente 'canta-se em todas as ilhas', por isso o slide diz 'canção nacional', não 'de todas as ilhas'.",
+      "presentLink": true
+    },
+    {
+      "claim": "O instrumento principal da morna é o violão; também se toca com violino e cavaquinho.",
+      "sources": [
+        "ipc-morna",
+        "unesco-morna",
+        "onu-news-2019"
+      ],
+      "notes": "IPC: 'é, contudo, o violão, o instrumento de excelência da morna'; lista também 'a viola, o cavaquinho, o violino, o piano'. UNESCO: 'mainly chordophones, including the guitar, violin'; cavaquinho no século XX; 'the guitar remains the favoured instrument'. ONU News: 'principalmente violão, violino e ukulele'. Os 'bordões' e as 'txoradinhas' (nas notas do plano) só aparecem no IPC: ficam de fora.",
+      "detail": true
+    },
+    {
+      "claim": "A coladeira nasceu entre os anos 1930 e 1950 e firmou-se na ilha de São Vicente (Mindelo); teve um segundo polo em Santiago.",
+      "sources": [
+        "expresso-2017-coladeira",
+        "museu-koladera",
+        "smithsonian-1995"
+      ],
+      "notes": "Expresso das Ilhas (2017): 'nascido nos anos 1930, consolidando-se nos anos de 1940 e 1950'; dois polos: São Vicente/Mindelo e Santiago (São Domingos e Praia). Museu Virtual: 'emerged between the 1930s and 1950s [...] established itself on the island of São Vicente'; cita Ano Nobo em Santiago. Smithsonian (1995): 'born in Cape Verde in the 1950s'. Regra 17: as datas variam (anos 1930 ou 1950), por isso o slide diz 'entre os anos 1930 e 1950' e menciona Santiago."
+    },
+    {
+      "claim": "Grandes nomes da coladeira de São Vicente: Ti Goy (Gregório Gonçalves), Frank Cavaquinho e Manuel d'Novas.",
+      "sources": [
+        "expresso-2017-coladeira",
+        "museu-koladera"
+      ],
+      "notes": "Expresso das Ilhas: 'São Vicente, Mindelo, com Gregório Gonçalves [Ti Goi] [...] Francisco Vicente Gomes [Frank Cavaquim] [...] e Manuel Jesus Lopes [Manuel d'Novas]'. Museu Virtual (Koladera): nomeia Frank Cavaquinho, Ti Goy e Manuel d'Novas. As grafias variam (Ti Goi/Ti Goy, Frank Cavaquim/Cavaquinho); usa-se a do Museu Virtual. Frank Cavaquinho e Manuel d'Novas nasceram em Santo Antão (Expresso; Museu Virtual para d'Novas): não se diz no slide.",
+      "detail": true
+    },
+    {
+      "claim": "As letras da coladeira são satíricas e de crítica do dia a dia.",
+      "sources": [
+        "expresso-2017-coladeira",
+        "museu-dnovas",
+        "smithsonian-1995"
+      ],
+      "notes": "Expresso das Ilhas: retrata 'o dia-a-dia das gentes do povo [...] de uma forma satírica e, por vezes, picante'. Museu Virtual (Manuel d'Novas): letras de 'an attentive observer of everyday life', com 'some social and political criticism' e expressões usadas 'with a special satirical sense, characteristic of mindelense vocabulary'. Smithsonian: 'Kaladera especially seems to lend itself to social commentary'."
+    },
+    {
+      "claim": "O funaná vem do interior da ilha de Santiago, onde foi criado por camponeses.",
+      "sources": [
+        "expresso-2024-funana",
+        "museu-funana",
+        "smithsonian-1995",
+        "rtp-lusa-2025"
+      ],
+      "notes": "Expresso das Ilhas (2024): 'géneros musicais tradicionais genuinamente do interior da ilha de Santiago'. Museu Virtual: 'Created by peasants on the island of Santiago'. Smithsonian: 'Once played only with the button accordion (gaita) and the iron bar (ferrinho) in the interior of Santiago'. Lusa/RTP (2025): 'quase circunscrita ao interior da ilha de Santiago até à independência'. A data de nascimento varia (Expresso: 'provavelmente, do final do século XIX e início do século XX'; IPC: 'nasceu nos anos 60 do século XX'): o slide não a diz."
+    },
+    {
+      "claim": "Os instrumentos do funaná são a gaita (acordeão diatónico) e o ferrinho (ferro), uma barra de metal.",
+      "sources": [
+        "ipc-funana",
+        "museu-funana",
+        "smithsonian-1995",
+        "rtp-lusa-2025"
+      ],
+      "notes": "IPC: 'Os seus instrumentos são a gaita e o ferrinho'. Museu Virtual: 'a diatonic button accordion, locally called a gaita', com 'a metal bar called the fero or ferinho'. Smithsonian: 'button accordion (gaita) and the iron bar (ferrinho)'. Lusa/RTP: 'o ferro e a gaita (concertina)'.",
+      "detail": true
+    },
+    {
+      "claim": "Desde abril de 2024 (Boletim Oficial de 9 de abril), o funaná é Património Cultural Imaterial de Cabo Verde.",
+      "sources": [
+        "expresso-2024-funana",
+        "rtp-lusa-2024-funana"
+      ],
+      "notes": "Expresso das Ilhas (10-4-2024): 'O género musical Funaná já é Património Cultural Imaterial Cabo-verdiano, de acordo o Boletim Oficial publicado esta terça-feira, 09'. Lusa/RTP (10-4-2024): 'foi classificado como Património Cultural Imaterial de Cabo Verde', por portaria do Ministério da Cultura e das Indústrias Criativas que 'entrou hoje em vigor'.",
+      "presentLink": true
+    },
+    {
+      "claim": "Nos anos 1970–80, o grupo Bulimundo (de Katchás) levou o funaná para a cidade, com instrumentos elétricos, e deu-lhe estatuto nacional.",
+      "sources": [
+        "ipc-funana",
+        "museu-funana",
+        "smithsonian-1995"
+      ],
+      "notes": "IPC: 'ganhou o estatuto nacional e internacional nos anos 70 e 80 com o grupo Bulimundu, regido pelo maestro Engº Carlos Alberto Martins (Katchás)'. Museu Virtual: Bulimundo, fundado em 1978, com instrumentos elétricos e som urbano. Smithsonian: 'funana became electrified after it was brought to the city, around the time of Cape Verdean independence'. Só no texto do Facebook."
+    },
+    {
+      "claim": "O batuku nasceu em Santiago e é tocado sobretudo por mulheres, que batucam num pano enrolado (hoje, muitas vezes, uma almofada de couro sintético).",
+      "sources": [
+        "museu-batuku",
+        "expresso-2021-batuco",
+        "smithsonian-1995"
+      ],
+      "notes": "Museu Virtual: 'beginning on the island of Santiago'; 'percussionist-vocalists, usually women'; 'Nowadays the instrument is a synthetic leather cushion, but in the past, it was a rolled-up cloth or simply the performer's legs'. Expresso das Ilhas (Lusa, 2021): o batuco nasceu em Santiago; 'as mulheres passaram a batucar em peças de tecido, que ainda se mantêm, juntamente com os tambores'; tradicionalmente feito por mulheres. Smithsonian (1995): 'apparently exist in Cape Verde only on Santiago'. O motivo do pano (proibição dos tambores no tempo colonial) fica para o post de 27/11.",
+      "detail": true
+    },
+    {
+      "claim": "No finaçon, cantam-se provérbios e máximas, muitas vezes improvisados.",
+      "sources": [
+        "museu-batuku",
+        "smithsonian-1995"
+      ],
+      "notes": "Museu Virtual: o finason é 'based on maxims and educational proverbs' e 'characterized by improvisation'. Smithsonian: 'the finaçon is a chain of proverbs or allegorical poetic images, sometimes improvised at the moment of performance. These improvisations can go on for hours.'"
+    },
+    {
+      "claim": "Nha Nácia Gomi (Maria Inácia Gomes Correia, 1925–2011) foi uma das grandes improvisadoras do finaçon, 'Rainha do Finason'.",
+      "sources": [
+        "expresso-2018-nacia",
+        "museu-batuku"
+      ],
+      "notes": "Expresso das Ilhas (2018): 'Coroada pelo povo Rainha di Finason, Nha Nácia Gomi (Maria Inácia Gomes Correia)'; nasceu a 18-7-1925 em Ribeira de Principal (hoje concelho de São Miguel) e morreu a 3-2-2011 na Praia. Museu Virtual: nomeia Nha Nácia Gomi entre as improvisadoras famosas do finason. As datas só têm uma fonte: só no Facebook, sem datas.",
+      "detail": true
+    },
+    {
+      "claim": "O 31 de julho é o Dia Nacional do Batuku, aprovado pela Assembleia Nacional em 2021.",
+      "sources": [
+        "expresso-2021-batuco",
+        "inforpress-2026-batuque"
+      ],
+      "notes": "Expresso das Ilhas (Lusa, 25-3-2021): 'vai passar a ser assinalado anualmente em 31 de Julho', aprovado por unanimidade no parlamento; coincide com o Dia da Mulher Africana. Inforpress (31-7-2026): 'a date unanimously established by the National Assembly in 2021'. Só no Facebook.",
+      "presentLink": true
+    },
+    {
+      "claim": "A tabanka é um cortejo com tambores, cornetas e búzios, à volta da festa de um santo, em Santiago e no Maio.",
+      "sources": [
+        "ipc-tabanca",
+        "smithsonian-1995",
+        "inforpress-2026-maio"
+      ],
+      "notes": "IPC: festividades em Santiago (interior e Praia) e 'Na cidade do Porto Inglês, ilha do Maio'; cortejo 'ao som do toque do tambor e das cornetas', com conchas de búzio; centradas no santo padroeiro (no Maio, 3 de maio, Santa Cruz). Smithsonian: 'The tabanka of Santiago and Maio Island is a dance procession accompanied by a suite of instruments composed of drums, horns, and conches'. Inforpress (16-4-2026): 'traditional Santa Cruz and Tabanka Festival' no Maio, com o 'door-to-door drum'."
+    },
+    {
+      "claim": "A tabanka é Património Cultural Imaterial Nacional desde 2019.",
+      "sources": [
+        "ipc-tabanca",
+        "expresso-2019-tabanca"
+      ],
+      "notes": "IPC: 'o Estado de Cabo Verde classificou a Manifestação da Tabanca como Património Cultural Imaterial Nacional, a 9 de Agosto de 2019'. Expresso das Ilhas (26-7-2019): decisão do Conselho de Ministros 'de elevar a tabanca e a língua cabo-verdiana a património cultural imaterial'. As datas diferem (decisão em julho, classificação a 9 de agosto): o slide diz só 2019.",
+      "presentLink": true
+    },
+    {
+      "claim": "A contradança e a mazurka são danças europeias que chegaram a Cabo Verde no século XIX.",
+      "sources": [
+        "museu-europeia",
+        "expresso-2013-mazurca",
+        "smithsonian-1995"
+      ],
+      "notes": "Museu Virtual: 'During the 19th century, European music (polka, mazurka, waltz, gallop, etc) and other expressions related to dance styles (cotillon, contradança, quadrilha) arrived in Cabo Verde'. Expresso das Ilhas (César Monteiro, 2013): a mazurca, 'dança nacional polaca', chegou na primeira metade do século XIX. Smithsonian: a kontradansa 'was introduced to Cape Verde by the French'."
+    },
+    {
+      "claim": "A contradança guarda-se sobretudo em Santo Antão e São Nicolau.",
+      "sources": [
+        "museu-europeia",
+        "smithsonian-1995"
+      ],
+      "notes": "Museu Virtual: 'Some of them remained regional practices, such as the contradança [...] on the islands of São Nicolau and Santo Antão'. Smithsonian (1995): 'kontradansa (contradança) instrumental tradition still preserved on S. Nicolau, Boa Vista, and especially on S. Antao'. A Boa Vista só aparece numa fonte (1995): o slide diz 'sobretudo'."
+    },
+    {
+      "claim": "A mazurka ainda se dança em quase todas as ilhas, com destaque para Santo Antão, São Nicolau e Fogo.",
+      "sources": [
+        "expresso-2013-mazurca",
+        "smithsonian-1995"
+      ],
+      "notes": "Expresso das Ilhas (2013): 'continua a ser dançado em quase todo o arquipélago com realce para as ilhas de Santo Antão, São Nicolau e ainda do Fogo'. Smithsonian: 'The mazurka [...] is still present in most of the islands of Cape Verde. Its Fogo variation is called rabolo' (o 'rabolo' só tem esta fonte: não entra)."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ipc-morna",
+      "author": "Instituto do Património Cultural",
+      "title": "Morna – Património Cultural Imaterial da Humanidade",
+      "publisher": "IPC",
+      "type": "institucional-cv",
+      "url": "https://ipc.cv/patromonio-imaterial/morna-patrimonio-cultural-imaterial-da-humanidade/",
+      "accessed": "2026-11-24",
+      "cite": "IPC (Morna)"
+    },
+    {
+      "id": "unesco-morna",
+      "author": "UNESCO",
+      "title": "Morna, musical practice of Cabo Verde",
+      "publisher": "UNESCO – Intangible Cultural Heritage",
+      "year": 2019,
+      "type": "institucional",
+      "url": "https://ich.unesco.org/en/RL/morna-musical-practice-of-cabo-verde-01469",
+      "accessed": "2026-11-24",
+      "cite": "UNESCO"
+    },
+    {
+      "id": "onu-news-2019",
+      "author": "ONU News",
+      "title": "Morna de Cabo Verde e Bumba-meu-boi do Brasil são Patrimônio Imaterial da Humanidade da Unesco",
+      "publisher": "ONU News",
+      "year": 2019,
+      "type": "institucional",
+      "url": "https://news.un.org/pt/story/2019/12/1697661",
+      "accessed": "2026-11-24",
+      "cite": "ONU News (2019)"
+    },
+    {
+      "id": "museu-morna",
+      "author": "Gláucia Nogueira",
+      "title": "Morna",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/morna/",
+      "accessed": "2026-11-24",
+      "cite": "Cabo Verde & a Música (Morna)"
+    },
+    {
+      "id": "smithsonian-1995",
+      "author": "Margarida Barnabé Brito Martins",
+      "title": "Cape Verdean Musical Traditions (Festival of American Folklife, programa de 1995)",
+      "publisher": "Smithsonian Institution, Center for Folklife Programs & Cultural Studies",
+      "year": 1995,
+      "type": "institucional",
+      "url": "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1995_09.pdf",
+      "pages": "2–4 do PDF",
+      "accessed": "2026-11-24",
+      "cite": "Brito Martins, Smithsonian (1995)"
+    },
+    {
+      "id": "expresso-2017-coladeira",
+      "author": "Expresso das Ilhas",
+      "title": "Esquina do Tempo: Rodiá currintim na ded",
+      "publisher": "Expresso das Ilhas (n.º 807)",
+      "year": 2017,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2017/05/24/esquina-do-tempo-rodia-currintim-na-ded/53287",
+      "accessed": "2026-11-24",
+      "cite": "Expresso das Ilhas (2017)"
+    },
+    {
+      "id": "museu-koladera",
+      "author": "Gláucia Nogueira, Graham Douglas",
+      "title": "Koladera",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/koladera/",
+      "accessed": "2026-11-24",
+      "cite": "Cabo Verde & a Música (Koladera)"
+    },
+    {
+      "id": "museu-dnovas",
+      "author": "Gláucia Nogueira",
+      "title": "Manuel d'Novas",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "year": 2023,
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/?p=3157",
+      "accessed": "2026-11-24",
+      "cite": "Cabo Verde & a Música (Manuel d'Novas)"
+    },
+    {
+      "id": "expresso-2024-funana",
+      "author": "Expresso das Ilhas",
+      "title": "Funaná classificado Património Cultural Imaterial Cabo-verdiano",
+      "publisher": "Expresso das Ilhas",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2024/04/10/funana-classificado-patrimonio-cultural-imaterial-cabo-verdiano/90843",
+      "accessed": "2026-11-24",
+      "cite": "Expresso das Ilhas (2024)"
+    },
+    {
+      "id": "rtp-lusa-2024-funana",
+      "author": "Lusa",
+      "title": "Género musical funaná classificado como Património Cultural Imaterial de Cabo Verde",
+      "publisher": "RTP Notícias",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/cultura/genero-musical-funana-classificado-como-patrimonio-cultural-imaterial-de-cabo-verde_n1563319",
+      "accessed": "2026-11-24",
+      "notes": "Publicado a 10-4-2024 (data nos metadados da página).",
+      "cite": "Lusa/RTP (2024)"
+    },
+    {
+      "id": "ipc-funana",
+      "author": "Instituto do Património Cultural",
+      "title": "Funaná",
+      "publisher": "IPC",
+      "type": "institucional-cv",
+      "url": "https://ipc.cv/patromonio-imaterial/funana/",
+      "accessed": "2026-11-24",
+      "cite": "IPC (Funaná)"
+    },
+    {
+      "id": "museu-funana",
+      "author": "Gláucia Nogueira, Graham Douglas",
+      "title": "Funaná",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "year": 2023,
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/funana/",
+      "accessed": "2026-11-24",
+      "cite": "Cabo Verde & a Música (Funaná)"
+    },
+    {
+      "id": "rtp-lusa-2025",
+      "author": "Lusa",
+      "title": "Em Santiago, o funaná era ato de insubmissão quotidiano contra o regime colonial",
+      "publisher": "RTP Notícias",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/cultura/em-santiago-o-funana-era-ato-de-insubmissao-quotidiano-contra-o-regime-colonial_n1665780",
+      "accessed": "2026-11-24",
+      "cite": "Lusa/RTP (2025)"
+    },
+    {
+      "id": "museu-batuku",
+      "author": "Gláucia Nogueira, Graham Douglas",
+      "title": "Batuku and Finason",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/batuku-finason/",
+      "accessed": "2026-11-24",
+      "cite": "Cabo Verde & a Música (Batuku)"
+    },
+    {
+      "id": "expresso-2021-batuco",
+      "author": "Lusa",
+      "title": "31 de Julho instituído como dia nacional do Batuco",
+      "publisher": "Expresso das Ilhas",
+      "year": 2021,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2021/03/25/31-de-julho-instituido-como-dia-nacional-do-batuco/74021",
+      "accessed": "2026-11-24",
+      "cite": "Lusa/Expresso das Ilhas (2021)"
+    },
+    {
+      "id": "inforpress-2026-batuque",
+      "author": "Inforpress",
+      "title": "National Batuque Day: Historian calls for greater recognition of female batuque drummers and batuque performers",
+      "publisher": "Inforpress",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://inforpress.cv/en/national-batuque-day-historian-calls-for-greater-recognition-of-female-batuque-drummers-and-batuque-performers",
+      "accessed": "2026-11-24",
+      "cite": "Inforpress (2026)"
+    },
+    {
+      "id": "expresso-2018-nacia",
+      "author": "Chissana Magalhães",
+      "title": "Rainha do Finason faria 93 anos a 18 de Julho",
+      "publisher": "Expresso das Ilhas",
+      "year": 2018,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/aFPS",
+      "accessed": "2026-11-24",
+      "cite": "Expresso das Ilhas (2018)"
+    },
+    {
+      "id": "ipc-tabanca",
+      "author": "Instituto do Património Cultural",
+      "title": "Tabanca",
+      "publisher": "IPC",
+      "type": "institucional-cv",
+      "url": "https://ipc.cv/patromonio-imaterial/tabanca/",
+      "accessed": "2026-11-24",
+      "cite": "IPC (Tabanca)"
+    },
+    {
+      "id": "expresso-2019-tabanca",
+      "author": "André Amaral",
+      "title": "Tabanca e Língua Cabo-verdiana elevadas a património cultural imaterial",
+      "publisher": "Expresso das Ilhas",
+      "year": 2019,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2019/07/26/tabanca-e-lingua-cabo-verdiana-elevadas-a-patrimonio-cultural-imaterial/64948",
+      "accessed": "2026-11-24",
+      "cite": "Expresso das Ilhas (2019)"
+    },
+    {
+      "id": "inforpress-2026-maio",
+      "author": "Inforpress",
+      "title": "Maio: Santa Cruz and Tabanka Festival continues with cultural programme",
+      "publisher": "Inforpress",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://inforpress.cv/en/maio-santa-cruz-and-tabanka-festival-continues-with-cultural-programme",
+      "accessed": "2026-11-24",
+      "cite": "Inforpress (2026, Maio)"
+    },
+    {
+      "id": "museu-europeia",
+      "author": "Gláucia Nogueira, Graham Douglas",
+      "title": "Creolized European Music",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "year": 2023,
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/creolized-european-music/",
+      "accessed": "2026-11-24",
+      "cite": "Cabo Verde & a Música (Música europeia)"
+    },
+    {
+      "id": "expresso-2013-mazurca",
+      "author": "César Monteiro",
+      "title": "Na rota dinâmica do sincretismo: a mazurca, género musical cabo-verdiano (opinião)",
+      "publisher": "Expresso das Ilhas",
+      "year": 2013,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/opiniao/2013/11/09/na-rota-dinamica-do-sincretismo-a-mazurca-genero-musical-cabo-verdiano/40610",
+      "accessed": "2026-11-24",
+      "cite": "César Monteiro, Expresso das Ilhas (2013)"
+    }
+  ],
+  "images": [
+    {
+      "id": "batuque-cidade-velha",
+      "commons": "File:JRD - Cidade Velha, Ilha de S. Thiago, Cabo Verde – Um grupo de indígenas (depois d'um batuque).jpg",
+      "kind": "period",
+      "depicts": "Grupo de pessoas na Cidade Velha, Santiago, depois de um batuque (bilhete-postal)",
+      "place": "Cidade Velha, Santiago",
+      "date": "início do século XX",
+      "crop": {
+        "x": 3,
+        "y": 2,
+        "w": 74,
+        "h": 89
+      },
+      "creditAs": "Bilhete-postal antigo (autor desconhecido)",
+      "credit": {
+        "file": "batuque-cidade-velha.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_Cidade_Velha,_Ilha_de_S._Thiago,_Cabo_Verde_%E2%80%93_Um_grupo_de_ind%C3%ADgenas_(depois_d%27um_batuque).jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-11-24",
+        "width": 710,
+        "height": 561
+      }
+    },
+    {
+      "id": "grupo-musica",
+      "commons": "File:Morna group.jpg",
+      "kind": "modern",
+      "depicts": "Grupo de música cabo-verdiano a tocar",
+      "place": "Cabo Verde",
+      "date": "2005",
+      "creditAs": "Henryk Kotowski",
+      "credit": {
+        "file": "grupo-musica.jpg",
+        "author": "Original uploader was Kotoviski at sv.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morna_group.jpg",
+        "originalDate": "22 December 2005 (original upload date)",
+        "fetchedAt": "2026-11-24",
+        "width": 1000,
+        "height": 665
+      }
+    },
+    {
+      "id": "cesaria-2008",
+      "commons": "File:Cesária Évora (2457851527).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora em concerto (Virada Cultural, São Paulo)",
+      "place": "São Paulo, Brasil",
+      "date": "2008",
+      "focus": {
+        "x": 50,
+        "y": 25
+      },
+      "creditAs": "Silvio Tanaka",
+      "credit": {
+        "file": "cesaria-2008.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2457851527).jpg",
+        "originalDate": "2008-04-26 19:37",
+        "fetchedAt": "2026-11-24",
+        "width": 2592,
+        "height": 3872
+      }
+    },
+    {
+      "id": "festa-sao-vicente",
+      "commons": "File:LG&CD - CaboVerde Festa Povo.jpg",
+      "kind": "period",
+      "depicts": "Festa popular em São Vicente, fotografada por um soldado expedicionário",
+      "place": "São Vicente",
+      "date": "1941–1943",
+      "creditAs": "Luís Henriques",
+      "credit": {
+        "file": "festa-sao-vicente.jpg",
+        "author": "Luís Henriques",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LG%26CD_-_CaboVerde_Festa_Povo.jpg",
+        "originalDate": "between 1941 and 1943",
+        "fetchedAt": "2026-11-24",
+        "width": 990,
+        "height": 615
+      }
+    },
+    {
+      "id": "gaita",
+      "commons": "File:Iduino 01.JPG",
+      "kind": "portrait",
+      "depicts": "Iduino, dos Ferro Gaita, a tocar a gaita do funaná (festival de Rudolstadt, Alemanha)",
+      "place": "Rudolstadt, Alemanha",
+      "date": "2015",
+      "focus": {
+        "x": 60,
+        "y": 45
+      },
+      "creditAs": "Schorle",
+      "credit": {
+        "file": "gaita.jpg",
+        "author": "Schorle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iduino_01.JPG",
+        "originalDate": "2015-07-03 14:06:59",
+        "fetchedAt": "2026-11-24",
+        "width": 5184,
+        "height": 3456
+      }
+    },
+    {
+      "id": "batukaderas",
+      "commons": "File:Batukaderas deltacultura.jpg",
+      "kind": "modern",
+      "depicts": "Batucadeiras do grupo Delta Cultura numa atuação em Santiago",
+      "place": "Santiago",
+      "date": "2008",
+      "creditAs": "Jennifer Jane Smith",
+      "credit": {
+        "file": "batukaderas.jpg",
+        "author": "Jennifer Jane Smith - http://www.jennifer-jane-smith.com/",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batukaderas_deltacultura.jpg",
+        "originalDate": "2008-02-17",
+        "fetchedAt": "2026-11-24",
+        "width": 900,
+        "height": 600
+      }
+    },
+    {
+      "id": "tabanka",
+      "commons": "File:T10- Tabanka a musical genre of Cape Verdean music.png",
+      "kind": "modern",
+      "depicts": "Tocadores de tambor num cortejo de tabanka",
+      "place": "Santiago (provavelmente Praia; o Commons não indica)",
+      "date": "2025",
+      "creditAs": "GederMedia",
+      "credit": {
+        "file": "tabanka.png",
+        "author": "GederMedia",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:T10-_Tabanka_a_musical_genre_of_Cape_Verdean_music.png",
+        "originalDate": "2025-12-08",
+        "fetchedAt": "2026-11-24",
+        "width": 1000,
+        "height": 1000
+      }
+    },
+    {
+      "id": "terreiro-santo-antao",
+      "commons": "File:JRD - “Terreiro” - Vila da Ra. Grande – Sto. Antão, Cabo Verde.jpg",
+      "kind": "period",
+      "depicts": "O 'Terreiro' da vila da Ribeira Grande, Santo Antão (bilhete-postal)",
+      "place": "Ribeira Grande, Santo Antão",
+      "date": "início do século XX",
+      "creditAs": "Bilhete-postal antigo (autor desconhecido)",
+      "credit": {
+        "file": "terreiro-santo-antao.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_%E2%80%9CTerreiro%E2%80%9D_-_Vila_da_Ra._Grande_%E2%80%93_Sto._Ant%C3%A3o,_Cabo_Verde.jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-11-24",
+        "width": 778,
+        "height": 543
+      },
+      "crop": {
+        "x": 2,
+        "y": 3,
+        "w": 81,
+        "h": 89
+      }
+    },
+    {
+      "id": "instrumentos-praia",
+      "commons": "File:V SDC10206.JPG",
+      "kind": "modern",
+      "depicts": "Instrumentos antigos no Museu Etnográfico da Praia: violas, cavaquinhos e uma cimboa",
+      "place": "Praia, Santiago",
+      "date": "2008",
+      "creditAs": "Xandu",
+      "credit": {
+        "file": "instrumentos-praia.jpg",
+        "author": "Xandu",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:V_SDC10206.JPG",
+        "originalDate": "2008-09-05",
+        "fetchedAt": "2026-11-24",
+        "width": 3264,
+        "height": 2448
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia ma Cabo Verde tem mas ritmu do que bô ta pensá, e quasi kada ilha tem sê? Morna é kanson nasional, ku violão, violino e kavakinh, e dsde 2019 el é Património de Umanidade. Koladera nasê entre anos 1930 e 1950 e firmá na São Visent, ku Ti Goy, Frank Kavakinh e Manel d'Novas, ku letra satírika de dia-a-dia; Santiago tambê fazê-l sê. Funaná é de interior de Santiago, de kampones, ku gaita e ferrinh; na anos 70 e 80 Bulimundo levá-l pa sidade, e dsde 2024 el é Património Kultural Imaterial de Cabo Verde. Batuku tambê nasê na Santiago e é de mudjer, ki ta batuká na un pano; na finason es ta improvizá provérbiu, e Nha Nácia Gomi fká Rainha do Finason. 31 de julho é Dia Nasional de Batuku. Tabanka ta sai na rua na Santiago e na Maio, ku tambor, korneta e búziu, na festa de sant; el é Património nasional dsde 2019. E kontradansa ku mazurka bem de Europa na sékulu XIX: kontradansa ta guardá sobretud na Sontont e na São Nikolau, mazurka ta dansá na quasi tud ilha. E morna, de kal ilha el bem? Ês ta fká pa quiz de Simana de Morna! Guardá ês post!",
+    "pt": "Sabias que Cabo Verde tem mais ritmos do que se pensa, e que quase cada ilha tem o seu? A morna é a canção nacional, com o violão como rei, o violino e o cavaquinho, e desde 2019 é Património Cultural Imaterial da Humanidade. A coladeira nasceu entre os anos 1930 e 1950 e firmou-se em São Vicente, com Ti Goy, Frank Cavaquinho e Manuel d'Novas e letras satíricas sobre o dia a dia; Santiago também a fez sua. O funaná é do interior de Santiago, criado por camponeses, com a gaita (um acordeão) e o ferrinho; nos anos 1970–80, os Bulimundo de Katchás levaram-no à cidade, e desde 2024 é Património Cultural Imaterial de Cabo Verde. O batuku também nasceu em Santiago e é das mulheres, que batucam num pano enrolado (hoje, muitas vezes, uma almofada); no finaçon improvisam-se provérbios, e Nha Nácia Gomi ficou como a 'Rainha do Finason'. O 31 de julho é o Dia Nacional do Batuku. A tabanka sai à rua em Santiago e no Maio, com tambores, cornetas e búzios, na festa do santo, e é Património nacional desde 2019. E a contradança e a mazurka vieram da Europa no século XIX: a contradança guarda-se sobretudo em Santo Antão e São Nicolau, e a mazurka dança-se em quase todas as ilhas, com destaque para Santo Antão, São Nicolau e Fogo. E a morna, de que ilha veio? Fica para o quiz da Semana da Morna! Guarda este post!",
+    "invite": {
+      "kea": "Kal é ritmu de bô ilha? Na bô família, kenha ki ta tokaba, kenha ki ta dansaba, kenha ki tem disku o fotografia antigu? Kontá-nu na komentáriu!",
+      "pt": "Qual é o ritmo da tua ilha? Na tua família, quem tocava, quem dançava, quem guarda discos ou fotografias antigas? Conta-nos nos comentários!"
+    },
+    "keaReviewed": true
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123287113510288",
+      "kind": "carousel",
+      "views": 281,
+      "reach": 193,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18661522996017623",
+      "kind": "carousel",
+      "views": 718,
+      "reach": 326,
+      "followersGained": 0,
+      "likes": 33,
+      "comments": 0,
+      "saves": 9,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123287113510288",
+      "kind": "carousel",
+      "views": 344,
+      "reach": 226,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18661522996017623",
+      "kind": "carousel",
+      "views": 787,
+      "reach": 362,
+      "followersGained": 0,
+      "likes": 38,
+      "comments": 0,
+      "saves": 10,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123287113510288",
+      "kind": "carousel",
+      "views": 353,
+      "reach": 230,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18661522996017623",
+      "kind": "carousel",
+      "views": 803,
+      "reach": 373,
+      "followersGained": 0,
+      "likes": 38,
+      "comments": 0,
+      "saves": 10,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123287113510288",
+      "kind": "carousel",
+      "views": 354,
+      "reach": 231,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18661522996017623",
+      "kind": "carousel",
+      "views": 810,
+      "reach": 379,
+      "followersGained": 0,
+      "likes": 39,
+      "comments": 0,
+      "saves": 10,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123287113510288",
+      "kind": "carousel",
+      "views": 359,
+      "reach": 234,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18661522996017623",
+      "kind": "carousel",
+      "views": 818,
+      "reach": 383,
+      "followersGained": 0,
+      "likes": 40,
+      "comments": 0,
+      "saves": 10,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123287113510288",
+      "kind": "carousel",
+      "views": 366,
+      "reach": 241,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18661522996017623",
+      "kind": "carousel",
+      "views": 825,
+      "reach": 389,
+      "followersGained": 0,
+      "likes": 41,
+      "comments": 0,
+      "saves": 10,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123287113510288",
+      "kind": "carousel",
+      "views": 368,
+      "reach": 242,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18661522996017623",
+      "kind": "carousel",
+      "views": 828,
+      "reach": 392,
+      "followersGained": 0,
+      "likes": 41,
+      "comments": 0,
+      "saves": 10,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123287113510288",
+      "kind": "carousel",
+      "views": 373,
+      "reach": 246,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18661522996017623",
+      "kind": "carousel",
+      "views": 836,
+      "reach": 397,
+      "followersGained": 0,
+      "likes": 42,
+      "comments": 0,
+      "saves": 10,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123287113510288",
+      "kind": "carousel",
+      "views": 378,
+      "reach": 248,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18661522996017623",
+      "kind": "carousel",
+      "views": 836,
+      "reach": 398,
+      "followersGained": 0,
+      "likes": 42,
+      "comments": 0,
+      "saves": 10,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122123287113510288",
+      "kind": "carousel",
+      "views": 398,
+      "reach": 262,
+      "likes": 2,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18661522996017623",
+      "kind": "carousel",
+      "views": 850,
+      "reach": 429,
+      "followersGained": 0,
+      "likes": 43,
+      "comments": 0,
+      "saves": 14,
+      "shares": 9
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122123287113510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122123287113510288",
+      "publishedAt": "2026-11-28T21:00:04+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18661522996017623",
+      "permalink": "https://www.instagram.com/p/DgTK5rTje5a/",
+      "publishedAt": "2026-11-28T21:00:08+0000"
+    }
+  ]
+}

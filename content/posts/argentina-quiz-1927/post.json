@@ -1,0 +1,891 @@
+{
+  "slug": "argentina-quiz-1927",
+  "title": "Quiz: em que país da América do Sul os cabo-verdianos entraram como 'portugueses'?",
+  "status": "draft",
+  "event": {
+    "date": "1927",
+    "place": "Ensenada e Dock Sud, Argentina"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Quiz! En ki país d'Amérika d'Sul kabuverdianu entrá durante dékada na registu komo PORTUGUÊS? 🇨🇻\n\n🇨🇻\nA) Brazil · B) Argentina · C) Uruguai. Pasá pa bô odja resposta! Komo Kabu Verdi era kolónia, es entrá ku nasionalidade portuguesa, y komunidade fiká kuaze invizível na registu. Oxe ta kontá-se uns 30 mil desendent.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nQuiz! Em que país da América do Sul os cabo-verdianos entraram, durante décadas, nos registos como PORTUGUESES? A) Brasil · B) Argentina · C) Uruguai. Passa os slides para ver a resposta! Como Cabo Verde era colónia, entraram com nacionalidade portuguesa, e a comunidade ficou quase invisível nos registos. Hoje contam-se cerca de 30 mil descendentes."
+    },
+    "en": {
+      "text": "🇬🇧\nQuiz! In which South American country were Cape Verdeans recorded for decades as PORTUGUESE? A) Brazil · B) Argentina · C) Uruguay. Swipe for the answer! As Cabo Verde was a colony, they entered with Portuguese nationality, and the community stayed almost invisible in the records. Today there are an estimated 30,000 descendants."
+    }
+  },
+  "theme": {
+    "name": "diaspora"
+  },
+  "question": {
+    "kea": "Kal ê bo resposta? Bô tem família na Argentina? Kem ki embarká, kem ki lembrá, kem ki tem fotografia? Partilhá!",
+    "pt": "Qual é a tua resposta? Tens família na Argentina? Quem embarcou, quem se lembra, quem tem fotografias? Partilha!",
+    "en": "What's your answer? Do you have family in Argentina? Who sailed, who remembers, who has photos? Share!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Quiz",
+    "SemanaDaDiaspora"
+  ],
+  "facts": [
+    {
+      "claim": "Os cabo-verdianos entraram na Argentina com documentação ou nacionalidade portuguesa, porque Cabo Verde era colónia de Portugal, e por isso ficaram registados como portugueses.",
+      "sources": [
+        "canal26-2026-06",
+        "losandes-2026",
+        "izquierdadiario-2026",
+        "ellitoral-2026",
+        "canal26-2026-07"
+      ],
+      "notes": "Canal 26 (29-6-2026): 'Muchos de esos inmigrantes llegaron con documentación portuguesa, ya que Cabo Verde todavía era colonia de Portugal', 'no siempre aparecían como caboverdianos, sino como portugueses'. Los Andes (16-6-2026): 'Todos ingresaron al país con nacionalidad portuguesa debido a que Cabo Verde permanecía bajo dominio colonial'. La Izquierda Diario (28-6-2026): 'quienes llegaban eran identificados legalmente como portugueses o, directamente, carecían de documentación'. El Litoral (3-7-2026): 'Hasta la década de 1960 ingresaban con pasaporte portugués y, por lo tanto, eran registrados oficialmente bajo esa nacionalidad'. Canal 26 (3-7-2026): 'llegaron al país con documentación portuguesa, lo que dificultó su registro específico'. 'Até à década de 1960' só no El Litoral: o post diz 'durante décadas'."
+    },
+    {
+      "claim": "Durante décadas a comunidade cabo-verdiana da Argentina ficou invisível (invisibilizada) nos registos e na sociedade.",
+      "sources": [
+        "izquierdadiario-2026",
+        "canal26-2026-07",
+        "canal26-2026-06"
+      ],
+      "notes": "La Izquierda Diario, citando a antropóloga Marta Maffia: 'Durante décadas, la comunidad caboverdeana fue invisibilizada tanto desde afuera como desde adentro de la colectividad'. Canal 26 (3-7-2026): a documentação portuguesa 'dificultó su registro específico'. Canal 26 (29-6-2026): 'no siempre aparecían como caboverdianos, sino como portugueses'."
+    },
+    {
+      "claim": "Os primeiros cabo-verdianos chegaram à Argentina no fim do século XIX; a emigração ganhou força nas primeiras décadas do século XX.",
+      "sources": [
+        "canal26-2026-06",
+        "lanacion-2026",
+        "defonline-2026",
+        "continent-2024",
+        "losandes-2026"
+      ],
+      "notes": "Canal 26 (29-6-2026): 'hacia fines del siglo XIX y tomó mayor fuerza durante las primeras décadas del siglo XX', com picos em 1910–1920, 1927–1938 e depois de 1946. La Nación (15-6-2026): 'Los caboverdianos comenzaron a llegar a la Argentina hacia fines del siglo XIX, empujados por la miseria, las sequías y el hambre en las islas'. DEF (3-7-2026): 'La llegada de caboverdianos al país comenzó hacia fines del siglo XIX'. The Continent (18-10-2024): 'Cabo Verdeans first arrived in Argentina in the late 19th century to work in the whaling fleets'. Los Andes: 'se remonta a finales del siglo XIX'. Versões (regra 17): a Izquierda Diario diz 'a principios de los años '20 llegan los primeros contingentes'; o post diz 'os primeiros no fim do século XIX' e 'ganhou força no século XX'. As frotas baleeiras só no The Continent: fora."
+    },
+    {
+      "claim": "Fixaram-se nos portos argentinos: Ensenada, Dock Sud, Bahía Blanca e Mar del Plata.",
+      "sources": [
+        "lanacion-2026",
+        "canal26-2026-06",
+        "defonline-2026",
+        "ellitoral-2026"
+      ],
+      "notes": "La Nación: 'Muchos encontraron refugio en los puertos argentinos: Bahía Blanca, Mar del Plata, Ensenada y Dock Sud'. Canal 26 (29-6-2026): 'Dock Sud, La Boca, Ensenada, Berisso, Mar del Plata, Bahía Blanca, Rosario y San Nicolás'. DEF: 'se instalaron cerca de los puertos' (Dock Sud, Ensenada, Berisso, Bahía Blanca, Mar del Plata, Rosario, La Boca). El Litoral: 'Ensenada, Dock Sud y Mar del Plata se transformaron en los principales centros de asentamiento'."
+    },
+    {
+      "claim": "Trabalharam sobretudo no mar e nos portos: Marinha Mercante, estaleiros e indústria marítima.",
+      "sources": [
+        "canal26-2026-06",
+        "defonline-2026",
+        "izquierdadiario-2026",
+        "lanacion-2026"
+      ],
+      "notes": "Canal 26 (29-6-2026): a maioria com experiência como 'marineros, pescadores, tripulantes o trabajadores vinculados al mundo marítimo'; 'en los astilleros, en la Marina Mercante'. DEF: 'Buena parte de sus trabajadores se desempeñó en la Marina Mercante, la Flota de Mar'. La Izquierda Diario: 'el puerto, los astilleros, la marina mercante y la destilería de YPF fueron su principal fuente laboral'. La Nación: 'Acá se conseguía trabajo, sobre todo en la industria marítima', 'Durante décadas, los caboverdianos trabajaron embarcados'. A lista 'marinheiros, mecânicos, cozinheiros e estivadores' e as 'frotas do Estado' só no The Continent: fora."
+    },
+    {
+      "claim": "A associação cabo-verdiana de Ensenada foi fundada em 1927.",
+      "sources": [
+        "canal26-2026-06",
+        "lanacion-2026",
+        "izquierdadiario-2026",
+        "canal26-2026-07"
+      ],
+      "notes": "Canal 26 (29-6-2026): 'La Asociación Caboverdeana de Ensenada, fundada en 1927'. La Nación: 'Asociación Cultural y Deportiva Caboverdiana de Ensenada', fundada em 1927. La Izquierda Diario: 'la Sociedad Caboverdeana de Ayuda Mutua, fundada en Ensenada en 1927'. Canal 26 (3-7-2026): 'fue fundada el 13 de septiembre de 1927'. O nome varia entre as fontes: o post diz só 'a associação cabo-verdiana de Ensenada'. O dia (13 de setembro) só numa fonte: fora.",
+      "detail": true
+    },
+    {
+      "claim": "Em Dock Sud, a Sociedad de Socorros Mutuos Unión Caboverdeana foi fundada a 13 de agosto de 1932.",
+      "sources": [
+        "lanacion-2026",
+        "losandes-2026",
+        "izquierdadiario-2026",
+        "canal26-2026-07"
+      ],
+      "notes": "La Nación, Javier Andrigo, presidente: 'La nuestra fue fundada el 13 de agosto de 1932'. Los Andes: 'fundada el 13 de agosto de 1932'. La Izquierda Diario: 'la Sociedad Unión Caboverdeana de Socorros Mutuos de 1932 en Dock Sud'. Canal 26 (3-7-2026): 'la Sociedad de Socorros Mutuos Unión Caboverdeana nació en 1932'. O plano falava num '1933' do Canal 26 (29-6-2026): nessa página, 1933 é a data de 'La Cabo Verde', de Avellaneda, outra entidade; por isso o post diz só 1932.",
+      "detail": true
+    },
+    {
+      "claim": "Hoje estimam-se cerca de 30 mil descendentes de cabo-verdianos na Argentina.",
+      "sources": [
+        "continent-2024",
+        "izquierdadiario-2026",
+        "ellitoral-2026"
+      ],
+      "notes": "The Continent: 'They have an estimated 30,000 descendants today'. La Izquierda Diario: 'aproximadamente 30.000 habitantes de este país en Argentina'. El Litoral: 'hoy se estima que viven en Argentina alrededor de 30.000 descendientes'. Os 8 a 12 mil chegados (Maffia) só no El Litoral: fora.",
+      "detail": true
+    },
+    {
+      "claim": "Em julho de 2026, Cabo Verde e Argentina defrontaram-se no Mundial de futebol.",
+      "sources": [
+        "defonline-2026",
+        "ellitoral-2026",
+        "canal26-2026-07"
+      ],
+      "notes": "DEF (3-7-2026): 'Mundial 2026: el estrecho vínculo entre Argentina y Cabo Verde, próximos rivales'. El Litoral (3-7-2026): o jogo 'esta noche' em Miami. Canal 26 (3-7-2026): 'Argentina vs Cabo Verde'. O resultado não entra no post."
+    },
+    {
+      "claim": "A ponte giratória ferroviária de Ensenada, no Porto La Plata, foi inaugurada em 1913 e é Monumento Histórico Nacional desde 2014; já existia quando os cabo-verdianos fundaram a associação de Ensenada em 1927.",
+      "sources": [
+        "canal26-puente-2026",
+        "billiken-2024"
+      ],
+      "notes": "Canal 26 (9-6-2026): 'Inaugurado en 1913 sobre el Canal Oeste del Puerto La Plata', 'El puente fue inaugurado el 21 de diciembre de 1913', 'en 2014 fue declarado Monumento Histórico Nacional mediante el Decreto 2183/2014'. Billiken (16-5-2024): 'se inauguró oficialmente el 21 de diciembre de 1913', decreto 'que se firmó el 19 de noviembre de 2014'. Serve para justificar a foto atual da ponte (kind: modern).",
+      "presentLink": true
+    },
+    {
+      "claim": "A emigração para a Argentina nasceu da miséria, das secas e da fome nas ilhas, sob domínio colonial português.",
+      "sources": [
+        "lanacion-2026",
+        "losandes-2026"
+      ],
+      "notes": "La Nación: 'empujados por la miseria, las sequías y el hambre en las islas'; 'El imperio portugués fue muy despiadado con nuestro pueblo'. Los Andes: 'Cabo Verde permanecía bajo dominio colonial'. Base do enquadramento (regra 18)."
+    }
+  ],
+  "sources": [
+    {
+      "id": "canal26-2026-06",
+      "author": "Yasmin Ali",
+      "title": "Argentina vs Cabo Verde: la historia oculta que une al país africano con los puertos argentinos",
+      "publisher": "Canal 26",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.canal26.com/historia/2026/06/29/argentina-vs-cabo-verde-la-historia-oculta-que-une-al-pais-africano-con-los-puertos-argentinos/",
+      "accessed": "2026-11-06",
+      "cite": "Canal 26 (29-6-2026)"
+    },
+    {
+      "id": "losandes-2026",
+      "author": "Los Andes (Redacción Por Las Redes)",
+      "title": "¿Cuál es el vínculo secreto entre Argentina y Cabo Verde que explotó tras el histórico empate en el Mundial?",
+      "publisher": "Los Andes",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.losandes.com.ar/por-las-redes/cual-es-el-vinculo-secreto-argentina-y-cabo-verde-que-exploto-el-historico-empate-el-mundial-n5994992",
+      "accessed": "2026-11-06",
+      "cite": "Los Andes (16-6-2026)"
+    },
+    {
+      "id": "lanacion-2026",
+      "author": "Sarah Mota",
+      "title": "Euforia en Dock Sud por el histórico debut de Cabo Verde en un Mundial",
+      "publisher": "La Nación",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.lanacion.com.ar/sociedad/euforia-en-dock-sud-por-el-historico-debut-de-cabo-verde-en-un-mundial-nid15062026/",
+      "accessed": "2026-11-06",
+      "cite": "La Nación (15-6-2026)"
+    },
+    {
+      "id": "continent-2024",
+      "author": "Mercedes Sayagues",
+      "title": "Dock Sud, Buenos Aires",
+      "publisher": "The Continent",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://continent.substack.com/p/dock-sud-buenos-aires",
+      "accessed": "2026-11-06",
+      "cite": "The Continent (18-10-2024)"
+    },
+    {
+      "id": "izquierdadiario-2026",
+      "author": "Florencia Baudracco",
+      "title": "Cabo Verde: la sorpresa mundialista que se siente en Argentina",
+      "publisher": "La Izquierda Diario",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.izquierdadiario.es/Cabo-Verde-la-sorpresa-mundialista-que-se-siente-en-Argentina",
+      "accessed": "2026-11-06",
+      "notes": "Cita a antropóloga Marta Maffia (UNLP/CONICET).",
+      "cite": "La Izquierda Diario (28-6-2026)"
+    },
+    {
+      "id": "defonline-2026",
+      "author": "María Luz Stella",
+      "title": "Mundial 2026: el estrecho vínculo entre Argentina y Cabo Verde, próximos rivales",
+      "publisher": "DEF Online",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://defonline.com.ar/internacionales/mundial-2026-el-estrecho-vinculo-entre-argentina-y-cabo-verde-proximos-rivales/",
+      "accessed": "2026-11-06",
+      "cite": "DEF (3-7-2026)"
+    },
+    {
+      "id": "canal26-2026-07",
+      "author": "Yasmin Ali",
+      "title": "Argentina vs Cabo Verde: la historia oculta que une al país con una comunidad afrodescendiente centenaria",
+      "publisher": "Canal 26",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.canal26.com/historia/2026/07/03/argentina-vs-cabo-verde-la-historia-oculta-que-une-al-pais-con-una-comunidad-afrodescendiente-centenaria/",
+      "accessed": "2026-11-06",
+      "cite": "Canal 26 (3-7-2026)"
+    },
+    {
+      "id": "ellitoral-2026",
+      "author": "Redacción El Litoral",
+      "title": "Argentina vs. Cabo Verde: la historia de botines, puertos y memoria que los une",
+      "publisher": "El Litoral",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.ellitoral.com/area-metropolitana/santafe-argentina-caboverde-mundial-messi-vozinha-historia-vinculo-partido_0_fqlRm10dAL.html",
+      "accessed": "2026-11-06",
+      "notes": "Cita a investigação de Marta Maffia (8 a 12 mil chegados).",
+      "cite": "El Litoral (3-7-2026)"
+    },
+    {
+      "id": "canal26-puente-2026",
+      "author": "Yasmin Ali",
+      "title": "El puente giratorio de Ensenada: la joya ferroviaria de 1913 que todavía asombra a la Argentina",
+      "publisher": "Canal 26",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.canal26.com/historia/2026/06/09/el-puente-giratorio-de-ensenada-la-joya-ferroviaria-de-1913-que-todavia-asombra-a-la-argentina/",
+      "accessed": "2026-11-06",
+      "cite": "Canal 26 (9-6-2026)"
+    },
+    {
+      "id": "billiken-2024",
+      "author": "Ignacio Risso",
+      "title": "Puente giratorio de Ensenada: la construcción de 111 años que se convirtió en Monumento Histórico Nacional",
+      "publisher": "Billiken",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://billiken.lat/interesante/puente-giratorio-de-ensenada-la-construccion-de-111-anos-que-se-convirtio-en-monumento-historico-nacional/",
+      "accessed": "2026-11-06",
+      "cite": "Billiken (16-5-2024)"
+    }
+  ],
+  "images": [
+    {
+      "id": "carta-1935",
+      "commons": "File:Admiralty Chart No 1751 Puerto de la Plata Puerto de Buenos Aires, Published 1935.jpg",
+      "kind": "period",
+      "depicts": "Carta náutica do Almirantado britânico com o Porto La Plata (Ensenada) e o porto de Buenos Aires, 1935",
+      "place": "Porto La Plata (Ensenada) e Buenos Aires, Argentina",
+      "date": "1935",
+      "crop": {
+        "x": 66.5,
+        "y": 3,
+        "w": 32,
+        "h": 94
+      },
+      "focus": {
+        "x": 45,
+        "y": 55
+      },
+      "creditAs": "UK Hydrographic Office",
+      "credit": {
+        "file": "carta-1935.jpg",
+        "author": "United Kingdom Hydrographic Office",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_1751_Puerto_de_la_Plata_Puerto_de_Buenos_Aires,_Published_1935.jpg",
+        "originalDate": "1935-07-15",
+        "fetchedAt": "2026-11-06",
+        "width": 5166,
+        "height": 10426
+      }
+    },
+    {
+      "id": "pescadores-mdp-1910",
+      "commons": "File:Pescadores en Mar del Plata.1910.jpg",
+      "kind": "period",
+      "depicts": "Pescadores a puxar lanchas à vela com cavalos no porto da baía Bristol, Mar del Plata, 1910",
+      "place": "Mar del Plata, Argentina",
+      "date": "1910",
+      "creditAs": "Autor desconhecido (Arquivo Palabra)",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "pescadores-mdp-1910.jpg",
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pescadores_en_Mar_del_Plata.1910.jpg",
+        "originalDate": "1910",
+        "fetchedAt": "2026-11-06",
+        "width": 2337,
+        "height": 2061
+      }
+    },
+    {
+      "id": "ponte-ensenada",
+      "commons": "File:Ensenada de Barragan Puente Giratorio.jpg",
+      "kind": "modern",
+      "depicts": "A ponte giratória ferroviária do Porto La Plata, em Ensenada, inaugurada em 1913 e hoje Monumento Histórico Nacional (foto atual)",
+      "place": "Ensenada, Argentina",
+      "date": "2017",
+      "focus": {
+        "x": 65,
+        "y": 40
+      },
+      "credit": {
+        "file": "ponte-ensenada.jpg",
+        "author": "AurelianodeMacondo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ensenada_de_Barragan_Puente_Giratorio.jpg",
+        "originalDate": "2017-08-21 14:52:06",
+        "fetchedAt": "2026-11-06",
+        "width": 5184,
+        "height": 3888
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Pergunta d'oje: en ki país d'Amérika d'Sul kabuverdianu entrá durante dékada na rejistu komo PORTUGÊS? Resposta: Argentina!\nPrimêrs kabuverdianu txegá la na fim d'sékulo XIX, marinher ki fiká na porte: Ensenada, Dock Sud, Bahía Blanca, Mar del Plata. Komo Kabu Verdi era kolónia, es entrá ku nasionalidade portuguesa, y pur isso komunidade fiká \"invizível\" na rejistu ofisial durante dékada. Es trabadjá na Marinha Merkant, na staleiro y na porte.\nNa Ensenada, asosiasãu kabuverdiana foi fundada na 1927; na Dock Sud, Sociedad de Socorros Mutuos Unión Caboverdeana nasê na 13 d'agost d'1932. Oxe ta kontá-se uns 30 mil desendent d'kabuverdianu na Arjentina, y na 2026 es vê Kabu Verdi jogá kontra Arjentina na Mundial!",
+    "pt": "Pergunta de hoje: em que país da América do Sul os cabo-verdianos entraram, durante décadas, nos registos como PORTUGUESES? Resposta: a Argentina!\nOs primeiros cabo-verdianos chegaram lá no fim do século XIX, marinheiros que ficaram nos portos: Ensenada, Dock Sud, Bahía Blanca, Mar del Plata. Como Cabo Verde era colónia, entraram com nacionalidade portuguesa, e por isso a comunidade ficou \"invisível\" nos registos oficiais durante décadas. Trabalharam na Marinha Mercante, nos estaleiros e nos portos.\nEm Ensenada, a associação cabo-verdiana foi fundada em 1927; em Dock Sud, a Sociedad de Socorros Mutuos Unión Caboverdeana nasceu a 13 de agosto de 1932. Hoje contam-se cerca de 30 mil descendentes de cabo-verdianos na Argentina, e em 2026 viram Cabo Verde jogar contra a Argentina no Mundial!",
+    "invite": {
+      "kea": "Bô tem família na Argentina? Kem ki sabê d'un bisavô ki embarká y nunka más voltá, kem ki lembrá, kem ki tem karta o fotografia d'Ensenada o d'Dock Sud? Kontá-nu na komentário!",
+      "pt": "Tens família na Argentina? Quem sabe de um bisavô que embarcou e nunca mais voltou, quem se lembra, quem tem cartas ou fotografias de Ensenada ou de Dock Sud? Partilhem as vossas memórias nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Es emigrason nasê d'pobreza y d'seka d'tempu kolonial; nu ta kontá es storia pa el ka skecê.",
+    "pt": "Esta emigração nasceu da pobreza e das secas do tempo colonial; contamos esta história para que não se esqueça.",
+    "en": "This emigration was born of the poverty and droughts of colonial times; we tell this story so it is not forgotten."
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 286,
+      "reach": 196,
+      "likes": 2,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 289,
+      "reach": 113,
+      "followersGained": 0,
+      "likes": 8,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 416,
+      "reach": 262,
+      "likes": 2,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 346,
+      "reach": 143,
+      "followersGained": 0,
+      "likes": 9,
+      "comments": 1,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 442,
+      "reach": 275,
+      "likes": 2,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 374,
+      "reach": 153,
+      "followersGained": 0,
+      "likes": 9,
+      "comments": 2,
+      "saves": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 445,
+      "reach": 277,
+      "likes": 2,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 397,
+      "reach": 162,
+      "followersGained": 0,
+      "likes": 10,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 476,
+      "reach": 290,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 419,
+      "reach": 176,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 479,
+      "reach": 293,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 419,
+      "reach": 176,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 481,
+      "reach": 295,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 426,
+      "reach": 180,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 483,
+      "reach": 298,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 426,
+      "reach": 180,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 483,
+      "reach": 298,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 435,
+      "reach": 183,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 486,
+      "reach": 299,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 441,
+      "reach": 184,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 489,
+      "reach": 301,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 445,
+      "reach": 187,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 498,
+      "reach": 308,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 448,
+      "reach": 188,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 500,
+      "reach": 309,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 450,
+      "reach": 189,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 501,
+      "reach": 309,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 450,
+      "reach": 189,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 501,
+      "reach": 309,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 451,
+      "reach": 190,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 503,
+      "reach": 312,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 451,
+      "reach": 190,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 505,
+      "reach": 312,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 451,
+      "reach": 190,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 508,
+      "reach": 313,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 454,
+      "reach": 192,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 508,
+      "reach": 313,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 454,
+      "reach": 192,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122118817893510288",
+      "kind": "carousel",
+      "views": 516,
+      "reach": 315,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18139124377730833",
+      "kind": "carousel",
+      "views": 455,
+      "reach": 192,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 2,
+      "saves": 1,
+      "shares": 1
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122118817893510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122118817893510288",
+      "publishedAt": "2026-11-15T10:00:17+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18139124377730833",
+      "permalink": "https://www.instagram.com/p/DfwhD1eNKRG/",
+      "publishedAt": "2026-11-15T10:00:20+0000"
+    }
+  ]
+}

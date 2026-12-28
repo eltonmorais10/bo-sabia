@@ -1,0 +1,536 @@
+{
+  "slug": "morna-ilha-quiz",
+  "title": "Quiz: em que ilha nasceu a morna?",
+  "status": "draft",
+  "event": {
+    "date": "século XIX",
+    "place": "Boa Vista e Brava, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Quiz! Na ki ilha d'Kabu Verdi ki MORNA nasê? 🇨🇻\n\nA) Boa Vista · B) Brava · C) São Vicente. Pasá pa bô odja resposta! Resposta: A, Boa Vista, na tradisãu: la morna era fetu sobretudu pa mudjer di povu, ku tom satíriku. Na Brava el ganhá linha sentimental. Ma kes investigador ka sta di akordu: orijen sertu inda ka sabedu.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nQuiz! Em que ilha de Cabo Verde nasceu a MORNA? A) Boa Vista · B) Brava · C) São Vicente. Passa os slides para ver a resposta! Resposta: A, a Boa Vista, segundo a tradição: lá a morna era feita sobretudo por mulheres do povo, em tom satírico. Na Brava ganhou a linha sentimental. Mas os investigadores não estão de acordo: a origem exata continua incerta."
+    },
+    "en": {
+      "text": "🇬🇧\nQuiz! On which Cabo Verdean island was MORNA born? A) Boa Vista · B) Brava · C) São Vicente. Swipe for the answer! Answer: A, Boa Vista, according to tradition: there morna was made mostly by women of the people, in a satirical tone. On Brava it gained its sentimental line. But researchers do not agree: the exact origin is still uncertain."
+    }
+  },
+  "question": {
+    "kea": "Bô asertá? Kal ê morna mas antigu ki bô família ta lembrá? Kem ki tem gravasãu o fotografia? Partilhá ku nos!",
+    "pt": "Acertaste? Qual é a morna mais antiga de que a tua família se lembra? Quem tem gravações ou fotografias? Partilha connosco!",
+    "en": "Did you get it right? What is the oldest morna your family remembers? Who has recordings or photos? Share with us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Quiz",
+    "Morna"
+  ],
+  "facts": [
+    {
+      "claim": "Segundo a tradição, a morna nasceu na Boa Vista: Eugénio Tavares, poeta da Brava (1867–1930), escreveu que 'a Morna é originária da Boa Vista', onde era satírica e caricatural e 'não se elevou na linha sentimental'.",
+      "sources": [
+        "anacao-2019",
+        "caboverdeamusica-morna",
+        "fet-mornas",
+        "dn-2018"
+      ],
+      "notes": "A Nação, n.º 641, p. 28–29 (Carlos Filipe Gonçalves, citando Tavares): 'a Morna é originária da Boa Vista', 'Na Boa Vista, não se elevou na linha sentimental; antes planou baixo, buscando os ridículos de cada drama de amor; cantando o perfil caricatural de cada episódio grotesco'. Museu Virtual (Gláucia Nogueira): 'Tavares claims that the morna originated on the island of Boa Vista, where it was defined by irony and caricature'. Fundação Eugénio Tavares: 'A Morna é originária da Ilha da Boavista.' DN (2-7-2018): Tavares 'reconheceu sempre que o berço da morna era a Boa Vista'. A Nação dá o livro como de 1930; o dossiê da UNESCO dá a 1.ª ed. de Mornas: Cantigas Crioulas como 1932 (póstuma). O ano do livro não entra nos slides."
+    },
+    {
+      "claim": "As memórias mais antigas da morna levam à Boa Vista, onde era feita sobretudo por mulheres (as cantadeiras), em tom satírico.",
+      "sources": [
+        "unesco-nomination",
+        "anacao-2019"
+      ],
+      "notes": "Formulário de candidatura entregue por Cabo Verde à UNESCO (n.º 01469): 'The most ancients memories, brings back to Boavista island where it was mainly composed by women, in a satiric way, to which Eugenio Tavares [...] introduced topics present on the genre today.' A Nação, p. 28 (Carlos Filipe Gonçalves): período 'dominado pelas Cantadeiras'; António Aurélio Gonçalves (1979): 'nos seus primórdios a cantiga, a música, era somente para as mulheres'; Moacyr Rodrigues (Voz di Povo, 1986): 'A maior parte das mornas no princípio eram feitas pelas mulheres do povo'.",
+      "detail": true
+    },
+    {
+      "claim": "Segundo Eugénio Tavares, foi na Brava que a morna 'fixou os olhos no mar e no espaço azul, e adquiriu essa linha sentimental' que hoje a marca.",
+      "sources": [
+        "anacao-2019",
+        "fet-mornas",
+        "caboverdeamusica-morna"
+      ],
+      "notes": "A Nação, p. 29: na ilha Brava, 'mercê de vida aventureira e trágica do seu povo, a morna fixou os olhos no mar e no espaço azul, e adquiriu essa linha sentimental (...)'; p. 32 (Gabriel Mariano): 'Foi só na Brava que no dizer de Eugénio, o povo, fixando os olhos no mar e no espaço azul esbateu [à] morna a sua cor sentimental-saudosista. Quer dizer, de troça passou...'. Fundação Eugénio Tavares: 'a morna fixou os olhos no mar e no espaço azul, e adquiriu essa linha sentimental'. Museu Virtual: Tavares liga o carácter sentimental da morna às mornas da Brava, 'the land where men marry the sea'.",
+      "detail": true
+    },
+    {
+      "claim": "Foi no Mindelo (São Vicente) que B.Léza introduziu na morna o 'meio-tom', acorde de passagem de influência brasileira.",
+      "sources": [
+        "unesco-nomination",
+        "museu-bleza",
+        "anacao-2019"
+      ],
+      "notes": "Dossiê UNESCO: 'On the decades of 20/30 [...] in São Vicente island [...] with B.Leza [...] under brasilian influence the undertone is introduced as well as transition chords'. Museu Virtual (B.Léza): 'By introducing a transitional chord [...] also called a half tone [...] B.Léza is credited with establishing a milestone in the evolution of morna'. A Nação: 'B. Leza é considerado um inovador da morna, ao introduzir o chamado meio-tom brasileiro'. O dossiê junta também Luís Rendall; o slide só fala de B.Léza."
+    },
+    {
+      "claim": "A origem da morna continua incerta: os investigadores não estão de acordo e há muito pouca documentação.",
+      "sources": [
+        "caboverdeamusica-morna",
+        "anacao-2019"
+      ],
+      "notes": "Museu Virtual (Gláucia Nogueira): 'the history of the morna [...] still rather uncertain'. A Nação n.º 641 (Carlos Filipe Gonçalves): 'pouquíssima documentação existe'. Antes, o slide atribuía ao dossiê da UNESCO a frase 'Boa Vista ou Brava', mas isso só vinha na imprensa (RTP/Lusa e Club of Mozambique, 2019, provavelmente a mesma origem Lusa) e o formulário da UNESCO não o diz; mudado a 2026-11-24 com o OK do Elton."
+    },
+    {
+      "claim": "A 11 de dezembro de 2019, em Bogotá (14.ª sessão do Comité Intergovernamental), a morna foi inscrita pela UNESCO na Lista Representativa do Património Cultural Imaterial da Humanidade.",
+      "sources": [
+        "ipc-morna",
+        "unesco-morna",
+        "onu-news-2019"
+      ],
+      "notes": "Mesmo facto e fontes do post semana-da-morna-2026. IPC: '11 de dezembro de 2019 [...] Na 14ª sessão do Comité Intergovernamental [...] em Bogotá, Colômbia, a Morna entrou para a Lista Representativa da UNESCO'. UNESCO: 'Inscribed in 2019 (14.COM)'."
+    }
+  ],
+  "sources": [
+    {
+      "id": "unesco-nomination",
+      "author": "República de Cabo Verde",
+      "title": "Nomination file No. 01469 for inscription in 2019 on the Representative List: Morna, musical practice of Cabo Verde (formulário ICH-02, versão inglesa)",
+      "publisher": "UNESCO – Intangible Cultural Heritage (cópia do Internet Archive)",
+      "year": 2019,
+      "type": "institucional",
+      "url": "https://web.archive.org/web/2020id_/https://ich.unesco.org/doc/src/42699-EN.doc",
+      "accessed": "2026-11-24",
+      "cite": "Dossiê de candidatura da morna à UNESCO (n.º 01469)"
+    },
+    {
+      "id": "anacao-2019",
+      "author": "Carlos Filipe Gonçalves; Gabriel Mariano",
+      "title": "Especial Morna: Morna, alma de Cabo Verde (breve história); A morna expressão da alma de um povo, n.º 641",
+      "publisher": "A Nação",
+      "year": 2019,
+      "type": "imprensa",
+      "url": "https://anacao.cv//wp-content/uploads/2020/09/641-12122019-Caderno_Morna.pdf",
+      "pages": "28–29, 32",
+      "accessed": "2026-11-24",
+      "cite": "A Nação, n.º 641 (5-12-2019)"
+    },
+    {
+      "id": "caboverdeamusica-morna",
+      "author": "Gláucia Nogueira",
+      "title": "Morna",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/morna/",
+      "accessed": "2026-11-24",
+      "cite": "Cabo Verde & a Música – Museu Virtual"
+    },
+    {
+      "id": "fet-mornas",
+      "author": "Fundação Eugénio Tavares",
+      "title": "Mornas – Obra de Eugénio Tavares",
+      "publisher": "Fundação Eugénio Tavares",
+      "type": "institucional-cv",
+      "url": "https://www.eugeniotavares.org/docs/pt/obra/mornas.html",
+      "accessed": "2026-11-24",
+      "cite": "Fundação Eugénio Tavares"
+    },
+    {
+      "id": "dn-2018",
+      "author": "Redação DN",
+      "title": "Morna, do mundo (e nossa)",
+      "publisher": "Diário de Notícias",
+      "year": 2018,
+      "type": "imprensa",
+      "url": "https://www.dn.pt/1864/morna-do-mundo-e-nossa-9541297.html",
+      "accessed": "2026-11-24",
+      "cite": "Diário de Notícias (2-7-2018)"
+    },
+    {
+      "id": "museu-bleza",
+      "author": "Gláucia Nogueira",
+      "title": "B.Léza",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/?p=4411",
+      "accessed": "2026-11-24",
+      "cite": "Cabo Verde & a Música – Museu Virtual (B.Léza)"
+    },
+    {
+      "id": "ipc-morna",
+      "author": "Instituto do Património Cultural",
+      "title": "Morna – Património Cultural Imaterial da Humanidade",
+      "publisher": "Instituto do Património Cultural",
+      "type": "institucional-cv",
+      "url": "https://ipc.cv/patromonio-imaterial/morna-patrimonio-cultural-imaterial-da-humanidade/",
+      "accessed": "2026-11-24",
+      "cite": "Instituto do Património Cultural"
+    },
+    {
+      "id": "unesco-morna",
+      "author": "UNESCO",
+      "title": "Morna, musical practice of Cabo Verde",
+      "publisher": "UNESCO – Intangible Cultural Heritage",
+      "type": "institucional",
+      "url": "https://ich.unesco.org/en/RL/morna-musical-practice-of-cabo-verde-01469",
+      "accessed": "2026-11-24",
+      "cite": "UNESCO"
+    },
+    {
+      "id": "onu-news-2019",
+      "author": "ONU News",
+      "title": "Morna de Cabo Verde é Património Cultural Imaterial da Humanidade",
+      "publisher": "ONU News",
+      "year": 2019,
+      "type": "institucional",
+      "url": "https://news.un.org/pt/story/2019/12/1697661",
+      "accessed": "2026-11-24",
+      "cite": "ONU News (11-12-2019)"
+    }
+  ],
+  "images": [
+    {
+      "id": "salrei-1888",
+      "commons": "File:Cabo verde. Villa de Sal-Rei, provoaçào principal da ilha da Boa Vista. 1-2 500. (Signé - Ernesto Soares d'Andrade.) - btv1b8439923s.jpg",
+      "kind": "period",
+      "depicts": "Planta da Vila de Sal-Rei, povoação principal da Boa Vista, por Ernesto Soares d'Andrade, 1888",
+      "place": "Sal Rei, Boa Vista, Cabo Verde",
+      "date": "1888",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "salrei-1888.jpg",
+        "author": "Bibliothèque nationale de France",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabo_verde._Villa_de_Sal-Rei,_provoa%C3%A7%C3%A0o_principal_da_ilha_da_Boa_Vista._1-2_500._(Sign%C3%A9_-_Ernesto_Soares_d%27Andrade.)_-_btv1b8439923s.jpg",
+        "originalDate": "1888",
+        "fetchedAt": "2026-11-24",
+        "width": 8218,
+        "height": 8211
+      }
+    },
+    {
+      "id": "povoacao-velha",
+      "commons": "File:Povoação Velha, Boa Vista.jpg",
+      "kind": "modern",
+      "depicts": "Povoação Velha, Boa Vista (foto atual)",
+      "place": "Povoação Velha, Boa Vista, Cabo Verde",
+      "date": "2007",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "povoacao-velha.jpg",
+        "author": "Ingo Wölbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Povoa%C3%A7%C3%A3o_Velha,_Boa_Vista.jpg",
+        "originalDate": "2007-10-11",
+        "fetchedAt": "2026-11-24",
+        "width": 2592,
+        "height": 1944
+      }
+    },
+    {
+      "id": "nova-sintra",
+      "commons": "File:Cidade de Nova Sintra, ilha Brava - Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Nova Sintra, ilha Brava (foto atual)",
+      "place": "Nova Sintra, Brava, Cabo Verde",
+      "date": "2018",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "nova-sintra.jpg",
+        "author": "TxetxeCV",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cidade_de_Nova_Sintra,_ilha_Brava_-_Cabo_Verde.jpg",
+        "originalDate": "2018-08-02",
+        "fetchedAt": "2026-11-24",
+        "width": 3264,
+        "height": 1836
+      }
+    },
+    {
+      "id": "furna",
+      "commons": "File:Furna Cape Verde.jpg",
+      "kind": "modern",
+      "depicts": "A baía da Furna, Brava (foto atual; o porto já existia no tempo de Eugénio Tavares)",
+      "place": "Furna, Brava, Cabo Verde",
+      "date": "2007",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "furna.jpg",
+        "author": "Ingo Wölbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furna_Cape_Verde.jpg",
+        "originalDate": "2007-11-27",
+        "fetchedAt": "2026-11-24",
+        "width": 2592,
+        "height": 1944
+      }
+    },
+    {
+      "id": "mindelo-postal",
+      "commons": "File:JRD - Mindelo, Washington Head, S. Vicente, Cabo Verde.jpg",
+      "kind": "period",
+      "depicts": "Mindelo e o Monte Cara, postal antigo",
+      "place": "Mindelo, São Vicente, Cabo Verde",
+      "date": "anos 1900",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "mindelo-postal.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_Mindelo,_Washington_Head,_S._Vicente,_Cabo_Verde.jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-11-24",
+        "width": 960,
+        "height": 615
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "QUIZ! Na ki ilha d'Kabu Verdi ki morna nasê? A) Boa Vista, B) Brava, C) São Vicente. Komentá bô resposta antes d'odja!\n\nResposta: A, Boa Vista, na tradisãu. Ma resposta ten nuansa. Kes memória mas antigu ta lebá pa Boa Vista, ond morna era fetu sobretudu pa mudjer di povu, kes kantadera, ku tom satíriku, ta faze trosa di amor ki da mal. Eugénio Tavares, poeta di Brava, skrevê ma morna nasê na Boa Vista, ma foi na Brava ki el 'fixá odju na mar' y ganhá linha sentimental ki nu konxê oxe. Y São Vicente? Foi na Mindelo ki B.Léza da-l meiu-tom. Ma kes investigador ka sta di akordu, y ten mutu poku dokumentu: orijen sertu di morna inda ka sabedu. Dsd 11 di dezembru di 2019, morna ê Patrimóniu Kultural Imaterial di Umanidadi.",
+    "pt": "QUIZ! Em que ilha de Cabo Verde nasceu a morna? A) Boa Vista, B) Brava, C) São Vicente. Comenta a tua resposta antes de veres a solução!\n\nResposta: A, a Boa Vista, segundo a tradição. Mas a resposta tem nuance. As memórias mais antigas levam à Boa Vista, onde a morna era feita sobretudo por mulheres do povo, as cantadeiras, em tom satírico, a troçar dos dramas de amor. Eugénio Tavares, poeta da Brava, escreveu que a morna é originária da Boa Vista, mas que foi na Brava que ela 'fixou os olhos no mar e no espaço azul' e ganhou a linha sentimental que hoje conhecemos. E São Vicente? Foi no Mindelo que B.Léza lhe deu o meio-tom. Mas os investigadores não estão de acordo, e há muito pouca documentação: a origem exata da morna continua incerta. Desde 11 de dezembro de 2019, a morna é Património Cultural Imaterial da Humanidade.",
+    "invite": {
+      "kea": "Bô asertá? Kal ê morna mas antigu ki bô família ta lembrá? Bô avó o bô bizavó kantaba morna? Kem ki tem gravasãu o fotografia, partilhá na komentáriu!",
+      "pt": "Acertaste? Qual é a morna mais antiga de que a tua família se lembra? A tua avó ou a tua bisavó cantava mornas? Quem tem gravações ou fotografias, partilhe nos comentários!"
+    },
+    "keaReviewed": true
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124259611510288",
+      "kind": "carousel",
+      "views": 583,
+      "reach": 392,
+      "likes": 2,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136095760774587",
+      "kind": "carousel",
+      "views": 456,
+      "reach": 188,
+      "followersGained": 0,
+      "likes": 15,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124259611510288",
+      "kind": "carousel",
+      "views": 2258,
+      "reach": 1384,
+      "likes": 6,
+      "comments": 1,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136095760774587",
+      "kind": "carousel",
+      "views": 862,
+      "reach": 393,
+      "followersGained": 1,
+      "likes": 22,
+      "comments": 1,
+      "saves": 5,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124259611510288",
+      "kind": "carousel",
+      "views": 2485,
+      "reach": 1501,
+      "likes": 8,
+      "comments": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136095760774587",
+      "kind": "carousel",
+      "views": 971,
+      "reach": 438,
+      "followersGained": 1,
+      "likes": 22,
+      "comments": 2,
+      "saves": 5,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124259611510288",
+      "kind": "carousel",
+      "views": 2583,
+      "reach": 1550,
+      "likes": 8,
+      "comments": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136095760774587",
+      "kind": "carousel",
+      "views": 1016,
+      "reach": 455,
+      "followersGained": 1,
+      "likes": 24,
+      "comments": 2,
+      "saves": 5,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124259611510288",
+      "kind": "carousel",
+      "views": 2598,
+      "reach": 1562,
+      "likes": 8,
+      "comments": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136095760774587",
+      "kind": "carousel",
+      "views": 1034,
+      "reach": 464,
+      "followersGained": 1,
+      "likes": 24,
+      "comments": 2,
+      "saves": 5,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124259611510288",
+      "kind": "carousel",
+      "views": 2622,
+      "reach": 1578,
+      "likes": 8,
+      "comments": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136095760774587",
+      "kind": "carousel",
+      "views": 1069,
+      "reach": 488,
+      "followersGained": 1,
+      "likes": 26,
+      "comments": 2,
+      "saves": 5,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124259611510288",
+      "kind": "carousel",
+      "views": 2626,
+      "reach": 1578,
+      "likes": 8,
+      "comments": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136095760774587",
+      "kind": "carousel",
+      "views": 1069,
+      "reach": 488,
+      "followersGained": 1,
+      "likes": 26,
+      "comments": 2,
+      "saves": 5,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122124259611510288",
+      "kind": "carousel",
+      "views": 2674,
+      "reach": 1599,
+      "likes": 8,
+      "comments": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136095760774587",
+      "kind": "carousel",
+      "views": 1109,
+      "reach": 507,
+      "followersGained": 1,
+      "likes": 26,
+      "comments": 2,
+      "saves": 6,
+      "shares": 1
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122124259611510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122124259611510288",
+      "publishedAt": "2026-12-02T10:00:06+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18136095760774587",
+      "permalink": "https://www.instagram.com/p/DgcSjvSCRqn/",
+      "publishedAt": "2026-12-02T10:00:12+0000"
+    }
+  ]
+}

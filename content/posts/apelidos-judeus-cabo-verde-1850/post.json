@@ -1,0 +1,174 @@
+{
+  "slug": "apelidos-judeus-cabo-verde-1850",
+  "title": "De Rabat, Mogador e Tânger: 6 apelidos judeus de Cabo Verde e onde ficaram",
+  "status": "draft",
+  "event": {
+    "date": "século XIX",
+    "place": "Boa Vista, Santo Antão e Santiago, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Benoliel txiga di Rabat, Brigham di Mogador, Auday di Tánjer! 🇨🇻\n\nKada apelidu judeu na Kabu Verdi ten un stória di txigada. Benoliel fika na Boa Vista; Brigham, Auday ku Pinto na Santu Antão; Benrós txiga na Santiagu i dipus bai pa Santu Antão; Hillel Benchimol, na Santa Katarina, foi interradu na se propi tera. Di undi Pinto bin, di Tánjer ô di Jibraltar? Es fontis ka konkorda.",
+      "reviewed": false
+    },
+    "pt": {
+      "text": "Benoliel veio de Rabat, Brigham de Mogador, Auday de Tânger! Cada apelido judeu de Cabo Verde tem uma história de chegada. Os Benoliel ficaram na Boa Vista; os Brigham, os Auday e os Pinto em Santo Antão; os Benrós chegaram a Santiago e depois foram para Santo Antão; Hillel Benchimol, em Santa Catarina, foi enterrado na sua própria terra. De onde veio Isaac Pinto, de Tânger ou de Gibraltar? As fontes não concordam."
+    },
+    "en": {
+      "text": "Benoliel came from Rabat, Brigham from Mogador, Auday from Tangier! Every Jewish surname in Cape Verde has an arrival story. The Benoliels stayed on Boa Vista; the Brighams, Audays and Pintos on Santo Antão; the Benrós arrived on Santiago and later moved to Santo Antão; Hillel Benchimol, in Santa Catarina, was buried on his own land. Where did Isaac Pinto come from, Tangier or Gibraltar? The sources disagree."
+    }
+  },
+  "question": {
+    "kea": "Bô apelidu sta li? Di kal ilha bô família é? Kontá-nu na komentáriu, i partilhá fotografia di lápide o di bô avôs!",
+    "pt": "O teu apelido está aqui? De que ilha é a tua família? Conta-nos nos comentários e partilha fotografias de lápides ou dos teus avós!",
+    "en": "Is your surname here? Which island is your family from? Tell us in the comments and share photos of tombstones or of your grandparents!"
+  },
+  "hashtags": ["CaboVerde", "KabuVerdi", "BoSabia", "HistoriaDeCaboVerde", "PatrimonioJudaico"],
+  "facts": [
+    {
+      "claim": "Esther e Abraham Benoliel eram naturais de Rabat (Marrocos).",
+      "sources": ["cvjhp-familias", "cohen-2021"],
+      "notes": "CVJHP: 'both born in Rabat, Morocco'. Cohen (Hamsa 2021), ¶65: 'Esther e Abraham Benoliel eram naturais de Rabat'."
+    },
+    {
+      "claim": "Os Benoliel fixaram-se na Boa Vista.",
+      "sources": ["cvjhp-familias", "luxner-2009"],
+      "notes": "CVJHP: 'In about 1860, they settled in the island of Boa Vista'. Luxner (pp. 31, 34–35): capela de Fátima na Boa Vista construída por David Benoliel; cemitério judaico da Boa Vista com a sepultura de David Benoliel (m. 1950). O ano não se diz no slide: o CVJHP dá 'por volta de 1860' e uma página genealógica dá 1850 (fraca, não usada)."
+    },
+    {
+      "claim": "Joseph Brigham, hebreu natural de Mogador (Marrocos), viveu em Santo Antão; a família Brigham veio de Mogador para Santo Antão.",
+      "sources": ["cohen-2021", "luxner-2009"],
+      "notes": "Cohen ¶79 (testamento): 'Declara que é hebreu, natural de Mogador, província de Marrocos'. Luxner p. 35 (José Luís Rocha, descendente): 'the Brigham family, which came to Santo Antão from Mogador, Morocco'; p. 33: lápide 'Joseph de Abraham Brigham de Mogador'."
+    },
+    {
+      "claim": "Joseph de Abraham Brigham (1907) está sepultado no cemitério judaico da Penha de França, em Santo Antão.",
+      "sources": ["cohen-2021", "luxner-2009"],
+      "notes": "Cohen ¶34 lista 'Joseph de Abraham Brigham (1907)' em Penha de França. Luxner p. 33: o cemitério de Penha de França tem a lápide 'Joseph de Abraham Brigham de Mogador'. Cohen usa também 'Joseph Julião Brigham' (¶143) para o mesmo ramo: o slide diz só 'Joseph Brigham'."
+    },
+    {
+      "claim": "Os Auday vieram de Tânger para Santo Antão: em 1894, Marcos Auday, 'natural de Tânger', residente em Santo Antão, pediu o aviso da morte de Salomão Auday, enterrado na Ponta do Sol.",
+      "sources": ["cohen-2021", "luxner-2009"],
+      "notes": "Cohen ¶43 (Boletim Oficial n.º 30, 27-7-1894): 'Marcos Auday, casado, negociante, natural de Tanger, ora residente na ilha de Santo Antão'; ¶38: 'Salomão Auday, falecido no mesmo ano (1894)', Ponta do Sol. Luxner p. 34 (Januário Nascimento, bisneto): 'Salomão Auday, came from Tangier in 1836 and settled in Santo Antão'. O ano 1836 é só de um descendente e não entra no slide."
+    },
+    {
+      "claim": "A família Benrós veio de Tânger: chegou primeiro a Santiago e depois fixou-se em Santo Antão, onde Isaac Benros está sepultado na Penha de França.",
+      "sources": ["cvjhp-familias", "cohen-2021", "luxner-2009"],
+      "notes": "CVJHP: Moyses Benros 'Born in Tangier'; a família chegou a Santiago e depois foi para Santo Antão. Cohen ¶20: Abraham Benroso, óbito de 1868 na Praia, 'naturalidade: Tânger'; ¶19: túmulo na Várzea (Praia). Luxner p. 33: lápide de 'Isaac Benros' em Penha de França; p. 32: o avô de Vera Duarte, Isaac Benros, instalou-se em Santo Antão."
+    },
+    {
+      "claim": "Hillel Benchimol nunca casou e foi enterrado na sua própria terra, em Santa Catarina (Santiago), fora de qualquer cemitério. Cohen diz que veio de Oran (Argélia) e que morreu em 1903; Luxner diz que veio de Marrocos e que morreu em 1902.",
+      "sources": ["cohen-2021", "luxner-2009"],
+      "notes": "Cohen ¶30: 'Hillel Benchimol era originário de Oran, Argélia', 'sepultado na sua propriedade em Pedra Barro, freguesia de Santa Catarina', morto em setembro de 1903; ¶141: solteiro. Luxner p. 31: 'had come from Morocco, died in 1902'; 'Ben-Shimol never married'; 'bury me on my own land'; p. 32: o único dos 30 túmulos judaicos conhecidos fora de um cemitério. Regra 17: o post diz as duas versões."
+    },
+    {
+      "claim": "Isaac Pinto ficou em Santo Antão e está sepultado no cemitério judaico da Ponta do Sol. O CVJHP diz que nasceu em Tânger; Luxner diz que nasceu em Gibraltar.",
+      "sources": ["cvjhp-familias", "cohen-2021", "luxner-2009"],
+      "notes": "CVJHP: Isaac 'was born in Tangier to Mena and Jacob Pinto' e 'are buried in the Jewish cemetery in Ponta do Sol'. Cohen ¶38: 'Isaac Pinto (1921)' no cemitério da Ponta do Sol. Luxner p. 34: 'a descendant of Isaac Pinto, who was born in Gibraltar' (Coculi, Santo Antão). Regra 17: o post diz as duas versões."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cohen-2021",
+      "author": "Zelinda Cohen",
+      "title": "Para lá dos túmulos e da herança patronímica: práticas judaicas nas ilhas Cabo Verde",
+      "publisher": "Hamsa – Journal of Judaic and Islamic Studies, n.º 7 (OpenEdition Journals)",
+      "year": 2021,
+      "type": "académica",
+      "url": "https://journals.openedition.org/hamsa/1345",
+      "pages": "¶¶19–20, 30, 34, 38, 43, 65, 79, 141",
+      "accessed": "2026-12-11",
+      "cite": "Cohen, Hamsa (2021)"
+    },
+    {
+      "id": "cvjhp-familias",
+      "author": "Cape Verde Jewish Heritage Project",
+      "title": "Meet Some Prominent Cape Verdean Jewish Families",
+      "publisher": "capeverdejewishheritage.org",
+      "type": "geral",
+      "url": "https://capeverdejewishheritage.org/meet-some-prominent-cape-verdean-jewish-families/",
+      "accessed": "2026-12-11",
+      "cite": "Cape Verde Jewish Heritage Project"
+    },
+    {
+      "id": "luxner-2009",
+      "author": "Larry Luxner",
+      "title": "Rediscovering the Jewish Heritage of Cape Verde",
+      "publisher": "B'nai B'rith Magazine (inverno de 2009)",
+      "year": 2009,
+      "type": "imprensa",
+      "url": "https://capeverdejewishheritage.org/wp-content/uploads/2010/05/Rediscovering_the_Jewish_Heritage_of_Cape_Verde.pdf",
+      "file": "luxner-2009-bnai-brith-cape-verde.pdf",
+      "pages": "30–35",
+      "accessed": "2026-12-11",
+      "cite": "Luxner, B'nai B'rith Magazine (2009)"
+    }
+  ],
+  "images": [
+    {
+      "id": "mogador",
+      "commons": "File:A Jewish house in Mogador by Darondeau 1807 1841.jpg",
+      "kind": "period",
+      "depicts": "Casa judaica em Mogador (Essaouira), gravura de Darondeau",
+      "place": "Mogador, Marrocos",
+      "date": "c. 1830"
+    },
+    {
+      "id": "tanger",
+      "commons": "File:Eugène Delacroix - Vue de Tanger.jpg",
+      "kind": "period",
+      "depicts": "Vista de Tânger, pintura de Delacroix",
+      "place": "Tânger, Marrocos",
+      "date": "1852–1853"
+    },
+    {
+      "id": "sal-rei-1888",
+      "commons": "File:Cabo verde. Villa de Sal-Rei, provoaçào principal da ilha da Boa Vista. 1-2 500. (Signé - Ernesto Soares d'Andrade.) - btv1b8439923s.jpg",
+      "kind": "period",
+      "depicts": "Planta de Sal Rei, Boa Vista",
+      "place": "Sal Rei, Boa Vista",
+      "date": "1888"
+    },
+    {
+      "id": "praya-1884",
+      "commons": "File:IMRAY(1884) p0166 CAPE VERDE, PORTO PRAYA.jpg",
+      "kind": "period",
+      "depicts": "Plano de Porto Praya (Praia), Santiago",
+      "place": "Praia, Santiago",
+      "date": "1884"
+    },
+    {
+      "id": "assomada-2011",
+      "commons": "File:Cape Verde Santiago Assomada 2011.jpg",
+      "kind": "modern",
+      "depicts": "Assomada, vila de Santa Catarina, Santiago (foto atual)",
+      "place": "Assomada, Santa Catarina, Santiago",
+      "date": "2011"
+    },
+    {
+      "id": "cemiterio-ponta-do-sol",
+      "commons": "File:בית הקברות היהודי בפונטה דו סול באי סנטו אנטאו באיי כף ורדה 04.jpg",
+      "kind": "modern",
+      "depicts": "Cemitério judaico de Ponta do Sol, Santo Antão (foto atual)",
+      "place": "Ponta do Sol, Santo Antão",
+      "date": "2023"
+    },
+    {
+      "id": "ponta-do-sol-2024",
+      "commons": "File:Ponta do Sol, Santo Antão.jpg",
+      "kind": "modern",
+      "depicts": "Ponta do Sol, Santo Antão (foto atual)",
+      "place": "Ponta do Sol, Santo Antão",
+      "date": "2024"
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Benoliel txiga di Rabat, Brigham di Mogador, Auday di Tánjer! Kada apelidu judeu na Kabu Verdi ten un stória di txigada. Esther ku Abraham Benoliel era di Rabat i fika na Boa Vista. Joseph Brigham era di Mogador, viveu na Santu Antão i foi interradu na Penha de França. Auday txiga di Tánjer pa Santu Antão. Benrós txiga di Tánjer: primeru na Santiagu, dipus na Santu Antão. Hillel Benchimol, na Santa Katarina, nunka kasa i foi interradu na se propi tera, fora di kualker simitériu; Zelinda Cohen fla ki el era di Oran (Argélia) i Luxner di Marokus. Isaac Pinto ten un lápide na Ponta do Sol: di Tánjer ô di Jibraltar? Es fontis ka konkorda. Guardá ês post!",
+    "pt": "Benoliel veio de Rabat, Brigham de Mogador, Auday de Tânger! Cada apelido judeu de Cabo Verde tem uma história de chegada. Esther e Abraham Benoliel eram naturais de Rabat e fixaram-se na Boa Vista. Joseph Brigham, natural de Mogador, viveu em Santo Antão e está sepultado na Penha de França. Os Auday vieram de Tânger para Santo Antão. Os Benrós vieram de Tânger: primeiro a Santiago, depois a Santo Antão. Hillel Benchimol nunca casou e foi enterrado na sua própria terra, em Santa Catarina, fora de qualquer cemitério; Zelinda Cohen diz que era de Oran (Argélia) e que morreu em 1903, Larry Luxner que veio de Marrocos e morreu em 1902. Isaac Pinto está sepultado na Ponta do Sol: nasceu em Tânger (Cape Verde Jewish Heritage Project) ou em Gibraltar (Luxner)? As fontes não concordam. Guarda este post!",
+    "invite": {
+      "kea": "Bô apelidu sta li? Di kal ilha bô família é? Kontá-nu na komentáriu, i partilhá fotografia di lápide o di bô avôs: ken ta lembra, ken ten fotografia!",
+      "pt": "O teu apelido está aqui? De que ilha é a tua família? Conta-nos nos comentários e partilha fotografias de lápides ou dos teus avós: quem se lembra, quem tem fotografias!"
+    },
+    "keaReviewed": false
+  }
+}

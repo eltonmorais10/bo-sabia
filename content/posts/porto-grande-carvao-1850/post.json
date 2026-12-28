@@ -1,0 +1,968 @@
+{
+  "slug": "porto-grande-carvao-1850",
+  "title": "O Porto Grande do Mindelo, a bomba de carvão do Atlântico (1850–anos 1950)",
+  "status": "draft",
+  "event": {
+    "date": "1850",
+    "place": "Porto Grande, Mindelo, São Vicente, Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] O Mindelo abastecia de CARVÃO perto de 2000 navios por ano!",
+      "image": "reclus-1892",
+      "screenText": "O Mindelo abastecia de CARVÃO perto de 2000 navios por ano!",
+      "textAt": "bottom"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[enthusiastic] Em 1850, a Royal Mail recebeu licença para um depósito de carvão no Porto Grande!",
+        "image": "mapa-1863",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "1850",
+            "text": "1850"
+          },
+          {
+            "type": "pin",
+            "at": "Porto",
+            "label": "Porto Grande, Mindelo"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "Depois vieram a MILLER, a CORY e a WILSON!",
+        "image": "planta-miller",
+        "transition": "slide"
+      },
+      {
+        "id": "s3",
+        "text": "[amazed] O carvão ia sempre de LANCHA, dos depósitos para os vapores!",
+        "image": "vista-parcial",
+        "transition": "zoom"
+      },
+      {
+        "id": "s4",
+        "text": "Vinha gente das outras ilhas, e a renda da casa da companhia levava parte do salário!",
+        "image": "vista-casas",
+        "transition": "flash"
+      },
+      {
+        "id": "s5",
+        "text": "[amazed] Em 1891, João Augusto Martins escreveu: esta ilha VERDADEIRAMENTE não é nossa!",
+        "image": "imray-1884",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "1891",
+            "text": "1891"
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "text": "Mas os navios passaram a queimar ÓLEO, e o carvão apagou-se.",
+        "image": "planta-cory",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "icon",
+            "at": "ÓLEO",
+            "name": "fuel",
+            "label": "óleo"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta se alguém da tua família trabalhou no carvão!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Mindelo ta atestá d'karvãu pert d'2000 navi pa ano! 🇨🇻\n\nDesd 1850 kompanhia inglês, Royal Mail, Miller, Cory, Wilson, ta vendê karvãu na Porto Grande. Gent d'ôtes ilha ben trabadjá na el. Ku óleo, karvãu pagá.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nPor volta de 1900, perto de 2000 navios por ano abasteciam-se de carvão no Porto Grande. Desde 1850, companhias inglesas (Royal Mail, Miller, Cory, Wilson) dominavam o negócio, e vinha gente das outras ilhas trabalhar nele. Com o óleo, o carvão apagou-se."
+    },
+    "en": {
+      "text": "🇬🇧\nAround 1900, close to 2,000 ships a year took on coal at Porto Grande, Mindelo, a trade run by British firms from 1850. Oil ended it."
+    }
+  },
+  "question": {
+    "kea": "Algen d'bo família trabadjá na karvãu o na portu? Bo tem fotografia? Kontá-nu!",
+    "pt": "Alguém da tua família trabalhou no carvão ou no porto? Tens fotografias? Conta-nos!",
+    "en": "Did anyone in your family work in coal or at the port? Got photos? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Mindelo",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "No fim do século XIX o Porto Grande recebia perto de 1500 a 2000 navios de longo curso por ano; o máximo foi em 1900, com cerca de 1882 navios. O porto era uma estação de abastecimento de carvão (coaling station) para navios de todas as nações.",
+      "sources": [
+        "barros-2008",
+        "delgado-2016",
+        "peace-1920"
+      ],
+      "notes": "Barros (p. 27 do PDF): 'chegando ao final do século com uma população de 9.000 almas, um movimento portuário que se aproximava do 1500/2000 barcos de longo curso por ano, uma importação de carvão de pedra de ordem dos 300.000 toneladas'. Delgado (pp. 76–77): 'em 1900, quando o número de navios que deram entrada no porto atingiu o seu máximo, com cerca de 1882 navios, sendo 1840 a vapor'. Foreign Office (p. 15): 'Mindello [...] is a coaling station used by vessels of war and merchantmen of all nations'. O gancho diz 'perto de 2000' (1882 em 1900). A versão do plano dizia 'só para se abastecerem': o 'só' saiu, porque os navios também se abasteciam de água e víveres (Delgado, Peace)."
+    },
+    {
+      "claim": "Em 1850 a companhia inglesa Royal Mail Steam Packet recebeu licença para um depósito de carvão em terra no Porto Grande, para abastecer os seus vapores da carreira do Brasil.",
+      "sources": [
+        "barros-2008",
+        "delgado-2016",
+        "medina-2009"
+      ],
+      "notes": "Barros (p. 17): 'Em 1850, a Royal Mail [...] foi autorizada a estabelecer o primeiro depósito em terra para fornecimento dos seus próprios barcos da carreira do Brasil'. Delgado (pp. 54–55): 'A Royal Mail Steam, em 1850, conseguiu a licença para estabelecimento da sua companhia de carvão na ilha'. Medina (p. 50): 'A primeira companhia a instalar-se em São Vicente foi a Royal Mail Steam Packet, em 1850'. Versões: o Foreign Office (1920) diz 'a great coaling station since 1851' e Reclus (1892) fala num especulador inglês que montou uma estação de carvão em 1851; Barros refere antes um depósito flutuante da East India, 'de efémera duração'. O guião diz só 'licença em 1850', não 'primeiro depósito'."
+    },
+    {
+      "claim": "Seguiram-se outras companhias carvoeiras inglesas: Thomas & Miller (1851, depois Miller & Nephews e Miller, Cory & Co.), Cory Brothers & Co. (1875) e Wilson, Sons & Co. (1885).",
+      "sources": [
+        "barros-2008",
+        "medina-2009",
+        "delgado-2016"
+      ],
+      "notes": "Barros (pp. 17–18): 'Em 1851 [...] Thomas & Miller estabelece outro depósito em terra'; 'Cory Brothers & Co.'; 'em 1885 se fundou outra companhia inglesa, a Wilson, Sons & Ca., com um depósito em terra'. Medina (pp. 50 e 55): 'No ano seguinte a Thomas & Miller e a Patent Fuel'; 'Em 1875, após o estabelecimento da companhia Cory Brothers'; 'a Millers & Cory e a Wilson, Sons & C.º'. Delgado (pp. 54–55): Thomas & Miller em 1851."
+    },
+    {
+      "claim": "O carvão era transportado em lanchas: do navio carvoeiro para os depósitos em terra e dos depósitos para os vapores; havia sempre lanchas carregadas, prontas para abastecer os navios.",
+      "sources": [
+        "barros-2008",
+        "peace-1920"
+      ],
+      "notes": "Barros (pp. 18–19, transcreve o coronel João de Almeida): 'atracam as lanchas das companhias [...] As lanchas disponíveis ficam sempre carregadas e prontas para o fornecimento aos navios'; 'em geral, são quatro esses transbordos; carvoeiro para as lanchas, destas para os depósitos, dos depósitos novamente para as lanchas e destas para bordo dos vapores'. Foreign Office (p. 15): 'The piers [...] are accessible only to lighters, by means of which discharge is therefore effected'; 'More than 34,000 tons of Welsh coal are usually kept in stock, and of these 5,000 are always kept ready in lighters'. Os 'quatro transbordos' e as 5000 toneladas têm só uma fonte cada: não entram nos textos.",
+      "detail": true
+    },
+    {
+      "claim": "O trabalho no carvão atraiu para São Vicente gente das outras ilhas, sobretudo camponeses pobres (Santo Antão e São Nicolau são as mais citadas).",
+      "sources": [
+        "barros-2008",
+        "delgado-2016",
+        "medina-2009"
+      ],
+      "notes": "Barros (p. 28, cita Sá da Bandeira): 'à ilha de S. Vicente [...] afluem de todas as ilhas para o serviço, trabalhadores em número muito considerável'. Delgado (pp. 70–71): 'levando os habitantes das ilhas de S.Antão e de S.Nicolau a emigrarem para S.Vicente a procura de trabalho'. Medina (p. 55): 'os camponeses pobres das ilhas vizinhas de São Vicente, foram atraídos pelas oportunidades de emprego'."
+    },
+    {
+      "claim": "As companhias carvoeiras construíram casas para os trabalhadores, mas cobravam rendas elevadas, de modo que parte do que pagavam em salários lhes voltava às mãos.",
+      "sources": [
+        "medina-2009",
+        "delgado-2016"
+      ],
+      "notes": "Medina (p. 55, citando Correia e Silva): 'As companhias criaram casas de habitação social para os seus trabalhadores e famílias, garantindo assim que uma grande parte do que pagavam aos funcionários, voltasse às suas mãos através das elevadas rendas que cobravam'; p. 56: 'salários baixos, rendas elevadíssimas'. Delgado (pp. 64–65, entrevista a Marina Ramos): 'reaver parte do dinheiro pago aos trabalhadores, sob a forma de renda por aluguel da casa'. O bairro da Miller & Cory para trabalhadores de São Nicolau ('Alto de S. Nicolau') e a taxa de 30% só aparecem em Delgado: não entram.",
+      "detail": true
+    },
+    {
+      "claim": "Em 1891, João Augusto Martins escreveu que a febre do trabalho e do comércio reinava em São Vicente 'como uma epidemia de riqueza' e que 'esta ilha verdadeiramente não é nossa, ou é-o apenas naquilo e pela maneira que os ingleses querem que ela seja'.",
+      "sources": [
+        "martins-1891",
+        "delgado-2016"
+      ],
+      "notes": "Martins (pp. 86–88, texto OCR conferido no Internet Archive): 'a febre do trabalho e do commercio que reinam em S. Vicente como uma epidemia de riqueza'; 'Hoje, esta ilha verdadeiramente não é nossa, ou é-o apenas n'aquillo e pela maneira que os inglezes querem que ella seja'. Delgado (pp. 64–65) cita as duas passagens ('epidemia de riqueza', 'febre de trabalho'; 'hoje esta ilha verdadeiramente não é nossa'). A profissão de Martins (médico) não foi confirmada em duas fontes: o guião diz só o nome.",
+      "detail": true
+    },
+    {
+      "claim": "A substituição do carvão pelos combustíveis líquidos (óleo) tirou ao Porto Grande a importância de escala para abastecimento de carvão; depois de meados do século XX os combustíveis líquidos confirmaram essa perda.",
+      "sources": [
+        "barros-2008",
+        "delgado-2016",
+        "hpip-mindelo"
+      ],
+      "notes": "Barros (p. 27): 'a substituição do carvão de pedra pelos óleos combustíveis e o deflagrar da Grande Guerra de 1914-1918'. Delgado (pp. 78–79): 'substituição do minério de carvão por combustível por óleo mineral'; em 1919 companhias de óleo combustível instalaram-se no Mindelo; (pp. 88–89) em 1952 as carvoeiras falam da 'preferência dos navios para queimar o óleo em vez de carvão'. HPIP: 'Depois de meados de Novecentos [...] perda de importância da cidade como ponto de passagem obrigatório da navegação a vapor para abastecimento carvoeiro, perda que o advento dos combustíveis líquidos veio a confirmar'. A carta de 1952 e o fim oficial em 1958 só têm Delgado: não entram nos textos."
+    },
+    {
+      "claim": "O porto e o comércio do carvão estavam dominados por companhias inglesas, que ocupavam quase toda a zona marítima da cidade; os trabalhadores cabo-verdianos tinham salários baixos e contratação diária ou semanal.",
+      "sources": [
+        "barros-2008",
+        "medina-2009",
+        "martins-1891"
+      ],
+      "notes": "Sustenta o enquadramento (framing). Barros (p. 18): 'a ocupação de quase toda a zona marítima pelos ingleses'; 'o grande poder que, ainda ao tempo, a Inglaterra tinha sobre Portugal'. Medina (p. 56): 'exploravam os seus funcionários com salários baixos, rendas elevadíssimas e sistemas de contratação diária ou semanal'. Martins (p. 88): os terrenos do litoral 'foram concedidos imprevidente e criminosamente aos inglezes'."
+    }
+  ],
+  "sources": [
+    {
+      "id": "barros-2008",
+      "author": "Marília E. Lima Barros",
+      "title": "S. Vicente: Prosperidade e Decadência (1850-1918)",
+      "publisher": "CEAUP, Universidade do Porto (Working Paper #2008/03)",
+      "year": 2008,
+      "type": "académica",
+      "url": "https://africanos.eu/images/publicacoes/working_papers/WP_2007_14.pdf",
+      "pages": "17–19, 27–28 (páginas do PDF)",
+      "accessed": "2026-11-20",
+      "cite": "Barros, CEAUP (2008)"
+    },
+    {
+      "id": "delgado-2016",
+      "author": "Fred Yanick Fonseca Delgado",
+      "title": "Génese e desenvolvimento da cidade do Mindelo: a preservação de uma identidade (dissertação de mestrado)",
+      "publisher": "Universidade de Évora",
+      "year": 2016,
+      "type": "académica",
+      "url": "https://dspace.uevora.pt/rdpc/bitstream/10174/21556/1/Mestrado-%20Fred%20Delgado%20-%20G%C3%A9nese%20e%20desenvolvimento%20da%20cidade%20do%20Mindelo....pdf",
+      "pages": "54–55, 64–65, 70–71, 76–79, 88–89",
+      "accessed": "2026-11-20",
+      "cite": "Delgado, Universidade de Évora (2016)"
+    },
+    {
+      "id": "medina-2009",
+      "author": "Lia Medina",
+      "title": "Evolução Demográfica da Ilha de São Vicente: do Descobrimento a 1950 (dissertação de mestrado)",
+      "publisher": "ISCTE – Instituto Universitário de Lisboa",
+      "year": 2009,
+      "type": "académica",
+      "url": "https://repositorio.iscte-iul.pt/bitstream/10071/2567/1/master_lia_medina.pdf",
+      "pages": "50–51, 55–56",
+      "accessed": "2026-11-20",
+      "cite": "Medina, ISCTE (2009)"
+    },
+    {
+      "id": "peace-1920",
+      "author": "Historical Section of the Foreign Office",
+      "title": "Cape Verde Islands (Peace Handbooks n.º 117)",
+      "publisher": "H. M. Stationery Office, Londres (Internet Archive)",
+      "year": 1920,
+      "type": "institucional",
+      "url": "https://archive.org/details/capeverdeislands00grearich",
+      "pages": "14–15",
+      "accessed": "2026-11-20",
+      "cite": "Foreign Office, Cape Verde Islands (1920)"
+    },
+    {
+      "id": "martins-1891",
+      "author": "João Augusto Martins",
+      "title": "Madeira, Cabo-Verde e Guiné",
+      "publisher": "Lisboa, 1891 (Internet Archive)",
+      "year": 1891,
+      "type": "académica",
+      "url": "https://archive.org/details/madeiracaboverd00martgoog",
+      "pages": "85–88",
+      "accessed": "2026-11-20",
+      "notes": "Fonte primária (livro de 1891); texto lido no OCR do Internet Archive.",
+      "cite": "Martins, Madeira, Cabo-Verde e Guiné (1891)"
+    },
+    {
+      "id": "hpip-mindelo",
+      "author": "HPIP – Património de Influência Portuguesa",
+      "title": "Mindelo (São Vicente)",
+      "publisher": "HPIP (Fundação Calouste Gulbenkian)",
+      "type": "institucional",
+      "url": "https://hpip.org/pt/Contents/Place/211",
+      "accessed": "2026-11-20",
+      "cite": "HPIP, Mindelo"
+    }
+  ],
+  "images": [
+    {
+      "id": "reclus-1892",
+      "commons": "File:AFR V3 D117 General View of Porto-Grande St Vincent Island.jpg",
+      "kind": "period",
+      "depicts": "Vista geral do Porto Grande, com dezenas de navios fundeados, gravura de Élisée Reclus, Africa vol. III",
+      "place": "Porto Grande, Mindelo, São Vicente",
+      "date": "1892",
+      "focus": {
+        "x": 50,
+        "y": 55
+      },
+      "creditAs": "Élisée Reclus, Africa vol. III",
+      "credit": {
+        "file": "reclus-1892.jpg",
+        "author": "Élisee Reclus, Translated by Augustus Henry Keane, 1833-1912",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AFR_V3_D117_General_View_of_Porto-Grande_St_Vincent_Island.jpg",
+        "originalDate": "1892-06-12",
+        "fetchedAt": "2026-11-02",
+        "width": 3492,
+        "height": 2391
+      }
+    },
+    {
+      "id": "mapa-1863",
+      "commons": "File:São Vicente 1863.jpg",
+      "kind": "period",
+      "depicts": "Mapa manuscrito da ilha de São Vicente, de Alphons Stübel",
+      "place": "São Vicente",
+      "date": "1863",
+      "crop": {
+        "x": 3.5,
+        "y": 2.5,
+        "w": 93,
+        "h": 88.5
+      },
+      "focus": {
+        "x": 50,
+        "y": 48
+      },
+      "creditAs": "Alphons Stübel",
+      "credit": {
+        "file": "mapa-1863.jpg",
+        "author": "Stübel, Alphons",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Vicente_1863.jpg",
+        "originalDate": "1863",
+        "fetchedAt": "2026-11-02",
+        "width": 5549,
+        "height": 4550
+      }
+    },
+    {
+      "id": "planta-miller",
+      "commons": "File:Planta incompleta da cidade do Mindello na ilha de S. Vicente - btv1b8439925m.jpg",
+      "kind": "period",
+      "depicts": "Planta do Mindelo (1888), recorte com a 'Casa Miller' e a Alfândega junto ao mar",
+      "place": "Mindelo, São Vicente",
+      "date": "1888",
+      "crop": {
+        "x": 41,
+        "y": 40,
+        "w": 22,
+        "h": 42
+      },
+      "creditAs": "Secretaria das Obras Públicas de Cabo Verde (BnF)",
+      "credit": {
+        "file": "planta-miller.jpg",
+        "author": "Secretaria das obras publicas (Sao Vicente). Auteur du texte",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Planta_incompleta_da_cidade_do_Mindello_na_ilha_de_S._Vicente_-_btv1b8439925m.jpg",
+        "originalDate": "1888",
+        "fetchedAt": "2026-11-20",
+        "width": 1877,
+        "height": 2962
+      }
+    },
+    {
+      "id": "vista-parcial",
+      "commons": "File:JRD - São Vicente – Vista parcial.jpg",
+      "kind": "period",
+      "depicts": "Postal 'São Vicente – Vista parcial': o Mindelo com as pontes dos depósitos de carvão e as lanchas na baía",
+      "place": "Mindelo, São Vicente",
+      "date": "anos 1900",
+      "crop": {
+        "x": 1.5,
+        "y": 9,
+        "w": 97,
+        "h": 89
+      },
+      "focus": {
+        "x": 72,
+        "y": 55
+      },
+      "creditAs": "postal, coleção Jill R. Dias",
+      "credit": {
+        "file": "vista-parcial.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_S%C3%A3o_Vicente_%E2%80%93_Vista_parcial.jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-11-20",
+        "width": 931,
+        "height": 551
+      }
+    },
+    {
+      "id": "vista-casas",
+      "commons": "File:JRD - São Vicente – Vista parcial.jpg",
+      "kind": "period",
+      "depicts": "Postal 'São Vicente – Vista parcial': as casas do Mindelo junto às pontes do carvão",
+      "place": "Mindelo, São Vicente",
+      "date": "anos 1900",
+      "crop": {
+        "x": 1.5,
+        "y": 9,
+        "w": 97,
+        "h": 89
+      },
+      "focus": {
+        "x": 22,
+        "y": 30
+      },
+      "creditAs": "postal, coleção Jill R. Dias",
+      "credit": {
+        "file": "vista-casas.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_S%C3%A3o_Vicente_%E2%80%93_Vista_parcial.jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-11-20",
+        "width": 931,
+        "height": 551
+      }
+    },
+    {
+      "id": "imray-1884",
+      "commons": "File:IMRAY(1884) p0173 CAPE VERDES, PORTO GRANDE.jpg",
+      "kind": "period",
+      "depicts": "Carta do Porto Grande, Atlantic Ocean Pilot (Imray)",
+      "place": "Porto Grande, Mindelo, São Vicente",
+      "date": "1884",
+      "focus": {
+        "x": 50,
+        "y": 55
+      },
+      "creditAs": "Imray, Atlantic Ocean Pilot",
+      "credit": {
+        "file": "imray-1884.jpg",
+        "author": "This file is from the Mechanical Curator collection , a set of over 1 million images scanned from out-of-copyright books and released to Flickr Commons by the British Library in London, England. View image on Flickr View all images from book View catalogue entry for book .",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMRAY(1884)_p0173_CAPE_VERDES,_PORTO_GRANDE.jpg",
+        "originalDate": "1884",
+        "fetchedAt": "2026-11-02",
+        "width": 1603,
+        "height": 2664
+      }
+    },
+    {
+      "id": "planta-cory",
+      "commons": "File:Planta incompleta da cidade do Mindello na ilha de S. Vicente - btv1b8439925m.jpg",
+      "kind": "period",
+      "depicts": "Planta do Mindelo (1888), recorte com o 'Deposito de Cory' e o Largo da Salina",
+      "place": "Mindelo, São Vicente",
+      "date": "1888",
+      "crop": {
+        "x": 65,
+        "y": 40,
+        "w": 22,
+        "h": 42
+      },
+      "creditAs": "Secretaria das Obras Públicas de Cabo Verde (BnF)",
+      "credit": {
+        "file": "planta-cory.jpg",
+        "author": "Secretaria das obras publicas (Sao Vicente). Auteur du texte",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Planta_incompleta_da_cidade_do_Mindello_na_ilha_de_S._Vicente_-_btv1b8439925m.jpg",
+        "originalDate": "1888",
+        "fetchedAt": "2026-11-20",
+        "width": 1877,
+        "height": 2962
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Pa vólta d'1900, pert d'2000 navi pa ano ta entrá na Porto Grande d'Mindelo, sobretud pa atestá d'karvãu. Na 1900, ki foi ano d'más muvimentu, foi uns 1882. Tud kumesá na 1850, kuandu kompanhia inglês Royal Mail resebê lisensa pa un depózitu d'karvãu na tera, pa se vapor d'karera d'Brasil. Dipôs ben ôtes kaza inglês: Miller, Cory Brothers y Wilson, Sons & Co. Karvãu ta txigá na navi karvoer y ta andá sempre d'lantxa: di karvoer pa lantxa, di lantxa pa depózitu, y kuandu un vapor txigá, di nôv pa lantxa y di lá pa bordu. Sempre tinha lantxa karegód, prontu. Pa tantu trabadju ben gent d'ôtes ilha, sobretud kamponês póbri. Kompanhia ta dá-s kaza, ma ku renda tãu kar ki un parti d'salári ta voltá pa kompanhia. Na 1891, João Augusto Martins skrevê ma febre d'trabadju ta reiná na São Vicente \"como uma epidemia de riqueza\", ma el avizá: \"esta ilha verdadeiramente não é nossa\". Kuandu navi kumesá ta kemá óleo na lugar d'karvãu, Porto Grande perdê se importánsia, y dipôs d'meiu d'sékulu XX kombustível líkidu konfirmá fin d'tempu d'karvãu.",
+    "pt": "Sabias que, por volta de 1900, perto de 2000 navios por ano entravam no Porto Grande do Mindelo, sobretudo para se abastecerem de carvão? Em 1900, o ano de maior movimento, foram cerca de 1882. Tudo começou em 1850, quando a companhia inglesa Royal Mail recebeu licença para um depósito de carvão em terra, para os seus vapores da carreira do Brasil. Seguiram-se outras casas inglesas: a Miller, a Cory Brothers e a Wilson, Sons & Co. O carvão chegava em navios carvoeiros e andava sempre de lancha: do carvoeiro para as lanchas, das lanchas para os depósitos e, quando chegava um vapor, outra vez para as lanchas e daí para bordo. Havia sempre lanchas carregadas, prontas. Para tanto trabalho vinha gente das outras ilhas, sobretudo camponeses pobres. As companhias davam-lhes casa, mas cobravam rendas tão altas que parte do salário lhes voltava às mãos. Em 1891, João Augusto Martins escreveu que a febre do trabalho e do comércio reinava em São Vicente \"como uma epidemia de riqueza\", mas avisou: \"Hoje, esta ilha verdadeiramente não é nossa, ou é-o apenas naquilo e pela maneira que os ingleses querem que ela seja.\" Quando os navios passaram a queimar óleo em vez de carvão, o Porto Grande perdeu a importância de escala obrigatória, e depois de meados do século XX os combustíveis líquidos confirmaram o fim do tempo do carvão.",
+    "invite": {
+      "kea": "Na bo família, algen trabadjá na karvãu, na lantxa o na portu? Bo ta lembrá d'stória d'kel tempu, o bo tem fotografia? Partilhá ku nos na komentáriu.",
+      "pt": "Na tua família, alguém trabalhou no carvão, nas lanchas ou no porto? Lembras-te de histórias desse tempo, ou tens fotografias? Partilha connosco nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Es é stória d'tempu kolonial, kuandu portu y karvãu era d'kompanhia inglês y pa trabadjadôr kabuverdianu ta fiká trabadju más duru; nu ta kontá-l sen saudadi.",
+    "pt": "História do tempo colonial: porto e carvão eram de companhias inglesas, e aos trabalhadores cabo-verdianos ficava o trabalho mais duro; contamo-la sem saudade.",
+    "en": "A colonial-era story: British companies owned the port and the coal, and Cape Verdean workers got the hardest work; we tell it without nostalgia."
+  },
+  "cover": {
+    "image": "reclus-1892"
+  },
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "hHkuXnJvaZE",
+      "permalink": "https://www.youtube.com/shorts/hHkuXnJvaZE",
+      "publishedAt": "2026-11-23T16:31:11.349Z"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "1435440185426699",
+      "permalink": "https://www.facebook.com/reel/1435440185426699/",
+      "publishedAt": "2026-11-23T16:31:58+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "18360421036172694",
+      "permalink": "https://www.instagram.com/reel/DgF0dGDHDME/",
+      "publishedAt": "2026-11-23T16:34:27+0000"
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 3126,
+      "avgWatchTimeSec": 9.7,
+      "retention3s": 95.9,
+      "retention10s": 40.1,
+      "followersGained": 5,
+      "likes": 43,
+      "comments": 5,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1496,
+      "reach": 1164,
+      "avgWatchTimeSec": 16.2,
+      "retention3s": 53.1,
+      "likes": 60,
+      "comments": 0,
+      "saves": 13,
+      "shares": 13,
+      "skipRate": 46.9
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 6307,
+      "avgWatchTimeSec": 11.7,
+      "retention3s": 96,
+      "retention10s": 43.4,
+      "followersGained": 15,
+      "likes": 100,
+      "comments": 12,
+      "shares": 27
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1703,
+      "reach": 1330,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 52.7,
+      "likes": 69,
+      "comments": 0,
+      "saves": 17,
+      "shares": 13,
+      "skipRate": 47.3
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 6975,
+      "avgWatchTimeSec": 11.8,
+      "retention3s": 96,
+      "retention10s": 43.7,
+      "followersGained": 15,
+      "likes": 119,
+      "comments": 18,
+      "shares": 32
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1711,
+      "reach": 1339,
+      "avgWatchTimeSec": 16.2,
+      "retention3s": 52.7,
+      "likes": 69,
+      "comments": 0,
+      "saves": 17,
+      "shares": 14,
+      "skipRate": 47.3
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 8273,
+      "avgWatchTimeSec": 12.7,
+      "retention3s": 96.4,
+      "retention10s": 45.5,
+      "followersGained": 17,
+      "likes": 146,
+      "comments": 21,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1775,
+      "reach": 1390,
+      "avgWatchTimeSec": 15.9,
+      "retention3s": 51.8,
+      "likes": 71,
+      "comments": 0,
+      "saves": 17,
+      "shares": 15,
+      "skipRate": 48.2
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 8564,
+      "avgWatchTimeSec": 12.8,
+      "retention3s": 96.4,
+      "retention10s": 45.5,
+      "followersGained": 17,
+      "likes": 149,
+      "comments": 24,
+      "shares": 39
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1815,
+      "reach": 1424,
+      "avgWatchTimeSec": 15.6,
+      "retention3s": 51.4,
+      "likes": 72,
+      "comments": 0,
+      "saves": 17,
+      "shares": 17,
+      "skipRate": 48.6
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 9096,
+      "avgWatchTimeSec": 12.8,
+      "retention3s": 96.4,
+      "retention10s": 45.6,
+      "followersGained": 18,
+      "likes": 165,
+      "comments": 25,
+      "shares": 42
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1864,
+      "reach": 1456,
+      "avgWatchTimeSec": 15.8,
+      "retention3s": 51.1,
+      "likes": 73,
+      "comments": 0,
+      "saves": 17,
+      "shares": 17,
+      "skipRate": 48.9
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 9552,
+      "avgWatchTimeSec": 12.5,
+      "retention3s": 96.4,
+      "retention10s": 45.5,
+      "followersGained": 18,
+      "likes": 170,
+      "comments": 26,
+      "shares": 43
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1879,
+      "reach": 1466,
+      "avgWatchTimeSec": 15.8,
+      "retention3s": 51.2,
+      "likes": 74,
+      "comments": 0,
+      "saves": 18,
+      "shares": 17,
+      "skipRate": 48.8
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 9658,
+      "avgWatchTimeSec": 12.4,
+      "retention3s": 96.4,
+      "retention10s": 45.4,
+      "followersGained": 18,
+      "likes": 170,
+      "comments": 27,
+      "shares": 43
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1884,
+      "reach": 1470,
+      "avgWatchTimeSec": 15.8,
+      "retention3s": 51.3,
+      "likes": 74,
+      "comments": 0,
+      "saves": 18,
+      "shares": 17,
+      "skipRate": 48.7
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 9708,
+      "avgWatchTimeSec": 12.3,
+      "retention3s": 96.4,
+      "retention10s": 45.4,
+      "followersGained": 18,
+      "likes": 170,
+      "comments": 27,
+      "shares": 43
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1890,
+      "reach": 1472,
+      "avgWatchTimeSec": 15.8,
+      "retention3s": 51.2,
+      "likes": 74,
+      "comments": 0,
+      "saves": 18,
+      "shares": 17,
+      "skipRate": 48.8
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 9748,
+      "avgWatchTimeSec": 12.3,
+      "retention3s": 96.4,
+      "retention10s": 45.5,
+      "followersGained": 18,
+      "likes": 170,
+      "comments": 27,
+      "shares": 43
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1892,
+      "reach": 1474,
+      "avgWatchTimeSec": 15.8,
+      "retention3s": 51.1,
+      "likes": 74,
+      "comments": 0,
+      "saves": 18,
+      "shares": 17,
+      "skipRate": 48.9
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 9777,
+      "avgWatchTimeSec": 12.3,
+      "retention3s": 96.4,
+      "retention10s": 45.6,
+      "followersGained": 18,
+      "likes": 172,
+      "comments": 27,
+      "shares": 43
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1893,
+      "reach": 1474,
+      "avgWatchTimeSec": 15.8,
+      "retention3s": 51.1,
+      "likes": 74,
+      "comments": 0,
+      "saves": 18,
+      "shares": 17,
+      "skipRate": 48.9
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 9782,
+      "avgWatchTimeSec": 12.3,
+      "retention3s": 96.4,
+      "retention10s": 45.5,
+      "followersGained": 18,
+      "likes": 172,
+      "comments": 27,
+      "shares": 43
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1894,
+      "reach": 1474,
+      "avgWatchTimeSec": 15.8,
+      "retention3s": 51.1,
+      "likes": 74,
+      "comments": 0,
+      "saves": 18,
+      "shares": 17,
+      "skipRate": 48.9
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 9872,
+      "avgWatchTimeSec": 12.3,
+      "retention3s": 96.4,
+      "retention10s": 45.5,
+      "followersGained": 18,
+      "likes": 172,
+      "comments": 27,
+      "shares": 43
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1900,
+      "reach": 1476,
+      "avgWatchTimeSec": 15.8,
+      "retention3s": 51.1,
+      "likes": 75,
+      "comments": 0,
+      "saves": 18,
+      "shares": 17,
+      "skipRate": 48.9
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 9890,
+      "avgWatchTimeSec": 12.3,
+      "retention3s": 96.4,
+      "retention10s": 45.6,
+      "followersGained": 18,
+      "likes": 172,
+      "comments": 27,
+      "shares": 43
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1901,
+      "reach": 1476,
+      "avgWatchTimeSec": 15.8,
+      "retention3s": 51.1,
+      "likes": 75,
+      "comments": 0,
+      "saves": 18,
+      "shares": 17,
+      "skipRate": 48.9
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1435440185426699",
+      "kind": "reel",
+      "views": 12458,
+      "avgWatchTimeSec": 12.9,
+      "retention3s": 96.7,
+      "retention10s": 46.7,
+      "followersGained": 21,
+      "likes": 223,
+      "comments": 28,
+      "shares": 55
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18360421036172694",
+      "kind": "reel",
+      "views": 1923,
+      "reach": 1493,
+      "avgWatchTimeSec": 15.8,
+      "retention3s": 51.1,
+      "likes": 76,
+      "comments": 0,
+      "saves": 19,
+      "shares": 17,
+      "skipRate": 48.9
+    }
+  ]
+}

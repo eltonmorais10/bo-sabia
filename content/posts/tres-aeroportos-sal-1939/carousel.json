@@ -1,0 +1,43 @@
+{
+  "planItem": "p20261029",
+  "slides": [
+    {
+      "image": "i-amer",
+      "fit": "contain",
+      "kicker": "Ilha do Sal",
+      "text": "O aeroporto do Sal não nasceu uma vez: nasceu *TRÊS* vezes!",
+      "big": true
+    },
+    {
+      "image": "deserto-sal",
+      "kicker": "1.º · 1939",
+      "text": "A LATI fez no Lajedo de Espargos *pista de terra batida, hangares e rádio* em poucos meses, com *300 a 800 trabalhadores* (a maioria de São Nicolau, segundo a ASA)."
+    },
+    {
+      "image": "monte-grande",
+      "kicker": "2.º · 1949",
+      "text": "Com a guerra, os voos acabaram em 1941. Portugal comprou as instalações (em *1947 ou 1948*, conforme a fonte) e reabriu o aeroporto em *1949*."
+    },
+    {
+      "image": "espargos-descolagem",
+      "kicker": "3.º · 1963–66",
+      "text": "Grandes obras de remodelação: *pista nova, caminhos de circulação, placa e uma aerogare nova*."
+    },
+    {
+      "image": "terminal-torre",
+      "kicker": "1975",
+      "text": "Desde 1975 os documentos oficiais já lhe chamam *Aeroporto Internacional Amílcar Cabral*. O aeroporto de hoje é cabo-verdiano, não a base de 1939."
+    },
+    {
+      "image": "terminal-letreiro",
+      "kicker": "Obrigado!",
+      "text": "Este carrossel existe porque *vocês nos corrigiram*. Contar bem a história é um trabalho de todos.",
+      "question": "Alguém da tua família trabalhou no aeroporto do Sal? Partilha memórias e fotografias!"
+    }
+  ],
+  "question": {
+    "kea": "Algen d'bo família trabadjá na aeroporto d'Sal? Partilhá memória ku fotografia!",
+    "pt": "Alguém da tua família trabalhou no aeroporto do Sal? Partilha memórias e fotografias!",
+    "en": "Did anyone in your family work at Sal airport? Share memories and photos!"
+  }
+}

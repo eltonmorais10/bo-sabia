@@ -1,0 +1,60 @@
+{
+  "planItem": "p20261122",
+  "style": "cronologia",
+  "timeline": { "from": 1956, "to": 1981 },
+  "slides": [
+    {
+      "image": "delegacao-1974",
+      "kicker": "Cabo Verde e Guiné · 1975–1980",
+      "text": "Durante *cinco anos*, Cabo Verde e a Guiné-Bissau foram governados pelo *MESMO partido*, que defendia a *unidade* dos dois países!",
+      "big": true
+    },
+    {
+      "image": "mapa",
+      "kicker": "Desliza →",
+      "text": "Bastou um *GOLPE* em Bissau, a *14 de novembro de 1980*, para acabar com esse projeto.",
+      "big": true
+    },
+    {
+      "image": "cabral-1964",
+      "kicker": "1956",
+      "text": "Segundo a *versão oficial*, o PAIGC nasceu em Bissau a *19 de setembro de 1956*, com *Amílcar Cabral* entre os fundadores. Os historiadores chamam-lhe uma história *incerta*."
+    },
+    {
+      "image": "guerrilha-1974",
+      "kicker": "1963",
+      "text": "Em *1963* começou na Guiné a *luta armada* pela independência."
+    },
+    {
+      "image": "haia-1973",
+      "kicker": "1973",
+      "text": "A *20 de janeiro de 1973*, *Amílcar Cabral* foi assassinado em *Conacri*. A *24 de setembro*, o PAIGC declarou a *independência da Guiné-Bissau*, que Portugal reconheceu em *1974*."
+    },
+    {
+      "image": "aristides-1983",
+      "kicker": "1975",
+      "text": "A *5 de julho de 1975*, *Cabo Verde* ficou independente. Um partido, *dois Estados*: cada um com o seu governo e o seu parlamento."
+    },
+    {
+      "image": "luis-cabral-1973",
+      "kicker": "1980",
+      "text": "A *14 de novembro de 1980*, um *golpe militar* em Bissau, dirigido por *Nino Vieira*, depôs o presidente *Luís Cabral*. O projeto de unidade acabou."
+    },
+    {
+      "image": "mapa",
+      "kicker": "1981",
+      "text": "Em *janeiro de 1981*, o partido em Cabo Verde reconheceu o *fim do PAIGC* dos dois países e passou a chamar-se *PAICV*. O partido dividiu-se em dois."
+    },
+    {
+      "kicker": "Resumo",
+      "text": "*1956* PAIGC (data oficial) · *1963* luta armada · *1973* Cabral assassinado, Guiné declara a independência · *1975* Cabo Verde independente · *1980* golpe em Bissau · *1981* PAICV.",
+      "summary": true
+    },
+    {
+      "image": "guerrilha-1974",
+      "kicker": "E tu?",
+      "text": "Na tua família, quem se lembra *desses anos*? Quem esteve na *Guiné*, quem tem fotografias ou histórias?",
+      "question": "Partilha as memórias da tua família!"
+    }
+  ]
+}

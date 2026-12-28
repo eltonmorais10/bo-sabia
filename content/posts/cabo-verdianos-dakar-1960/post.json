@@ -1,0 +1,1095 @@
+{
+  "slug": "cabo-verdianos-dakar-1960",
+  "title": "Dakar: a diáspora mais próxima, há mais de cem anos (anos 1960)",
+  "status": "draft",
+  "event": {
+    "date": "anos 1960",
+    "place": "Dakar, Senegal (a partir de Cabo Verde)"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] Há mais de CEM ANOS que cabo-verdianos vivem em DAKAR, e hoje são DEZENAS DE MILHARES!",
+      "image": "rua-1962",
+      "screenText": "Há mais de CEM ANOS que cabo-verdianos vivem em DAKAR, e hoje são DEZENAS DE MILHARES!",
+      "textAt": "bottom"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[enthusiastic] No início do século vinte, Dakar já era destino, tão PERTO que se ia e voltava!",
+        "image": "porto-1929",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "início",
+            "text": "século XX"
+          },
+          {
+            "type": "pin",
+            "at": "Dakar",
+            "label": "Dakar, Senegal"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "Era uma FUGA: partiam às escondidas da vigilância portuguesa, a fugir da fome!",
+        "image": "navio-1956",
+        "transition": "whip"
+      },
+      {
+        "id": "s3",
+        "text": "[amazed] Nos anos sessenta, com a seca, partiu a MAIOR vaga!",
+        "image": "multidao-1962",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "anos",
+            "text": "anos 1960"
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "text": "Iam em navios cabo-verdianos como o NOVAS DE ALEGRIA, na carreira Praia–Dakar!",
+        "image": "mapa-porto-1950",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "navios",
+            "text": "Praia → Dakar"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "Dali, muitos seguiram para a Costa do Marfim e o Gabão!",
+        "image": "ivoorkust-1962",
+        "transition": "whip"
+      },
+      {
+        "id": "s6",
+        "text": "[excited] O Boletim Oficial chama-lhe uma das comunidades emigradas MAIS bem integradas!",
+        "image": "rua-1962",
+        "transition": "flash"
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta se alguém da tua família foi para Dakar, e se tens fotografias!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Dja tem más d'SEM ANO ki kabuverdianu ta vivê na DAKAR, y oxe es é DEZENAS D'MIL 🇨🇻\n\n🇨🇻\nPa muita gent Dakar era un fuga d'fome y d'vijilânsia portugês. Grand vaga foi na anos 60, ku seka, na navi komo Novas de Alegria, na karera Praia–Dakar.",
+      "reviewed": true
+    },
+    "local": {
+      "lang": "fr",
+      "text": "🇸🇳\nDepuis plus de cent ans, des Cap-Verdiens vivent à Dakar. Aujourd'hui, ils sont des dizaines de milliers. La plus grande vague est partie dans les années 1960, pendant la sécheresse, sur des navires comme le Novas de Alegria, entre Praia et Dakar.",
+      "reviewed": false
+    },
+    "pt": {
+      "text": "🇵🇹\nHá mais de cem anos que cabo-verdianos vivem em Dakar; hoje são dezenas de milhares (45 a 50 mil com descendentes, diz a embaixada). Para muitos era uma fuga à fome e à vigilância portuguesa. A maior vaga partiu nos anos 1960, com a seca, em navios como o Novas de Alegria, na carreira Praia–Dakar (um estudo põe o grande fluxo até aos anos 1950)."
+    },
+    "en": {
+      "text": "🇬🇧\nCape Verdeans have lived in Dakar for 100+ years; today they number tens of thousands. For many it was an escape from hunger and Portuguese surveillance. The biggest wave left in the 1960s, during the drought, on ships such as the Novas de Alegria on the Praia–Dakar run (one study dates the main flow to before 1960)."
+    }
+  },
+  "theme": {
+    "name": "diaspora",
+    "to": "dakar"
+  },
+  "question": {
+    "kea": "Bô família foi pa Dakar? Tem memória o fotografia? Kontá-nu!",
+    "pt": "Alguém da tua família foi para Dakar? Tens memórias ou fotografias? Conta-nos!",
+    "en": "Did someone in your family go to Dakar? Any memories or photos? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Diaspora",
+    "Dakar"
+  ],
+  "facts": [
+    {
+      "claim": "Há cabo-verdianos a emigrar para Dakar desde o início do século XX (por volta de 1920, segundo Carling e Batalha), ou seja, há mais de cem anos.",
+      "sources": [
+        "bo-2021",
+        "brito-semedo-2024",
+        "carling-batalha-2008"
+      ],
+      "notes": "B.O. 2021: laços que 'desde o início do século XX, têm sido revitalizados pelo regresso de cabo-verdianos [...] particularmente às cidades de Dacar e Thyés'. Brito-Semedo: 'No início do século XX, Dakar tornou-se um destino importante devido à sua proximidade'. Carling e Batalha (p. 21): 'When the U.S. barred immigration, around 1920, a passage to Dakar became a new way for Cape Verdeans to leave their country.' Versão diferente: o embaixador Moniz (2024) diz que a emigração 'começou nos anos 30 ou 40', em tempo de fome. Três fontes dão o início do século XX ou cerca de 1920; o guião diz 'mais de cem anos'."
+    },
+    {
+      "claim": "Hoje a comunidade cabo-verdiana no Senegal conta dezenas de milhares de pessoas, sobretudo em Dakar: a embaixada estima 45 a 50 mil cabo-verdianos e descendentes; o ministro das Comunidades fala em mais de 42 mil.",
+      "sources": [
+        "moniz-2024",
+        "au-senegal-2024"
+      ],
+      "notes": "Moniz: 'Na década de 80 já se falava em 35 mil cabo-verdianos', extrapolação do embaixador para '45 mil a 50 mil cabo-verdianos e descendentes', 10 mil inscritos no consulado, Dakar com mais de 60% da comunidade. au-senegal: 'plus de 42 000 Capverdiens vivent sur le sol sénégalais, essentiellement à Dakar' (ministro cabo-verdiano das Comunidades). O reel diz 'dezenas de milhares'; os números, com a atribuição, vão na descrição (regra 17).",
+      "presentLink": true
+    },
+    {
+      "claim": "Dakar atraía pela proximidade: dava para ir e voltar com facilidade.",
+      "sources": [
+        "carling-batalha-2008",
+        "brito-semedo-2024"
+      ],
+      "notes": "Carling e Batalha (p. 21): 'The proximity of the West African mainland enabled Cape Verdeans to travel back and forth quite easily'. Brito-Semedo: destino importante 'devido à sua proximidade'."
+    },
+    {
+      "claim": "Para muitos, Dakar era uma fuga: partiam às escondidas da vigilância das autoridades portuguesas (nos anos 1960, da PIDE), a fugir da fome e da miséria.",
+      "sources": [
+        "carling-batalha-2008",
+        "spencer-2021",
+        "moniz-2024"
+      ],
+      "notes": "Carling e Batalha (p. 21): 'Dakar became an escape for many Cape Verdeans [...] and thus escape the surveillance of authorities'; passaportes muitas vezes negados para outros destinos. Spencer: 'A PIDE exercia controlo rigoroso sobre a ida de passageiros para o país vizinho'; o navio tomava passageiros em Santa Cruz para fugir à vigilância; saíam 'para escapar à fome e à miséria'. Moniz: começou em período de fome em Cabo Verde.",
+      "detail": true
+    },
+    {
+      "claim": "O fluxo para Dakar atingiu o auge nos anos 1960; entre 1960 e 1973 houve uma grande vaga por causa de uma seca grave.",
+      "sources": [
+        "brito-semedo-2024",
+        "moniz-2024",
+        "au-senegal-2024"
+      ],
+      "notes": "Brito-Semedo: 'O fluxo migratório para esta cidade atingiu o auge nos anos 1960'. Moniz: o pico foi nos anos 60, depois da independência do Senegal (1960), com a construção civil em expansão. au-senegal: 'Entre 1960 et 1973, le pays a connu une grande vague de déplacement spontané en raison d'une grave sécheresse.' Versão diferente: Carling e Batalha (p. 21) dizem que os fluxos para Dakar 'continued until the 1950s' e que, por volta de 1960, com a independência do Senegal, muitos seguiram os patrões franceses para França (p. 23). A descrição diz as duas versões (regra 17)."
+    },
+    {
+      "claim": "Navios de armadores cabo-verdianos, como o Novas de Alegria, levavam emigrantes na carreira Praia–Dakar.",
+      "sources": [
+        "brito-semedo-2024",
+        "spencer-2021"
+      ],
+      "notes": "Brito-Semedo: 'os navios de armadores cabo-verdianos, como Ildut, Novas de Alegria, Maria Sony, Senhor das Areias e Bita' 'eram responsáveis por transportar emigrantes para Dakar'. Spencer: 'A viagem de Novas de Alegria era Praia-Dakar e vice-versa'; 'Novas de Alegria levava, às vezes, mais de 30 passageiros'. Que o navio só podia levar carga, a bandeira do Panamá e o embarque em Santa Cruz só estão em Spencer: ficam fora.",
+      "detail": true
+    },
+    {
+      "claim": "A partir de Dakar, muitos cabo-verdianos seguiram depois para a Costa do Marfim, o Gabão e outros países africanos.",
+      "sources": [
+        "brito-semedo-2024",
+        "moniz-2024"
+      ],
+      "notes": "Brito-Semedo: comunidades que 'tornaram-se pontos de partida para migrações subsequentes para outros países africanos' 'como a Côte d'Ivoire e o Gabão'. Moniz: a partir do Senegal, parte dos migrantes seguiu para a Costa do Marfim, o Gabão e outros países."
+    },
+    {
+      "claim": "O Boletim Oficial de Cabo Verde (2021) chama à comunidade cabo-verdiana de Dakar e Thiès 'uma das mais bem integradas comunidades emigradas'.",
+      "sources": [
+        "bo-2021",
+        "au-senegal-2024"
+      ],
+      "notes": "B.O. 2021 (Decreto Presidencial n.º 15/2021): 'criando uma das mais bem integradas comunidades emigradas'. au-senegal: Garciette Gomes, no Senegal desde 1975, diz que a integração se fez sem problemas de maior.",
+      "presentLink": true
+    },
+    {
+      "claim": "Além de Dakar, há uma comunidade cabo-verdiana em Thiès, presente desde 1940; em 2010 eram perto de 600 e o Governo de Cabo Verde financiou uma Casa da Cultura de Cabo Verde no Senegal.",
+      "sources": [
+        "governo-2010",
+        "bo-2021"
+      ],
+      "notes": "governo.cv (2010): presença em Thiès 'data de 1940'; 'perto de 600'; Casa da Cultura (6 mil de 13 mil contos). B.O. 2021 confirma Thiès ('Thyés') como polo da comunidade. A data de 1940 e o número 600 só estão no governo.cv: no Facebook vão atribuídos. Só no Facebook."
+    },
+    {
+      "claim": "As gerações seguintes incluem médicos, músicos e empresários; o cirurgião cabo-verdiano Daniel Neves, que morreu em Dakar em 2023 aos 86 anos, era tido como um dos pilares da comunidade.",
+      "sources": [
+        "moniz-2024",
+        "anacao-2023",
+        "au-senegal-2024"
+      ],
+      "notes": "Moniz: as gerações seguintes incluem médicos, trabalhadores da restauração, músicos, barbeiros e empresários. au-senegal: artistas cabo-verdianos integraram orquestras senegalesas. A Nação (2023): 'o médico cirurgião cabo-verdiano, Daniel Neves [...] Faleceu este Sábado, em Dakar, aos 86 anos', 'tido como um dos pilares da comunidade cabo-verdiana no Senegal'. Os pormenores de Daniel Neves só estão em A Nação (a notícia da RTC não abriu): só no Facebook, com atribuição. Assinalado ao Elton."
+    }
+  ],
+  "sources": [
+    {
+      "id": "bo-2021",
+      "author": "Presidência da República de Cabo Verde",
+      "title": "Decreto Presidencial n.º 15/2021, de 21 de julho (condecoração da embaixadora do Senegal, Seynabou Dial)",
+      "publisher": "Boletim Oficial da República de Cabo Verde, I Série, n.º 72, Suplemento (INCV)",
+      "year": 2021,
+      "type": "institucional-cv",
+      "url": "https://boe.incv.cv/Bulletins/Download/3831",
+      "accessed": "2026-11-10",
+      "cite": "Boletim Oficial (2021)"
+    },
+    {
+      "id": "carling-batalha-2008",
+      "author": "Jørgen Carling e Luís Batalha",
+      "title": "Cape Verdean Migration and Diaspora (cap. 1 de Transnational Archipelago: Perspectives on Cape Verdean Migration and Diaspora)",
+      "publisher": "Amsterdam University Press (acesso aberto, OAPEN), pp. 21–23",
+      "year": 2008,
+      "type": "académica",
+      "url": "https://library.oapen.org/bitstream/20.500.12657/35270/1/340060.pdf",
+      "accessed": "2026-11-10",
+      "cite": "Carling e Batalha (2008)"
+    },
+    {
+      "id": "brito-semedo-2024",
+      "author": "Manuel Brito-Semedo",
+      "title": "A Emigração para o Sul",
+      "publisher": "Expresso das Ilhas",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/opiniao/2024/12/31/a-emigracao-para-o-sul/94907",
+      "accessed": "2026-11-10",
+      "cite": "Brito-Semedo, Expresso das Ilhas (2024)"
+    },
+    {
+      "id": "moniz-2024",
+      "author": "Expresso das Ilhas (entrevista ao embaixador Hermínio Moniz)",
+      "title": "\"O Senegal é um dos países da CEDEAO que melhor compreende a nossa situação de insularidade\"",
+      "publisher": "Expresso das Ilhas",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/pais/2024/06/23/o-senegal-e-um-dos-paises-da-cedeao-que-melhor-compreende-a-nossa-situacao-de-insularidade/92064",
+      "accessed": "2026-11-10",
+      "cite": "Embaixador Moniz, Expresso das Ilhas (2024)"
+    },
+    {
+      "id": "spencer-2021",
+      "author": "Bruno Spencer",
+      "title": "Emigração cabo-verdiana para Senegal, nos anos 60 do século passado no navio Novas de Alegria",
+      "publisher": "Expresso das Ilhas",
+      "year": 2021,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/opiniao/2021/05/16/emigracao-cabo-verdiana-para-senegal-nos-anos-60-do-seculo-passado-no-navio-novas-de-alegria/74786",
+      "accessed": "2026-11-10",
+      "cite": "Spencer, Expresso das Ilhas (2021)"
+    },
+    {
+      "id": "au-senegal-2024",
+      "author": "Aïda Ngom",
+      "title": "Les Capverdiens au Sénégal : l'histoire d'une grande migration !",
+      "publisher": "au-senegal.com",
+      "year": 2024,
+      "type": "geral",
+      "url": "https://au-senegal.com/les-capverdiens-au-senegal-l-histoire-d-une-grande-migration,17081.html",
+      "accessed": "2026-11-10",
+      "cite": "Ngom, au-senegal.com (2024)"
+    },
+    {
+      "id": "governo-2010",
+      "author": "Governo de Cabo Verde",
+      "title": "Governo financia Casa da Cultura de Cabo Verde no Senegal",
+      "publisher": "Governo de Cabo Verde",
+      "year": 2010,
+      "type": "institucional-cv",
+      "url": "https://www.governo.cv/governo-financia-casa-da-cultura-de-cabo-verde-no-senegal/",
+      "accessed": "2026-11-10",
+      "cite": "Governo de Cabo Verde (2010)"
+    },
+    {
+      "id": "anacao-2023",
+      "author": "A Nação",
+      "title": "Faleceu o médico Daniel Neves, tido como um dos pilares da comunidade cabo-verdiana no Senegal",
+      "publisher": "A Nação",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://www.anacao.cv/noticia/2023/02/12/faleceu-o-medico-daniel-neves-tido-como-um-dos-pilares-da-comunidade-cabo-verdiana-no-senegal/",
+      "accessed": "2026-11-10",
+      "cite": "A Nação (2023)"
+    }
+  ],
+  "images": [
+    {
+      "id": "rua-1962",
+      "commons": "File:ASC Leiden - NSAG - van Dis 5 - 141 - Un policier contrôle la circulation automobile à un carrefour - Dakar, Sénégal - 4 avril 1962.tif",
+      "kind": "period",
+      "depicts": "Polícia sinaleiro num cruzamento de Dakar, 4 de abril de 1962",
+      "place": "Dakar, Senegal",
+      "date": "1962",
+      "focus": {
+        "x": 28,
+        "y": 55
+      },
+      "credit": {
+        "file": "rua-1962.jpg",
+        "author": "Maarten van Dis",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_NSAG_-_van_Dis_5_-_141_-_Un_policier_contr%C3%B4le_la_circulation_automobile_%C3%A0_un_carrefour_-_Dakar,_S%C3%A9n%C3%A9gal_-_4_avril_1962.tif",
+        "originalDate": "April 4, 1962",
+        "fetchedAt": "2026-11-10",
+        "width": 6724,
+        "height": 4536
+      }
+    },
+    {
+      "id": "porto-1929",
+      "commons": "File:Le port de Dakar - btv1b10103360k.jpg",
+      "kind": "period",
+      "depicts": "Porto de Dakar com armazéns, 1929",
+      "place": "Dakar, Senegal",
+      "date": "1929",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "porto-1929.jpg",
+        "author": "Bibliothèque nationale de France",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_port_de_Dakar_-_btv1b10103360k.jpg",
+        "originalDate": "1929",
+        "fetchedAt": "2026-11-10",
+        "width": 5603,
+        "height": 3980
+      }
+    },
+    {
+      "id": "navio-1956",
+      "commons": "File:Cargo ship is loaded at the port of Dakar 1956.png",
+      "kind": "period",
+      "depicts": "Navio de carga a carregar no porto de Dakar, 1956",
+      "place": "Dakar, Senegal",
+      "date": "1956",
+      "focus": {
+        "x": 60,
+        "y": 50
+      },
+      "credit": {
+        "file": "navio-1956.png",
+        "author": "Buonasera",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cargo_ship_is_loaded_at_the_port_of_Dakar_1956.png",
+        "originalDate": "1956",
+        "fetchedAt": "2026-11-10",
+        "width": 1059,
+        "height": 1398
+      }
+    },
+    {
+      "id": "multidao-1962",
+      "commons": "File:ASC Leiden - NSAG - van Dis 5 - 143 - Le jour de l'indépendance. Une foule d'hommes vêtus de vêtements soignés - Dakar, Sénégal - 4 avril 1962.tif",
+      "kind": "period",
+      "depicts": "Multidão em frente ao palácio presidencial no dia da independência, Dakar, 4 de abril de 1962",
+      "place": "Dakar, Senegal",
+      "date": "1962",
+      "focus": {
+        "x": 60,
+        "y": 50
+      },
+      "credit": {
+        "file": "multidao-1962.jpg",
+        "author": "Maarten van Dis",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_NSAG_-_van_Dis_5_-_143_-_Le_jour_de_l%27ind%C3%A9pendance._Une_foule_d%27hommes_v%C3%AAtus_de_v%C3%AAtements_soign%C3%A9s_-_Dakar,_S%C3%A9n%C3%A9gal_-_4_avril_1962.tif",
+        "originalDate": "April 4, 1962",
+        "fetchedAt": "2026-11-10",
+        "width": 6672,
+        "height": 4496
+      }
+    },
+    {
+      "id": "mapa-porto-1950",
+      "commons": "File:Port et rade de Dakar - btv1b53057763n.jpg",
+      "kind": "period",
+      "depicts": "Mapa do porto e da rada de Dakar, com a ilha de Gorée, 1950 (IGN)",
+      "place": "Dakar, Senegal",
+      "date": "1950",
+      "focus": {
+        "x": 30,
+        "y": 50
+      },
+      "credit": {
+        "file": "mapa-porto-1950.jpg",
+        "author": "Institut géographique national (France). Auteur du texte",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_et_rade_de_Dakar_-_btv1b53057763n.jpg",
+        "originalDate": "1950",
+        "fetchedAt": "2026-11-10",
+        "width": 7808,
+        "height": 4152
+      }
+    },
+    {
+      "id": "ivoorkust-1962",
+      "commons": "File:ASC Leiden - NSAG - van Dis 5 - 185 - Le grand navire néerlandais Ivoorkust sGravenhage sur le quai de Dakar - Port de Dakar, Sénégal - 5 avril 1962.tif",
+      "kind": "period",
+      "depicts": "Navio neerlandês Ivoorkust no cais do porto de Dakar, 5 de abril de 1962",
+      "place": "Dakar, Senegal",
+      "date": "1962",
+      "focus": {
+        "x": 55,
+        "y": 50
+      },
+      "credit": {
+        "file": "ivoorkust-1962.jpg",
+        "author": "Maarten van Dis",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_NSAG_-_van_Dis_5_-_185_-_Le_grand_navire_n%C3%A9erlandais_Ivoorkust_sGravenhage_sur_le_quai_de_Dakar_-_Port_de_Dakar,_S%C3%A9n%C3%A9gal_-_5_avril_1962.tif",
+        "originalDate": "April 5, 1962",
+        "fetchedAt": "2026-11-10",
+        "width": 6672,
+        "height": 4602
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 4548,
+      "avgWatchTimeSec": 14,
+      "followersGained": 10,
+      "likes": 105,
+      "comments": 4,
+      "shares": 41
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1714,
+      "reach": 1396,
+      "avgWatchTimeSec": 13.4,
+      "retention3s": 52.3,
+      "likes": 62,
+      "comments": 2,
+      "saves": 11,
+      "shares": 21,
+      "skipRate": 47.7
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 4886,
+      "avgWatchTimeSec": 14,
+      "followersGained": 10,
+      "likes": 113,
+      "comments": 4,
+      "shares": 43
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1741,
+      "reach": 1419,
+      "avgWatchTimeSec": 13.5,
+      "retention3s": 52.2,
+      "likes": 63,
+      "comments": 2,
+      "saves": 11,
+      "shares": 22,
+      "skipRate": 47.8
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 5035,
+      "avgWatchTimeSec": 13.8,
+      "followersGained": 11,
+      "likes": 115,
+      "comments": 7,
+      "shares": 43
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1765,
+      "reach": 1439,
+      "avgWatchTimeSec": 13.5,
+      "retention3s": 52.4,
+      "likes": 64,
+      "comments": 5,
+      "saves": 11,
+      "shares": 22,
+      "skipRate": 47.6
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 5165,
+      "avgWatchTimeSec": 14,
+      "followersGained": 11,
+      "likes": 120,
+      "comments": 8,
+      "shares": 44
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1783,
+      "reach": 1452,
+      "avgWatchTimeSec": 13.5,
+      "retention3s": 52.6,
+      "likes": 64,
+      "comments": 5,
+      "saves": 11,
+      "shares": 22,
+      "skipRate": 47.4
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 5794,
+      "avgWatchTimeSec": 14.5,
+      "followersGained": 13,
+      "likes": 131,
+      "comments": 8,
+      "shares": 46
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1832,
+      "reach": 1497,
+      "avgWatchTimeSec": 13.6,
+      "retention3s": 53.2,
+      "likes": 65,
+      "comments": 5,
+      "saves": 14,
+      "shares": 27,
+      "skipRate": 46.8
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 5918,
+      "avgWatchTimeSec": 14.6,
+      "retention3s": 98.7,
+      "retention10s": 53.4,
+      "followersGained": 13,
+      "likes": 132,
+      "comments": 8,
+      "shares": 46
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1843,
+      "reach": 1507,
+      "avgWatchTimeSec": 13.6,
+      "retention3s": 53.2,
+      "likes": 66,
+      "comments": 6,
+      "saves": 14,
+      "shares": 27,
+      "skipRate": 46.8
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 6022,
+      "avgWatchTimeSec": 14.6,
+      "retention3s": 98.9,
+      "retention10s": 53.6,
+      "followersGained": 13,
+      "likes": 133,
+      "comments": 8,
+      "shares": 46
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1852,
+      "reach": 1513,
+      "avgWatchTimeSec": 13.6,
+      "retention3s": 53.2,
+      "likes": 66,
+      "comments": 6,
+      "saves": 14,
+      "shares": 27,
+      "skipRate": 46.8
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 6051,
+      "avgWatchTimeSec": 14.6,
+      "retention3s": 98.9,
+      "retention10s": 53.6,
+      "followersGained": 13,
+      "likes": 135,
+      "comments": 8,
+      "shares": 47
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1857,
+      "reach": 1518,
+      "avgWatchTimeSec": 13.6,
+      "retention3s": 53.2,
+      "likes": 66,
+      "comments": 6,
+      "saves": 14,
+      "shares": 27,
+      "skipRate": 46.8
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 6088,
+      "avgWatchTimeSec": 14.6,
+      "retention3s": 98.9,
+      "retention10s": 53.5,
+      "followersGained": 13,
+      "likes": 136,
+      "comments": 8,
+      "shares": 47
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1869,
+      "reach": 1526,
+      "avgWatchTimeSec": 13.7,
+      "retention3s": 53.4,
+      "likes": 68,
+      "comments": 6,
+      "saves": 14,
+      "shares": 27,
+      "skipRate": 46.6
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 6109,
+      "avgWatchTimeSec": 14.6,
+      "retention3s": 98.9,
+      "retention10s": 53.6,
+      "followersGained": 14,
+      "likes": 137,
+      "comments": 8,
+      "shares": 47
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1871,
+      "reach": 1529,
+      "avgWatchTimeSec": 13.7,
+      "retention3s": 53.4,
+      "likes": 68,
+      "comments": 6,
+      "saves": 14,
+      "shares": 27,
+      "skipRate": 46.6
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 6152,
+      "avgWatchTimeSec": 14.6,
+      "retention3s": 98.9,
+      "retention10s": 53.6,
+      "followersGained": 14,
+      "likes": 139,
+      "comments": 8,
+      "shares": 47
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1897,
+      "reach": 1551,
+      "avgWatchTimeSec": 13.8,
+      "retention3s": 53.6,
+      "likes": 70,
+      "comments": 6,
+      "saves": 15,
+      "shares": 27,
+      "skipRate": 46.4
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 6216,
+      "avgWatchTimeSec": 14.7,
+      "retention3s": 98.9,
+      "retention10s": 53.7,
+      "followersGained": 15,
+      "likes": 140,
+      "comments": 8,
+      "shares": 47
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1927,
+      "reach": 1574,
+      "avgWatchTimeSec": 13.9,
+      "retention3s": 53.7,
+      "likes": 72,
+      "comments": 6,
+      "saves": 15,
+      "shares": 27,
+      "skipRate": 46.3
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 6237,
+      "avgWatchTimeSec": 14.7,
+      "retention3s": 98.9,
+      "retention10s": 53.7,
+      "followersGained": 15,
+      "likes": 141,
+      "comments": 8,
+      "shares": 47
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1948,
+      "reach": 1592,
+      "avgWatchTimeSec": 13.9,
+      "retention3s": 53.7,
+      "likes": 73,
+      "comments": 6,
+      "saves": 15,
+      "shares": 27,
+      "skipRate": 46.3
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 6271,
+      "avgWatchTimeSec": 14.7,
+      "retention3s": 98.8,
+      "retention10s": 53.6,
+      "followersGained": 15,
+      "likes": 143,
+      "comments": 8,
+      "shares": 47
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1951,
+      "reach": 1595,
+      "avgWatchTimeSec": 13.9,
+      "retention3s": 53.7,
+      "likes": 73,
+      "comments": 6,
+      "saves": 15,
+      "shares": 27,
+      "skipRate": 46.3
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 6698,
+      "avgWatchTimeSec": 14.6,
+      "retention3s": 98.9,
+      "retention10s": 53.8,
+      "followersGained": 16,
+      "likes": 148,
+      "comments": 8,
+      "shares": 47
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1953,
+      "reach": 1597,
+      "avgWatchTimeSec": 13.9,
+      "retention3s": 53.7,
+      "likes": 73,
+      "comments": 6,
+      "saves": 15,
+      "shares": 27,
+      "skipRate": 46.3
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 6732,
+      "avgWatchTimeSec": 14.7,
+      "retention3s": 98.9,
+      "retention10s": 53.8,
+      "followersGained": 16,
+      "likes": 150,
+      "comments": 9,
+      "shares": 47
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1953,
+      "reach": 1597,
+      "avgWatchTimeSec": 13.9,
+      "retention3s": 53.7,
+      "likes": 73,
+      "comments": 6,
+      "saves": 15,
+      "shares": 27,
+      "skipRate": 46.3
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 6759,
+      "avgWatchTimeSec": 14.9,
+      "retention3s": 98.9,
+      "retention10s": 53.9,
+      "followersGained": 16,
+      "likes": 150,
+      "comments": 9,
+      "shares": 47
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1960,
+      "reach": 1601,
+      "avgWatchTimeSec": 13.9,
+      "retention3s": 53.6,
+      "likes": 74,
+      "comments": 6,
+      "saves": 15,
+      "shares": 27,
+      "skipRate": 46.4
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 6863,
+      "avgWatchTimeSec": 14.9,
+      "retention3s": 98.9,
+      "retention10s": 54,
+      "followersGained": 16,
+      "likes": 152,
+      "comments": 10,
+      "shares": 47
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1963,
+      "reach": 1604,
+      "avgWatchTimeSec": 13.9,
+      "retention3s": 53.7,
+      "likes": 74,
+      "comments": 6,
+      "saves": 16,
+      "shares": 27,
+      "skipRate": 46.3
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 6912,
+      "avgWatchTimeSec": 14.9,
+      "retention3s": 98.9,
+      "retention10s": 54.1,
+      "followersGained": 16,
+      "likes": 153,
+      "comments": 10,
+      "shares": 48
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1964,
+      "reach": 1605,
+      "avgWatchTimeSec": 13.9,
+      "retention3s": 53.7,
+      "likes": 74,
+      "comments": 6,
+      "saves": 16,
+      "shares": 27,
+      "skipRate": 46.3
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1081153911612654",
+      "kind": "reel",
+      "views": 7747,
+      "avgWatchTimeSec": 15.1,
+      "retention3s": 98.9,
+      "retention10s": 54.6,
+      "followersGained": 19,
+      "likes": 174,
+      "comments": 18,
+      "shares": 52
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18142531009624906",
+      "kind": "reel",
+      "views": 1978,
+      "reach": 1620,
+      "avgWatchTimeSec": 13.9,
+      "retention3s": 53.8,
+      "likes": 74,
+      "comments": 6,
+      "saves": 16,
+      "shares": 27,
+      "skipRate": 46.2
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "8799ueNjzFw",
+      "permalink": "https://www.youtube.com/shorts/8799ueNjzFw",
+      "publishedAt": "2026-11-17T13:59:52.223Z"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "1081153911612654",
+      "permalink": "https://www.facebook.com/reel/1081153911612654/",
+      "publishedAt": "2026-11-13T12:13:40+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "18142531009624906",
+      "permalink": "https://www.instagram.com/reel/Dfrm7CNj0ml/",
+      "publishedAt": "2026-11-13T12:15:56+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Dja tem más d'SEM ANO ki kabuverdianu ta vivê na Dakar, y oxe es é dezenas d'mil! Dzd'komese d'sékulo XX, Dakar era destino: era pert, dava pa bai y voltá. Pa muita gent era un fuga: es ta bai sukundid d'vijilânsia d'otoridade portugês (na anos 60, d'PIDE), ta fuji d'fome y d'miséria. Grand vaga foi na anos 60, ku seka: na navi d'armador kabuverdianu, komo Novas de Alegria, Ildut, Maria Sony, Senhor das Areias o Bita; Novas de Alegria ta fazia karera Praia–Dakar. D'Dakar, muitos sigi dpos pa Kosta d'Marfim, pa Gabão y pa otes país d'Áfrika. Boletim Ofisial d'Kabu Verdi ta txomá-l 'un d'kes komunidade emigrada más ben integrada', na Dakar y na Thiès; na Thiès, sigund Governo, komunidade ta la dzd'1940 y na 2010 Governo dá apoio pa un Kaza d'Kultura d'Kabu Verdi. Oxe tem médiku, músiku y empresáriu kabuverdianu na Senegal; jornal A Nação ta lembrá sirurjiãu Daniel Neves, ki morrê na Dakar na 2023 ku 86 ano, komo un d'pilar d'komunidade. Númer ta variá: embaixada ta stimá 45 a 50 mil kabuverdianu y desendent, ministru d'Komunidade ta falá na más d'42 mil. Y data tambê: un studu ta dzê ma grand fluxu pa Dakar foi té anos 50; otes fonte ta pô auge na anos 60.",
+    "pt": "Há mais de cem anos que cabo-verdianos vivem em Dakar, e hoje são dezenas de milhares!\nJá no início do século XX Dakar era destino: ficava perto e dava para ir e voltar. Para muitos era uma fuga: partiam às escondidas da vigilância das autoridades portuguesas (nos anos 1960, da PIDE), a fugir da fome e da miséria. A maior vaga partiu nos anos 1960, com a seca, em navios de armadores cabo-verdianos como o Novas de Alegria, o Ildut, o Maria Sony, o Senhor das Areias ou o Bita; o Novas de Alegria fazia a carreira Praia–Dakar. De Dakar, muitos seguiram depois para a Costa do Marfim, o Gabão e outros países africanos.\nO Boletim Oficial de Cabo Verde chama-lhe 'uma das mais bem integradas comunidades emigradas', em Dakar e em Thiès; em Thiès, segundo o Governo, a comunidade está presente desde 1940 e em 2010 recebeu apoio para uma Casa da Cultura de Cabo Verde. Hoje há médicos, músicos e empresários cabo-verdianos no Senegal; o jornal A Nação lembra o cirurgião Daniel Neves, que morreu em Dakar em 2023, aos 86 anos, como um dos pilares da comunidade.\nOs números variam: a embaixada estima 45 a 50 mil cabo-verdianos e descendentes; o ministro das Comunidades fala em mais de 42 mil. E as datas também: um estudo diz que o grande fluxo para Dakar durou até aos anos 1950; outras fontes põem o auge nos anos 1960.",
+    "local": "Depuis plus de cent ans, des Cap-Verdiens vivent à Dakar. Aujourd'hui, ils sont des dizaines de milliers au Sénégal. Au début du XXe siècle, Dakar était déjà une destination proche. La plus grande vague est partie dans les années 1960, pendant la sécheresse, sur des navires d'armateurs cap-verdiens comme le Novas de Alegria, entre Praia et Dakar. Depuis Dakar, beaucoup sont partis ensuite vers la Côte d'Ivoire et le Gabon.",
+    "invite": {
+      "kea": "Bô tem família na Dakar o na Thiès? Kem ki foi na anos 60, kem ki lembrá d'kes navi ki ta fazia Praia–Dakar, kem ki tem karta o fotografia d'kes anos: partilhá na komentáriu!",
+      "pt": "Tens família em Dakar ou em Thiès? Quem foi nos anos 1960, quem se lembra dos navios que faziam a Praia–Dakar, quem tem cartas ou fotografias desses anos: partilhem nos comentários!"
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Es emigrason nasê d'fome y d'represon kolonial; nu ta kontá-l sen gabá ningen.",
+    "pt": "Nasceu da fome e da repressão colonial; contamo-la sem elogiar ninguém.",
+    "en": "Born of hunger and colonial repression; we tell it praising no one."
+  }
+}

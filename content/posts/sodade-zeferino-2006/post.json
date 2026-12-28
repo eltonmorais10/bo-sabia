@@ -1,0 +1,793 @@
+{
+  "slug": "sodade-zeferino-2006",
+  "title": "A verdadeira história de 'Sodade'",
+  "status": "draft",
+  "event": {
+    "date": "2006-12",
+    "place": "Praia Branca, São Nicolau"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] A canção mais famosa de Cabo Verde só teve o autor reconhecido por um TRIBUNAL, meses antes de ele MORRER!",
+      "image": "cesaria",
+      "screenText": "'SODADE': o autor só foi reconhecido por um TRIBUNAL, meses antes de MORRER!",
+      "textAt": "bottom"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[warmly] Nos anos cinquenta, em Praia Branca, Armando Zeferino Soares despediu-se de amigos que partiam para SÃO TOMÉ.",
+        "image": "praia-branca",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "anos",
+            "text": "anos 1950"
+          },
+          {
+            "type": "pin",
+            "at": "Praia",
+            "label": "Praia Branca, São Nicolau"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "[serious] E nessa despedida nasceu SODADE.",
+        "image": "tarrafal",
+        "transition": "zoom"
+      },
+      {
+        "id": "s3",
+        "text": "[amazed] Mas a canção foi atribuída a outros, e registada em França em nome deles!",
+        "image": "cesaria-palco",
+        "transition": "slide"
+      },
+      {
+        "id": "s4",
+        "text": "[enthusiastic] Até que o músico Paulino Vieira apontou o verdadeiro autor.",
+        "image": "carberinho",
+        "transition": "whip"
+      },
+      {
+        "id": "s5",
+        "text": "[proudly] Em dezembro de 2006, o tribunal deu razão a ZEFERINO!",
+        "image": "cesaria",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "dezembro",
+            "text": "dez. 2006"
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "text": "[serious] Morreu poucos meses depois, em abril de 2007.",
+        "image": "carberinho-2",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "abril",
+            "text": "3-4-2007"
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "text": "[warmly] Hoje, Praia Branca tem a Casa da Morna.",
+        "image": "praia-branca",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "Casa",
+            "label": "Casa da Morna – Sodade"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[warmly] Comenta se alguém da tua família partiu para São Tomé!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Kansan más famóz d'Kabu Verdi só tevê se autor rekonhesid pa un tribunal, poke mês ant d'el morrê! 🇨🇻\n\n🇨🇻\nNa anu 50, na Praia Branka, Sãnikulau, komersiant Armando Zeferino Soares fazê 'Sodade' na despedida d'uns amig ki tava ta bai pa São Tomé. Kansan foi atribuíd a ôtes, ma músik Paulino Vieira dzê kenha ki era verdadêr autor. Na dezembre d'2006 tribunal dá-l razão; el morrê na 3 d'abril d'2007.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nNos anos 1950, em Praia Branca, São Nicolau, o comerciante Armando Zeferino Soares fez 'Sodade' numa despedida de amigos que partiam para São Tomé. A canção foi atribuída a outros e registada em França em nome deles, até o músico Paulino Vieira apontar o verdadeiro autor no jornal A Semana. Em dezembro de 2006, o tribunal deu-lhe razão; morreu a 3 de abril de 2007."
+    },
+    "en": {
+      "text": "🇬🇧\nArmando Zeferino Soares, a shopkeeper from Praia Branca, São Nicolau, wrote 'Sodade' in the 1950s at a farewell for friends leaving for São Tomé. A court recognised him as its author in December 2006; he died in April 2007."
+    }
+  },
+  "question": {
+    "kea": "Na bô família, kenha ki partí pa São Tomé? Kontá-nu, y partilhá karta o fotografia!",
+    "pt": "Na tua família, quem partiu para São Tomé? Partilha memórias, cartas ou fotografias!",
+    "en": "Did anyone in your family leave for São Tomé? Share their story!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Morna",
+    "SaoNicolau"
+  ],
+  "facts": [
+    {
+      "claim": "Armando Zeferino Soares era comerciante em Praia Branca, ilha de São Nicolau, onde nasceu e onde morreu.",
+      "sources": [
+        "asemana-2007",
+        "lusa-angop-2007",
+        "museu-zeferino"
+      ],
+      "notes": "A Semana: 'comerciante na localidade de Praia Branca'; Lusa/ANGOP: 'comerciante da ilha de S. Nicolau [...] aldeia natal, Praia Branca'; Museu Virtual: 'Comerciante na aldeia de Praia Branca'. A idade varia (A Semana e Público/Lusa: 77 anos; ANGOP/Lusa: 87; Museu Virtual: nascido em 1930): não se diz.",
+      "detail": true
+    },
+    {
+      "claim": "Fez 'Sodade' nos anos 1950, numa despedida de amigos/conterrâneos que iam emigrar para São Tomé e Príncipe.",
+      "sources": [
+        "asemana-2007",
+        "lusa-angop-2007",
+        "africanews-2022"
+      ],
+      "notes": "A Semana: 'morna surgida num dia em que se foi despedir de um grupo de conterrâneos que iriam emigrar para S. Tomé e Príncipe, nos anos cinquenta'. Lusa/ANGOP, citando Zeferino em 2000: 'Estavamos na despedida de um grupo de amigos que ia embarcar para São Tomé e na despedida fiz esta música'. Africanews: composta 'in the 50s of the last century'. O ano exato (1954) só aparece numa fonte: não se diz.",
+      "detail": true
+    },
+    {
+      "claim": "'Sodade' é considerada a canção mais emblemática/conhecida de Cabo Verde, uma espécie de hino oficioso, e correu o mundo na voz de Cesária Évora.",
+      "sources": [
+        "lusa-angop-2007",
+        "asemana-2007",
+        "dn-sodade"
+      ],
+      "notes": "Lusa/ANGOP: 'considerada como a mais emblemática música de Cabo Verde'; A Semana: 'tornou-se uma marca de Cabo Verde no mundo' e 'um dos sucessos de Cesária Évora'; DN: 'o icónico tema Sodade, entretanto tornado numa espécie de hino oficioso de Cabo Verde'. No inquérito de A Nação (2019) às mornas mais emblemáticas, 'Sodade' ficou em 7.º: por isso o guião diz 'mais famosa', não 'a melhor'."
+    },
+    {
+      "claim": "A canção era atribuída a Amândio Cabral e Luís Morais e estava registada em nome deles em sociedades de autores, incluindo a SACEM, em França.",
+      "sources": [
+        "tsf-2003",
+        "publico-2007",
+        "asemana-2007"
+      ],
+      "notes": "TSF (2003): a música está registada em Portugal (SPA) e em França (SACEM), com Amândio Cabral como autor da letra e Luís Morais da música. Público/Lusa (2007), citando A Semana de 2-2-2007: 'A dupla Cabral-Morais tinha-a registado na Sacem [...] em 1991'. A Semana (2007): 'cuja autoria era reivindicada, entre outros, pela dupla Amândio Cabral e Luís Morais'. O ano 1991 vem só de A Semana: não se diz.",
+      "detail": true
+    },
+    {
+      "claim": "Foi o músico Paulino Vieira, numa entrevista ao jornal A Semana, que apontou Zeferino como o verdadeiro autor, o que levou o caso a tribunal.",
+      "sources": [
+        "asemana-2007",
+        "lusa-angop-2007",
+        "museu-zeferino"
+      ],
+      "notes": "A Semana: 'foi este jornal, na sequência de uma entrevista de Paulino Vieira [...] que despoletou o caso que acabou em tribunal'. Lusa/ANGOP: 'posta em causa pelo músico Paulino Vieira, que em entrevista ao jornal \"A Semana\" apontou Armando Zeferino Soares como o autor'. Museu Virtual: Paulino Vieira 'denunciou que a célebre composição \"Sodade\" [tinha sido] usurpada'. O ano da denúncia varia (Público/Lusa: 2002; Museu Virtual: finais dos anos 1990): não se diz.",
+      "detail": true
+    },
+    {
+      "claim": "O tribunal reconheceu a Armando Zeferino Soares a autoria de 'Sodade' (música e letra).",
+      "sources": [
+        "museu-zeferino",
+        "asemana-2007",
+        "lusa-angop-2007",
+        "tsf-2003"
+      ],
+      "notes": "Museu Virtual (Gláucia Nogueira): 'O caso foi parar ao tribunal, que lhe reconheceu a autoria da música e da letra'. A Semana: 'A decisão do tribunal que confirmou a autoria de \"Sodade\" a Armando Zeferino Soares'. Lusa/ANGOP: 'as instâncias jurídicas deram razão a Armando Zeferino Soares, confirmando-o como verdadeiro autor'. TSF (2003) confirma as ações cível e crime de Zeferino contra Cabral e Morais (e as editoras). Que tribunal decidiu não se diz em nenhuma fonte. A ordem de apreensão dos discos (TSF 2003) e a declaração pública de Luís Morais de que não era o autor (TSF 2003) só têm uma fonte cada: ficam fora do guião."
+    },
+    {
+      "claim": "A decisão do tribunal foi em dezembro de 2006 (divulgada em fevereiro de 2007), e Zeferino morreu a 3 de abril de 2007, poucos meses depois.",
+      "sources": [
+        "asemana-2007",
+        "lusa-angop-2007",
+        "publico-2007"
+      ],
+      "notes": "A Semana (4-4-2007): 'Morreu ontem' e 'A decisão do tribunal [...] aconteceu no final do ano passado, em Dezembro, mas notícia apenas foi divulgada em Fevereiro'. Lusa/ANGOP (5-4-2007): 'morreu terça-feira' (3-4-2007) e 'no ano passado as instâncias jurídicas deram razão'. Público/Lusa: 'em Fevereiro, quando foi conhecida a decisão do tribunal'. Só imprensa: não há sentença publicada nem fonte institucional cabo-verdiana para o mês. O Museu Virtual confirma a decisão e a morte em 2007, sem mês.",
+      "detail": true
+    },
+    {
+      "claim": "Hoje, Praia Branca tem a Casa da Morna – Sodade, com o nome da canção.",
+      "sources": [
+        "africanews-2022",
+        "lusa-video-2022",
+        "expresso-2024"
+      ],
+      "notes": "Africanews: 'This is where the house Casa da Morna was born, named after the song'. Vídeo da Lusa (2022): Praia Branca 'ganhou uma casa com o nome da canção'. Expresso das Ilhas (2024): 'à frente da Casa da Morna' e Praia Branca 'berço da morna Sodad e do seu autor Armando Zeferino Soares'. Que a casa foi a antiga casa de Zeferino só a Africanews diz: fica de fora.",
+      "presentLink": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "museu-zeferino",
+      "author": "Gláucia Nogueira",
+      "title": "Armando Zeferino",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "year": 2021,
+      "type": "académica",
+      "url": "https://www.caboverdeamusica.online/armando-zeferino/",
+      "accessed": "2026-11-24",
+      "cite": "Gláucia Nogueira, Cabo Verde & a Música"
+    },
+    {
+      "id": "asemana-2007",
+      "author": "A Semana",
+      "title": "Morreu Armando Zeferino Soares, pai da morna \"Sodade\" (4-4-2007)",
+      "publisher": "A Semana (Praia), cópia no Internet Archive",
+      "year": 2007,
+      "type": "imprensa",
+      "url": "https://web.archive.org/web/20071031040759/http://www.asemana.cv/article.php3?id_article=23465",
+      "accessed": "2026-11-24",
+      "cite": "A Semana (2007)"
+    },
+    {
+      "id": "lusa-angop-2007",
+      "author": "Lusa",
+      "title": "Cabo Verde: Morreu autor de \"Sôdade\", que Cesária Évora cantou (5-4-2007)",
+      "publisher": "ANGOP, cópia no Internet Archive",
+      "year": 2007,
+      "type": "imprensa",
+      "url": "https://web.archive.org/web/20070929120509/http://www.angolapress-angop.ao/noticia.asp?ID=522166",
+      "accessed": "2026-11-24",
+      "cite": "Lusa/ANGOP (2007)"
+    },
+    {
+      "id": "publico-2007",
+      "author": "Público (com Lusa)",
+      "title": "Morreu em Cabo Verde o autor da letra da morna Sôdade",
+      "publisher": "Público",
+      "year": 2007,
+      "type": "imprensa",
+      "url": "https://www.publico.pt/2007/04/05/jornal/morreu-em-cabo-verde-o-autor-da-letra-da-morna-sodade-209793",
+      "accessed": "2026-11-24",
+      "notes": "Texto da Lusa, com citações da edição de A Semana de 2-2-2007.",
+      "cite": "Público (2007)"
+    },
+    {
+      "id": "tsf-2003",
+      "author": "TSF",
+      "title": "Proibida venda e difusão de «Sodade» (12-6-2003)",
+      "publisher": "TSF",
+      "year": 2003,
+      "type": "imprensa",
+      "url": "https://www.tsf.pt/arquivo/artigo/proibida-venda-e-difusao-de-sodade/716615",
+      "accessed": "2026-11-24",
+      "cite": "TSF (2003)"
+    },
+    {
+      "id": "dn-sodade",
+      "author": "Diário de Notícias",
+      "title": "\"Sodades\" de Cesária",
+      "publisher": "Diário de Notícias",
+      "type": "imprensa",
+      "url": "https://www.dn.pt/cultura/sodades-de-cesaria--14390287.html",
+      "accessed": "2026-11-24",
+      "cite": "Diário de Notícias"
+    },
+    {
+      "id": "africanews-2022",
+      "author": "Africanews (com Euronews)",
+      "title": "Cape Verdean island immortalised by Cesária Évora's song",
+      "publisher": "Africanews",
+      "year": 2022,
+      "type": "imprensa",
+      "url": "https://www.africanews.com/2022/09/12/cape-verdean-island-immortalised-by-cesaria-evoras-song/",
+      "accessed": "2026-11-24",
+      "cite": "Africanews (2022)"
+    },
+    {
+      "id": "lusa-video-2022",
+      "author": "Agência Lusa (Paulo Julião, Ricardino Pedro)",
+      "title": "Morna Sodade na Praia Branca (vídeo)",
+      "publisher": "Agência Lusa, ficha no Wikimedia Commons",
+      "year": 2022,
+      "type": "imprensa",
+      "url": "https://commons.wikimedia.org/wiki/File:Morna_Sodade_na_Praia_Branca.webm",
+      "accessed": "2026-11-24",
+      "cite": "Lusa (2022)"
+    },
+    {
+      "id": "expresso-2024",
+      "author": "Dulcina Mendes",
+      "title": "São Nicolau: Praia Branca acolhe este sábado a 10ª edição do Sodad, Festival d'Morna",
+      "publisher": "Expresso das Ilhas",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2024/04/10/sao-nicolau-praia-branca-acolhe-este-sabado-a-10-edicao-do-sodad-festival-dmorna/90848",
+      "accessed": "2026-11-24",
+      "cite": "Expresso das Ilhas (2024)"
+    }
+  ],
+  "images": [
+    {
+      "id": "cesaria",
+      "commons": "File:Cesária Évora (2457851527).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora em palco, em São Paulo",
+      "place": "São Paulo, Brasil",
+      "date": "2008",
+      "focus": {
+        "x": 50,
+        "y": 30
+      },
+      "credit": {
+        "file": "cesaria.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2457851527).jpg",
+        "originalDate": "2008-04-26 19:37",
+        "fetchedAt": "2026-11-24",
+        "width": 2592,
+        "height": 3872
+      }
+    },
+    {
+      "id": "praia-branca",
+      "commons": "File:Morna Sodade na Praia Branca.webm",
+      "kind": "modern",
+      "depicts": "A aldeia de Praia Branca, São Nicolau (fotograma do vídeo da Lusa; foto atual)",
+      "place": "Praia Branca, São Nicolau",
+      "date": "2022",
+      "focus": {
+        "x": 35,
+        "y": 50
+      },
+      "credit": {
+        "file": "praia-branca.jpg",
+        "author": "Agencia LUSA",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morna_Sodade_na_Praia_Branca.webm",
+        "originalDate": "2022-09-14",
+        "fetchedAt": "2026-11-24",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "id": "cesaria-palco",
+      "commons": "File:Cesária Évora (2458627860).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora em palco, em São Paulo",
+      "place": "São Paulo, Brasil",
+      "date": "2008",
+      "credit": {
+        "file": "cesaria-palco.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2458627860).jpg",
+        "originalDate": "2008-04-26 19:29",
+        "fetchedAt": "2026-11-24",
+        "width": 3872,
+        "height": 2592
+      }
+    },
+    {
+      "id": "tarrafal",
+      "commons": "File:Seaside of Tarrafal São Nicolau, Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "A costa do Tarrafal de São Nicolau (foto atual)",
+      "place": "Tarrafal, São Nicolau",
+      "date": "2023",
+      "focus": {
+        "x": 20,
+        "y": 50
+      },
+      "credit": {
+        "file": "tarrafal.jpg",
+        "author": "Herbert wie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seaside_of_Tarrafal_S%C3%A3o_Nicolau,_Cabo_Verde.jpg",
+        "originalDate": "2023-03-01 08:45:30",
+        "fetchedAt": "2026-11-24",
+        "width": 2048,
+        "height": 1536
+      }
+    },
+    {
+      "id": "carberinho",
+      "commons": "File:Carberinho Praia Branca São Nicolau, Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Rochas do Carberinho, junto a Praia Branca, São Nicolau (foto atual)",
+      "place": "Praia Branca, São Nicolau",
+      "date": "2023",
+      "credit": {
+        "file": "carberinho.jpg",
+        "author": "Herbert wie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carberinho_Praia_Branca_S%C3%A3o_Nicolau,_Cabo_Verde.jpg",
+        "originalDate": "2023-02-26 15:01:43",
+        "fetchedAt": "2026-11-24",
+        "width": 2048,
+        "height": 1536
+      }
+    },
+    {
+      "id": "carberinho-2",
+      "commons": "File:Carberinho 3 Praia Branca São Nicolau, Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Rochas do Carberinho, junto a Praia Branca, São Nicolau (foto atual)",
+      "place": "Praia Branca, São Nicolau",
+      "date": "2023",
+      "credit": {
+        "file": "carberinho-2.jpg",
+        "author": "Herbert wie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carberinho_3_Praia_Branca_S%C3%A3o_Nicolau,_Cabo_Verde.jpg",
+        "originalDate": "2023-02-26 14:57:23",
+        "fetchedAt": "2026-11-24",
+        "width": 2048,
+        "height": 1536
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2232419901004841",
+      "kind": "reel",
+      "views": 13162,
+      "avgWatchTimeSec": 16.8,
+      "retention3s": 99.1,
+      "retention10s": 63,
+      "followersGained": 12,
+      "likes": 216,
+      "comments": 24,
+      "shares": 43
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17980663443154188",
+      "kind": "reel",
+      "views": 3906,
+      "reach": 2911,
+      "avgWatchTimeSec": 22.2,
+      "retention3s": 58.1,
+      "likes": 172,
+      "comments": 10,
+      "saves": 21,
+      "shares": 53,
+      "skipRate": 41.9
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2232419901004841",
+      "kind": "reel",
+      "views": 26966,
+      "avgWatchTimeSec": 17.6,
+      "retention3s": 99.1,
+      "retention10s": 63.2,
+      "followersGained": 36,
+      "likes": 498,
+      "comments": 60,
+      "shares": 99
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17980663443154188",
+      "kind": "reel",
+      "views": 5852,
+      "reach": 4394,
+      "avgWatchTimeSec": 21.9,
+      "retention3s": 56.8,
+      "likes": 246,
+      "comments": 20,
+      "saves": 30,
+      "shares": 87,
+      "skipRate": 43.2
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2232419901004841",
+      "kind": "reel",
+      "views": 28410,
+      "avgWatchTimeSec": 17.6,
+      "retention3s": 99.1,
+      "retention10s": 62.9,
+      "followersGained": 39,
+      "likes": 530,
+      "comments": 79,
+      "shares": 102
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17980663443154188",
+      "kind": "reel",
+      "views": 6040,
+      "reach": 4525,
+      "avgWatchTimeSec": 21.9,
+      "retention3s": 56.9,
+      "likes": 251,
+      "comments": 22,
+      "saves": 30,
+      "shares": 87,
+      "skipRate": 43.1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2232419901004841",
+      "kind": "reel",
+      "views": 29891,
+      "avgWatchTimeSec": 17.6,
+      "retention3s": 99.1,
+      "retention10s": 63.2,
+      "followersGained": 41,
+      "likes": 566,
+      "comments": 79,
+      "shares": 107
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17980663443154188",
+      "kind": "reel",
+      "views": 6183,
+      "reach": 4632,
+      "avgWatchTimeSec": 21.9,
+      "retention3s": 57.1,
+      "likes": 258,
+      "comments": 22,
+      "saves": 31,
+      "shares": 102,
+      "skipRate": 42.9
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2232419901004841",
+      "kind": "reel",
+      "views": 31091,
+      "avgWatchTimeSec": 17.6,
+      "retention3s": 99.1,
+      "retention10s": 63.1,
+      "followersGained": 44,
+      "likes": 597,
+      "comments": 83,
+      "shares": 108
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17980663443154188",
+      "kind": "reel",
+      "views": 6297,
+      "reach": 4716,
+      "avgWatchTimeSec": 21.9,
+      "retention3s": 57,
+      "likes": 262,
+      "comments": 22,
+      "saves": 31,
+      "shares": 103,
+      "skipRate": 43
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2232419901004841",
+      "kind": "reel",
+      "views": 32527,
+      "avgWatchTimeSec": 17.6,
+      "retention3s": 99.1,
+      "retention10s": 63,
+      "followersGained": 47,
+      "likes": 621,
+      "comments": 92,
+      "shares": 112
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17980663443154188",
+      "kind": "reel",
+      "views": 6351,
+      "reach": 4761,
+      "avgWatchTimeSec": 21.8,
+      "retention3s": 56.9,
+      "likes": 264,
+      "comments": 22,
+      "saves": 31,
+      "shares": 103,
+      "skipRate": 43.1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2232419901004841",
+      "kind": "reel",
+      "views": 33089,
+      "avgWatchTimeSec": 17.6,
+      "retention3s": 99.1,
+      "retention10s": 63,
+      "followersGained": 50,
+      "likes": 629,
+      "comments": 94,
+      "shares": 112
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17980663443154188",
+      "kind": "reel",
+      "views": 6367,
+      "reach": 4777,
+      "avgWatchTimeSec": 21.8,
+      "retention3s": 56.9,
+      "likes": 265,
+      "comments": 22,
+      "saves": 31,
+      "shares": 104,
+      "skipRate": 43.1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2232419901004841",
+      "kind": "reel",
+      "views": 35623,
+      "avgWatchTimeSec": 17.7,
+      "retention3s": 99.1,
+      "retention10s": 63.2,
+      "followersGained": 57,
+      "likes": 673,
+      "comments": 100,
+      "shares": 114
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17980663443154188",
+      "kind": "reel",
+      "views": 6498,
+      "reach": 4885,
+      "avgWatchTimeSec": 21.7,
+      "retention3s": 57,
+      "likes": 272,
+      "comments": 22,
+      "saves": 31,
+      "shares": 107,
+      "skipRate": 43
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2232419901004841",
+      "kind": "reel",
+      "views": 35801,
+      "avgWatchTimeSec": 17.8,
+      "retention3s": 99.1,
+      "retention10s": 63.3,
+      "followersGained": 57,
+      "likes": 675,
+      "comments": 100,
+      "shares": 114
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17980663443154188",
+      "kind": "reel",
+      "views": 6513,
+      "reach": 4896,
+      "avgWatchTimeSec": 21.7,
+      "retention3s": 57,
+      "likes": 272,
+      "comments": 22,
+      "saves": 31,
+      "shares": 107,
+      "skipRate": 43
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2232419901004841",
+      "kind": "reel",
+      "views": 37553,
+      "avgWatchTimeSec": 17.7,
+      "retention3s": 99.1,
+      "retention10s": 63.2,
+      "followersGained": 60,
+      "likes": 714,
+      "comments": 104,
+      "shares": 119
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17980663443154188",
+      "kind": "reel",
+      "views": 6776,
+      "reach": 5113,
+      "avgWatchTimeSec": 21.4,
+      "retention3s": 56.8,
+      "likes": 288,
+      "comments": 22,
+      "saves": 37,
+      "shares": 108,
+      "skipRate": 43.2
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "RumnPlp1Bi8",
+      "permalink": "https://www.youtube.com/shorts/RumnPlp1Bi8",
+      "publishedAt": "2026-12-03T16:41:32.006Z"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "2232419901004841",
+      "permalink": "https://www.facebook.com/reel/2232419901004841/",
+      "publishedAt": "2026-11-29T10:00:03+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "17980663443154188",
+      "permalink": "https://www.instagram.com/reel/DgUkLgnlHPM/",
+      "publishedAt": "2026-11-29T10:00:42+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? 'Sodade', kansan más famóz d'Kabu Verdi, só tevê se autor rekonhesid pa tribunal, poke mês ant d'el morrê! Armando Zeferino Soares, komersiant d'Praia Branka, na Sãnikulau, fazê-l na anu 50, na despedida d'uns amig ki tava ta embarká pa São Tomé. Duránt anu kansan foi atribuíd a ôtes, y el tava registód na Fransa na nom d'es. Foi músik Paulino Vieira ki, numa entrevista na jornal A Semana, dzê ma autor era Zeferino. Kaz bai pa tribunal, ki dá-l razão na dezembre d'2006, y el morrê na 3 d'abril d'2007. Oxe Praia Branka ten Kasa d'Morna – Sodade.",
+    "pt": "Sabias que 'Sodade', a canção mais famosa de Cabo Verde, só teve o autor reconhecido por um tribunal, poucos meses antes de ele morrer? Armando Zeferino Soares, comerciante de Praia Branca, em São Nicolau, fê-la nos anos 1950, numa despedida de amigos que iam embarcar para São Tomé: 'Estávamos na despedida de um grupo de amigos que ia embarcar para São Tomé e na despedida fiz esta música', contou à Lusa em 2000. Durante anos, a canção foi atribuída a Amândio Cabral e Luís Morais, e estava registada em nome deles nas sociedades de autores, incluindo a SACEM, em França. Foi o músico Paulino Vieira que, numa entrevista ao jornal A Semana, apontou Zeferino como o verdadeiro autor. O caso foi a tribunal, que em dezembro de 2006 lhe reconheceu a autoria da música e da letra; a notícia só se soube em fevereiro de 2007. Zeferino morreu a 3 de abril de 2007, em São Nicolau. Hoje, Praia Branca tem a Casa da Morna – Sodade.",
+    "invite": {
+      "kea": "Na bô família, kenha ki partí pa São Tomé? Kenha ki ta lembrá d'kes despedida, kenha ki ten karta o fotografia? Kontá-nu!",
+      "pt": "Na tua família, quem partiu para São Tomé? Quem se lembra dessas despedidas, quem tem cartas ou fotografias? Conta-nos nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Na tenpu kolonial, emigrason pa roça d'São Tomé separá txeu família kabuverdiana, y txeu ka voltá más.",
+    "pt": "No tempo colonial, a emigração para as roças de São Tomé separou muitas famílias cabo-verdianas, e muitos não voltaram.",
+    "en": "In colonial times, emigration to the plantations of São Tomé split many Cape Verdean families, and many never came back."
+  },
+  "cover": {
+    "image": "cesaria"
+  }
+}

@@ -1,0 +1,19 @@
+node_modules/
+out/
+.env
+.DS_Store
+content/comments/
+tmp-src/
+# Imagens, narrações e PDFs ficam no R2 (npm run assets:push / assets:pull); o lock está em content/assets.lock.json
+content/**/*.jpg
+content/**/*.jpeg
+content/**/*.png
+content/**/*.webp
+content/**/*.gif
+content/**/*.tif
+content/**/*.tiff
+content/**/*.mp3
+content/**/*.wav
+content/**/*.m4a
+content/**/*.mp4
+content/**/*.pdf

@@ -1,0 +1,280 @@
+start: 2026-11-06
+days: 3
+createdAt: 2026-11-02
+items:
+  - id: p20261108
+    date: 2026-11-06
+    status: published
+    title: A aldeia de Santo Antão que se chama Sinagoga e os judeus de Marrocos em Cabo Verde (século XIX)
+    hook: Santo Antão tem uma aldeia chamada SINAGOGA, mas nunca houve uma sinagoga em Cabo Verde!
+    island: Santo Antão
+    category: religião
+    era: século XIX
+    year: 1870
+    format: story
+    production: auto
+    sources:
+      - title: "Para lá dos túmulos e da herança patronímica: práticas judaicas nas ilhas Cabo Verde (Zelinda Cohen, Hamsa – Journal of Judaic and Islamic Studies, n.º 7, 2021)"
+        publisher: OpenEdition Journals (Hamsa)
+        url: https://journals.openedition.org/hamsa/1345
+        quote: o que se pode provar, com toda a segurança, é ser o topónimo «Sinagoga» muito anterior a essa época [...] Ou seja, mais de um século antes dos primeiros judeus, da leva do século XIX, aportarem em Cabo Verde.
+        accessed: 2026-11-02
+      - title: Para lá dos túmulos e da herança patronímica (carta de 6-4-1733, AHU; cemitérios de Santo Antão)
+        publisher: OpenEdition Journals (Hamsa)
+        url: https://journals.openedition.org/hamsa/1345
+        quote: "tambem podem tomar esta ilha a partir do sitio a que chamam Sinagoga [...] esse espaço privativo contém o mesmo número de campas do que o de Penha de França: 7."
+        accessed: 2026-11-02
+      - title: 19th-century Jewish graves rededicated in Cape Verde (Amelia Nierenberg, Associated Press, 06-11-2018)
+        publisher: KSL.com (AP)
+        url: https://www.ksl.com/article/news/world/19th-century-jewish-graves-rededicated-in-cape-verde/46421845
+        quote: No synagogue has ever existed on the archipelago. [...] coming from Morocco in the 1800s to seek economic opportunities. [...] King Mohammed VI of Morocco financed the restoration of the cemeteries on Cape Verde.
+        accessed: 2026-11-02
+      - title: Re-dedication of Ponta do Sol and Penha de França Jewish Cemeteries, 6 November 2018
+        publisher: Cape Verde Jewish Heritage Project, Inc.
+        url: https://capeverdejewishheritage.org/restoration-of-ponta-do-sol-and-penha-de-franca/
+        quote: gathered in Ribeira Grande, Santo Antão on November 6, 2018, to re-dedicate two recently restored Jewish cemeteries [...] for the 14 souls buried in the Ponta do Sol and Penha de França cemeteries [...] thanks to a generous grant from H.M. King Mohammed of Morocco
+        accessed: 2026-11-02
+      - title: Cabo Verde (Cape Verde) | AFRICA | International Jewish Cemetery Project
+        publisher: JewishGen
+        url: https://cdp.jewishgen.org/3uwp
+        quote: indicate that the majority came from the Moroccan cities of Tangier, Tetouan, Rabat, and Mogador (now Essaouira) [...] These families landed primarily on the islands of Santo Antao, Sao Vicente, Boa Vista and Sao Tiago [...] Benoliel, Benrós, Benathar, Benchimol, Brigham, Auday, Anahory, Cohen, Levy, Maman, Pinto, Seruya and Wahnon
+        accessed: 2026-11-02
+      - title: Rediscovering and Restoring Cape Verde's Jewish Heritage (Rosanne Skirble, 29-10-2018)
+        publisher: Moment Magazine
+        url: https://momentmag.com/rediscovering-and-restoring-cape-verdes-jewish-heritage
+        quote: Jewish surnames such as Cohen, Anahory, Auday, Benoliel, Levy, Pinto and Wahnon [...] My grandfather on my mother's side was Jewish, who came to Cape Verde from Gibraltar in the mid-1840s.
+        accessed: 2026-11-02
+      - title: Maryland synagogue to celebrate Cape Verde's Jewish heritage, March 10 (Larry Luxner, 08-03-2018)
+        publisher: The Times of Israel (blogs)
+        url: https://blogs.timesofisrael.com/maryland-synagogue-to-celebrate-cape-verdes-jewish-heritage-march-10/
+        quote: "[James Wahnon] was a Jew from Gibraltar."
+        accessed: 2026-11-02
+      - title: AJC Joins Cabo Verde Officials, Jewish Community in Marking Historic Restoration of Jewish Cemetery (08-03-2024)
+        publisher: American Jewish Committee
+        url: https://ajc.org/node/7445
+        quote: commemorative plaques were unveiled in the Jewish section of the Várzea cemetery in Praia, Cabo Verde's capital. [...] was restored in May 2013 [...] thanks to generous funding from HM King Mohammed VI of Morocco.
+        accessed: 2026-11-02
+      - title: Cape Verde lists Jewish cemeteries as heritage sites (JTA, 07-08-2017)
+        publisher: Jewish News (UK)
+        url: https://www.jewishnews.co.uk/cape-verde-lists-jewish-cemeteries-as-heritage-sites/
+        quote: relics of a wave of Jewish immigrants to the island from Morocco and Gibraltar [...] King Mohammed VI of Morocco has been a benefactor of the project.
+        accessed: 2026-11-02
+      - title: The Jewish History Behind Cabo Verde's Cinderella Run (Yehudis Litvak, 06-07-2026)
+        publisher: Aish.com
+        url: https://aish.com/the-jewish-history-behind-cabo-verdes-cinderella-run/
+        quote: On Santo Antao, there is a village called Sinagoga.
+        accessed: 2026-11-02
+    images:
+      checkedAt: 2026-11-02
+      verdict: ok
+      files:
+        - commons: File:Ponta do Sol, Cape Verde - panoramio.jpg
+          depicts: Ponta do Sol, Santo Antão, vila onde fica um dos cemitérios judaicos (foto atual; vertical 2368x3200; coordenadas 17.2025, -25.0940)
+          date: "2015"
+          license: CC BY-SA 3.0 (Patrick Savalle)
+        - commons: File:Ponta do Sol, Santo Antao, Cabo Verde 2017-04 --1.jpg
+          depicts: Vista de Ponta do Sol (foto atual; horizontal 5184x3456, precisa de focus)
+          date: "2017"
+          license: CC BY-SA 3.0 (Zinneke)
+        - commons: File:Ponta do Sol - Sicht auf die Nordküste.JPG
+          depicts: Costa norte de Santo Antão vista de Ponta do Sol, na direção da Ribeira Grande (foto atual; horizontal 5472x2828, corte forte)
+          date: "2016"
+          license: CC BY-SA 3.0 / GFDL (Franzfoto)
+        - commons: File:Sinagoga - Santo Antão Cap Vert.jpg
+          depicts: Vista parcial da aldeia de Sinagoga (foto atual; horizontal 1920x1080, resolução fraca para 9:16; só se o validador aceitar)
+          date: "2024"
+          license: CC BY 4.0 (Jpp37)
+        - commons: File:Ribeira Grande, Cape Verde - panoramio.jpg
+          depicts: Ribeira Grande de Santo Antão, categoria "Cemeteries in Cape Verde" no Commons (foto atual; vertical 2368x3200; confirmar a olho se é o cemitério de Penha de França antes de usar)
+          date: "2015"
+          license: CC BY-SA 3.0 (Patrick Savalle)
+    facebook:
+      kea: |
+        Bô sabia? Na Santo Antão tem un aldeia ku nome SINAGOGA, má nunka tive un sinagoga na Kabu Verdi! Kel aldeia fka na kosta nort, entre Ribeira Grande y Paul. Muita gent ta pensá ma nome ben d'judeu ki morá lá na sékulo XIX, má un studo d'storiadora Zelinda Cohen (2021) mostrá ma nome "Sinagoga" dja tava skrit na un karta d'1733, mais d'sem ano ant d'kes judeu txigá. Kes judeu sefardita ben d'Marrokos (Tânger, Tetuão, Rabat, Mogador) y d'Gibraltar na metade d'sékulo XIX, pa fazê komérsio, y fká na Santo Antão, São Vicente, Boa Vista y Santiago. Es deixá apelid ki inda oje ta uví na Kabu Verdi: Benoliel, Benrós, Auday, Anahory, Cohen, Levy, Wahnon, Pinto. Y deixá semitério: na Ponta do Sol y na Penha de França (Santo Antão) tem set kampa na kada un, 14 alma; tem mais na Várzea (Praia) y na Boa Vista. Entre 2013 y 2018 kes semitério foi restaurád ku apoi d'rei Mohammed VI d'Marrokos. Es storia pasá na temp kolonial, kuand gent ta fugi d'perseguisão y pobreza pa buská vida; nu ta kontá-l sem romantizá. Bô família tem apelid d'es lista? Kem ki ta lembrá d'kes semitério ant d'restauro, kem ki tem fotografia d'Ponta do Sol ô d'Sinagoga d'antigament, kem ki tem storia d'bisavô ki ben d'Marrokos? Kontá-nu na komentário!
+      pt: |
+        Em Santo Antão há uma aldeia chamada Sinagoga, mas nunca houve uma sinagoga em Cabo Verde!
+        A aldeia fica na costa norte, entre a Ribeira Grande e o Paul. Muita gente pensa que o nome vem dos judeus que ali viveram no século XIX, mas um estudo da historiadora Zelinda Cohen (2021) mostra que o topónimo "Sinagoga" já aparece numa carta de 1733, mais de cem anos antes de esses judeus chegarem, e que nunca existiu um edifício de culto judaico nas ilhas.
+        Os judeus sefarditas vieram de Marrocos (Tânger, Tetuão, Rabat, Mogador) e de Gibraltar a meados do século XIX, para o comércio, e fixaram-se sobretudo em Santo Antão, São Vicente, Boa Vista e Santiago. Deixaram apelidos que ainda hoje se ouvem em Cabo Verde: Benoliel, Benrós, Auday, Anahory, Cohen, Levy, Wahnon, Pinto. E deixaram cemitérios: em Ponta do Sol e em Penha de França (Santo Antão) há sete sepulturas em cada um, 14 pessoas ao todo; há mais na Várzea (Praia) e na Boa Vista. Entre 2013 e 2018 esses cemitérios foram restaurados com apoio do rei Mohammed VI de Marrocos.
+        Esta história passa-se no período colonial, quando pessoas fugiam da perseguição e da pobreza em busca de vida; contamo-la sem a romantizar.
+        A tua família tem um apelido desta lista? Quem se lembra dos cemitérios antes do restauro, quem tem fotografias antigas de Ponta do Sol ou da Sinagoga, quem guarda a história de um bisavô vindo de Marrocos: partilhem as vossas memórias nos comentários.
+      keaReviewed: true
+    why: |
+      Primeiro post sobre Santo Antão (ilha nunca tratada), categoria nova (religião), sem repetir os vizinhos (7/11 Santiago · política; 9/11 Diáspora · diáspora). Sem métricas da ilha ou da categoria: segue as regras de equilíbrio. Formato story porque precisa de contar a inversão (o nome é de 1733, os judeus são de 1840+) e os pormenores humanos. A fonte principal é académica (Zelinda Cohen, Hamsa 2021, com a carta do AHU de 1733); a segunda, para "nunca houve sinagoga", é a AP. Cuidados: (1) a premissa comum ("a aldeia chama-se assim por causa dos judeus") está errada e a legenda do Times of Israel que o diz não se usa; (2) ficam fora por terem 1 fonte: localização exata a 4 km da Ribeira Grande, 54 hebreus em 1872 e 15 em 1879, Fortunato Maman 1870, Mena Pinto 1894, aforamento de 1865 na Praia, David Benoliel e os 20 barcos, Isaac Pinto e o grogue, os Benoliel a negociar escravos na Boa Vista; (3) versões divergentes: Penha de França 7 túmulos (Cohen) vs 6 lápides (JewishGen/Times of Israel), o guião usa "sete" com a fonte académica e o Facebook pode dizer "seis ou sete"; classificação dos cemitérios como património nacional (junho de 2017 segundo a JTA) sem o instrumento legal confirmado no Boletim Oficial, não entra como facto; (4) ligações ao presente: "a aldeia ainda se chama Sinagoga" (Cohen 2021 + Aish 2026 + foto de 2024) e "os cemitérios foram restaurados" (CVJHP + AP + AJC) têm 2+ fontes; (5) framing obrigatório (colonialismo, perseguição religiosa); (6) sem fonte institucional cabo-verdiana aberta: a Inforpress (2024) e o Boletim Oficial só existiam em PDF não lido; pedir ao Elton o livro "Os Judeus Marroquinos de Cabo Verde: Século XIX" (Castiel/Tavim/Coutinho, Colibri) para content/sources/. Imagens: só fotos atuais (a vila, o vale e os cemitérios existem desde a época), duas verticais de boa resolução; a única foto da aldeia é fraca (1920x1080). AVISO: as miniaturas não puderam ser vistas nesta sessão (images:thumbs recusado pelas permissões): confirmar a olho antes de produzir, em especial a foto da Ribeira Grande (categoria de cemitérios, mas não está confirmado que seja Penha de França).
+    details:
+      - "Sete sepulturas em Ponta do Sol e sete em Penha de França: 14 pessoas, origem lida nas lápides (Tânger, Tetuão, Rabat, Mogador). [Cohen 2021 (Hamsa); CVJHP 2018; JewishGen]"
+      - Carlos Veiga, primeiro-ministro de Cabo Verde nos anos 1990, é neto de James Wahnon, judeu de Gibraltar chegado a meados de 1840. [Moment Magazine 2018; Times of Israel 2018]
+      - "Apelidos cabo-verdianos de origem judaica: Benoliel, Benrós, Auday, Anahory, Cohen, Levy, Wahnon, Pinto. [JewishGen; Moment Magazine 2018]"
+      - O restauro dos cemitérios (Praia em maio de 2013; Ponta do Sol e Penha de França a 6 de novembro de 2018) foi pago com apoio do rei Mohammed VI de Marrocos. [CVJHP 2018; AP 2018; AJC 2024]
+    slug: sinagoga-santo-antao-1850
+  - id: p20261105
+    date: 2026-11-07
+    status: published
+    title: O sal do Maio e o Porto Inglês
+    hook: Houve anos em que perto de cem navios ingleses vinham carregar sal à ilha do Maio!
+    island: Maio
+    category: economia
+    era: século XVII
+    year: 1699
+    format: carousel
+    production: manual
+    sources:
+      - title: "A Voyage to New Holland, Etc. in the Year 1699 (William Dampier), Project Gutenberg eBook #15675"
+        publisher: "Project Gutenberg (fonte primária: relato de William Dampier, 1699)"
+        url: https://gutenberg.org/cache/epub/15675/pg15675-images.html
+        quote: Our nation drives here a great trade for salt, and have commonly a man-of-war here for the guard of our ships and barks that come to take it in; of which I have been informed that in some years there have not been less than 100 in a year.
+        accessed: 2026-10-30
+      - title: "A Voyage to New Holland, Etc. in the Year 1699 (William Dampier), Project Gutenberg eBook #15675 — trabalho dos ilhéus e burros"
+        publisher: "Project Gutenberg (fonte primária: relato de William Dampier, 1699)"
+        url: https://gutenberg.org/cache/epub/15675/pg15675-images.html
+        quote: The inhabitants lade and drive their asses themselves, being very glad to be employed; for they have scarce any other trade but this to get a penny by.
+        accessed: 2026-10-30
+      - title: "A Voyage to New Holland, Etc. in the Year 1699 (William Dampier), Project Gutenberg eBook #15675 — pagamento"
+        publisher: "Project Gutenberg (fonte primária: relato de William Dampier, 1699)"
+        url: https://gutenberg.org/cache/epub/15675/pg15675-images.html
+        quote: "We don't pay them for their salt, but for the labour of themselves and their beasts in lading it: for which we give them victuals, some money, and old clothes, namely hats, shirts, and other clothes"
+        accessed: 2026-10-30
+      - title: "A Voyage to New Holland, Etc. in the Year 1699 (William Dampier), Project Gutenberg eBook #15675 — população e destino"
+        publisher: "Project Gutenberg (fonte primária: relato de William Dampier, 1699)"
+        url: https://gutenberg.org/cache/epub/15675/pg15675-images.html
+        quote: "I enquired how many people there might be on the isle; and was told by one of the padres that here were 230 souls in all. [...] I stayed at Mayo 6 days and got 7 or 8 ton of salt aboard for my voyage: in which time there came also into this road several sail of merchants ships for salt; all bound with it for Newfoundland."
+        accessed: 2026-10-30
+      - title: Research Notes - Imports to Newfoundland in the Late Seventeenth and Early Eighteenth Centuries (Joshua Tavenor)
+        publisher: Newfoundland and Labrador Studies (Memorial University / UNB Libraries), académica
+        url: https://journals.lib.unb.ca/index.php/NFLDS/article/download/18748/20539?inline=1
+        quote: One of the most significant sources of salt was the Isle of May, one of the Cape Verde Islands. The Isle of May listed 90 ships with 16,890 total tonnage loading salt at the island in 1715.
+        accessed: 2026-10-30
+      - title: Maio [Nossa Senhora da Luz/Vila do Porto Inglês/Vila do Maio] (José Manuel Fernandes)
+        publisher: HPIP – Heritage of Portuguese Influence (Fundação Calouste Gulbenkian), institucional/académica
+        url: https://hpip.org/en/Contents/Place/210
+        quote: Activity on this arid island initially focused on salt production, with visitors and colonisers drawn from various peoples (English and Americans in the 17th and 19th centuries), hence its former name of Vila do Porto Inglês. [...] The English used the island as a stopover for salt extraction, taking advantage of the local decline in the early 18th century, when Maio counted only about 200 inhabitants.
+        accessed: 2026-10-30
+      - title: Maio [Nossa Senhora da Luz/Vila do Porto Inglês/Vila do Maio] — fases da povoação
+        publisher: HPIP – Heritage of Portuguese Influence (Fundação Calouste Gulbenkian), institucional/académica
+        url: https://hpip.org/en/Contents/Place/210
+        quote: The main settlement of Maio was possibly established in the 18th century, though it only developed from the 1870s and 1880s on. [...] In a 1902 plan it was labelled the Povoação de Nossa Senhora da Luz and Porto Inglês.
+        accessed: 2026-10-30
+      - title: UE financia modelo de turismo sustentável na ilha cabo-verdiana do Maio (Lusa, 13 de junho de 2021)
+        publisher: Correio da Manhã / Lusa, imprensa
+        url: https://www.cmjornal.pt/mundo/detalhe/ue-financia-modelo-de-turismo-sustentavel-na-ilha-cabo-verdiana-do-maio
+        quote: Das salinas daquela ilha já foram extraídas, ao longo dos séculos e essencialmente de forma tradicional, toneladas de sal, produto que desde o século XVII colocou Maio no mapa dos comerciantes, interessados num negócio que já foi mais lucrativo quando era exportado para o Brasil. A atividade permanece marcadamente artesanal, mas a cooperativa local, formada por mulheres da ilha do Maio
+        accessed: 2026-10-30
+      - title: Ilha do Maio (Cabo Verde Island Tours)
+        publisher: blogs.sapo.cv, site geral
+        url: https://caboverdeislandtours.blogs.sapo.cv/ilha-do-maio-41588
+        quote: A maior povoação da ilha é a Vila do Maio também conhecida como Vila do Porto Inglês devido a numerosos navios britânicos naufragados que antigamente atracavam na ilha transportando o sal.
+        accessed: 2026-10-30
+    images:
+      checkedAt: 2026-10-30
+      verdict: ok
+      files:
+        - commons: File:Vues de l'isle de Mai et de St Jago - btv1b53168537c (1 of 2).jpg
+          depicts: Vistas costeiras da ilha do Maio e de Santiago (perfis de navegação), BnF, 4453x2560
+          date: "1775"
+          license: Public domain
+        - commons: File:Map of Cape Verde WDL534.png
+          depicts: Mapa francês de Cabo Verde e Gorée com a ilha do Maio (World Digital Library), 1044x1024 — baixa resolução, só para slide com recorte/fundo
+          date: 1700–1750
+          license: Public domain
+        - commons: File:Sea-salt-minemaio.jpg
+          depicts: Salinas do Maio (foto atual), 1280x960
+          date: sem data (foto atual)
+          license: Public domain
+        - commons: File:Porto Inglês.JPG
+          depicts: Antigo porto da Vila do Maio / Porto Inglês (foto atual), 3872x2592
+          date: 2012 (foto atual)
+          license: CC BY-SA 4.0 (Nanda santoro)
+        - commons: File:Cidade do Maio 294A6403 Porto Inglês.jpg
+          depicts: A vila de Porto Inglês (Cidade do Maio) (foto atual), 5001x3334
+          date: 2022 (foto atual)
+          license: CC BY-SA 4.0 (Christian Pirkl)
+        - commons: File:Salina do porto ingles.jpg
+          depicts: Salina do Porto Inglês (foto atual), 720x960 — reserva, resolução baixa
+          date: 2017 (foto atual)
+          license: CC BY-SA 4.0 (Romy Rice)
+    facebook:
+      kea: "Bo sabia ma, tinha ano ki kuaze cem navio inglês ta bem carregá sal na Maio? É pur isso ki vila ficá conhecida pa Porto Inglês! Na 1699, kapitão inglês William Dampier passá la e el screvê kma gente di ilha tava rapá sal na salina, ta pô el na monte, e ta lebá el pa bera mar na lombo di burro. Es ka tava pagá pa sal, má pa trabói: kumida, un txiquinho di dinher e ropa bedjo, xapéu e kamisa. Na kel tempe, ilha tinha só uns 230 pessoa. Kel sal tava bai pa Terra Nova, pa salgá bacalhau. Oje salina inda ta la, e sal inda ta tirod di manera tradicional. Bo família é di Maio? Alguém trabaiá na salina? Konta-nu na komentário, mandá foto o storia!"
+      pt: 'Houve anos em que perto de cem navios ingleses vinham carregar sal ao Maio, e foi por isso que a vila ficou conhecida como Porto Inglês. Em fevereiro de 1699, o navegador inglês William Dampier esteve seis dias ancorado no Maio e levou 7 ou 8 toneladas de sal. Deixou-nos um retrato raro da ilha: o sal formava-se na salina na estação seca, e quem o vinha buscar raspava-o e juntava-o em montes antes de a maré voltar a entrar. Os habitantes carregavam-no nos seus burros até à praia, com um número certo de viagens de manhã e à tarde, e ali um barco reforçado, a que os marinheiros chamavam "frape-boat", levava-o para os navios. Os ingleses não pagavam o sal, pagavam o trabalho: comida, algum dinheiro e roupa velha, chapéus e camisas. Segundo um padre, a ilha tinha então 230 almas, e o governador, um homem negro nomeado pelo governador português de Santiago, tinha acabado de voltar de um ou dois anos de cativeiro nas mãos de piratas. Dampier ouviu dizer que em alguns anos chegavam "não menos de 100" navios; um registo britânico de 1715 conta 90 navios e quase 17 mil toneladas. Grande parte desse sal ia para a Terra Nova, no Canadá, para salgar o bacalhau. A vila que hoje conhecemos é mais recente: terá nascido no século XVIII e cresceu sobretudo a partir de 1870–1880, mas o nome ficou. Há também quem conte que o nome vem de navios britânicos naufragados; a explicação mais documentada é a do sal. As salinas do Porto Inglês continuam lá, a extração ainda é artesanal e há uma cooperativa de mulheres e um centro de interpretação desde 2019. Foi um comércio do tempo colonial, em que os ilhéus trabalhavam para navios estrangeiros a troco de pouco. A sua família é do Maio? Alguém trabalhou nas salinas, carregou sal ou guarda fotografias antigas do Porto Inglês? Partilhe nos comentários as memórias, as fotografias e as histórias da sua família.'
+      keaReviewed: true
+    why: 'Carrossel de economia numa ilha pouco tratada (Maio), com um nome que toda a gente conhece e poucos sabem explicar. O relato de William Dampier (fonte primária, fevereiro de 1699) dá pormenores visuais ótimos para 4–6 slides: o sal raspado em montes, os burros, o frape-boat, o pagamento em roupa velha. O número de navios tem duas fontes independentes: Dampier diz, por ouvir dizer, "não menos de 100" em alguns anos; o registo britânico de 1715 (CO 194/5, citado por Tavenor 2011) conta 90 navios e 16 890 toneladas. Por isso o gancho diz "perto de cem", não "mais de cem". Era: escolhi século XVII (ano 1699, a visita de Dampier); o comércio continua no XVIII (1715) e, segundo o HPIP, há ingleses no XVII e americanos no XIX; o post deve dizer que foi um comércio de mais de um século, não de um ano. Versões do nome: o HPIP liga o nome "Vila do Porto Inglês" aos ingleses do sal; o blogue Cabo Verde Island Tours dá outra versão ("navios britânicos naufragados" que traziam sal). O post usa a versão do sal (HPIP, mais sólida) e pode mencionar que há quem conte de outra maneira. Atenção: só uma fonte institucional/académica (HPIP) explica o nome; a segunda é um site geral — assinalar ao Elton. Tentei o site da Câmara (municipiodomaio.cv/historia-2/, 503), a ficha Ramsar (bloqueada) e a Infopédia/Britannica (403); não contam. Ligação ao presente (presentLink): "a vila do Maio = Porto Inglês" tem HPIP (antigo nome; planta de 1902 "Povoação de Nossa Senhora da Luz and Porto Inglês") e o blogue sapo.cv ("também conhecida como Vila do Porto Inglês"). Fases: a vila terá nascido no século XVIII e só cresceu a partir de 1870–80 (HPIP); no tempo de Dampier o que havia era a "Mayo Road" (ancoradouro) e as salinas, não a vila de hoje. Não dizer "a vila de hoje já existia em 1699". Salinas hoje: existem e continuam artesanais, com cooperativa de mulheres e centro de interpretação (Lusa 2021, uma fonte de imprensa só). Retirado: "salineiros escravizados" — nenhuma fonte aberta o confirma; Dampier descreve "inhabitants" pagos em comida, algum dinheiro e roupa velha, e um governador negro nomeado pelo governador português de Santiago. Retirados também a concessão exclusiva aos ingleses das salinas do Maio e Boa Vista (só uma nota no Goodreads), o "1578 raid" (PDF do IMVF em 404) e as datas de início da exploração (as fontes divergem: fim do XVI vs XVII). Imagens: a vista de 1775 é a única imagem de época de boa resolução, mas fica ~60–75 anos depois de 1699/1715 (fora dos ±20 anos da regra 10; é a mais próxima encontrada; assinalar). O mapa WDL (1700–1750) é da época mas tem 1044 px. As fotos da vila são "foto atual" e a vila de hoje é sobretudo do fim do XIX — usar a do porto/mar e a das salinas para o "lugar", não para "como era". Não encontrei gravuras de carregamento de sal no Maio no Commons. Enquadramento (framing): período colonial português e comércio atlântico; os ilhéus trabalhavam para navios estrangeiros em troca de roupa velha e comida, numa ilha pobre e atacada por piratas (o governador esteve um ou dois anos preso por piratas, segundo Dampier). Nada de tom de "época dourada"; os ingleses levavam o sal para a pesca do bacalhau da Terra Nova e para as suas colónias.'
+    details:
+      - "Perto de cem navios por ano: Dampier ouviu dizer que em alguns anos 'não menos de 100' carregavam sal no Maio (1699); o registo de 1715 conta 90 navios e 16 890 toneladas. [Dampier 1699, Project Gutenberg; Tavenor 2011, Newfoundland and Labrador Studies]"
+      - "Uma ilha quase vazia: 230 almas segundo um padre em 1699, cerca de 200 habitantes no início do século XVIII. [Dampier 1699; HPIP]"
+      - "O sal ia para a Terra Nova (Canadá), para salgar bacalhau: os navios que Dampier viu iam 'todos' para a Newfoundland, e o Maio aparece nos registos de St. John's só a mandar sal. [Dampier 1699; Tavenor 2011]"
+      - "(uma fonte só, assinalar) Os ilhéus carregavam o sal nos seus burros, com um número fixo de viagens de manhã e à tarde, e eram pagos não pelo sal mas pelo trabalho: comida, algum dinheiro e roupa velha, chapéus e camisas. [Dampier 1699]"
+      - (uma fonte só, assinalar) Hoje a extração continua artesanal, com uma cooperativa de mulheres e um Centro de Interpretação das Salinas do Porto Inglês inaugurado em 2019. [Lusa/CM Jornal 2021]
+    slug: sal-maio-porto-ingles-1699
+  - id: p20261107
+    date: 2026-11-07
+    status: rejected
+    title: "Carrossel para o Facebook: quando o rei de Cabo Verde era o rei de Espanha (1580–1640)"
+    hook: Durante SESSENTA ANOS, o rei de Cabo Verde foi o rei de ESPANHA!
+    island: Santiago
+    category: política
+    era: século XVI
+    year: 1580
+    format: carousel
+    production: manual
+    repurposeOf: uniao-iberica-1580
+    chain: drake-ribeira-grande-1585
+    sources:
+      - title: El sistema defensivo de Felipe II en Cabo Verde (Rosario Ros Larena e Carlos García Peña, Cuadernos de Historia Moderna 27, 2002)
+        publisher: Universidad Complutense de Madrid
+        url: https://revistas.ucm.es/index.php/CHMO/article/download/CHMO0202110011A/22699/23860
+        quote: En 1580 se produce la unión de las coronas peninsulares y Felipe II, I de Portugal
+        accessed: 2026-10-30
+      - title: Fortaleza Real de São Filipe e Sistema de Fortificação
+        publisher: HPIP – Património de Influência Portuguesa (Fundação Calouste Gulbenkian)
+        url: https://hpip.org/pt/heritage/details/165
+        quote: O início da construção é de 1587 e ficou concluído em 1593
+        accessed: 2026-10-30
+      - title: "Los años inciertos del comercio esclavista a los reinos de Indias: 1640–1680 (María Cristina Navarrete P., Historia y Espacio 45, 2015)"
+        publisher: Universidad del Valle
+        url: https://historiayespacio.univalle.edu.co/index.php/historia_y_espacio/article/download/1188/1307/2226
+        quote: Desde 1595 hasta 1640, asentistas portugueses obtuvieron el monopolio a través de tales contratos
+        accessed: 2026-10-30
+      - title: A Summarie and True Discourse of Sir Francis Drakes West Indian Voyage (Walter Bigges, 1589)
+        publisher: Project Gutenberg
+        url: https://gutenberg.org/cache/epub/3334/pg3334.txt
+        quote: the governor for the said King of Spain, which is a Portugal
+        accessed: 2026-10-30
+      - title: "Advisory Body Evaluation: Cidade Velha (No 1310)"
+        publisher: UNESCO World Heritage Centre / ICOMOS
+        url: https://whc.unesco.org/archive/advisory_body_evaluation/1310.pdf
+        quote: second programme of consolidation and restoration undertaken in 1999–2003
+        accessed: 2026-10-30
+    images:
+      checkedAt: 2026-10-30
+      verdict: ok
+      files:
+        - commons: File:Felipe II, Rey de España, a los 66 años (Juan Pantoja de la Cruz).jpg
+          depicts: Filipe II de Espanha (I de Portugal), retrato de Juan Pantoja de la Cruz
+          date: c. 1593
+          license: CC BY-SA 4.0 (fotografia da pintura)
+        - commons: File:Map and views illustrating Sir Francis Drake's West Indian voyage, 1585-6 LOC 2007626708-3.jpg
+          depicts: Ataque de Drake a Santiago (Ribeira Grande), gravura de Baptista Boazio
+          date: 1588–1589
+          license: Public domain
+        - commons: File:Sir Francis Drake, 1540-96 RMG BHC2662.tiff
+          depicts: Retrato de Sir Francis Drake, por Marcus Gheeraerts, o Jovem
+          date: "1591"
+          license: Public domain
+        - commons: File:Cape Verde Santiago Fort Real de S Filipe.jpg
+          depicts: A Fortaleza Real de São Filipe sobre a Cidade Velha (foto atual)
+          date: "2011"
+          license: CC BY-SA 3.0
+        - commons: File:Forte Real de São Filipe, Cidade Velha, Cape Verde.jpg
+          depicts: Muralhas da Fortaleza Real de São Filipe (foto atual)
+          date: "2008"
+          license: Public domain
+    facebook:
+      kea: |
+        Bô sabia? Durant 60 ano, rei d'Kabu Verdi era rei d'Espanha! Na 1580, kroa d'Portugal ku d'Espanha juntá: Filipe II d'Espanha virá tambén Filipe I d'Portugal, té 1640. Governo d'ilha kontinuá portugês, má rei era kel d'Espanha. Foi pa kel razão ki Francis Drake atacá Ribeira Grande na novembre d'1585: un inglês d'expedisão skrevê ma governador era portugês, má ta governá "pa rei d'Espanha". Dpôs d'ataque fazê-se Fortaleza Real d'São Filipe (1587–1593), dzenhada pa italiano Filippo Terzi y dirijida pa engenheiro João Nunes: é kel fortaleza ki inda oje nu ta vizitá na Cidade Velha, restaurada na anos 1960–70 y otu vez entre 1999 y 2003. União d'kroa reforçá papel d'Santiago na tráfiko d'pessoa skravizada pa Amérika spanhola: d'1595 té 1640 kontrato (asiento) tava na mon d'merkador portugês. Es é storia d'domínio kolonial y d'tráfiko d'pessoa skravizada; nu ta kontá-l pa nu ka skecê. Es semana nu pô es storia na karrossel pa kem gosta d'lê ku kalma. Algen d'bô família tem storia, fotografia ô lembrança d'Cidade Velha y d'fortaleza? Kem ki trabadjá lá, kem ki kriá lá, kem ki ta lembrá d'obra d'restauro: partilhá ku nôs na komentário.
+      pt: |
+        Durante 60 anos, o rei de Cabo Verde foi o rei de Espanha!
+        Em 1580 deu-se a união das coroas de Portugal e Espanha: Filipe II de Espanha passou a ser também Filipe I de Portugal, até 1640. O governo das ilhas continuou português, mas o rei era o de Espanha. Foi por isso que Francis Drake atacou a Ribeira Grande em novembro de 1585: um inglês da expedição escreveu que o governador era português, mas governava "pelo rei de Espanha". Depois do ataque construiu-se a Fortaleza Real de São Filipe (1587–1593), com desenho atribuído ao italiano Filippo Terzi e obra dirigida pelo engenheiro João Nunes: é a fortaleza que ainda hoje se visita na Cidade Velha, restaurada nos anos 1960–70 e de novo entre 1999 e 2003. A união das coroas reforçou o papel de Santiago no tráfico de pessoas escravizadas para a América espanhola: de 1595 a 1640 os contratos (asientos) estavam nas mãos de mercadores portugueses.
+        Esta é uma história de domínio colonial e de tráfico de pessoas escravizadas; contamo-la para que não se esqueça. Esta semana voltamos a ela em carrossel, para quem prefere ler com calma.
+        Alguém da vossa família tem histórias, fotografias ou memórias da Cidade Velha e da fortaleza de São Filipe? Quem lá trabalhou, quem lá cresceu, quem se lembra das obras de restauro: partilhem connosco nos comentários.
+      keaReviewed: false
+    why: |
+      Dia de reaproveitamento da semana de 1 a 7 de novembro. Sem métricas ainda dos posts desta semana, escolhe-se o reel de 1/11 (União Ibérica) porque é o que tem mais pormenores por contar (Terzi, João Nunes, o cardeal Alberto, os asientos), o público do Facebook lê a descrição inteira e a Cesária já foi reaproveitada em carrossel a 31/10. Mesmos factos, fontes e imagens do post publicado (content/posts/uniao-iberica-1580/post.json, com framing já escrito); o carrossel vive na pasta desse reel (carousel.json). Santiago/política não repete os vizinhos (6/11 Boa Vista · defesa; 8/11 Santo Antão · religião). Produção manual (carrossel).
+    rejectedReason: O post original foi polémico acerca de Espanha ou União Ibérica. Não quero reacender essa discussão

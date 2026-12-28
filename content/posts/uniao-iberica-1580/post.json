@@ -1,0 +1,1344 @@
+{
+  "slug": "uniao-iberica-1580",
+  "title": "Quando o rei de Cabo Verde era o rei de Espanha: a União Ibérica (1580–1640)",
+  "status": "draft",
+  "event": {
+    "date": "1580",
+    "place": "Ribeira Grande (Cidade Velha), Santiago, Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] Durante SESSENTA ANOS, o rei de Cabo Verde foi o rei de ESPANHA!",
+      "image": "felipe-ii",
+      "screenText": "Durante 60 ANOS, o rei de Cabo Verde foi o rei de ESPANHA!",
+      "textAt": "top"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[enthusiastic] Em mil quinhentos e oitenta, Filipe Segundo de Espanha ficou também rei de Portugal!",
+        "image": "boazio-santiago",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "mil",
+            "text": "1580"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "[amazed] Por isso Drake atacou a Ribeira Grande cinco anos depois: o governador era PORTUGUÊS, mas servia o rei de Espanha!",
+        "image": "drake",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "cinco",
+            "text": "nov. 1585"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "[enthusiastic] Depois do ataque ergueu-se a Fortaleza Real de São Filipe, concluída em noventa e três!",
+        "image": "forte-2011",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "concluída",
+            "text": "1587–1593"
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "text": "Desenho do italiano Filippo Terzi, obra do engenheiro João Nunes.",
+        "image": "forte-2008",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "Desenho",
+            "label": "Cidade Velha"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "[amazed] E o tráfico de escravizados para a América espanhola ficou com mercadores portugueses!",
+        "image": "boazio-santiago",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "tráfico",
+            "text": "1595–1640"
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "text": "Em mil seiscentos e quarenta Portugal separou-se, e a fortaleza ainda está lá!",
+        "image": "forte-2017",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "mil",
+            "text": "1640"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta se a tua família tem memórias da Cidade Velha!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Durante 60 ano, rei d'Kabu Verdi era rei d'Espanha 🇨🇻\n\n🇨🇻\nNa 1580 Filipe II d'Espanha virá tambén rei d'Portugal, té 1640. Ilha tinha governo portugês ku rei spanhol: pa kel razão Drake atacá Ribeira Grande na 1585. Dpos fazê-se Fortaleza Real d'São Filipe (1587–1593), ki inda ta lá. Tráfico d'pessoa scravizode pa Amérika spanhola fká ku merkador portugês.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nEm 1580 Filipe II de Espanha ficou também rei de Portugal, até 1640. As ilhas tinham governo português e rei espanhol: por isso Drake atacou a Ribeira Grande em 1585. Seguiu-se a Fortaleza Real de São Filipe (1587–1593), que ainda lá está. O tráfico de pessoas escravizadas para a América espanhola ficou com mercadores portugueses."
+    },
+    "en": {
+      "text": "🇬🇧\nIn 1580 Philip II of Spain also became king of Portugal, until 1640. The islands had a Portuguese government and a Spanish king, so Drake attacked Ribeira Grande in 1585. The Royal Fortress of São Filipe followed (1587–1593) and still stands. The trade in enslaved people to Spanish America went to Portuguese merchants."
+    }
+  },
+  "question": {
+    "kea": "Bo família tem lembrança o foto d'Cidade Velha? Kontá-nu!",
+    "pt": "A tua família tem memórias ou fotografias da Cidade Velha? Conta-nos!",
+    "en": "Does your family have memories or photos of Cidade Velha? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "CidadeVelha",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "Em 1580 as coroas de Portugal e Espanha uniram-se: Filipe II de Espanha passou a ser também Filipe I de Portugal, e a união durou até 1640 (cerca de 60 anos).",
+      "sources": [
+        "ros-2002",
+        "navarrete-2015",
+        "rodney-1965"
+      ],
+      "notes": "Ros Larena (p. 36): 'En 1580 se produce la unión de las coronas peninsulares y Felipe II, I de Portugal'. Navarrete (pp. 13–14): em 1580 os portugueses 'se convirtieron en súbditos de la corona española' e 'esta situación imperó hasta 1640 cuando Portugal se independizó de España'. Rodney: 'Between 1580 and 1640 the union of the Spanish and Portuguese crowns'. Ros Larena (p. 44) fala da separação 'a partir de 1642'; a data da Restauração nas outras fontes é 1640."
+    },
+    {
+      "claim": "As ilhas continuaram com governo e administração portugueses, mas o rei era o de Espanha: em 1585 os ingleses de Drake descreveram o governador de Santiago como 'o governador pelo dito rei de Espanha, que é português'.",
+      "sources": [
+        "bigges-1589",
+        "rodney-1965",
+        "navarrete-2015"
+      ],
+      "notes": "Bigges: 'the governor for the said King of Spain, which is a Portugal'. Rodney: Santiago, 'which the Portuguese used as the hub of their administration'. Navarrete: os portugueses passaram a 'súbditos de la corona española'. Por isso o post diz 'o mesmo rei', e não 'Cabo Verde era Espanha'.",
+      "detail": true
+    },
+    {
+      "claim": "Em novembro de 1585, em plena guerra anglo-espanhola, Francis Drake atacou e incendiou a Ribeira Grande; para os ingleses, Santiago era terra do rei de Espanha.",
+      "sources": [
+        "bigges-1589",
+        "icomos-2009",
+        "britishempire-drake",
+        "ros-2002"
+      ],
+      "notes": "Bigges: chegada à vista de Santiago a 16 de novembro (calendário juliano), 14 dias na cidade, casas queimadas à partida. ICOMOS: 'Sir Francis Drake sacked the town in 1585'. British Empire timeline: ataque de Drake 'on the Spanish at Santiago in 1585', golpe preventivo contra 'the Spanish king'. Ros Larena (p. 39): 'el ataque perpetrado por Francis Drake en 1585 contra Ribeira Grande'. O pormenor do mensageiro português que perguntou aos ingleses se havia guerra entre Inglaterra e Espanha só está em Bigges: não entra no guião."
+    },
+    {
+      "claim": "Depois do ataque de Drake, dentro do programa defensivo de Filipe II, construiu-se a Fortaleza Real de São Filipe, com obras de 1587 a 1593.",
+      "sources": [
+        "ros-2002",
+        "hpip-sao-filipe",
+        "visit-cidade-velha-fort",
+        "icomos-2009"
+      ],
+      "notes": "Ros Larena: resumo 'c. 1585' dentro do 'programa defensivo de Felipe II'; corpo (p. 39): urgência após o ataque de 1585, 'las obras parece que se dilataron hasta 1593'. HPIP: 'O início da construção é de 1587 e ficou concluído em 1593'. Visit Cidade Velha: 'built in the context of the Philippine Dynasty, after the assaults by ... Francis Drake'; 'began in 1587 and were completed in 1593'. ICOMOS: 'completed in 1593, one of the strongest of its time'. Nenhuma fonte diz que o nome São Filipe homenageia o rei: o post não o afirma. Visit Cidade Velha fala num assalto de Drake 'in 1578', não confirmado noutra fonte: fora."
+    },
+    {
+      "claim": "O desenho da fortaleza é atribuído ao italiano Filippo Terzi, mestre das obras reais de Filipe II, e a obra foi dirigida pelo engenheiro João Nunes.",
+      "sources": [
+        "ros-2002",
+        "hpip-sao-filipe",
+        "visit-cidade-velha-fort"
+      ],
+      "notes": "Ros Larena (p. 36): Filipe II 'le nombra maestro de todas las obras reales'; 'después de 1587 interviene en la traza de una fortaleza para la defensa de la capital'; (p. 38) carta de 1586: 'mandey a João Nunez por ter a seu cargo as obras da fortificação della'; 'es muy posible que Terzi nunca se desplazase hasta las islas'. HPIP: 'A planta é atribuída a Filipe Terzi e a construção ao mestre de obras João Nunes'. Visit Cidade Velha: 'under the responsibility of military engineer João Nunes', desenho de 'Filipe Terzio'.",
+      "detail": true
+    },
+    {
+      "claim": "O vice-rei de Portugal em Lisboa era então o cardeal Alberto de Áustria, sobrinho de Filipe II (vice-rei de 1583 a 1593).",
+      "sources": [
+        "ros-2002",
+        "avila-seoane",
+        "aventura-historia-alberto"
+      ],
+      "notes": "Ros Larena (pp. 38–39): 'el Cardenal Alberto comunica al Rey' (carta de 12 de julho de 1586); 'se pide insistentemente al virrey, Cardenal Alberto, que emprenda la construcción de una fortaleza'. Ávila Seoane (UCM): 'virrey de Portugal entre 1583 y 1593', 'cardenal y sobrino de Felipe II'. La Aventura de la Historia: 'virrey de Portugal', 'sobrino de Felipe II'. O pedido 'insistente' de uma fortaleza ao vice-rei só está em Ros Larena: não entra no guião nem no Facebook."
+    },
+    {
+      "claim": "A união das coroas reforçou o papel de Santiago no tráfico de pessoas escravizadas da costa da Guiné para a América espanhola: de 1595 a 1640, os contratos (asientos) desse comércio estiveram nas mãos de mercadores portugueses.",
+      "sources": [
+        "navarrete-2015",
+        "rodney-1965",
+        "ros-2002"
+      ],
+      "notes": "Navarrete (p. 13): 'Desde 1595 hasta 1640, asentistas portugueses obtuvieron el monopolio a través de tales contratos'; 'a partir de esta fecha el tráfico esclavista estuvo dominado por portugueses'. Rodney: a união 'strengthened the commercial partnership ... with respect to the supply of Guinea slaves to the Spanish Indies'; os navios deviam pagar direitos em Santiago. Ros Larena (p. 17): 'la aportación al concierto económico se basó fundamentalmente en el comercio de esclavos'.",
+      "detail": true
+    },
+    {
+      "claim": "Em 1640 Portugal separou-se de Espanha (Restauração); os asientos com portugueses foram proibidos e o rei restaurado tentou afastar os espanhóis do comércio da Guiné.",
+      "sources": [
+        "navarrete-2015",
+        "rodney-1965"
+      ],
+      "notes": "Navarrete (p. 14): 'hasta 1640 cuando Portugal se independizó de España'; 'los asientos con portugueses fueron prohibidos'; (p. 20) 'el alzamiento de Portugal había aminorado el tráfico que existía con Guinea y Cabo Verde'. Rodney: 'After 1640 the restored Portuguese monarch attempted to exclude Spain from the commerce of the Upper Guinea Coast'. Como chegou a Santiago a notícia da Restauração: nada encontrado em fontes abertas."
+    },
+    {
+      "claim": "A fortaleza que hoje se visita na Cidade Velha é a mesma Fortaleza Real de São Filipe de 1587–1593, restaurada nos anos 1960–70 e de novo entre 1999 e 2003.",
+      "sources": [
+        "hpip-sao-filipe",
+        "icomos-2009",
+        "visit-cidade-velha-fort"
+      ],
+      "notes": "HPIP: restauro de Luís Benavente (relatório de 1962, obras nas muralhas 1969–1973), 'atualmente a fortaleza encontra-se em excelente estado de conservação'. ICOMOS: restauro nos anos 1960 e 'second programme of consolidation and restoration undertaken in 1999–2003'. Visit Cidade Velha descreve o forte atual (planta trapezoidal, dois baluartes).",
+      "presentLink": true
+    },
+    {
+      "claim": "A riqueza da Ribeira Grande, que atraiu os ataques, vinha sobretudo do comércio de pessoas escravizadas.",
+      "sources": [
+        "icomos-2009",
+        "ros-2002"
+      ],
+      "notes": "ICOMOS: mercado de escravos 'a Portuguese monopoly over a long period', 'concentrated considerable wealth in a particularly limited space'. Ros Larena (p. 17–19): economia baseada 'fundamentalmente en el comercio de esclavos'; cita Ilídio Amaral: 'com este comércio muito lucrou a vila'."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ros-2002",
+      "author": "Rosario Ros Larena e Carlos García Peña",
+      "title": "El sistema defensivo de Felipe II en Cabo Verde",
+      "publisher": "Cuadernos de Historia Moderna, 27, pp. 11–48 (Universidad Complutense de Madrid)",
+      "year": 2002,
+      "type": "académica",
+      "url": "https://revistas.ucm.es/index.php/CHMO/article/download/CHMO0202110011A/22699/23860",
+      "accessed": "2026-10-30",
+      "notes": "Página do artigo: https://revistas.ucm.es/index.php/CHMO/article/view/CHMO0202110011A",
+      "cite": "Ros Larena e García Peña (2002)"
+    },
+    {
+      "id": "navarrete-2015",
+      "author": "María Cristina Navarrete P.",
+      "title": "Los años inciertos del comercio esclavista a los reinos de Indias: 1640–1680",
+      "publisher": "Historia y Espacio, 45, pp. 11–37 (Universidad del Valle)",
+      "year": 2015,
+      "type": "académica",
+      "url": "https://historiayespacio.univalle.edu.co/index.php/historia_y_espacio/article/download/1188/1307/2226",
+      "accessed": "2026-10-30",
+      "cite": "Navarrete (2015)"
+    },
+    {
+      "id": "rodney-1965",
+      "author": "Walter Rodney",
+      "title": "Portuguese attempts at Monopoly on the Upper Guinea Coast, 1580–1650",
+      "publisher": "The Journal of African History, vol. 6, n.º 3 (Cambridge University Press)",
+      "year": 1965,
+      "type": "académica",
+      "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/portuguese-attempts-at-monopoly-on-the-upper-guinea-coast-15801650/826C29BEB6C1B85FD2AB5468A831B062",
+      "accessed": "2026-10-30",
+      "notes": "Só o resumo está aberto; as citações vêm do resumo.",
+      "cite": "Rodney (1965)"
+    },
+    {
+      "id": "bigges-1589",
+      "author": "Walter Bigges e Thomas Cates",
+      "title": "A Summarie and True Discourse of Sir Francis Drakes West Indian Voyage",
+      "publisher": "Project Gutenberg #3334",
+      "year": "1589",
+      "type": "académica",
+      "url": "https://gutenberg.org/cache/epub/3334/pg3334.txt",
+      "accessed": "2026-10-30",
+      "cite": "Bigges (1589)"
+    },
+    {
+      "id": "icomos-2009",
+      "author": "ICOMOS",
+      "title": "Advisory Body Evaluation: Cidade Velha (No 1310)",
+      "publisher": "UNESCO World Heritage Centre",
+      "year": 2009,
+      "type": "institucional",
+      "url": "https://whc.unesco.org/archive/advisory_body_evaluation/1310.pdf",
+      "accessed": "2026-10-30",
+      "cite": "UNESCO/ICOMOS (2009)"
+    },
+    {
+      "id": "hpip-sao-filipe",
+      "author": "HPIP – Património de Influência Portuguesa",
+      "title": "Fortaleza Real de São Filipe e Sistema de Fortificação",
+      "publisher": "HPIP / Fundação Calouste Gulbenkian",
+      "type": "académica",
+      "url": "https://hpip.org/pt/heritage/details/165",
+      "accessed": "2026-10-30",
+      "cite": "HPIP"
+    },
+    {
+      "id": "visit-cidade-velha-fort",
+      "author": "Visit Cidade Velha",
+      "title": "Fortaleza Real de São Filipe",
+      "publisher": "visitcidadevelha.cv",
+      "type": "geral",
+      "url": "https://visitcidadevelha.cv/en/tms/places/fortaleza-real-de-sao-filipe-4",
+      "accessed": "2026-10-30",
+      "cite": "Visit Cidade Velha"
+    },
+    {
+      "id": "avila-seoane",
+      "author": "Nicolás Ávila Seoane",
+      "title": "Misivas originales de Felipe I de Portugal y II de España en la Torre do Tombo",
+      "publisher": "Universidad Complutense de Madrid (separata)",
+      "type": "académica",
+      "url": "https://www.ucm.es/data/cont/docs/889-2019-06-13-correspondencia_separata%20avila%20seoane.pdf",
+      "accessed": "2026-10-30",
+      "cite": "Ávila Seoane (UCM)"
+    },
+    {
+      "id": "aventura-historia-alberto",
+      "author": "La Aventura de la Historia",
+      "title": "El rey mecenas: archiduque Alberto",
+      "publisher": "La Aventura de la Historia (via CEEH)",
+      "type": "imprensa",
+      "url": "https://www.ceeh.es/wp-content/uploads/2015/06/Archiduque.pdf",
+      "accessed": "2026-10-30",
+      "cite": "La Aventura de la Historia"
+    },
+    {
+      "id": "britishempire-drake",
+      "author": "The British Empire (Stephen Luscombe)",
+      "title": "Drake's 1585 Expedition against the Spanish",
+      "publisher": "britishempire.co.uk",
+      "type": "geral",
+      "url": "https://www.britishempire.co.uk/timeline/santiagodrake.htm",
+      "accessed": "2026-10-30",
+      "cite": "britishempire.co.uk"
+    }
+  ],
+  "images": [
+    {
+      "id": "felipe-ii",
+      "commons": "File:Felipe II, Rey de España, a los 66 años (Juan Pantoja de la Cruz).jpg",
+      "kind": "portrait",
+      "depicts": "Filipe II de Espanha (I de Portugal) aos 66 anos, retrato de Juan Pantoja de la Cruz",
+      "place": "Espanha",
+      "date": "c. 1593",
+      "focus": {
+        "x": 50,
+        "y": 30
+      },
+      "creditAs": "Juan Pantoja de la Cruz (foto: Jl FilpoC)",
+      "credit": {
+        "file": "felipe-ii.jpg",
+        "author": "Jl FilpoC",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felipe_II,_Rey_de_Espa%C3%B1a,_a_los_66_a%C3%B1os_(Juan_Pantoja_de_la_Cruz).jpg",
+        "originalDate": "2025-01-30",
+        "fetchedAt": "2026-10-30",
+        "width": 2026,
+        "height": 2499
+      }
+    },
+    {
+      "id": "boazio-santiago",
+      "commons": "File:Map and views illustrating Sir Francis Drake's West Indian voyage, 1585-6 LOC 2007626708-3.jpg",
+      "kind": "period",
+      "depicts": "Ataque de Drake a Santiago (Ribeira Grande), gravura de Baptista Boazio",
+      "place": "Ribeira Grande, Santiago",
+      "date": "1588–1589",
+      "crop": {
+        "x": 20,
+        "y": 1.5,
+        "w": 42,
+        "h": 97
+      },
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Baptista Boazio",
+      "credit": {
+        "file": "boazio-santiago.jpg",
+        "author": "Boazio, Baptista; Bigges, Walter; Croftes; Jay I. Kislak Collection (Library Of Congress)",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_and_views_illustrating_Sir_Francis_Drake%27s_West_Indian_voyage,_1585-6_LOC_2007626708-3.jpg",
+        "originalDate": "158509 d158607",
+        "fetchedAt": "2026-10-30",
+        "width": 2804,
+        "height": 4991
+      }
+    },
+    {
+      "id": "drake",
+      "commons": "File:Sir Francis Drake, 1540-96 RMG BHC2662.tiff",
+      "kind": "portrait",
+      "depicts": "Retrato de Sir Francis Drake, por Marcus Gheeraerts, o Jovem",
+      "place": "Inglaterra",
+      "date": "1591",
+      "crop": {
+        "x": 21,
+        "y": 2,
+        "w": 68,
+        "h": 96
+      },
+      "focus": {
+        "x": 50,
+        "y": 25
+      },
+      "creditAs": "Marcus Gheeraerts, o Jovem",
+      "credit": {
+        "file": "drake.jpg",
+        "author": "Marcus Gheeraerts the Younger",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sir_Francis_Drake,_1540-96_RMG_BHC2662.tiff",
+        "originalDate": "1591",
+        "fetchedAt": "2026-10-30",
+        "width": 3401,
+        "height": 6064
+      }
+    },
+    {
+      "id": "forte-2011",
+      "commons": "File:Cape Verde Santiago Fort Real de S Filipe.jpg",
+      "kind": "modern",
+      "depicts": "A Fortaleza Real de São Filipe sobre a Cidade Velha (foto atual)",
+      "place": "Cidade Velha, Santiago",
+      "date": "2011",
+      "focus": {
+        "x": 78,
+        "y": 45
+      },
+      "credit": {
+        "file": "forte-2011.jpg",
+        "author": "Cayambe",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Verde_Santiago_Fort_Real_de_S_Filipe.jpg",
+        "originalDate": "2011-01-14",
+        "fetchedAt": "2026-10-30",
+        "width": 4256,
+        "height": 2484
+      }
+    },
+    {
+      "id": "forte-2008",
+      "commons": "File:Forte Real de São Filipe, Cidade Velha, Cape Verde.jpg",
+      "kind": "modern",
+      "depicts": "Muralhas da Fortaleza Real de São Filipe (foto atual)",
+      "place": "Cidade Velha, Santiago",
+      "date": "2008",
+      "focus": {
+        "x": 55,
+        "y": 55
+      },
+      "credit": {
+        "file": "forte-2008.jpg",
+        "author": "Xandu",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forte_Real_de_S%C3%A3o_Filipe,_Cidade_Velha,_Cape_Verde.jpg",
+        "originalDate": "2008-09-07",
+        "fetchedAt": "2026-10-30",
+        "width": 3264,
+        "height": 2448
+      }
+    },
+    {
+      "id": "forte-2017",
+      "commons": "File:Forte Real de São Filipe (33430424953).jpg",
+      "kind": "modern",
+      "depicts": "A Fortaleza Real de São Filipe (foto atual)",
+      "place": "Cidade Velha, Santiago",
+      "date": "2017",
+      "focus": {
+        "x": 75,
+        "y": 55
+      },
+      "creditAs": "Zonda Bez",
+      "credit": {
+        "file": "forte-2017.jpg",
+        "author": "Zonda Bez from brasilia/df, Brasil",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forte_Real_de_S%C3%A3o_Filipe_(33430424953).jpg",
+        "originalDate": "2017-04-24 10:18",
+        "fetchedAt": "2026-10-30",
+        "width": 3089,
+        "height": 2048
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 23533,
+      "avgWatchTimeSec": 19.6,
+      "followersGained": 101,
+      "likes": 452,
+      "comments": 70,
+      "shares": 143
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 2500,
+      "reach": 2152,
+      "avgWatchTimeSec": 13.7,
+      "retention3s": 60.8,
+      "likes": 50,
+      "comments": 1,
+      "saves": 10,
+      "shares": 22,
+      "skipRate": 39.2
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 24478,
+      "avgWatchTimeSec": 19.6,
+      "followersGained": 109,
+      "likes": 477,
+      "comments": 70,
+      "shares": 148
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 2551,
+      "reach": 2194,
+      "avgWatchTimeSec": 13.9,
+      "retention3s": 61,
+      "likes": 52,
+      "comments": 1,
+      "saves": 10,
+      "shares": 22,
+      "skipRate": 39
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 26278,
+      "avgWatchTimeSec": 19.9,
+      "followersGained": 122,
+      "likes": 533,
+      "comments": 74,
+      "shares": 154
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 2565,
+      "reach": 2205,
+      "avgWatchTimeSec": 13.9,
+      "retention3s": 61,
+      "likes": 52,
+      "comments": 1,
+      "saves": 10,
+      "shares": 22,
+      "skipRate": 39
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 30290,
+      "avgWatchTimeSec": 19.9,
+      "followersGained": 148,
+      "likes": 630,
+      "comments": 74,
+      "shares": 168
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 2662,
+      "reach": 2281,
+      "avgWatchTimeSec": 15.2,
+      "retention3s": 61.5,
+      "likes": 54,
+      "comments": 1,
+      "saves": 10,
+      "shares": 22,
+      "skipRate": 38.5
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 31318,
+      "avgWatchTimeSec": 19.9,
+      "followersGained": 161,
+      "likes": 659,
+      "comments": 74,
+      "shares": 175
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 2857,
+      "reach": 2426,
+      "avgWatchTimeSec": 15.8,
+      "retention3s": 62.6,
+      "likes": 58,
+      "comments": 1,
+      "saves": 13,
+      "shares": 25,
+      "skipRate": 37.4
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 32698,
+      "avgWatchTimeSec": 19.9,
+      "followersGained": 171,
+      "likes": 690,
+      "comments": 74,
+      "shares": 178
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 2967,
+      "reach": 2507,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 62.9,
+      "likes": 62,
+      "comments": 1,
+      "saves": 14,
+      "shares": 28,
+      "skipRate": 37.1
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 33456,
+      "avgWatchTimeSec": 20,
+      "followersGained": 179,
+      "likes": 709,
+      "comments": 74,
+      "shares": 181
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3014,
+      "reach": 2542,
+      "avgWatchTimeSec": 16.1,
+      "retention3s": 62.9,
+      "likes": 64,
+      "comments": 1,
+      "saves": 16,
+      "shares": 28,
+      "skipRate": 37.1
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 34987,
+      "avgWatchTimeSec": 20.1,
+      "followersGained": 185,
+      "likes": 747,
+      "comments": 75,
+      "shares": 185
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3061,
+      "reach": 2577,
+      "avgWatchTimeSec": 16.4,
+      "retention3s": 62.9,
+      "likes": 64,
+      "comments": 1,
+      "saves": 16,
+      "shares": 28,
+      "skipRate": 37.1
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 35197,
+      "avgWatchTimeSec": 20.1,
+      "followersGained": 186,
+      "likes": 759,
+      "comments": 76,
+      "shares": 187
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3065,
+      "reach": 2577,
+      "avgWatchTimeSec": 16.4,
+      "retention3s": 62.9,
+      "likes": 64,
+      "comments": 1,
+      "saves": 16,
+      "shares": 28,
+      "skipRate": 37.1
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 35317,
+      "avgWatchTimeSec": 20.1,
+      "followersGained": 186,
+      "likes": 761,
+      "comments": 76,
+      "shares": 188
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3074,
+      "reach": 2577,
+      "avgWatchTimeSec": 16.5,
+      "retention3s": 62.9,
+      "likes": 64,
+      "comments": 1,
+      "saves": 16,
+      "shares": 28,
+      "skipRate": 37.1
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 35375,
+      "avgWatchTimeSec": 20.1,
+      "followersGained": 186,
+      "likes": 761,
+      "comments": 76,
+      "shares": 188
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3080,
+      "reach": 2577,
+      "avgWatchTimeSec": 16.5,
+      "retention3s": 63,
+      "likes": 64,
+      "comments": 1,
+      "saves": 16,
+      "shares": 28,
+      "skipRate": 37
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 35719,
+      "avgWatchTimeSec": 20.1,
+      "followersGained": 187,
+      "likes": 769,
+      "comments": 79,
+      "shares": 189
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3101,
+      "reach": 2594,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 63,
+      "likes": 64,
+      "comments": 1,
+      "saves": 16,
+      "shares": 28,
+      "skipRate": 37
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 35763,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 187,
+      "likes": 769,
+      "comments": 80,
+      "shares": 189
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3108,
+      "reach": 2598,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 63,
+      "likes": 65,
+      "comments": 1,
+      "saves": 16,
+      "shares": 28,
+      "skipRate": 37
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 35788,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 187,
+      "likes": 770,
+      "comments": 80,
+      "shares": 189
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3109,
+      "reach": 2598,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 63,
+      "likes": 65,
+      "comments": 1,
+      "saves": 16,
+      "shares": 28,
+      "skipRate": 37
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 35810,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 187,
+      "likes": 770,
+      "comments": 80,
+      "shares": 189
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3111,
+      "reach": 2598,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 63,
+      "likes": 65,
+      "comments": 1,
+      "saves": 16,
+      "shares": 28,
+      "skipRate": 37
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 35863,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 187,
+      "likes": 771,
+      "comments": 80,
+      "shares": 190
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3118,
+      "reach": 2598,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 63,
+      "likes": 65,
+      "comments": 1,
+      "saves": 16,
+      "shares": 28,
+      "skipRate": 37
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 35889,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 187,
+      "likes": 771,
+      "comments": 80,
+      "shares": 190
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3121,
+      "reach": 2598,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 63.1,
+      "likes": 65,
+      "comments": 1,
+      "saves": 17,
+      "shares": 28,
+      "skipRate": 36.9
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 35924,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 187,
+      "likes": 773,
+      "comments": 80,
+      "shares": 190
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3129,
+      "reach": 2601,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 63,
+      "likes": 65,
+      "comments": 1,
+      "saves": 17,
+      "shares": 28,
+      "skipRate": 37
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 36014,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 187,
+      "likes": 775,
+      "comments": 80,
+      "shares": 191
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3210,
+      "reach": 2656,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 62.9,
+      "likes": 69,
+      "comments": 1,
+      "saves": 18,
+      "shares": 28,
+      "skipRate": 37.1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 36035,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 187,
+      "likes": 775,
+      "comments": 80,
+      "shares": 191
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3246,
+      "reach": 2685,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 62.6,
+      "likes": 69,
+      "comments": 1,
+      "saves": 18,
+      "shares": 28,
+      "skipRate": 37.4
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 36047,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 187,
+      "likes": 776,
+      "comments": 80,
+      "shares": 191
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3261,
+      "reach": 2700,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 62.5,
+      "likes": 69,
+      "comments": 1,
+      "saves": 18,
+      "shares": 28,
+      "skipRate": 37.5
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 36061,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 187,
+      "likes": 776,
+      "comments": 80,
+      "shares": 191
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3274,
+      "reach": 2715,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 62.4,
+      "likes": 69,
+      "comments": 1,
+      "saves": 18,
+      "shares": 28,
+      "skipRate": 37.6
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 36069,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 187,
+      "likes": 776,
+      "comments": 80,
+      "shares": 191
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3276,
+      "reach": 2715,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 62.4,
+      "likes": 69,
+      "comments": 1,
+      "saves": 18,
+      "shares": 28,
+      "skipRate": 37.6
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 36076,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 187,
+      "likes": 776,
+      "comments": 80,
+      "shares": 191
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3277,
+      "reach": 2715,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 62.4,
+      "likes": 69,
+      "comments": 1,
+      "saves": 18,
+      "shares": 28,
+      "skipRate": 37.6
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 36147,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 188,
+      "likes": 781,
+      "comments": 80,
+      "shares": 192
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3286,
+      "reach": 2719,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 62.4,
+      "likes": 71,
+      "comments": 1,
+      "saves": 18,
+      "shares": 30,
+      "skipRate": 37.6
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 36159,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.4,
+      "followersGained": 188,
+      "likes": 781,
+      "comments": 80,
+      "shares": 192
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3292,
+      "reach": 2719,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 62.4,
+      "likes": 71,
+      "comments": 1,
+      "saves": 18,
+      "shares": 30,
+      "skipRate": 37.6
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1109951701924021",
+      "kind": "reel",
+      "views": 36358,
+      "avgWatchTimeSec": 20.1,
+      "retention3s": 98.8,
+      "retention10s": 67.3,
+      "followersGained": 190,
+      "likes": 786,
+      "comments": 80,
+      "shares": 193
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17944090890097951",
+      "kind": "reel",
+      "views": 3319,
+      "reach": 2730,
+      "avgWatchTimeSec": 16.6,
+      "retention3s": 62.4,
+      "likes": 72,
+      "comments": 1,
+      "saves": 20,
+      "shares": 30,
+      "skipRate": 37.6
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "QI3gqKN2Bzs",
+      "permalink": "https://www.youtube.com/shorts/QI3gqKN2Bzs",
+      "publishedAt": "2026-11-17T13:00:21.271Z"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "1109951701924021",
+      "permalink": "https://www.facebook.com/reel/1109951701924021/",
+      "publishedAt": "2026-11-01T12:00:21+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "17944090890097951",
+      "permalink": "https://www.instagram.com/reel/DfMrvR_AQkj/",
+      "publishedAt": "2026-11-01T12:01:32+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Durante 60 ano, rei d'Kabu Verdi era rei d'Espanha! Na 1580, kroa d'Portugal ku d'Espanha juntá: Filipe II d'Espanha virá tambén Filipe I d'Portugal, e kes dos kroa fká juntóde té 1640. Governo d'ilha kontinuá portugês, má rei era kel mesmo d'Espanha, e Santiago era sentro d'administração portuguesa na kel parte d'Atlântico. Foi pa kel razão ki Francis Drake, na guerra entre Inglaterra ku Espanha, atacá Ribeira Grande na novembre d'1585: Walter Bigges, un inglês ki tava na expedição, skrevê ma governador d'ilha era portugês, má ta governá \"pa rei d'Espanha\". Vice-rei na Lisboa na kel tempe era kardial Alberto, sobrinho d'Filipe II. Dpos d'ataque, dentro d'programa d'defesa d'Filipe II, fazê-se Fortaleza Real d'São Filipe, entre 1587 e 1593: dzenho é d'italiano Filippo Terzi, mestre d'obra real d'rei, e obra foi dirijide pa engenheiro João Nunes. É kel fortaleza ki inda oje nu ta vizitá, restauróde na anos 1960 e 1970 e otu vez entre 1999 e 2003. União d'kroa reforçá papel d'Santiago na tráfico d'pessoa scravizode d'kosta d'Guiné pa Amérika spanhola: d'1595 té 1640, era merkador portugês ki tinha kontrato (asiento) d'kel komérsio. Na 1640, ku Restauração, Portugal separá d'Espanha, kes kontrato ku portugês foi proibíde e rei novo d'Portugal tentá tira spanhol d'komérsio d'Guiné.",
+    "pt": "Durante 60 anos, o rei de Cabo Verde foi o rei de Espanha! Em 1580 deu-se a união das coroas de Portugal e Espanha: Filipe II de Espanha passou a ser também Filipe I de Portugal, e as duas coroas ficaram unidas até 1640. O governo das ilhas continuou português, mas o rei era o mesmo de Espanha, e Santiago era o centro da administração portuguesa naquela parte do Atlântico. Foi por isso que Francis Drake, em plena guerra entre Inglaterra e Espanha, atacou a Ribeira Grande em novembro de 1585: Walter Bigges, um inglês que ia na expedição, escreveu que o governador da ilha era português, mas governava \"pelo rei de Espanha\". O vice-rei em Lisboa era então o cardeal Alberto, sobrinho de Filipe II. Depois do ataque, dentro do programa defensivo de Filipe II, construiu-se a Fortaleza Real de São Filipe, entre 1587 e 1593: o desenho é do italiano Filippo Terzi, mestre das obras reais, e a obra foi dirigida pelo engenheiro João Nunes. É a fortaleza que ainda hoje se visita, restaurada nos anos 1960 e 1970 e de novo entre 1999 e 2003. A união das coroas reforçou o papel de Santiago no tráfico de pessoas escravizadas da costa da Guiné para a América espanhola: de 1595 a 1640 eram mercadores portugueses que tinham os contratos (asientos) desse comércio. Em 1640, com a Restauração, Portugal separou-se de Espanha, os contratos com portugueses foram proibidos e o novo rei de Portugal tentou afastar os espanhóis do comércio da Guiné.",
+    "invite": {
+      "kea": "Algen d'bo família tem storia, fotografia o lembrança d'Cidade Velha e d'fortaleza d'São Filipe? Ken ki trabadjá lá, ken ki kriá lá, ken ki ta lembrá d'obra d'restauro: partilhá ku nos na komentário.",
+      "pt": "Alguém da vossa família tem histórias, fotografias ou memórias da Cidade Velha e da fortaleza de São Filipe? Quem lá trabalhou, quem lá cresceu, quem se lembra das obras de restauro: partilhem connosco nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Es é storia d'domínio kolonial e d'tráfico d'pessoa scravizode; nu ta kontá-l pa nu ka skecê.",
+    "pt": "Esta é uma história de domínio colonial e de tráfico de pessoas escravizadas; contamo-la para que não se esqueça.",
+    "en": "This is a story of colonial rule and of the trade in enslaved people; we tell it so that it is not forgotten."
+  }
+}

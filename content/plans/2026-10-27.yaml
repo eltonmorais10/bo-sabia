@@ -1,0 +1,285 @@
+start: 2026-10-27
+days: 5
+createdAt: 2026-10-26
+items:
+  - id: p20261028
+    date: 2026-10-28
+    status: published
+    title: A Ernestina, o último veleiro de emigrantes cabo-verdianos
+    hook: O último veleiro de emigrantes cabo-verdianos para a América ainda navega, e foi Cabo Verde que o ofereceu aos Estados Unidos!
+    island: Brava
+    category: diáspora
+    era: século XX
+    year: 1948
+    format: story
+    production: auto
+    sources:
+      - title: History | Schooner Ernestina-Morrissey
+        publisher: Schooner Ernestina-Morrissey Association
+        url: https://www.ernestina.org/about/about-ernestina/history/
+        quote: ERNESTINA was the last sailing ship, in regular service, to carry immigrants across the Atlantic to the United States, and the last of a series of Cape Verde packets to carry on this trade in the middle years of the 20th Century.
+        accessed: 2026-10-26
+      - title: "S.Res.373 (119th Congress): 50th anniversary of the independence of the Republic of Cabo Verde"
+        publisher: U.S. Senate (govinfo.gov)
+        url: https://www.govinfo.gov/content/pkg/BILLS-119sres373is/html/BILLS-119sres373is.htm
+        quote: the schooner Ernestina-Morrissey, originally launched in 1894 as the Effie M. Morrissey, was the last sailing vessel to bring immigrants to the United States from the archipelago of Cabo Verde
+        accessed: 2026-10-26
+      - title: How a 3D Virtual Tour Shared a Beloved Ship's Story with the World
+        publisher: National Park Service
+        url: https://www.nps.gov/articles/000/how-a-3d-virtual-tour-shared-a-beloved-ship-s-story-with-the-world.htm
+        quote: In 1949, Henrique Mendes changed the name of the ship to Ernestina, after his daughter, and registered the vessel in Cape Verde
+        accessed: 2026-10-26
+      - title: "Ernestina-Morrissey: History"
+        publisher: Massachusetts Maritime Academy
+        url: https://www.maritime.edu/fleet/ernestina-morrissey/history
+        quote: In 1982, the Republic of Cape Verde gave the Commonwealth of Massachusetts Ernestina , "as a gift and symbol of cooperation".
+        accessed: 2026-10-26
+      - title: Cape Verdean Sailor
+        publisher: Rhode Island Historical Society (EnCompass)
+        url: https://encompass.rihs.org/immigration-to-rhode-island/primary-sources/cape-verdean-immigration-to-rhode-island/
+        quote: early Cape Verdeans in America were often referred to as "Bravas."
+        accessed: 2026-10-26
+      - title: New Bedford Communities of Whaling, 1825–1925 (Special Ethnographic Report)
+        publisher: National Park Service
+        url: https://www.nps.gov/nebe/learn/historyculture/upload/NEBE_Ethnographic_1825-1925_FY22_508.pdf
+        quote: the vessels commonly known as "Brava packets," mostly because they often sailed to and from that island
+        accessed: 2026-10-26
+      - title: Cape Verdeans
+        publisher: Boston College, Global Boston
+        url: https://globalboston.bc.edu/?p=673
+        quote: Coming mainly from the islands of Brava and Fogo, the early migrants were disproportionately male, often migrating seasonally on packet ships run by Cape Verdean companies.
+        accessed: 2026-10-26
+    images:
+      checkedAt: 2026-10-26
+      verdict: ok
+      files:
+        - commons: File:Furna Cape Verde 2.jpg
+          depicts: Porto da Furna (Brava), de onde partiam os paquetes (foto atual)
+          date: "2001"
+          license: Domínio público
+        - commons: File:Ernestina at sail in the New Bedford Harbor (1b653be7-155d-451f-67f2-2c246a7bc791).jpg
+          depicts: A Ernestina à vela no porto de New Bedford (foto atual)
+          date: "2010"
+          license: Domínio público (NPS)
+        - commons: File:Line1353 - Flickr - NOAA Photo Library.jpg
+          depicts: A Ernestina atracada em New Bedford (foto atual)
+          date: "2009"
+          license: Domínio público (NOAA)
+        - commons: File:The Morrissey in Jones Sound.jpg
+          depicts: O mesmo navio (ainda Effie M. Morrissey) no Ártico
+          date: "1926"
+          license: Domínio público
+        - commons: File:Fajã d'água, Ilha Brava - Cabo Verde.jpg
+          depicts: Baía da Fajã d'Água, Brava (foto atual)
+          date: "2018"
+          license: CC BY-SA 4.0
+    facebook:
+      kea: "Na Amérika es ta txomá tud kabuverdianu 'Bravas', pamód kes primer emigrante ben más d'Brava, e kes naviu ki ta lebás ta txomá 'Brava packets'. Kel último veleru d'es travesia foi Ernestina: un eskuna konstruídu na 1894 na Massachusetts, ki antis tevê ta bai pa Ártiku. Capitão Henrique Mendes kumpral e el dál nom d'se fidja, Ernestina; d'1948 té meiu d'anus 60 el lebá emigrante, karta e karga entre Kabu Verdi e New Bedford ku Providence. Dpos d'independênsia, Kabu Verdi rekuperá Ernestina e el ofrecêl na 1982 a povu d'Merka. Oxe el inda ta navegá. Si algen d'bo família viajá na un paquete d'Brava, si bo ta guardá karta, fotografia o stória d'kel tempu, partilhá ku nos na komentáriu."
+      pt: 'Na América chamavam "Bravas" a todos os cabo-verdianos, porque os primeiros emigrantes vinham sobretudo da Brava, e os navios que os levavam eram os "Brava packets". O último veleiro dessa travessia foi a Ernestina: uma escuna construída em 1894 no Massachusetts, que antes andara em expedições ao Ártico. O capitão Henrique Mendes comprou-a e deu-lhe o nome da filha, Ernestina; de 1948 até meados dos anos 60 levou emigrantes, cartas e carga entre Cabo Verde e New Bedford e Providence. Depois da independência, Cabo Verde restaurou a Ernestina e ofereceu-a em 1982 ao povo dos Estados Unidos. Ainda hoje navega. Se alguém da tua família viajou num paquete da Brava, se guardas cartas, fotografias ou histórias desse tempo, partilha connosco nos comentários.'
+      keaReviewed: true
+    why: "Ainda sem métricas da nova regra (0/4). Escolhido para o público do Facebook: a emigração é memória de quase todas as famílias, e o fecho pede cartas, fotografias e viagens. Ilha (Brava), categoria (diáspora) e época diferentes do quiz de 27/10 e do Sal de 29/10. Pontos fracos: nenhuma fonte cabo-verdiana encontrada; sem fotos livres do tempo dos paquetes (1948–65), por isso as cenas da emigração usam fotos atuais da Furna e de New Bedford, marcadas como atuais. Versões a dizer: compra em 1947 ou 1948; última viagem 1964–65 conforme a fonte; oferta decidida em 1977–78 e entregue em 1982. Precisa de framing (emigração por secas e fome no período colonial)."
+    details:
+      - O capitão Henrique Mendes deu-lhe o nome da filha, Ernestina (NPS, Massachusetts Maritime Academy, ernestina.org).
+      - Na América chamavam 'Bravas' a todos os cabo-verdianos, e os navios eram os 'Brava packets' (Rhode Island Historical Society, NPS).
+      - Antes de Cabo Verde, o navio andou no Ártico com o capitão Bob Bartlett (ernestina.org, Massachusetts Maritime Academy).
+    slug: ernestina-1948
+  - id: p20261030
+    date: 2026-10-30
+    status: published
+    title: O Desastre da Assistência (Praia, 1949)
+    hook: Centenas de pessoas estavam na fila por um prato de comida quando o muro caiu sobre elas.
+    island: Santiago
+    category: política
+    era: século XX
+    year: 1949
+    format: story
+    production: auto
+    sources:
+      - title: As secas e as fomes na iconografia colonial de Cabo Verde (séc. XIX–XX)
+        publisher: J. M. Borges Tavares e A. M. Gomes Furtado Moreira (IANCV), Cartas diferentes n.º 19 (2023)
+        url: https://dialnet.unirioja.es/descarga/articulo/9352810.pdf
+        quote: o «Desastre da Assistência» ocorrido na cidade da Praia, em 20 de fevereiro de 1949, causando centenas de vítimas mortais.
+        accessed: 2026-10-26
+      - title: "Praia: desastre da Assistência que ceifou a vida de centenas de pessoas ocorreu há 75 anos"
+        publisher: Inforpress
+        url: https://inforpress.cv/en/praiadesastredeassistnciaqueceifouavidadecentenasdepessoasocorreuh75anos
+        quote: inúmeros mortos foram sepultados em valas comuns no Cemitério da Várzea, embrulhados em lençóis, por falta de caixões.
+        accessed: 2026-10-26
+      - title: Cabo Verde assinala 70 anos do 'Desastre da Assistência' para não esquecer as fomes
+        publisher: Diário de Notícias / Lusa
+        url: https://www.dn.pt/arquivo/diario-de-noticias/cabo-verde-assinala-70-anos-do-desastre-da-assistencia-para-nao-esquecer-as-fomes-10594826.html
+        quote: acorriam diariamente cerca de 2.000 pessoas para tomar uma refeição e obter alimentos, oriundos de toda a ilha de Santiago.
+        accessed: 2026-10-26
+      - title: "70 anos do desastre da Assistência: 'As fomes e as suas vítimas são cobertas por uma grande amnésia colectiva'"
+        publisher: A Nação
+        url: https://www.anacao.cv/noticia/2019/02/20/70-anos-do-desastre-da-assistencia-as-fomes-e-as-suas-vitimas-sao-cobertas-por-uma-grande-amnesia-colectiva/
+        quote: Dados oficiais apontam para 232 vítimas, mas há quem estime que tenham sido muitos mais, no mínimo, acima de 300.
+        accessed: 2026-10-26
+      - title: Desastre da Assistência foi há 70 anos
+        publisher: Expresso das Ilhas / Inforpress
+        url: https://expressodasilhas.cv/pais/2019/02/20/desastre-da-assistencia-foi-ha-70-anos/62461
+        quote: as informações sobre este acontecimento foram informações censuradas porque isto embaraçou imensamente o então governo de Portugal
+        accessed: 2026-10-26
+      - title: "Memória: Desastre da Assistência foi há 68 Anos"
+        publisher: Expresso das Ilhas
+        url: https://expressodasilhas.cv/pais/2017/03/04/memoria-desastre-da-assistencia-foi-ha-68-anos/52298
+        quote: foi inaugurado a 08 de Março de 2006, simbolizando as três barras de ferro uma família e as argolas as vítimas.
+        accessed: 2026-10-26
+    images:
+      checkedAt: 2026-10-26
+      verdict: ok
+      files:
+        - commons: File:Praia-Plateau.jpg
+          depicts: A escarpa do Plateau vista da Várzea, com gente no mercado (foto atual)
+          date: "2012"
+          license: CC BY-SA 3.0
+        - commons: File:Gamboa panorama from Plateau on Praia, Cape Verde.jpg
+          depicts: A Gamboa e a Várzea vistas do Plateau (foto atual)
+          date: "2014"
+          license: CC BY-SA 4.0
+        - commons: File:Praia coast Cape Verde.jpg
+          depicts: A Gamboa e a avenida por baixo do Plateau, perto de São Januário (foto atual)
+          date: "2011"
+          license: CC BY-SA 3.0
+        - commons: File:Praia Cabo Verde.jpg
+          depicts: A cidade baixa vista do Plateau (foto atual)
+          date: "2007"
+          license: Domínio público
+    facebook:
+      kea: "Na 20 d'fevereru d'1949, na meiu-dia, un paredão d'Serviçu Kabuverdianu d'Asisténsia, na Praia, kai riba d'un multidão ki ta sperá kumida. Kel era tempu d'fomi: tud dia más d'dôs mil pesoa, más ké tud mudjer ku mininu d'interior d'Santiago, ta ben buská un refeisãu kenti. Kontajen ofisial ta dá 232 mortu; tem kenha ta falá d'más d'300. Txeu foi entrerrádu na vala komun na Simitériu d'Várzea, imbrudjádu na lensol, pamód ka tinha kaixãu. Kes jornal ka podê kontá tud: un muru kai e un muru d'silénsiu levantá. Dsdê 2006 un monumentu na Praia ta lembrá kes vítima d'fomi e d'Desastre d'Asisténsia. Si bo família ta lembrá d'fomi d'anus 40 o d'Desastre d'Asisténsia, partilhá ku nos na komentáriu."
+      pt: "A 20 de fevereiro de 1949, por volta do meio-dia, um paredão dos Serviços Cabo-verdianos de Assistência, na Praia, caiu sobre uma multidão que esperava comida. Era tempo de fome: todos os dias mais de duas mil pessoas, sobretudo mulheres e crianças do interior de Santiago, vinham buscar uma refeição quente. Os números oficiais dão 232 mortos; há quem fale em mais de 300. Muitos foram enterrados em valas comuns no Cemitério da Várzea, embrulhados em lençóis, por falta de caixões. Os jornais não puderam contar tudo: caiu um muro e levantou-se um muro de silêncio. Desde 2006, um monumento na Praia lembra as vítimas da fome e do Desastre da Assistência. Se a tua família se lembra da fome dos anos 40 ou do Desastre da Assistência, partilha connosco nos comentários."
+      keaReviewed: true
+    why: "Tema de memória forte para o público mais velho do Facebook, com fontes cabo-verdianas (Inforpress, Expresso das Ilhas, A Nação) e um artigo académico de autores do Arquivo Nacional que cita o relato oficial (Levy, 1950). Santiago e política, a dois dias do Tarrafal (25/10) e nunca em dias seguidos. As versões dizem-se: 232 mortos oficiais, mais de 300 segundo outras estimativas; hora (manhã ou meio-dia); causa por esclarecer. Ponto fraco: só fotos atuais da Praia (Plateau, Várzea, Gamboa), sem imagens livres dos anos 40 nem do monumento. Leva framing: lembrar as vítimas de uma tragédia do período colonial, agravada pela fome e silenciada pela censura do Estado Novo. Categoria 'política' por ser repressão e censura colonial; alternativa: 'sociedade'."
+    details:
+      - Os mortos foram enterrados em valas comuns no Cemitério da Várzea, embrulhados em lençóis, por falta de caixões (Inforpress 2024, Tavares e Moreira 2023).
+      - Todos os dias vinham cerca de duas mil pessoas, sobretudo mulheres e crianças do interior de Santiago, buscar uma refeição (DN/Lusa 2019, Expresso das Ilhas 2019, Inforpress 2024).
+      - "'Caiu um muro e levantou-se um muro de silêncio': as notícias foram censuradas (A Nação 2019, Expresso das Ilhas 2019)."
+    slug: desastre-assistencia-1949
+  - id: p20261029
+    date: 2026-10-31
+    status: published
+    title: Os três aeroportos do Sal
+    hook: "O aeroporto do Sal não nasceu uma vez: nasceu TRÊS vezes!"
+    island: Sal
+    category: aviação
+    era: século XX
+    year: 1939
+    format: carousel
+    production: manual
+    chain: aeroporto-sal-1939
+    sources:
+      - title: Aeroporto Internacional Amílcar Cabral (Sal)
+        publisher: Governo de Cabo Verde
+        url: https://www.governo.cv/cidadao/transportes/aeroporto-internacional-amilcar-cabral-sal/
+        quote: Construído em 1939, o então Aeródromo Internacional da Ilha do Sal foi um projecto italiano
+        accessed: 2026-10-26
+      - title: Amílcar Cabral International Airport
+        publisher: Cabo Verde Airports
+        url: https://www.caboverde-airports.cv/?p=1637
+        quote: Closed during World War II (1939–1945), Sal Airport was later acquired by Portugal, rehabilitated, and reopened on June 15, 1949.
+        accessed: 2026-10-26
+      - title: Amílcar Cabral International Airport (obras de 1963–66)
+        publisher: Cabo Verde Airports
+        url: https://www.caboverde-airports.cv/?p=1637
+        quote: These works took place between 1963 and 1966.
+        accessed: 2026-10-26
+      - title: Pegorin, LATI e o Sal (HPA n.º 13)
+        publisher: Università di Bologna
+        url: https://web.archive.org/web/2025id_/https://hpa.unibo.it/article/download/19250/18959/87806
+        quote: In 1948, Portugal permanently acquired all the Italian installations
+        accessed: 2026-10-26
+      - title: Boletim Oficial n.º 18, 30 de abril de 1977
+        publisher: Boletim Oficial de Cabo Verde
+        url: https://boe.incv.cv/Bulletins/Download/10155
+        quote: Portaria n.° 36/75, de 20 de Dezembro, que aprovou a tabela de taxas de tráfego … no Aeroporto Internacional «Amílcar Cabral»
+        accessed: 2026-10-26
+      - title: Boletim Oficial n.º 27, 6 de julho de 1976
+        publisher: Boletim Oficial de Cabo Verde
+        url: https://boe.incv.cv/Bulletins/Download/10113
+        quote: Acordo Relativo a Assistência Técnica entre Cabo Verde e Portugal — Aeroporto Internacional Amílcar Cabral
+        accessed: 2026-10-26
+    images:
+      checkedAt: 2026-10-26
+      verdict: ok
+      files:
+        - commons: File:Savoia-Marchetti S.M.75 I-BAYR.jpg
+          depicts: Avião SM.75 com as cores da LATI (Guidonia, não no Sal; baixa resolução, só em contain)
+          date: "1940"
+          license: Domínio público
+        - commons: File:AS09-22-3428 (22044705131).jpg
+          depicts: Ilhas do Sal e da Boa Vista vistas da Apollo 9 (a confirmar qual é o Sal no recorte)
+          date: "1969"
+          license: Domínio público (NASA)
+        - commons: File:Aeroportoamilcarcabral.jpg
+          depicts: Terminal com o letreiro Aeroporto Int. Amílcar Cabral (foto atual)
+          date: "2008"
+          license: CC BY-SA 4.0
+        - commons: File:Amilcar Cabral Int Airport.jpg
+          depicts: Terminal e torre vistos de Espargos (foto atual)
+          date: "2007"
+          license: CC0
+        - commons: File:Espargos - airport.JPG
+          depicts: Espargos com um avião a descolar (foto atual)
+          date: "2012"
+          license: CC BY-SA 3.0
+    facebook:
+      kea: "Aeroporto d'Sal ka nascê un vez: el nascê três vez. Na 1939 kompanhia italiana LATI fazê un pista na planície d'Espargos, ku pista, hangar e rádiu, pa avion ki ta bai d'Roma pa Brazil; kel ligasãu kabá na 1941, ku gera. Purtugal kumprá kes instalação (na 1947 o 1948, konforme fonte) e el torná abrí aeroporto na 1949. Entre 1963 e 1966 el ganhá pista nova, kaminhu d'sirkulasãu, plaka e un terminal d'pasajer. E desdê 1975 kes dokumentu ofisial dja ta txomál Aeroporto Internacional Amílcar Cabral. Es karosel ta izisti pamód bôs korrijí-nu: obrigadu! Si algen d'bo família trabadjá na aeroporto d'Sal, si bo ta lembrá o si bo ten fotografia, partilhá ku nos na komentáriu."
+      pt: "O aeroporto do Sal não nasceu uma vez: nasceu três vezes. Em 1939, a companhia italiana LATI fez uma pista na planície de Espargos, com hangares e rádio, para os aviões entre Roma e o Brasil; a ligação acabou em 1941, com a guerra. Portugal comprou as instalações (em 1947 ou 1948, conforme a fonte) e reabriu o aeroporto em 1949. Entre 1963 e 1966 ganhou pista nova, caminhos de circulação, placa e um terminal de passageiros. E desde 1975 os documentos oficiais já lhe chamam Aeroporto Internacional Amílcar Cabral. Este carrossel existe porque vocês nos corrigiram: obrigado! Se alguém da tua família trabalhou no aeroporto do Sal, se te lembras ou se tens fotografias, partilha connosco nos comentários."
+      keaReviewed: true
+    why: "O post do Sal foi o melhor da semana (11 963 visualizações, 51,6% aos 3 s, 89 comentários no Facebook) e os seguidores corrigiram-no; este carrossel segue content/corrections.md (24/10) e agradece sem nomes. Usa as fases com as versões ditas (compra 1947 ou 1948; reabertura a 15 de maio ou 15 de junho de 1949, por isso só '1949'). Faltam as páginas da revista da ASA em content/sources/aeroporto-sal/: sem elas, 'reconstrução quase total' fica fora, as duas fontes de 1963–66 não são independentes (Cabo Verde Airports e A Nação usam o mesmo texto) e os 800 trabalhadores de São Nicolau não entram. O nome Amílcar Cabral aparece nos BO pelo menos desde novembro de 1975; não se encontrou o ato que o deu. Leva o framing do post do Sal (Mussolini, Salazar)."
+    details:
+      - Em menos de seis meses fizeram-se pista, hangares e rádio (Pegorin 2023, Mindel Insite).
+      - O nome Aeroporto Internacional Amílcar Cabral já aparece no Boletim Oficial em despachos de 11 de novembro de 1975 e numa portaria de 20 de dezembro de 1975.
+    slug: tres-aeroportos-sal-1939
+  - id: p20261031
+    date: 2026-10-31
+    status: published
+    title: Cesária Évora em carrossel para o Facebook
+    hook: No Mindelo chamavam-lhe Cize, e o mundo inteiro aprendeu a dizer SODADE.
+    island: São Vicente
+    category: música
+    era: século XX
+    year: 2004
+    format: carousel
+    production: manual
+    repurposeOf: cesaria-evora-2004
+    sources:
+      - title: Cesaria Evora dies at 70
+        publisher: Associated Press (CBS News)
+        url: https://www.cbsnews.com/news/barefoot-diva-cesaria-evora-dies-at-70
+        quote: known to her close friends as Cize
+        accessed: 2026-10-26
+      - title: Resolução n.º 56/2011 (luto nacional)
+        publisher: Boletim Oficial de Cabo Verde
+        url: https://boe.incv.cv/Bulletins/Download/1437
+        quote: luto nacional por dois dias a partir das 00H00 do dia 18 de Dezembro, com o funeral realizado pelo Estado
+        accessed: 2026-10-26
+    images:
+      checkedAt: 2026-10-26
+      verdict: ok
+      files:
+        - commons: File:Cesária Évora (2458662088).jpg
+          depicts: Cesária Évora a cantar (São Paulo)
+          date: "2008"
+          license: CC BY-SA 2.0
+        - commons: File:J.G. Fichte 1973 Kap Verden.jpg
+          depicts: Navios no cais do Mindelo
+          date: "1973"
+          license: CC BY-SA 3.0
+        - commons: File:Cesária Évora (2457868427).jpg
+          depicts: Cesária Évora em concerto (São Paulo)
+          date: "2008"
+          license: CC BY-SA 2.0
+        - commons: File:StatueCesariaEvoraMindelo.jpg
+          depicts: Estátua de Cesária Évora no aeroporto de São Vicente (foto atual)
+          date: "2026"
+          license: CC0
+    facebook:
+      kea: "Na Mindelo es ta txomál Cize. Cesária Évora nascê na 27 d'agostu d'1941 e k 16 ano jal ta kantá na bar d'Mindelo, xei d'marinher. El ta kantá sempre d'pé na tchon: el kriá sem sapatu, e kel li vra se marka. Na meiu d'anus 70 el dxá d'kantá kuaze dez ano, ano d'difikuldade e d'álkool, ki el mesmu ta txomá se 'anus negru'. El torná kantá na 1985. Na Lisboa, José da Silva, un ferroviáriu kabuverdiano ki ta trabadjá na Fransa, ovil e el lebál pa Paris; na 1988 saí 'La Diva aux pieds nus'. 'Miss Perfumado' (1992) vendê más d'300 mil kópia e 'Sodade' vrá kuaze un ino d'Kabu Verd. Na 2004 el ganhá Grammy, k 62 ano. Ora k'el morrê, na dezembre d'2011, Kabu Verd dkretá dôs dia d'lutu nasional e funeral d'Estado, e aeroporto d'Soncente passá ta txomá Aeroporto Internacional Cesária Évora. Si bo o algen d'bo família ovil ta kantá na bar d'Mindelo, si konxêl o si ta guardá fotografia d'kel tempu, partilhá ku nos na komentáriu."
+      pt: 'No Mindelo chamavam-lhe Cize. Cesária Évora nasceu a 27 de agosto de 1941 e aos 16 anos já cantava nos bares do Mindelo, cheios de marinheiros. Cantava sempre descalça: tinha crescido sem sapatos, e isso tornou-se a sua marca. A meio dos anos 70 deixou de cantar durante quase dez anos, anos de dificuldades e de álcool, a que ela própria chamou os seus "anos negros". Voltou a cantar em 1985. Em Lisboa, José da Silva, um ferroviário cabo-verdiano que trabalhava em França, ouviu-a e levou-a para Paris; em 1988 saiu "La Diva aux pieds nus". "Miss Perfumado" (1992) vendeu mais de 300 mil cópias e "Sodade" tornou-se uma espécie de hino de Cabo Verde. Em 2004 ganhou o Grammy, aos 62 anos. Quando morreu, em dezembro de 2011, Cabo Verde decretou dois dias de luto nacional e funeral de Estado, e o aeroporto de São Vicente passou a chamar-se Aeroporto Internacional Cesária Évora. Se tu ou alguém da tua família a ouviu cantar nos bares do Mindelo, se a conheceu ou se guarda fotografias desse tempo, partilha connosco nos comentários.'
+      keaReviewed: true
+    why: "Dia livre da semana para reaproveitar o melhor post: a Cesária saiu hoje e ainda não tem métricas; se o Sal ou a Ernestina tiverem mais comentários até lá, troca-se. No Facebook um carrossel deixa ler os pormenores com calma (anos negros, José da Silva, luto nacional). Factos e imagens já verificados no post.json, sem factos novos. São Vicente e música, longe do Sal (29/10) e de Santiago (30/10)."
+    details:
+      - No Mindelo chamavam-lhe Cize (AP, Diário de Notícias 1999, Lusa/RTP).
+      - Cabo Verde decretou dois dias de luto nacional e funeral de Estado (Boletim Oficial, AFP).
+    slug: cesaria-evora-2004

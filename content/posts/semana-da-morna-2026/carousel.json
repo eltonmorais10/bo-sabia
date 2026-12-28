@@ -1,0 +1,74 @@
+{
+  "planItem": "p20261126",
+  "style": "historia",
+  "slides": [
+    {
+      "image": "concerto",
+      "focus": {
+        "x": 50,
+        "y": 30
+      },
+      "kicker": "Semana da Morna · 27/11 a 3/12",
+      "text": "A morna tem um *DIA NACIONAL*, e nós vamos chegar lá com uma semana inteira de *MÚSICA*!",
+      "big": true
+    },
+    {
+      "image": "mindelo-baia",
+      "kicker": "Património da Humanidade",
+      "text": "Desde *2019*, a morna é Património da Humanidade. Durante *7 dias*, contamos a sua história.",
+      "big": true
+    },
+    {
+      "kicker": "Sex 27 · Sáb 28",
+      "text": "*Batuku e funaná*, a música que foi *proibida* no tempo colonial. E os *ritmos de Cabo Verde*: de que ilha vem cada um?"
+    },
+    {
+      "image": "close-up",
+      "kicker": "Domingo 29",
+      "text": "A verdadeira história de *'Sodade'*, e porque foi preciso um *tribunal* para saber quem a escreveu.",
+      "focus": {
+        "x": 50,
+        "y": 12
+      }
+    },
+    {
+      "image": "oceanbar-1948",
+      "focus": {
+        "x": 45,
+        "y": 45
+      },
+      "kicker": "Segunda 30",
+      "text": "*Roterdão*, onde um cabo-verdiano começou a editar discos da nossa música, e onde *Cesária Évora* gravou o seu *primeiro disco*."
+    },
+    {
+      "image": "furna",
+      "kicker": "Terça 1",
+      "text": "*Eugénio Tavares*, o poeta da morna da *Brava*, que teve de *fugir para a América*."
+    },
+    {
+      "kicker": "Quarta 2 · Quiz",
+      "text": "Em que ilha nasceu a *morna*? Pensa já na tua resposta!"
+    },
+    {
+      "image": "mindelo-postal",
+      "kicker": "Quinta 3",
+      "text": "*Dia Nacional da Morna*: o *3 de dezembro* é o dia em que nasceu *B.Léza*."
+    },
+    {
+      "kicker": "A semana",
+      "text": "Sex 27 · *música proibida*\nSáb 28 · *ritmos das ilhas*\nDom 29 · *'Sodade'*\nSeg 30 · *Roterdão*\nTer 1 · *Eugénio Tavares*\nQua 2 · *quiz*\nQui 3 · *Dia da Morna*",
+      "summary": true
+    },
+    {
+      "image": "palco-musico",
+      "kicker": "E tu?",
+      "text": "Que morna te lembra a tua família? Quem cantava mornas lá em casa?",
+      "question": "Conta-nos e acompanha a semana connosco!"
+    }
+  ],
+  "question": {
+    "kea": "Kal morna ta lembrá-bu bo família? Kenha ki ta kantaba morna na bo kaza? Kontá-nu!",
+    "pt": "Que morna te lembra a tua família? Quem cantava mornas lá em casa? Conta-nos!",
+    "en": "Which morna reminds you of your family? Who sang mornas at home? Tell us!"
+  }
+}

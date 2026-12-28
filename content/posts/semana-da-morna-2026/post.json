@@ -1,0 +1,794 @@
+{
+  "slug": "semana-da-morna-2026",
+  "title": "Semana da Morna: 7 dias de música cabo-verdiana (27 de novembro a 3 de dezembro)",
+  "status": "draft",
+  "event": {
+    "date": "2026-12-03",
+    "place": "Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Morna tem un DIA NASIONAL, y nos ta txegá la ku un simana intêr d'MÚZIKA! 🇨🇻\n\nD'27 d'novembru a 3 d'dezembru: múzika proibidu, ritmu d'kada ilha, \"Sodade\", Roterdão, Eugénio Tavares, un quiz y, na 3 d'dezembru, Dia Nasional d'Morna, aniversáriu d'B.Léza.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nDe 27 de novembro a 3 de dezembro: a música proibida, os ritmos de cada ilha, 'Sodade', Roterdão, Eugénio Tavares, um quiz e, a 3 de dezembro, o Dia Nacional da Morna, aniversário de B.Léza."
+    },
+    "en": {
+      "text": "🇬🇧\nFrom 27 November to 3 December: banned music, the rhythms of each island, 'Sodade', Rotterdam, Eugénio Tavares, a quiz and, on 3 December, National Morna Day, B.Léza's birthday."
+    }
+  },
+  "question": {
+    "kea": "Kal morna ta lembrá-bu bo família? Kenha ki ta kantaba morna na bo kaza? Kontá-nu!",
+    "pt": "Que morna te lembra a tua família? Quem cantava mornas lá em casa? Conta-nos!",
+    "en": "Which morna reminds you of your family? Who sang mornas at home? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Morna",
+    "SemanaDaMorna"
+  ],
+  "facts": [
+    {
+      "claim": "Em 2019 (11 de dezembro, 14.ª sessão do Comité Intergovernamental, Bogotá), a morna foi inscrita pela UNESCO na Lista Representativa do Património Cultural Imaterial da Humanidade.",
+      "sources": [
+        "ipc-morna",
+        "unesco-morna",
+        "onu-news-2019"
+      ],
+      "notes": "IPC: '11 de dezembro de 2019 [...] Na 14ª sessão do Comité Intergovernamental [...] em Bogotá, Colômbia, a Morna entrou para a Lista Representativa da UNESCO'. UNESCO: 'Inscribed in 2019 (14.COM) on the Representative List of the Intangible Cultural Heritage of Humanity'. ONU News (12-12-2019): 'A [...] Unesco, inscreveu a morna de Cabo Verde [...] na lista de Patrimônio Imaterial da Humanidade'.",
+      "presentLink": true
+    },
+    {
+      "claim": "O 3 de dezembro é o Dia Nacional da Morna, instituído pelo parlamento cabo-verdiano em fevereiro de 2018 (27-2-2018) em homenagem a Francisco Xavier da Cruz, B.Léza, que nasceu nesse dia.",
+      "sources": [
+        "ipc-morna",
+        "dn-lusa-2018",
+        "expresso-2025"
+      ],
+      "notes": "IPC: 'a 27 de fevereiro de 2018, a casa magna nacional, instituiu o dia 3 de dezembro como o Dia Nacional da Morna. A data escolhida é uma homenagem a [...] Francisco Xavier da Cruz – B.Leza'. DN/Lusa: 'Dia Nacional de Morna, instituído em fevereiro no parlamento cabo-verdiano. O 03 de dezembro nasceu Francisco Xavier da Cruz, mais conhecido por B. Léza (1905 - 1958)'. Expresso das Ilhas (2025): 'o Dia Nacional da Morna foi instituído em Fevereiro de 2018, data que assinala o nascimento do compositor'. A Lei n.º 26/IX/2018 (Boletim Oficial, usada no post de B.Léza) não foi relida aqui: o PDF não abriu como texto.",
+      "presentLink": true
+    },
+    {
+      "claim": "No tempo colonial, o batuku e o funaná foram proibidos ou reprimidos em Cabo Verde (pela Igreja e pelas autoridades), e quem os tocava podia ser detido e multado.",
+      "sources": [
+        "museu-batuku",
+        "observador-2025",
+        "rtp-lusa-2025"
+      ],
+      "notes": "Museu Virtual: 'Batuku was repressed during the colonial period by the Catholic Church [...] and by the Portuguese administrative authorities'. Observador: 'práticas musicais como o funaná, o batuque ou a tabanca eram proibidas ou reprimidas em Cabo Verde'; 'Era proibido, sempre que estas pessoas tocavam podiam ser detidas.' RTP/Lusa: tocadores de funaná 'acabando muitas vezes por serem detidos pela polícia e obrigados a pagar multas'. O carrossel só diz 'foram proibidos no tempo colonial' (as datas das proibições ficam para o post de 27/11). Leva framing."
+    },
+    {
+      "claim": "A autoria de 'Sodade' foi reconhecida a Armando Zeferino Soares por um tribunal (decisão de dezembro de 2006); a canção era atribuída, entre outros, a Amândio Cabral e Luís Morais.",
+      "sources": [
+        "asemana-2007",
+        "angop-lusa-2007"
+      ],
+      "notes": "A Semana: 'A decisão do tribunal que confirmou a autoria de \"Sodade\" a Armando Zeferino Soares aconteceu no final do ano passado, em Dezembro'; 'cuja autoria era reivindicada, entre outros, pela dupla Amândio Cabral e Luís Morais'. ANGOP/Lusa: 'O caso [...] foi a tribunal e no ano passado as instâncias jurídicas deram razão a Armando Zeferino Soares, confirmando-o como verdadeiro autor'. O carrossel só anuncia que foi preciso um tribunal; o nome fica para o reel de 29/11."
+    },
+    {
+      "claim": "Nos anos 1960, em Roterdão, o cabo-verdiano João Silva começou a editar discos de música cabo-verdiana (primeiro como Casa Silva, depois Morabeza Records), e foi com essa editora que Cesária Évora gravou o seu primeiro disco.",
+      "sources": [
+        "leiden-2023",
+        "mare-2023",
+        "caboverdeamusica-djunga"
+      ],
+      "notes": "Leiden: 'al in 1965 werd in Rotterdam het Kaapverdiaanse platenlabel Morabeza Records opgericht door João Silva'. Mare: 'Silva richtte Morabeza Records – eerst onder de naam Casa Silva – op'; 'Cesária Évora [...] nam er haar allereerste plaat ooit op.' Cabo Verde & a Música (Djunga de Biluca): 'first with Casa Silva, for three years, and from 1968 with Morabeza Records'; a voz de Cesária está no primeiro dos três EP que editou. Regra 17: as datas do nome Morabeza variam (1965 ou 1968), por isso diz-se 'anos 1960'. 'Primeira editora cabo-verdiana do mundo' só no Mare: não se diz."
+    },
+    {
+      "claim": "Eugénio Tavares, poeta e autor de mornas da ilha Brava, teve de fugir para os Estados Unidos (1900), onde colaborou no jornal A Alvorada, em New Bedford.",
+      "sources": [
+        "fet-fuga",
+        "museu-tavares",
+        "expresso-2025-tavares"
+      ],
+      "notes": "Fundação Eugénio Tavares: 'Eugénio embarcou na Barca B. A. Brayton e refugiou-se nos Estados Unidos' (1900; 1 ou 12 de junho). Museu Virtual: nasceu e morreu em Nova Sintra, Brava (1867–1930), compôs mornas, 'left for the United States, where he founded the newspaper A Alvorada in New Bedford' (a página diz '1990', gralha). Expresso das Ilhas (2025): 'Eugénio Tavares, poeta da Ilha Brava'; 'Nos Estados Unidos, colaborou em A Alvorada'. O carrossel não diz o ano."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ipc-morna",
+      "author": "Instituto do Património Cultural",
+      "title": "Morna – Património Cultural Imaterial da Humanidade",
+      "publisher": "IPC",
+      "type": "institucional-cv",
+      "url": "https://ipc.cv/patromonio-imaterial/morna-patrimonio-cultural-imaterial-da-humanidade/",
+      "accessed": "2026-11-20",
+      "cite": "IPC"
+    },
+    {
+      "id": "unesco-morna",
+      "author": "UNESCO",
+      "title": "Morna, musical practice of Cabo Verde",
+      "publisher": "UNESCO – Intangible Cultural Heritage",
+      "year": 2019,
+      "type": "institucional",
+      "url": "https://ich.unesco.org/en/RL/morna-musical-practice-of-cabo-verde-01469",
+      "accessed": "2026-11-20",
+      "cite": "UNESCO"
+    },
+    {
+      "id": "onu-news-2019",
+      "author": "ONU News",
+      "title": "Morna de Cabo Verde e Bumba-meu-boi do Brasil são Patrimônio Imaterial da Humanidade da Unesco",
+      "publisher": "ONU News",
+      "year": 2019,
+      "type": "institucional",
+      "url": "https://news.un.org/pt/story/2019/12/1697661",
+      "accessed": "2026-11-20",
+      "cite": "ONU News (2019)"
+    },
+    {
+      "id": "dn-lusa-2018",
+      "author": "Lusa",
+      "title": "Cabo Verde elege 2019 como ano da morna que deverá ser Património Mundial",
+      "publisher": "Diário de Notícias",
+      "year": 2018,
+      "type": "imprensa",
+      "url": "https://www.dn.pt/lusa/interior/cabo-verde-elege-2019-como-ano-da-morna-que-devera-ser-patrimonio-mundial--10272245.html",
+      "accessed": "2026-11-20",
+      "cite": "Lusa (2018)"
+    },
+    {
+      "id": "expresso-2025",
+      "author": "Expresso das Ilhas",
+      "title": "Cabo Verde celebra a Morna com actividades culturais",
+      "publisher": "Expresso das Ilhas",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2025/12/03/cabo-verde-celebra-a-morna-com-actividades-culturais/100240",
+      "accessed": "2026-11-20",
+      "cite": "Expresso das Ilhas (2025)"
+    },
+    {
+      "id": "museu-batuku",
+      "author": "Gláucia Nogueira, Graham Douglas",
+      "title": "Batuku and Finason",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/batuku-finason/",
+      "accessed": "2026-11-20",
+      "cite": "Cabo Verde & a Música"
+    },
+    {
+      "id": "observador-2025",
+      "author": "Observador",
+      "title": "Funaná: como a independência de Cabo Verde libertou esta festa dançada",
+      "publisher": "Observador",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://observador.pt/especiais/funana-como-a-independencia-de-cabo-verde-libertou-esta-festa-dancada/",
+      "accessed": "2026-11-20",
+      "cite": "Observador (2025)"
+    },
+    {
+      "id": "rtp-lusa-2025",
+      "author": "Lusa",
+      "title": "Em Santiago, o funaná era ato de insubmissão quotidiano contra o regime colonial",
+      "publisher": "RTP Notícias",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/cultura/em-santiago-o-funana-era-ato-de-insubmissao-quotidiano-contra-o-regime-colonial_n1665780",
+      "accessed": "2026-11-20",
+      "cite": "Lusa/RTP (2025)"
+    },
+    {
+      "id": "asemana-2007",
+      "author": "A Semana",
+      "title": "Morreu Armando Zeferino Soares, pai da morna \"Sodade\"",
+      "publisher": "A Semana (Praia), arquivo web.archive.org",
+      "year": 2007,
+      "type": "imprensa",
+      "url": "https://web.archive.org/web/20071031040759/http://www.asemana.cv/article.php3?id_article=23465",
+      "accessed": "2026-11-20",
+      "cite": "A Semana (2007)"
+    },
+    {
+      "id": "angop-lusa-2007",
+      "author": "Lusa",
+      "title": "Cabo Verde: Morreu autor de \"Sôdade\", que Cesária Évora cantou",
+      "publisher": "ANGOP, arquivo web.archive.org",
+      "year": 2007,
+      "type": "imprensa",
+      "url": "https://web.archive.org/web/20070929120509/http://www.angolapress-angop.ao/noticia.asp?ID=522166",
+      "accessed": "2026-11-20",
+      "cite": "Lusa/ANGOP (2007)"
+    },
+    {
+      "id": "leiden-2023",
+      "author": "Dagmar Aarts",
+      "title": "Hoe muziek een Kaapverdiaanse gemeenschap vormde in Rotterdam",
+      "publisher": "Universiteit Leiden (notícias)",
+      "year": 2023,
+      "type": "institucional",
+      "url": "https://www.universiteitleiden.nl/nieuws/2023/02/hoe-muziek-een-kaapverdiaanse-gemeenschap-vormde-in-rotterdam",
+      "accessed": "2026-11-20",
+      "cite": "Univ. Leiden (2023)"
+    },
+    {
+      "id": "mare-2023",
+      "author": "Marciëlle van der Kraan",
+      "title": "De Kaapverdiaanse bands die Rotterdam lieten trillen",
+      "publisher": "Mare (jornal da Universiteit Leiden)",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://www.mareonline.nl/wetenschap/de-kaapverdiaanse-bands-die-rotterdam-lieten-trillen",
+      "accessed": "2026-11-20",
+      "cite": "Mare (2023)"
+    },
+    {
+      "id": "caboverdeamusica-djunga",
+      "author": "Cabo Verde & a Música – Museu Virtual",
+      "title": "Djunga de Biluca",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/djunga-de-biluca/",
+      "accessed": "2026-11-20",
+      "cite": "Cabo Verde & a Música"
+    },
+    {
+      "id": "fet-fuga",
+      "author": "Fundação Eugénio Tavares",
+      "title": "Biografia: A Fuga para o Exílio",
+      "publisher": "Fundação Eugénio Tavares",
+      "type": "institucional-cv",
+      "url": "https://www.eugeniotavares.org/docs/pt/biografia/fuga_exilio.html",
+      "accessed": "2026-11-20",
+      "cite": "Fundação Eugénio Tavares"
+    },
+    {
+      "id": "museu-tavares",
+      "author": "Gláucia Nogueira",
+      "title": "Eugénio Tavares",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/?p=4067",
+      "accessed": "2026-11-20",
+      "cite": "Cabo Verde & a Música"
+    },
+    {
+      "id": "expresso-2025-tavares",
+      "author": "Manuel Brito-Semedo",
+      "title": "Dia da Cultura: Dois Fundadores da Literatura Cabo-verdiana",
+      "publisher": "Expresso das Ilhas",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2025/10/20/dia-da-cultura-dois-fundadores-da-literatura-cabo-verdiana/99513",
+      "accessed": "2026-11-20",
+      "cite": "Brito-Semedo (2025)"
+    }
+  ],
+  "images": [
+    {
+      "id": "concerto",
+      "commons": "File:Cesária Évora (2457851527).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora a cantar (concerto em São Paulo)",
+      "place": "São Paulo",
+      "date": "2008",
+      "focus": {
+        "x": 50,
+        "y": 35
+      },
+      "credit": {
+        "file": "concerto.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2457851527).jpg",
+        "originalDate": "2008-04-26 19:37",
+        "fetchedAt": "2026-10-26",
+        "width": 2592,
+        "height": 3872
+      }
+    },
+    {
+      "id": "close-up",
+      "commons": "File:Cesária Évora (2458662088).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora a cantar, de olhos fechados (concerto em São Paulo)",
+      "place": "São Paulo",
+      "date": "2008",
+      "crop": {
+        "x": 10,
+        "y": 0,
+        "w": 37.7,
+        "h": 100
+      },
+      "focus": {
+        "x": 50,
+        "y": 35
+      },
+      "credit": {
+        "file": "close-up.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2458662088).jpg",
+        "originalDate": "2008-04-26 19:33",
+        "fetchedAt": "2026-10-26",
+        "width": 1460,
+        "height": 2592
+      }
+    },
+    {
+      "id": "oceanbar-1948",
+      "commons": "File:Rotterdam (Nederland) De Oceanbar op Katendrecht, SFA006008566.jpg",
+      "kind": "period",
+      "depicts": "Bar de marinheiros (Oceanbar) em Katendrecht, Roterdão, 1948",
+      "place": "Katendrecht, Roterdão",
+      "date": "1948",
+      "focus": {
+        "x": 45,
+        "y": 45
+      },
+      "credit": {
+        "file": "oceanbar-1948.jpg",
+        "author": "Wiel van der Randen",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rotterdam_(Nederland)_De_Oceanbar_op_Katendrecht,_SFA006008566.jpg",
+        "originalDate": "1948-03-25",
+        "fetchedAt": "2026-11-10",
+        "width": 1696,
+        "height": 2440
+      }
+    },
+    {
+      "id": "furna",
+      "commons": "File:Furna Cape Verde.jpg",
+      "kind": "modern",
+      "depicts": "A baía da Furna, Brava (foto atual; o porto já existia no tempo de Eugénio Tavares)",
+      "place": "Furna, Brava",
+      "date": "2007",
+      "credit": {
+        "file": "furna.jpg",
+        "author": "Ingo Wölbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furna_Cape_Verde.jpg",
+        "originalDate": "2007-11-27",
+        "fetchedAt": "2026-11-16",
+        "width": 2592,
+        "height": 1944
+      }
+    },
+    {
+      "id": "mindelo-postal",
+      "commons": "File:JRD - Mindelo, Washington Head, S. Vicente, Cabo Verde.jpg",
+      "kind": "period",
+      "depicts": "Mindelo e o Monte Cara, postal antigo",
+      "place": "Mindelo, São Vicente",
+      "date": "anos 1900",
+      "credit": {
+        "file": "mindelo-postal.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_Mindelo,_Washington_Head,_S._Vicente,_Cabo_Verde.jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-11-16",
+        "width": 960,
+        "height": 615
+      }
+    },
+    {
+      "id": "mindelo-baia",
+      "commons": "File:Mindelo (S Vicente, Cabo Verde).JPG",
+      "kind": "modern",
+      "depicts": "A baía do Porto Grande e o Mindelo vistos do Fortim (foto atual)",
+      "place": "Mindelo, São Vicente",
+      "date": "2007",
+      "credit": {
+        "file": "mindelo-baia.jpg",
+        "author": "Manuel de Sousa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mindelo_(S_Vicente,_Cabo_Verde).JPG",
+        "originalDate": "2007-08-30",
+        "fetchedAt": "2026-11-16",
+        "width": 1929,
+        "height": 1286
+      }
+    },
+    {
+      "id": "palco-musico",
+      "commons": "File:Cesária Évora (2458627860).jpg",
+      "kind": "portrait",
+      "depicts": "Cesária Évora em palco (concerto em São Paulo)",
+      "place": "São Paulo",
+      "date": "2008",
+      "crop": {
+        "x": 38,
+        "y": 0,
+        "w": 37.7,
+        "h": 100
+      },
+      "focus": {
+        "x": 50,
+        "y": 40
+      },
+      "credit": {
+        "file": "palco-musico.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2458627860).jpg",
+        "originalDate": "2008-04-26 19:29",
+        "fetchedAt": "2026-10-26",
+        "width": 1460,
+        "height": 2592
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Semana d'Morna! D'27 d'novembru a 3 d'dezembru, Bô Sabia ta pasá sét dia na múzika d'Kabu Verdi, un tema pa kada dia:\n\nSesta 27: batuku ku funaná, múzika ki foi proibida na tenpu kolonial (kenha ki ta tokaba podia ser prezu y multadu).\nSábadu 28: ritmu d'Kabu Verdi, y d'kal ilha ki ben kada un.\nDumingu 29: stória verdadêr d'\"Sodade\", y pamodi ki foi priziz un tribunal pa sabê kenha ki skrebê-l.\nSegunda 30: Roterdão, ond un kabuverdianu, João Silva, kumesá ta faze diske d'nos múzika, y ond Cesária Évora gravá se primer diske.\nTersa 1: Eugénio Tavares, poeta d'morna d'Brava, ki tevê ki fují pa Merka.\nKuarta 2: un quiz: na kal ilha ki morna nasê? Pensá na bo resposta!\nKinta 3: Dia Nasional d'Morna, ki Parlamentu marká na 2018 na dia ki B.Léza nasê.\n\nDsd 11 d'dezembru d'2019, morna é Património Kultural Imaterial d'Umanidade.\n\nTxeu d'es stória nu atxá-l na Museu Virtual Cabo Verde & a Música, d'Gláucia Nogueira (facebook.com/caboverdeamusica).",
+    "pt": "Semana da Morna! De 27 de novembro a 3 de dezembro, o Bô Sabia passa sete dias na música de Cabo Verde, um tema por dia:\n\nSexta, 27: o batuku e o funaná, a música que foi proibida no tempo colonial (quem a tocava podia ser preso e multado).\nSábado, 28: os ritmos de Cabo Verde, e de que ilha vem cada um.\nDomingo, 29: a verdadeira história de 'Sodade', e porque foi preciso um tribunal para saber quem a escreveu.\nSegunda, 30: Roterdão, onde um cabo-verdiano, João Silva, começou a editar discos da nossa música nos anos 1960, e onde Cesária Évora gravou o seu primeiro disco.\nTerça, 1: Eugénio Tavares, o poeta da morna da Brava, que teve de fugir para a América.\nQuarta, 2: um quiz: em que ilha nasceu a morna? Pensa na tua resposta!\nQuinta, 3: o Dia Nacional da Morna, que o Parlamento instituiu em 2018 no dia em que nasceu B.Léza.\n\nDesde 11 de dezembro de 2019, a morna é Património Cultural Imaterial da Humanidade.\n\nMuitas destas histórias encontrámo-las no Museu Virtual Cabo Verde & a Música, de Gláucia Nogueira (facebook.com/caboverdeamusica).",
+    "invite": {
+      "kea": "Kal morna ta lembrá-bu bo família? Kenha ki ta kantaba o ta tokaba morna na bo kaza? Kenha ki tem fotografia o gravasãu antigu? Kontá-nu na komentáriu y akompanhá es simana ku nos!",
+      "pt": "Que morna te lembra a tua família? Quem cantava ou tocava mornas lá em casa? Quem tem fotografias ou gravações antigas? Conta-nos nos comentários e acompanha esta semana connosco!"
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Na tenpu kolonial, otoridadis y Igreja ta pirsigiba kenha ki ta tokaba batuku y funaná; foi dpos d'independênsia ki es múzika podê ser tokadu klaru.",
+    "pt": "No tempo colonial, as autoridades e a Igreja perseguiram quem tocava batuku e funaná; só depois da independência estas músicas puderam ser tocadas às claras.",
+    "en": "Under colonial rule, the authorities and the Church persecuted those who played batuku and funaná; only after independence could this music be played openly."
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122621245510288",
+      "kind": "carousel",
+      "views": 9,
+      "reach": 9,
+      "likes": 0,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17918163594556583",
+      "kind": "carousel",
+      "views": 71,
+      "reach": 20,
+      "followersGained": 0,
+      "likes": 2,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122621245510288",
+      "kind": "carousel",
+      "views": 135,
+      "reach": 95,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17918163594556583",
+      "kind": "carousel",
+      "views": 255,
+      "reach": 106,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122621245510288",
+      "kind": "carousel",
+      "views": 142,
+      "reach": 97,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17918163594556583",
+      "kind": "carousel",
+      "views": 270,
+      "reach": 113,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122621245510288",
+      "kind": "carousel",
+      "views": 153,
+      "reach": 104,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17918163594556583",
+      "kind": "carousel",
+      "views": 293,
+      "reach": 126,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122621245510288",
+      "kind": "carousel",
+      "views": 173,
+      "reach": 114,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17918163594556583",
+      "kind": "carousel",
+      "views": 310,
+      "reach": 132,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122621245510288",
+      "kind": "carousel",
+      "views": 176,
+      "reach": 116,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17918163594556583",
+      "kind": "carousel",
+      "views": 315,
+      "reach": 135,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122621245510288",
+      "kind": "carousel",
+      "views": 178,
+      "reach": 117,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17918163594556583",
+      "kind": "carousel",
+      "views": 318,
+      "reach": 141,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122621245510288",
+      "kind": "carousel",
+      "views": 178,
+      "reach": 117,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17918163594556583",
+      "kind": "carousel",
+      "views": 320,
+      "reach": 146,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122621245510288",
+      "kind": "carousel",
+      "views": 183,
+      "reach": 122,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17918163594556583",
+      "kind": "carousel",
+      "views": 323,
+      "reach": 147,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122621245510288",
+      "kind": "carousel",
+      "views": 184,
+      "reach": 123,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17918163594556583",
+      "kind": "carousel",
+      "views": 323,
+      "reach": 148,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122621245510288",
+      "kind": "carousel",
+      "views": 187,
+      "reach": 124,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17918163594556583",
+      "kind": "carousel",
+      "views": 327,
+      "reach": 151,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122621245510288",
+      "kind": "carousel",
+      "views": 189,
+      "reach": 126,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17918163594556583",
+      "kind": "carousel",
+      "views": 328,
+      "reach": 152,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122621245510288",
+      "kind": "carousel",
+      "views": 209,
+      "reach": 140,
+      "likes": 1,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17918163594556583",
+      "kind": "carousel",
+      "views": 331,
+      "reach": 154,
+      "followersGained": 0,
+      "likes": 13,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122122621245510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122122621245510288",
+      "publishedAt": "2026-11-26T12:00:08+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "17918163594556583",
+      "permalink": "https://www.instagram.com/p/DgNDhj6Aev8/",
+      "publishedAt": "2026-11-26T12:00:14+0000"
+    }
+  ]
+}

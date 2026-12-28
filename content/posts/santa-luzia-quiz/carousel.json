@@ -1,0 +1,34 @@
+{
+  "planItem": "p20261027",
+  "slides": [
+    {
+      "image": "satelite",
+      "fit": "contain",
+      "kicker": "QUIZ",
+      "text": "Santa Luzia não tem ninguém, mas *já teve gente*. Até quando viveu lá alguém?",
+      "big": true
+    },
+    {
+      "image": "mapa-1863",
+      "fit": "contain",
+      "kicker": "Escolhe",
+      "text": "*A)* até ao século XVIII\n*B)* até meados do século XX\n*C)* nunca teve ninguém"
+    },
+    {
+      "kicker": "Comenta primeiro!",
+      "text": "Escreve a tua resposta nos comentários antes de passar para o slide seguinte. *A, B ou C?*"
+    },
+    {
+      "image": "satelite",
+      "fit": "contain",
+      "kicker": "Resposta: B",
+      "text": "*Até meados do século XX.* Viveu lá gente no século XIX e ainda havia moradores na primeira metade do século XX. Hoje é a *única ilha desabitada* de Cabo Verde, e uma reserva natural.",
+      "question": "Alguém da tua família viveu, pescou ou passou por Santa Luzia? Partilha!"
+    }
+  ],
+  "question": {
+    "kea": "Kal ê bo resposta? Algen d'bo família vivê, peská o pasá pa Santa Luzia? Partilhá memória ku fotografia.",
+    "pt": "Qual é a tua resposta? Alguém da tua família viveu, pescou ou passou por Santa Luzia? Partilha memórias e fotografias.",
+    "en": "What's your answer? Did anyone in your family live on, fish around or visit Santa Luzia? Share memories and photos."
+  }
+}

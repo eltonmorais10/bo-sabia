@@ -1,0 +1,806 @@
+# Datas de Cabo Verde para o /plan. Cada data tem a fonte (aberta e citada em 2026-10-23).
+# verified: false até o Elton confirmar; muda para true depois de rever.
+# priority: high → o /plan tem de pôr nesse dia um post de data ou um tema ligado; normal → opcional.
+# Datas sem fonte confirmada (ainda fora do calendário): nascimento de Germano Almeida (dia/mês),
+# Codé di Dona, Dia da Cidade do Mindelo (14 de abril), ato que criou o Dia da Cultura (2005).
+
+dates:
+  - id: morte-jorge-barbosa
+    mmdd: 01-06
+    year: 1971
+    title: Morte de Jorge Barbosa
+    type: death
+    priority: normal
+    person: Jorge Barbosa
+    source:
+      title: Jorge Barbosa
+      publisher: Britannica
+      url: https://www.britannica.com/biography/Jorge-Barbosa
+      quote: died January 6, 1971, Cova da Piedade
+      accessed: 2026-10-23
+    verified: true
+  - id: dia-liberdade-democracia
+    mmdd: 01-13
+    year: 1991
+    title: Dia da Liberdade e da Democracia
+    type: national
+    priority: high
+    source:
+      title: Resolução n.º 120/2025
+      publisher: Boletim Oficial (INCV)
+      url: https://boe.incv.cv/Bulletins/DownloadAct?id=88268
+      quote: a Lei n.º 95/V/99, de 22 de março, consagrou o dia 13 de janeiro como feriado nacional, denominado «Dia da Liberdade e da Democracia»
+      accessed: 2026-10-23
+    note: "13 de janeiro de 1991: primeiras eleições livres em regime multipartidário."
+    verified: true
+  - id: dia-municipio-tarrafal
+    mmdd: 01-15
+    title: Dia do Município do Tarrafal (Santo Amaro Abade)
+    type: municipal
+    priority: normal
+    island: Santiago
+    source:
+      title: "Tarrafal: Presidente da câmara compromete-se a trabalhar para construir um município cada vez mais sustentável"
+      publisher: Inforpress
+      url: https://www.inforpress.cv/pt/article-1588
+      quote: O Dia do Município e do santo padroeiro, Santo Amaro Abade são celebrados a 15 de Janeiro.
+      accessed: 2026-10-23
+    verified: false
+  - id: dia-santo-antao
+    mmdd: 01-17
+    title: Dia de Santo Antão (feriado municipal da Ribeira Grande)
+    type: municipal
+    priority: normal
+    island: Santo Antão
+    source:
+      title: Deliberação nº 8/2022, Assembleia Municipal da Ribeira Grande de Santo Antão
+      publisher: Boletim Oficial, II Série nº 16, 25 jan 2023
+      url: https://boe.incv.cv/Bulletins/Download/4602
+      quote: É fixado o dia 17 de janeiro, Dia de Santo Antão, como Feriado Municipal.
+      accessed: 2026-10-23
+    note: A deliberação diz que a data é comum aos concelhos da ilha (descoberta da ilha, 1462), mas só a fixa como feriado na Ribeira Grande.
+    verified: false
+  - id: dia-nacionalidade-herois-nacionais
+    mmdd: 01-20
+    year: 1973
+    title: Dia da Nacionalidade e dos Heróis Nacionais
+    type: national
+    priority: high
+    person: Amílcar Cabral
+    source:
+      title: Lei n.º 4/IX/2016
+      publisher: Boletim Oficial (INCV)
+      url: https://boe.incv.cv/Bulletins/Download/2274
+      quote: A comemoração do feriado nacional de 20 de Janeiro, Dia da Nacionalidade e dos Heróis Nacionais
+      accessed: 2026-10-23
+    note: A lei não fala de Cabral; a ligação vem da data da sua morte (morte-amilcar-cabral).
+    verified: true
+  - id: morte-amilcar-cabral
+    mmdd: 01-20
+    year: 1973
+    title: Morte de Amílcar Cabral (Conacri)
+    type: death
+    priority: high
+    person: Amílcar Cabral
+    source:
+      title: Cabral, Amílcar Lopes da Costa, 1924-1973
+      publisher: NOVA FCSH – Exposição Imprensa Colonial
+      url: https://expoimprensacolonial.fcsh.unl.pt/node/1172
+      quote: Bafatá, 12 September 1924 – Conakri, 20 January1973
+      accessed: 2026-10-23
+    secondSource:
+      title: Amílcar Lopes Cabral
+      publisher: Britannica
+      url: https://www.britannica.com/biography/Amilcar-Lopes-Cabral
+      quote: died January 20, 1973, Conakry, Guinea
+      accessed: 2026-10-23
+    verified: true
+  - id: dia-municipio-sao-vicente
+    mmdd: 01-22
+    title: Dia do Município de São Vicente
+    type: municipal
+    priority: normal
+    island: São Vicente
+    source:
+      title: "Hipismo/Dia de São Vicente: Doze cavalos cruzados nacionais participam em corrida no dia 20"
+      publisher: Inforpress
+      url: https://inforpress.cv/en/hipismo-dia-de-sao-vicente-doze-cavalos-cruzados-nacionais-participam-em-corrida-no-dia-20
+      quote: O Dia do Município de São Vicente está a ser comemorado com outras actividades como prova de ciclismo, no domingo, 19, e ainda missa, procissão e sessão solene, nos Paços do Concelho, no dia 22.
+      accessed: 2026-10-23
+    note: O Dia da Cidade do Mindelo (14 de abril) é feriado municipal desde 2024 (ainda sem fonte aberta).
+    verified: false
+  - id: morte-manuel-lopes
+    mmdd: 01-25
+    year: 2005
+    title: Morte de Manuel Lopes
+    type: death
+    priority: normal
+    person: Manuel Lopes
+    source:
+      title: Manuel Lopes
+      publisher: Britannica
+      url: https://www.britannica.com/biography/Manuel-Lopes
+      quote: died Jan. 25, 2005, Lisbon
+      accessed: 2026-10-23
+    verified: false
+  - id: dia-municipio-ribeira-grande-santiago
+    mmdd: 01-31
+    title: Dia do Município da Ribeira Grande de Santiago
+    type: municipal
+    priority: normal
+    island: Santiago
+    source:
+      title: "Ribeira Grande de Santiago: Festival de Nhu Santu Nomi terá em destaque Kino Cabral, Zé Espanhol, Jorge Neto e Grace Évora"
+      publisher: Expresso das Ilhas
+      url: https://expressodasilhas.cv/cultura/2015/01/14/ribeira-grande-de-santiago-festival-de-nhu-santu-nomi-tera-em-destaque-kino-cabral-ze-espanhol-jorge-neto-e-grace-evora/43746
+      quote: O Dia do Município da Ribeira Grande de Santiago, 31 de Janeiro, será assinalado com a tradicional missa e uma sessão solene
+      accessed: 2026-10-23
+    note: "Fonte em conflito: o Expresso das Ilhas de 31/01/2020 diz que foi assinalado a 30 de janeiro."
+    verified: false
+  - id: nascimento-luis-morais
+    mmdd: 02-10
+    year: 1935
+    title: Nascimento de Luís Morais
+    type: birth
+    priority: normal
+    island: São Vicente
+    person: Luís Morais
+    source:
+      title: Luís Morais
+      publisher: Infopédia
+      url: https://www.infopedia.pt/artigos/$luis-morais
+      quote: Luís Morais nasceu a 10 de fevereiro de 1935, na Ilha de S. Vicente
+      accessed: 2026-10-23
+    verified: false
+  - id: nascimento-bana
+    mmdd: 03-05
+    year: 1932
+    title: Nascimento de Bana
+    type: birth
+    priority: normal
+    island: São Vicente
+    person: Bana (Adriano Gonçalves)
+    source:
+      title: Bana
+      publisher: Infopédia
+      url: https://www.infopedia.pt/artigos/$bana
+      quote: Adriano Gonçalves nasceu a 5 de março de 1932, no Mindelo
+      accessed: 2026-10-23
+    verified: false
+  - id: dia-municipio-sao-domingos
+    mmdd: 03-13
+    title: Dia do Município de São Domingos
+    type: municipal
+    priority: normal
+    island: Santiago
+    source:
+      title: "Vinte e oito anos do Município: São Domingos em festa"
+      publisher: A Nação
+      url: https://www.anacao.cv/noticia/2022/03/13/vinte-e-oito-anos-do-municipio-sao-domingos-em-festa/
+      quote: O município de São Domingos celebra, a 13 de Março, o dia da sua criação.
+      accessed: 2026-10-23
+    note: Criado em 1993.
+    verified: false
+  - id: dia-mulher-cabo-verdiana
+    mmdd: 03-27
+    year: 1981
+    title: Dia da Mulher Cabo-verdiana
+    type: national
+    priority: normal
+    source:
+      title: As lutas de Maria, Lisdália e Josiane retratam desigualdades no Dia da Mulher Cabo-verdiana
+      publisher: RTP Notícias
+      url: https://www.rtp.pt/noticias/mundo/as-lutas-de-maria-lisdalia-e-josiane-retratam-desigualdades-no-dia-da-mulher-cabo-verdiana_n1643462
+      quote: foi instituído em 1981, assinalando a fundação da Organização das Mulheres de Cabo Verde (OMCV)
+      accessed: 2026-10-23
+    note: Dia comemorativo, não é feriado.
+    verified: false
+  - id: dia-municipio-santa-cruz
+    mmdd: 03-29
+    title: Dia do Município de Santa Cruz
+    type: municipal
+    priority: normal
+    island: Santiago
+    source:
+      title: Município de Santa Cruz celebra hoje 52 anos da sua criação
+      publisher: Expresso das Ilhas / Inforpress
+      url: https://expressodasilhas.cv/pais/2023/03/29/santiago-norte-municipio-de-santa-cruz-celebra-hoje-52-anos-da-sua-criacao/85063
+      quote: Município de Santa Cruz celebra hoje 52 anos da sua criação
+      accessed: 2026-10-23
+    note: 'Fonte fraca: "Dia do Município" só aparece na etiqueta do artigo, não no texto.'
+    verified: false
+  - id: nascimento-baltasar-lopes
+    mmdd: 04-23
+    year: 1907
+    title: Nascimento de Baltasar Lopes da Silva
+    type: birth
+    priority: high
+    island: São Nicolau
+    person: Baltasar Lopes da Silva
+    source:
+      title: Baltasar Lopes
+      publisher: Britannica
+      url: https://www.britannica.com/biography/Baltasar-Lopes
+      quote: born April 23, 1907, Calejão, São Nicolau
+      accessed: 2026-10-23
+    note: Só uma fonte aberta; procurar uma segunda antes de publicar.
+    verified: true
+  - id: dia-municipio-sao-filipe
+    mmdd: 05-01
+    title: Dia do Município de São Filipe
+    type: municipal
+    priority: normal
+    island: Fogo
+    source:
+      title: "Festividades/São Filipe: Empresa Sigui Sabura é a festeira da Bandeira de São Filipe 2026"
+      publisher: Inforpress
+      url: https://inforpress.cv/en/article-3419
+      quote: passou a coincidir desde a década de 90 do século passado com o Dia do Município de São Filipe (01 de Maio)
+      accessed: 2026-10-23
+    note: Coincide com a Festa da Bandeira.
+    verified: false
+  - id: dia-municipio-ribeira-grande-santo-antao
+    mmdd: 05-07
+    title: Dia do Município da Ribeira Grande (Santo Antão)
+    type: municipal
+    priority: normal
+    island: Santo Antão
+    source:
+      title: "Ribeira Grande: Cidade de Ponta do Sol acolhe 17.ª Feira Agro-industrial de Santo Antão"
+      publisher: A Nação (c/ Inforpress)
+      url: https://www.anacao.cv/noticia/2026/05/08/ribeira-grande-cidade-de-ponta-do-sol-acolhe-17-a-feira-agro-industrial-de-santo-antao/
+      quote: no âmbito das festividades do município da Ribeira Grande, assinalado Quinta-feira, 07 de Maio
+      accessed: 2026-10-23
+    note: "Fonte fraca: até 2022 o dia era 17 de janeiro; a Deliberação nº 8/2022 passou o 17 de janeiro a Dia de Santo Antão (feriado municipal)."
+    verified: false
+  - id: dia-municipio-praia
+    mmdd: 05-19
+    title: Dia do Município da Praia
+    type: municipal
+    priority: normal
+    island: Santiago
+    source:
+      title: Especial Praia, A Nação nº 768
+      publisher: A Nação
+      url: https://www.anacao.cv/wp-content/uploads/2022/05/Caderno-Praia-768.pdf
+      quote: o 19 de Maio é consagrado como o Dia do Município, em homenagem a um grupo de jovens activistas e pró-Independência
+      accessed: 2026-10-23
+    note: Data cívica (confronto de 19 de maio de 1974), não de santo padroeiro.
+    verified: false
+  - id: nascimento-jorge-barbosa
+    mmdd: 05-25
+    year: 1902
+    title: Nascimento de Jorge Barbosa
+    type: birth
+    priority: normal
+    island: Santiago
+    person: Jorge Barbosa
+    source:
+      title: Jorge Barbosa
+      publisher: Britannica
+      url: https://www.britannica.com/biography/Jorge-Barbosa
+      quote: born May 25, 1902, Praia, Santiago
+      accessed: 2026-10-23
+    secondSource:
+      title: Jorge Barbosa
+      publisher: Infopédia
+      url: https://www.infopedia.pt/artigos/$jorge-barbosa
+      quote: nasceu 22 de maio de 1902, na Cidade da Praia
+      accessed: 2026-10-23
+    note: "As fontes não concordam: 25 (Britannica) ou 22 de maio (Infopédia)."
+    verified: false
+  - id: morte-baltasar-lopes
+    mmdd: 05-28
+    year: 1989
+    title: Morte de Baltasar Lopes da Silva
+    type: death
+    priority: high
+    person: Baltasar Lopes da Silva
+    source:
+      title: Baltasar Lopes
+      publisher: Britannica
+      url: https://www.britannica.com/biography/Baltasar-Lopes
+      quote: died May 28, 1989, São Vicente, Cape Verde
+      accessed: 2026-10-23
+    note: Só uma fonte aberta; o local da morte varia (São Vicente ou Lisboa).
+    verified: true
+  - id: morte-eugenio-tavares
+    mmdd: 06-01
+    year: 1930
+    title: Morte de Eugénio Tavares
+    type: death
+    priority: high
+    island: Brava
+    person: Eugénio Tavares
+    source:
+      title: Tavares, Eugénio de Paula, 1867-1930
+      publisher: NOVA FCSH – Exposição Imprensa Colonial
+      url: https://expoimprensacolonial.fcsh.unl.pt/node/949
+      quote: Vila Nova Sintra, 1 June 1930
+      accessed: 2026-10-23
+    secondSource:
+      title: Eugénio Tavares
+      publisher: Infopédia
+      url: https://www.infopedia.pt/artigos/$eugenio-tavares
+      quote: falecido a 1 de junho de 1930
+      accessed: 2026-10-23
+    note: A Britannica diz 6 de janeiro de 1930.
+    verified: true
+  - id: nascimento-norberto-tavares
+    mmdd: 06-06
+    year: 1956
+    title: Nascimento de Norberto Tavares
+    type: birth
+    priority: normal
+    island: Santiago
+    person: Norberto Tavares
+    source:
+      title: Cape Verdean Singer-songwriter and Activist Norberto Tavares Dies
+      publisher: World Music Central
+      url: https://worldmusiccentral.org/?p=8833
+      quote: born on June 6, 1956 in Assomada, Santiago
+      accessed: 2026-10-23
+    verified: false
+  - id: dia-municipio-paul
+    mmdd: 06-13
+    title: Dia do Município do Paul (Santo António das Pombas)
+    type: municipal
+    priority: normal
+    island: Santo Antão
+    source:
+      title: "Paul/Festa do Município: Devotos marcaram presença na peregrinação de Santo António das Pombas"
+      publisher: Inforpress
+      url: https://inforpress.cv/pt/paulfestadomunicpiodevotosmarcarampresenanaperegrinaodesantoantniodaspombas
+      quote: O Paul, que festeja o seu dia de Município e do padroeiro, Santo António das Pombas, hoje
+      accessed: 2026-10-23
+    note: Notícia de 13/06/2024.
+    verified: false
+  - id: morte-b-leza
+    mmdd: 06-14
+    year: 1958
+    title: Morte de B.Léza
+    type: death
+    priority: normal
+    island: São Vicente
+    person: B.Léza
+    source:
+      title: B.Léza
+      publisher: Cabo Verde & a Música
+      url: https://eng.caboverdeamusica.online/?p=4411
+      quote: on the night of June 14, 1958, when B.Léza died
+      accessed: 2026-10-23
+    note: Só uma fonte; outras referências dão 14 de julho de 1958. Confirmar antes de usar.
+    verified: false
+  - id: dia-municipio-brava
+    mmdd: 06-24
+    title: Dia do Município da Brava (São João Baptista)
+    type: municipal
+    priority: normal
+    island: Brava
+    source:
+      title: PR destaca a importância da pequena ilha Brava e dos seus habitantes ao longo da sua história
+      publisher: Expresso das Ilhas
+      url: https://expressodasilhas.cv/pais/2020/06/24/pr-destaca-a-importancia-da-pequena-ilha-brava-e-dos-seus-habitantes-ao-longo-da-sua-historia/70123
+      quote: Hoje celebramos mais um dia do município da Brava, a nossa mais pequena ilha habitada, a mais pequena circunscrição administrativa de Cabo Verde, neste dia 24 de Junho
+      accessed: 2026-10-23
+    verified: false
+  - id: dia-municipio-boa-vista
+    mmdd: 07-04
+    title: Dia do Município da Boa Vista (Santa Isabel)
+    type: municipal
+    priority: normal
+    island: Boa Vista
+    source:
+      title: "Boa Vista: Câmara divulga programação oficial das Festas do Município e de Santa Isabel 2024"
+      publisher: Inforpress
+      url: https://inforpress.cv/pt/boavistacmaradivulgaprogramaooficialdasfestasdomunicpioedesantaisabel2024
+      quote: atingem o seu ponto máximo no dia 04 de Julho, data da criação administrativa do Município da Boa Vista e dia da sua Santa Padroeira
+      accessed: 2026-10-23
+    verified: false
+  - id: dia-da-independencia
+    mmdd: 07-05
+    year: 1975
+    title: Dia da Independência Nacional
+    type: national
+    priority: high
+    source:
+      title: Resolução n.º 120/2025
+      publisher: Boletim Oficial (INCV)
+      url: https://boe.incv.cv/Bulletins/DownloadAct?id=88268
+      quote: após a independência nacional em 5 de julho de 1975
+      accessed: 2026-10-23
+    secondSource:
+      title: Lei n.º 4/IX/2016
+      publisher: Boletim Oficial (INCV)
+      url: https://boe.incv.cv/Bulletins/Download/2274
+      quote: feriados nacionais de 5 de Julho, Dia da Independência, e 13 de Janeiro
+      accessed: 2026-10-23
+    verified: true
+  - id: morte-bana
+    mmdd: 07-12
+    year: 2013
+    title: Morte de Bana
+    type: death
+    priority: normal
+    person: Bana
+    source:
+      title: "Bana : Mort du roi de la morna, géant du Cap-Vert"
+      publisher: Purepeople (cita Lusa/AFP)
+      url: https://www.purepeople.com/article/bana-mort-du-roi-de-la-morna-geant-du-cap-vert_a124544/1
+      quote: est mort vendredi 12 juillet 2013 au soir au Portugal
+      accessed: 2026-10-23
+    note: Outras referências dão 13 de julho de 2013; preferir uma fonte da Lusa ou Inforpress antes de usar.
+    verified: false
+  - id: dia-municipio-sao-salvador-do-mundo
+    mmdd: 07-19
+    title: Dia do Município de São Salvador do Mundo
+    type: municipal
+    priority: normal
+    island: Santiago
+    source:
+      title: PR felicita São Salvador do Mundo pela celebração do Dia do Município
+      publisher: Expresso das Ilhas
+      url: https://expressodasilhas.cv/pais/2025/07/19/pr-felicita-sao-salvador-do-mundo-pela-celebracao-do-dia-do-municipio/98086
+      quote: felicitou hoje, 19 de Julho, o município de São Salvador do Mundo pelo seu Dia do Município, que este ano coincide com o 20.º aniversário da criação do concelho
+      accessed: 2026-10-23
+    note: Data da criação do concelho (2005).
+    verified: false
+  - id: dia-municipio-tarrafal-sao-nicolau
+    mmdd: 08-02
+    title: Dia do Município do Tarrafal de São Nicolau
+    type: municipal
+    priority: normal
+    island: São Nicolau
+    source:
+      title: "São Nicolau: Município do Tarrafal celebra hoje 20 anos da sua criação"
+      publisher: Expresso das Ilhas / Inforpress
+      url: https://expressodasilhas.cv/pais/2025/08/02/sao-nicolau-municipio-do-tarrafal-celebra-hoje-20-anos-da-sua-criacao/98333
+      quote: O Município do Tarrafal de São Nicolau, criado em 2005, comemora hoje 20 anos da sua criação
+      accessed: 2026-10-23
+    note: Criado em 2005.
+    verified: false
+  - id: dia-municipio-sao-lourenco-dos-orgaos
+    mmdd: 08-10
+    title: Dia do Município de São Lourenço dos Órgãos
+    type: municipal
+    priority: normal
+    island: Santiago
+    source:
+      title: Município de São Lourenço dos Órgãos completa hoje 17 anos da sua criação
+      publisher: Expresso das Ilhas
+      url: https://expressodasilhas.cv/pais/2022/08/10/municipio-de-sao-lourenco-dos-orgaos-completa-hoje-17-anos-da-sua-criacao/81477
+      quote: separado em 2005 como uma freguesia do concelho de Santa Cruz, comemora hoje, 10 de Agosto, os 17 anos da sua criação
+      accessed: 2026-10-23
+    note: Criado em 2005.
+    verified: false
+  - id: dia-municipio-mosteiros
+    mmdd: 08-15
+    title: Dia do Município dos Mosteiros (Nossa Senhora da Ajuda)
+    type: municipal
+    priority: normal
+    island: Fogo
+    source:
+      title: "Fogo: Mosteiros comemora hoje dia da Santa Padroeira e 34 anos da sua elevação à categoria de município"
+      publisher: A Nação
+      url: https://www.anacao.cv/noticia/2026/08/15/fogo-mosteiros-comemora-hoje-dia-da-santa-padroeira-e-34-anos-da-sua-elevacao-a-categoria-de-municipio/
+      quote: a data coincide com o dia da Santa Padroeira, neste caso, Nossa Senhora de Ajuda
+      accessed: 2026-10-23
+    note: Concelho desde 1991 (Lei nº 23/IV/91).
+    verified: false
+  - id: nascimento-cesaria-evora
+    mmdd: 08-27
+    year: 1941
+    title: Nascimento de Cesária Évora
+    type: birth
+    priority: high
+    island: São Vicente
+    person: Cesária Évora
+    source:
+      title: Cesaria Evora
+      publisher: Britannica
+      url: https://www.britannica.com/biography/Cesaria-Evora
+      quote: born August 27, 1941, Mindelo, Cape Verde
+      accessed: 2026-10-23
+    secondSource:
+      title: Cesária Évora
+      publisher: Infopédia
+      url: https://www.infopedia.pt/artigos/$cesaria-evora
+      quote: nasceu a 27 de agosto de 1941, em Mindelo
+      accessed: 2026-10-23
+    verified: true
+  - id: dia-municipio-porto-novo
+    mmdd: 09-02
+    title: Dia do Município do Porto Novo
+    type: municipal
+    priority: normal
+    island: Santo Antão
+    source:
+      title: Porto Novo celebra hoje o Dia do Município com sessão solene da Assembleia Municipal
+      publisher: Expresso das Ilhas / Inforpress
+      url: https://expressodasilhas.cv/pais/2026/09/02/porto-novo-celebra-hoje-o-dia-do-municipio-com-sessao-solene-da-assembleia-municipal/104394
+      quote: Porto Novo comemora hoje o Dia do Município, feriado municipal, efeméride que coincide com o 64.º aniversário de criação deste concelho
+      accessed: 2026-10-23
+    note: Concelho criado em 1962.
+    verified: false
+  - id: dia-municipio-maio
+    mmdd: 09-08
+    title: Dia do Município do Maio (Nossa Senhora da Luz)
+    type: municipal
+    priority: normal
+    island: Maio
+    source:
+      title: Ilha do Maio assinala Dia do Município entre desafios estruturais e potencialidades turísticas
+      publisher: Expresso das Ilhas / Inforpress
+      url: https://expressodasilhas.cv/pais/2026/09/08/ilha-do-maio-assinala-dia-do-municipio-entre-desafios-estruturais-e-potencialidades-turisticas/104505
+      quote: A ilha do Maio assinala hoje o Dia do Município e de Nossa Senhora da Luz, santa padroeira
+      accessed: 2026-10-23
+    verified: false
+  - id: nascimento-amilcar-cabral
+    mmdd: 09-12
+    year: 1924
+    title: Nascimento de Amílcar Cabral
+    type: birth
+    priority: high
+    person: Amílcar Cabral
+    source:
+      title: Amílcar Lopes Cabral
+      publisher: Britannica
+      url: https://www.britannica.com/biography/Amilcar-Lopes-Cabral
+      quote: born September 12, 1924, Bafatá, Portuguese Guinea [now Guinea-Bissau]
+      accessed: 2026-10-23
+    secondSource:
+      title: Cabral, Amílcar Lopes da Costa, 1924-1973
+      publisher: NOVA FCSH – Exposição Imprensa Colonial
+      url: https://expoimprensacolonial.fcsh.unl.pt/node/1172
+      quote: Bafatá, 12 September 1924 – Conakri, 20 January1973
+      accessed: 2026-10-23
+    verified: false
+  - id: dia-municipio-sal
+    mmdd: 09-15
+    title: Dia do Município do Sal (Nossa Senhora das Dores)
+    type: municipal
+    priority: normal
+    island: Sal
+    source:
+      title: PR encoraja salenses a manterem "esperança e confiança" no futuro, no Dia do Município
+      publisher: Expresso das Ilhas
+      url: https://expressodasilhas.cv/pais/2020/09/15/ilha-do-sal-pr-encoraja-salenses-a-manterem-esperanca-e-confianca-no-futuro-no-dia-do-municipio/71329
+      quote: o Dia do Município do Sal, assinalado anualmente a 15 de Setembro, que tem como padroeira a Nossa Senhora das Dores
+      accessed: 2026-10-23
+    verified: false
+  - id: morte-luis-morais
+    mmdd: 09-25
+    year: 2002
+    title: Morte de Luís Morais
+    type: death
+    priority: normal
+    person: Luís Morais
+    source:
+      title: Luís Morais
+      publisher: Infopédia
+      url: https://www.infopedia.pt/artigos/$luis-morais
+      quote: e morreu a 25 de setembro de 2002
+      accessed: 2026-10-23
+    secondSource:
+      title: Luis Morais Feb 10, 1935 - Sep 25, 2002
+      publisher: Peace & Rhythm
+      url: https://www.peaceandrhythm.com/blogs/news/luis-morais-feb-10-1935-sep-25-2002
+      quote: Luis Morais Feb 10, 1935 - Sep 25, 2002
+      accessed: 2026-10-23
+    verified: false
+  - id: dia-municipio-sao-miguel
+    mmdd: 09-29
+    title: Dia do Município de São Miguel (São Miguel Arcanjo)
+    type: municipal
+    priority: normal
+    island: Santiago
+    source:
+      title: "Santiago Norte: Município de São Miguel completa hoje 28 anos da sua criação"
+      publisher: Inforpress
+      url: https://www.inforpress.cv/pt/santiago-norte-municipio-de-sao-miguel-completa-hoje-28-anos-da-sua-criacao
+      quote: Calheta, 29 Set (Inforpress) – O município de São Miguel, no interior de Santiago, comemora hoje o seu 28.º aniversário, data que coincide com as festividades em honra do santo padroeiro, São Miguel Arcanjo.
+      accessed: 2026-10-23
+    note: Criado pela Lei nº 11/V/96.
+    verified: false
+  - id: dia-cultura-comunidades
+    mmdd: 10-18
+    year: 2005
+    title: Dia Nacional da Cultura e das Comunidades
+    type: national
+    priority: high
+    person: Eugénio Tavares
+    source:
+      title: Hoje é Dia Nacional da Cultura cabo-verdiana
+      publisher: Forbes África Lusófona
+      url: https://forbesafricalusofona.com/?p=113005
+      quote: foi instituído em 2005. Celebra-se no dia 18 de outubro em homenagem ao nascimento do poeta e escritor cabo-verdiano Eugénio Tavares
+      accessed: 2026-10-23
+    secondSource:
+      title: Despacho nº 24/2020 (Gabinete do Primeiro-Ministro)
+      publisher: Boletim Oficial II Série nº 149
+      url: https://boe.incv.cv/Bulletins/Download/3454
+      quote: Celebramos neste mês de outubro, no próximo dia 18, o dia da Cultura Cabo-verdiana
+      accessed: 2026-10-23
+    note: Não encontrei um dia da diáspora separado; 18 de outubro junta Cultura e Comunidades. O ato que o criou (2005) não foi encontrado.
+    verified: false
+  - id: nascimento-eugenio-tavares
+    mmdd: 10-18
+    year: 1867
+    title: Nascimento de Eugénio Tavares
+    type: birth
+    priority: high
+    island: Brava
+    person: Eugénio Tavares
+    source:
+      title: Tavares, Eugénio de Paula, 1867-1930
+      publisher: NOVA FCSH – Exposição Imprensa Colonial
+      url: https://expoimprensacolonial.fcsh.unl.pt/node/949
+      quote: Vila Nova Sintra, Ilha Brava, Cape Verde, 18 October 1867 — Vila Nova Sintra, 1 June 1930
+      accessed: 2026-10-23
+    secondSource:
+      title: Eugénio Tavares
+      publisher: Britannica
+      url: https://www.britannica.com/print/article/584448
+      quote: born May 11, 1867, Brava Island ... died Jan. 6, 1930, Brava Island
+      accessed: 2026-10-23
+    note: "As fontes não concordam: Britannica 11 de maio, Infopédia 5 de novembro de 1867. O 18 de outubro coincide com o Dia da Cultura oficial."
+    verified: false
+  - id: morte-ildo-lobo
+    mmdd: 10-20
+    year: 2004
+    title: Morte de Ildo Lobo
+    type: death
+    priority: normal
+    person: Ildo Lobo
+    source:
+      title: "Ildo Lobo: 20 anos da partida de uma voz eterna"
+      publisher: Forbes África Lusófona
+      url: https://forbesafricalusofona.com/?p=113080
+      quote: Ildo Lobo faleceu a 20 de outubro de 2004
+      accessed: 2026-10-23
+    secondSource:
+      title: Ildo Lobo
+      publisher: Infopédia
+      url: https://www.infopedia.pt/artigos/$ildo-lobo
+      quote: Ildo Lobo morreu a 20 de outubro de 2004
+      accessed: 2026-10-23
+    verified: false
+  - id: dia-municipio-santa-catarina
+    mmdd: 11-25
+    title: Dia do Município de Santa Catarina (Santa Catarina)
+    type: municipal
+    priority: normal
+    island: Santiago
+    source:
+      title: "Santiago Norte: Município de Santa Catarina completa hoje 190 anos da sua criação"
+      publisher: Inforpress
+      url: https://inforpress.cv/pt/santiago-norte-municipio-de-santa-catarina-completa-hoje-190-anos-da-sua-criacao
+      quote: no âmbito do dia 25 de Novembro, Dia do Município de Santa Catarina e da sua santa padroeira com mesmo nome
+      accessed: 2026-10-23
+    verified: true
+  - id: dia-municipio-santa-catarina-do-fogo
+    mmdd: 11-25
+    title: Dia do Município de Santa Catarina do Fogo (Santa Catarina)
+    type: municipal
+    priority: normal
+    island: Fogo
+    source:
+      title: "Fogo: Primeiros quatro artistas confirmados para as Festas de Santa Catarina do Fogo'2025"
+      publisher: Inforpress
+      url: https://inforpress.cv/en/fogo-primeiros-quatro-artistas-confirmados-para-as-festas-de-santa-catarina-do-fogo-2025
+      quote: O Dia do Município de Santa Catarina do Fogo e da sua santa padroeira é assinalado no dia 25 de Novembro.
+      accessed: 2026-10-23
+    verified: true
+  - id: nascimento-ildo-lobo
+    mmdd: 11-25
+    year: 1953
+    title: Nascimento de Ildo Lobo
+    type: birth
+    priority: normal
+    island: Sal
+    person: Ildo Lobo
+    source:
+      title: "Ildo Lobo: 20 anos da partida de uma voz eterna"
+      publisher: Forbes África Lusófona
+      url: https://forbesafricalusofona.com/?p=113080
+      quote: Ildo Lobo nasceu a 25 de novembro de 1953 em Pedra de Lume na Ilha do Sal
+      accessed: 2026-10-23
+    verified: true
+  - id: dia-nacional-morna
+    mmdd: 12-03
+    year: 1905
+    title: Dia Nacional da Morna (nascimento de B.Léza)
+    type: national
+    priority: high
+    island: São Vicente
+    person: B.Léza (Francisco Xavier da Cruz)
+    source:
+      title: Lei n.º 26/IX/2018, de 6 de abril
+      publisher: Boletim Oficial (INCV)
+      url: https://boe.incv.cv/Bulletins/Download/2500
+      quote: É instituído o dia 3 de dezembro, data do nascimento de Francisco Xavier da Cruz, B. LÉZA, como o “Dia Nacional da Morna”
+      accessed: 2026-10-23
+    verified: true
+  - id: dia-municipio-ribeira-brava
+    mmdd: 12-06
+    title: Dia do Município da Ribeira Brava
+    type: municipal
+    priority: normal
+    island: São Nicolau
+    source:
+      title: "São Nicolau: Gala do Desporto acontece hoje na Ribeira Brava"
+      publisher: A Nação (c/ Inforpress)
+      url: https://www.anacao.cv/noticia/2023/12/01/sao-nicolau-gala-do-desporto-acontece-hoje-na-ribeira-brava/
+      quote: enquadrado nas celebrações do Dia do Município da Ribeira Brava, assinalado a 06 de Dezembro
+      accessed: 2026-10-23
+    verified: true
+  - id: unesco-morna
+    mmdd: 12-11
+    year: 2019
+    title: Morna inscrita Património Cultural Imaterial da Humanidade
+    type: unesco
+    priority: normal
+    source:
+      title: Cabo Verde Celebrates National Morna Day with tribute to B.Leza and concert
+      publisher: Inforpress
+      url: https://www.inforpress.cv/en/cabo-verde-celebrates-national-morna-day-with-tribute-to-b-leza-and-concert
+      quote: Inscribed by UNESCO as Intangible Cultural Heritage of Humanity on December 11, 2019
+      accessed: 2026-10-23
+    secondSource:
+      title: Decision 14.COM 10.B.8
+      publisher: UNESCO ICH
+      url: https://ich.unesco.org/en/decisions/14.COM/10.B.8
+      quote: Decides to inscribe Morna, musical practice of Cabo Verde on the Representative List
+      accessed: 2026-10-23
+    note: A UNESCO dá a sessão (14.COM, 2019) mas não o dia; o 11 de dezembro vem da Inforpress.
+    verified: true
+  - id: morte-cesaria-evora
+    mmdd: 12-17
+    year: 2011
+    title: Morte de Cesária Évora
+    type: death
+    priority: high
+    island: São Vicente
+    person: Cesária Évora
+    source:
+      title: Cesaria Evora
+      publisher: Britannica
+      url: https://www.britannica.com/biography/Cesaria-Evora
+      quote: died December 17, 2011, Mindelo
+      accessed: 2026-10-23
+    secondSource:
+      title: Cesária Évora
+      publisher: Infopédia
+      url: https://www.infopedia.pt/artigos/$cesaria-evora
+      quote: cidade onde faleceu a 17 de dezembro de 2011
+      accessed: 2026-10-23
+    verified: true
+  - id: nascimento-manuel-lopes
+    mmdd: 12-23
+    year: 1907
+    title: Nascimento de Manuel Lopes
+    type: birth
+    priority: normal
+    island: São Vicente
+    person: Manuel Lopes
+    source:
+      title: Manuel Lopes
+      publisher: Britannica
+      url: https://www.britannica.com/biography/Manuel-Lopes
+      quote: born Dec. 23, 1907, São Vicente Island
+      accessed: 2026-10-23
+    verified: true
+  - id: morte-norberto-tavares
+    mmdd: 12-26
+    year: 2010
+    title: Morte de Norberto Tavares
+    type: death
+    priority: normal
+    person: Norberto Tavares
+    source:
+      title: Cape Verdean Singer-songwriter and Activist Norberto Tavares Dies
+      publisher: World Music Central
+      url: https://worldmusiccentral.org/?p=8833
+      quote: Norberto Tavares (1956-2010) died December 26th in New Bedford, Massachusetts
+      accessed: 2026-10-23
+    verified: true

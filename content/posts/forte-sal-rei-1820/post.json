@@ -1,0 +1,1335 @@
+{
+  "slug": "forte-sal-rei-1820",
+  "title": "O forte do ilhéu de Sal Rei, construído contra os piratas (Boa Vista, c. 1820)",
+  "status": "draft",
+  "event": {
+    "date": "c. 1820",
+    "place": "Ilhéu de Sal Rei (Djéu), em frente a Sal Rei, ilha da Boa Vista, Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] Os PIRATAS saquearam tanto a Boa Vista que a vila inteira mudou de sítio!",
+      "image": "vista-2022",
+      "screenText": "Os PIRATAS saquearam tanto a Boa Vista que a vila inteira mudou de sítio!",
+      "textAt": "bottom"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[amazed] Entre 1815 e 1817 a ilha, rica em SAL e gado, foi saqueada várias vezes!",
+        "image": "vista-h-2022",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "Entre",
+            "text": "1815–1817"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "O povo deixou a Povoação Velha e foi para o Porto Inglês, que virou SAL REI!",
+        "image": "rampa-2022",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "SAL",
+            "label": "Sal Rei"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "[enthusiastic] Por volta de 1820 nasceu no ilhéu do Djéu o Forte Duque de Bragança!",
+        "image": "vista-2022",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "Por",
+            "text": "c. 1820"
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "text": "Durante gerações só ficaram muralhas e SETE canhões, em ruínas!",
+        "image": "pilar-2022",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "counter",
+            "at": "SETE",
+            "to": 7,
+            "suffix": " canhões"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "[excited] Em 2023 foi reabilitado e devolvido à comunidade, com passadiço até ao litoral!",
+        "image": "canhoes-2022",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "Em",
+            "text": "2023"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta se alguém da tua família se lembra dos canhões do Djéu!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Pirata saqueá Boa Vista tant vez ki vila inter mudá d'sítio! 🇨🇻\n\n🇨🇻\nEntre 1815 y 1817 ilha, rik na sal y gado, foi saqueód várias vez. Povo dexá Povoação Velha y bai pa Porto Inglês, ki fká Sal Rei. Pa volta d'1820 konstruí-se un forte na ilhéu em frent, Djéu: Forte Duque de Bragança. Durant gerasão só fká muralha y sete kanhão, na ruína. Na 7 d'junho d'2023 forte foi reabilitód y devolvid à komunidade, ku passadiço té litoral.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nEntre 1815 e 1817 a ilha, rica em sal e gado, foi saqueada várias vezes. O povo deixou a Povoação Velha e foi para o Porto Inglês, que passou a ser Sal Rei. Por volta de 1820 construiu-se um forte no ilhéu em frente, o Djéu: o Forte Duque de Bragança. Durante gerações só ficaram muralhas e sete canhões, em ruínas. A 7 de junho de 2023 foi reabilitado e devolvido à comunidade, com passadiço até ao litoral."
+    },
+    "en": {
+      "text": "🇬🇧\nBetween 1815 and 1817 the island, rich in salt and cattle, was sacked several times. People left Povoação Velha for Porto Inglês, which became Sal Rei. Around 1820 a fort was built on the islet opposite, the Djéu: the Forte Duque de Bragança. For generations only walls and seven cannons remained, in ruins. On 7 June 2023 it was restored and handed back to the community, with a boardwalk to the shore."
+    }
+  },
+  "question": {
+    "kea": "Kem d'bo família ta lembrá d'kes kanhão na Djéu, o tem fotografia antig d'Sal Rei? Kontá-nu!",
+    "pt": "Alguém da tua família se lembra dos canhões no Djéu, ou tem fotografias antigas de Sal Rei? Conta-nos!",
+    "en": "Does anyone in your family remember the cannons on the Djéu, or have old photos of Sal Rei? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "BoaVista",
+    "BoSabia",
+    "SalRei",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "A ilha da Boa Vista foi saqueada várias vezes por piratas e corsários, especialmente entre 1815 e 1817.",
+      "sources": [
+        "arquipelagos-forte",
+        "dnoticias-2022",
+        "expresso-2019",
+        "expresso-2022-10",
+        "boavistaofficial-forte"
+      ],
+      "notes": "Arquipélagos: 'foi saqueada várias vezes, especialmente entre 1815 e 1817'. Lusa (DNotícias 2022, Expresso 2019 e 2022): 'várias vezes saqueada por piratas entre os anos de 1815 a 1817'. Boa Vista Official: 'The island was looted between 1815 and 1817'. As fontes divergem sobre quem atacou ('piratas', 'piratas e corsários', 'corsário francês' no site da Barceló): o post não nomeia os atacantes."
+    },
+    {
+      "claim": "Na época a ilha exportava sal, algodão, gado e cal (e cerâmica).",
+      "sources": [
+        "arquipelagos-forte",
+        "dnoticias-2022",
+        "expresso-2019",
+        "expresso-2023-03",
+        "balai-2023"
+      ],
+      "notes": "Arquipélagos: 'a exportação de sal, algodão, gado, cal e cerâmica'. Lusa (DNotícias 2022, Expresso 2019): 'exportava sal, algodão, gado e cal, entre outros produtos'. Inforpress (Balai 2023) acrescenta 'pastel'. O guião diz só 'sal, algodão e gado'.",
+      "detail": true
+    },
+    {
+      "claim": "Por causa dos saques, o principal núcleo urbano mudou da Povoação Velha para o antigo Porto Inglês, que passou a chamar-se Sal Rei.",
+      "sources": [
+        "arquipelagos-forte",
+        "hpip-sal-rei",
+        "arquipelagos-planta-1888"
+      ],
+      "notes": "Arquipélagos: 'transferência do principal núcleo urbano, na chamada Povoação Velha, para o antigo Porto Inglês, depois designado por Sal-Rei'. HPIP (José Manuel Fernandes): 'Em 1820, após muitos ataques de piratas, a população mudou-se para Porto Inglês [...] edificando o fortim no ilhéu fronteiro'. As duas fichas do Arquipélagos são da mesma instituição e contam como uma. O site caboverdeexpert (geral, não usado) dá 1810 para a mudança da administração, ligada ao comércio do sal: por isso o guião não data a mudança.",
+      "detail": true
+    },
+    {
+      "claim": "O Forte Duque de Bragança foi construído por volta de 1820 no ilhéu em frente a Sal Rei, para defender o ancoradouro dos ataques de piratas e corsários.",
+      "sources": [
+        "ipc-2022",
+        "arquipelagos-forte",
+        "dnoticias-2022",
+        "expresso-2019",
+        "expresso-2023-03-29",
+        "balai-2023",
+        "noticiasdonorte-2023",
+        "boavistaofficial-forte"
+      ],
+      "notes": "Regra 17: as fontes dão datas diferentes. IPC e Notícias do Norte: 'por volta de 1820'; Lusa (DNotícias, Expresso 2019 e 2023): 'em 1820'; Arquipélagos: 'construção de 1820 a 1821'; Boa Vista Official: carta régia de 3 de outubro de 1818 a aceitar a oferta de construção, e construção em 1820. O post diz 'por volta de 1820'. Nome em honra de D. Pedro de Alcântara, pedido do governador António Pusich, planta vinda do Rio de Janeiro e calceteiros madeirenses têm só uma fonte (Arquipélagos): ficam fora."
+    },
+    {
+      "claim": "O ilhéu de Sal Rei é conhecido na Boa Vista como Djéu.",
+      "sources": [
+        "expresso-2023-06",
+        "boavistaofficial-forte"
+      ],
+      "notes": "Inforpress (Expresso 2023-06-07): 'musealização de todo o ilhéu Djéu'. Boa Vista Official: 'Fort Duque de Bragança is located on Djeu, the islet in front of Sal-Rei'; 'Ilheu de Sal Rei (Djeu)'. Também em nolimitsadventure.com e no guia da Barceló (gerais, não usados).",
+      "presentLink": true,
+      "detail": true
+    },
+    {
+      "claim": "Até às obras de 2022–2023 o forte estava em ruínas: só sobreviveram os canhões e algumas muralhas.",
+      "sources": [
+        "dnoticias-2022",
+        "expresso-2019",
+        "expresso-2023-03",
+        "expresso-2023-03-29"
+      ],
+      "notes": "Lusa: 'Até aos dias de hoje sobreviveram apenas os canhões e algumas muralhas' (2022); 'actualmente está em ruínas' (2019); 'sobreviveram até aos dias de hoje apenas os canhões e algumas muralhas' (março de 2023). O post nunca diz 'ainda hoje em ruínas': desde 7-6-2023 o forte está reabilitado."
+    },
+    {
+      "claim": "Na reabilitação foram conservados e restaurados os sete canhões do forte.",
+      "sources": [
+        "expresso-2023-03-29",
+        "balai-2023",
+        "expresso-2023-06"
+      ],
+      "notes": "Lusa/IPC (Expresso 29-3-2023): 'a conservação dos sete canhões'. Inforpress (Balai e Expresso, 7-6-2023): 'foram conservados e restaurados sete canhões do monumento'. Só a Lusa diz que um dos canhões foi recuperado de uma coleção privada: esse pormenor fica fora do post por ter uma fonte. A origem inglesa dos canhões (c. 1790) está só na descrição do Commons/Arquipélagos: fora.",
+      "detail": true
+    },
+    {
+      "claim": "As obras de reabilitação e musealização, coordenadas pelo Instituto do Património Cultural, começaram no fim de outubro de 2022, com financiamento do PNUD de 3.508.927$00 num investimento total de 4.208.927$00.",
+      "sources": [
+        "governo-2022",
+        "expresso-2022-10",
+        "noticiasdonorte-2023",
+        "balai-2023",
+        "ipc-2022"
+      ],
+      "notes": "Governo de Cabo Verde (31-10-2022): 'deu início à implementação do projeto de reabilitação e conservação'; 'financiamento do PNUD, no valor três milhões, quinhentos e oito mil e novecentos e vinte e sete escudos'. Expresso (31-10-2022): 'a intervenção já arrancou'; '4,2 milhões de escudos'. Notícias do Norte (2023): '3.508.927$00' e '4.208.927$00'. Inforpress: '3.508 contos, sendo o valor global do investimento 4.208 contos', com cofinanciamento da Direção Nacional do Ambiente (Biotur)."
+    },
+    {
+      "claim": "A 7 de junho de 2023 o forte reabilitado foi 'devolvido' à comunidade, em cerimónia presidida pelo primeiro-ministro Ulisses Correia e Silva, com um passadiço do forte até ao litoral.",
+      "sources": [
+        "balai-2023",
+        "expresso-2023-06",
+        "noticiasdonorte-2023"
+      ],
+      "notes": "Inforpress (Balai e Expresso, 7-6-2023): 'em cerimónia presidida hoje pelo primeiro-ministro, Ulisses Correia e Silva'; 'colocado passadiço que vai desde o Forte até o litoral'. Notícias do Norte (7-6-2023): 'serão inauguradas esta quarta-feira' (7 de junho de 2023 foi uma quarta-feira), 'Primeiro-Ministro inaugura obras do Forte Duque de Bragança'. O passadiço já constava do pedido do IPC em 2019 ('construção de um passadiço de madeiro', Lusa 2022).",
+      "presentLink": true
+    },
+    {
+      "claim": "O forte foi construído durante o período colonial português.",
+      "sources": [
+        "dnoticias-2022",
+        "expresso-2019",
+        "expresso-2023-03-29"
+      ],
+      "notes": "Lusa: 'O forte, construído durante o período colonial português, em 1820'. Sustenta o enquadramento (framing)."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ipc-2022",
+      "author": "Instituto do Património Cultural",
+      "title": "Projeto de 'Reabilitação e Conservação do Forte Duque de Bragança no Monumento Natural do Ilhéu de Sal-Rei, Ilha de Boavista'",
+      "publisher": "Instituto do Património Cultural (IPC), Cabo Verde",
+      "year": 2022,
+      "type": "institucional-cv",
+      "url": "https://ipc.cv/noticias/projeto-de-reabilitacao-e-conservacao-do-forte-duque-de-braganca-no-monumento-natural-do-ilheu-de-sal-rei-ilha-de-boavista/",
+      "accessed": "2026-11-02",
+      "notes": "Aberta e citada no plano a 2026-11-02 ('foi construído por volta de 1820, para defesa do ancoradouro de Sal Rei [...] contra os ataques de piratas e corsários'; '4.208.927$00'). A 2026-11-05 o site devolveu erro 503 em todas as tentativas; nenhum facto depende só desta fonte.",
+      "cite": "IPC (2022)"
+    },
+    {
+      "id": "governo-2022",
+      "author": "Governo de Cabo Verde",
+      "title": "Arrancam as obras de reabilitação e conservação do Duque e de Bragança no Monumento Natural do ilhéu de Sal-Rei",
+      "publisher": "governo.cv",
+      "year": 2022,
+      "type": "institucional-cv",
+      "url": "https://www.governo.cv/arrancam-as-obras-de-reabilitacao-e-conservacao-do-duque-e-de-braganca-no-monumento-natural-do-ilheu-de-sal-rei/",
+      "accessed": "2026-11-05",
+      "cite": "Governo de Cabo Verde (31-10-2022)"
+    },
+    {
+      "id": "boavistaofficial-forte",
+      "author": "Boa Vista Official",
+      "title": "Fort Duque de Bragança",
+      "publisher": "Boa Vista Official, site oficial de turismo patrocinado pela Câmara Municipal da Boa Vista",
+      "type": "institucional-cv",
+      "url": "https://boavistaofficial.com/?p=30473",
+      "accessed": "2026-11-05",
+      "notes": "Dá a carta régia de 3 de outubro de 1818 e a construção em 1820; nome 'Djeu' para o ilhéu.",
+      "cite": "Boa Vista Official (CM Boa Vista)"
+    },
+    {
+      "id": "arquipelagos-forte",
+      "author": "Arquipélagos – Povos, culturas e patrimónios (Universidade da Madeira)",
+      "title": "Forte Duque de Bragança do ilhéu de Sal Rei, 1820 (c.), ilha da Boa Vista, Cabo Verde (ficha de 11-11-2022)",
+      "publisher": "Banco de Imagens Arquipélagos, Universidade da Madeira",
+      "year": 2022,
+      "type": "académica",
+      "url": "https://www.arquipelagos.pt/imagem/forte-duque-de-braganca-do-ilheu-de-sal-rei-1820-c-ilha-da-boa-vista-cabo-verde-9/",
+      "accessed": "2026-11-05",
+      "cite": "Arquipélagos / UMa (2022)"
+    },
+    {
+      "id": "arquipelagos-planta-1888",
+      "author": "Arquipélagos – Povos, culturas e patrimónios (Universidade da Madeira)",
+      "title": "Vila de Sal Rei povoação principal da ilha da Boa Vista, Ernesto Soares de Andrada, 1888, Cabo Verde",
+      "publisher": "Banco de Imagens Arquipélagos, Universidade da Madeira (planta da Sociedade de Geografia de Lisboa)",
+      "year": 2022,
+      "type": "académica",
+      "url": "https://www.arquipelagos.pt/imagem/vila-de-sal-rei-povoacao-principal-da-ilha-da-boa-vista-ernesto-soares-de-andrada-1888-cabo-verde/",
+      "accessed": "2026-11-05",
+      "notes": "Mesma instituição que arquipelagos-forte: não conta como fonte independente dessa.",
+      "cite": "Arquipélagos / UMa (2022)"
+    },
+    {
+      "id": "hpip-sal-rei",
+      "author": "José Manuel Fernandes",
+      "title": "Sal-Rei [Porto Inglês]",
+      "publisher": "HPIP – Património de Influência Portuguesa (Fundação Calouste Gulbenkian)",
+      "type": "institucional",
+      "url": "https://hpip.org/pt/Contents/Place/218",
+      "accessed": "2026-11-05",
+      "notes": "A 2026-11-05 o certificado do site falhou no acesso direto; a página foi lida através de um leitor (r.jina.ai) e o texto confere com a citação do plano de 2026-11-02.",
+      "cite": "Fernandes, HPIP"
+    },
+    {
+      "id": "dnoticias-2022",
+      "author": "Lusa",
+      "title": "Forte secular contra piratas em ilhéu cabo-verdiano espera reabilitação e turistas",
+      "publisher": "DNotícias",
+      "year": 2022,
+      "type": "imprensa",
+      "url": "https://www.dnoticias.pt/2022/6/6/314420-forte-secular-contra-piratas-em-ilheu-cabo-verdiano-espera-reabilitacao-e-turistas/",
+      "accessed": "2026-11-05",
+      "cite": "Lusa (2019–2023)"
+    },
+    {
+      "id": "expresso-2019",
+      "author": "Lusa",
+      "title": "Forte Duque de Bragança vai ser transformado em museu",
+      "publisher": "Expresso das Ilhas",
+      "year": 2019,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/pais/2019/12/19/forte-duque-de-braganca-vai-ser-transformado-em-museu/67137",
+      "accessed": "2026-11-05",
+      "cite": "Lusa (2019–2023)"
+    },
+    {
+      "id": "expresso-2022-10",
+      "author": "Expresso das Ilhas",
+      "title": "Secular forte contra piratas na ilha da Boa Vista vai integrar rota turística",
+      "publisher": "Expresso das Ilhas",
+      "year": 2022,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2022/10/31/secular-forte-contra-piratas-na-ilha-da-boa-vista-vai-integrar-rota-turistica/82767",
+      "accessed": "2026-11-05",
+      "cite": "Expresso das Ilhas (2022–2023)"
+    },
+    {
+      "id": "expresso-2023-03",
+      "author": "Expresso das Ilhas",
+      "title": "Forte secular no ilhéu de Sal-Rei vai ter centro interpretativo",
+      "publisher": "Expresso das Ilhas",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2023/03/09/forte-secular-no-ilheu-de-sal-rei-vai-ter-centro-interpretativo/84750",
+      "accessed": "2026-11-05",
+      "cite": "Expresso das Ilhas (2022–2023)"
+    },
+    {
+      "id": "expresso-2023-03-29",
+      "author": "Lusa",
+      "title": "Boa Vista: Recuperado a privado um dos canhões do secular Forte Duque de Bragança",
+      "publisher": "Expresso das Ilhas",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2023/03/29/boa-vista-recuperado-a-privado-um-dos-canhoes-do-secular-forte-duque-de-braganca/85062",
+      "accessed": "2026-11-05",
+      "cite": "Lusa (2019–2023)"
+    },
+    {
+      "id": "expresso-2023-06",
+      "author": "Inforpress",
+      "title": "Forte Duque de Bragança 'devolvido' hoje à comunidade e aos visitantes da ilha",
+      "publisher": "Expresso das Ilhas",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2023/06/07/forte-duque-de-braganca-devolvido-hoje-a-comunidade-e-aos-visitantes-da-ilha/86181",
+      "accessed": "2026-11-05",
+      "notes": "Mesmo despacho da Inforpress que balai-2023: não conta como fonte independente dessa.",
+      "cite": "Inforpress (7-6-2023)"
+    },
+    {
+      "id": "balai-2023",
+      "author": "Inforpress",
+      "title": "Forte Duque de Bragança na Boa Vista devolvido à comunidade e aos visitantes da ilha",
+      "publisher": "Balai.cv",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://www.balai.cv/noticias/forte-duque-de-braganca-na-boa-vista-devolvido-a-comunidade-e-aos-visitantes-da-ilha/",
+      "accessed": "2026-11-05",
+      "cite": "Inforpress (7-6-2023)"
+    },
+    {
+      "id": "noticiasdonorte-2023",
+      "author": "Notícias do Norte",
+      "title": "Boa Vista: Primeiro-Ministro inaugura obras do Forte Duque de Bragança",
+      "publisher": "Notícias do Norte",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://noticiasdonorte.publ.cv/2501/boa-vista-primeiro-ministro-inaugura-obras-do-forte-duque-de-braganca/",
+      "accessed": "2026-11-05",
+      "cite": "Notícias do Norte (7-6-2023)"
+    }
+  ],
+  "images": [
+    {
+      "id": "vista-2022",
+      "commons": "File:Forte Duque de Bragança do ilhéu de Sal Rei - 2022-07-12 - Image 212718.jpg",
+      "kind": "modern",
+      "depicts": "Ruínas do Forte Duque de Bragança no ilhéu de Sal Rei, antes da reabilitação",
+      "place": "Ilhéu de Sal Rei (Djéu), Boa Vista",
+      "date": "2022",
+      "focus": {
+        "x": 50,
+        "y": 30
+      },
+      "creditAs": "Luís B. de Sousa / Arquipélagos",
+      "credit": {
+        "file": "vista-2022.jpg",
+        "author": "Luís de Sousa/Arqui",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forte_Duque_de_Bragan%C3%A7a_do_ilh%C3%A9u_de_Sal_Rei_-_2022-07-12_-_Image_212718.jpg",
+        "originalDate": "2022-07-12",
+        "fetchedAt": "2026-11-05",
+        "width": 1512,
+        "height": 2016
+      }
+    },
+    {
+      "id": "vista-h-2022",
+      "commons": "File:Forte Duque de Bragança do ilhéu de Sal Rei - 2022-07-12 - Image 212715.jpg",
+      "kind": "modern",
+      "depicts": "Vista geral do Forte Duque de Bragança no ilhéu de Sal Rei",
+      "place": "Ilhéu de Sal Rei (Djéu), Boa Vista",
+      "date": "2022",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Luís B. de Sousa / Arquipélagos",
+      "credit": {
+        "file": "vista-h-2022.jpg",
+        "author": "Luís de Sousa/Arqui",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forte_Duque_de_Bragan%C3%A7a_do_ilh%C3%A9u_de_Sal_Rei_-_2022-07-12_-_Image_212715.jpg",
+        "originalDate": "2022-07-12",
+        "fetchedAt": "2026-11-05",
+        "width": 2016,
+        "height": 1512
+      }
+    },
+    {
+      "id": "rampa-2022",
+      "commons": "File:Rampa de acesso à esplanada do forte Duque de Bragança do ilhéu de Sal Rei - 1820 - Image 212737.jpg",
+      "kind": "modern",
+      "depicts": "Rampa calcetada de acesso à esplanada do Forte Duque de Bragança",
+      "place": "Ilhéu de Sal Rei (Djéu), Boa Vista",
+      "date": "2022",
+      "focus": {
+        "x": 55,
+        "y": 45
+      },
+      "creditAs": "Luís B. de Sousa / Arquipélagos",
+      "credit": {
+        "file": "rampa-2022.jpg",
+        "author": "Luís de Sousa/Arqui",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rampa_de_acesso_%C3%A0_esplanada_do_forte_Duque_de_Bragan%C3%A7a_do_ilh%C3%A9u_de_Sal_Rei_-_1820_-_Image_212737.jpg",
+        "originalDate": "2022-07-12",
+        "fetchedAt": "2026-11-05",
+        "width": 2016,
+        "height": 1512
+      }
+    },
+    {
+      "id": "pilar-2022",
+      "commons": "File:Pilar derrubado da rampa de acesso à esplanada do forte Duque de Bragança do ilhéu de Sal Rei, 1820 (c), ilha da Boa Vista, Cabo Verde - Image 212758.jpg",
+      "kind": "modern",
+      "depicts": "Pilar caído da rampa de acesso ao Forte Duque de Bragança",
+      "place": "Ilhéu de Sal Rei (Djéu), Boa Vista",
+      "date": "2022",
+      "focus": {
+        "x": 55,
+        "y": 55
+      },
+      "creditAs": "Luís B. de Sousa / Arquipélagos",
+      "credit": {
+        "file": "pilar-2022.jpg",
+        "author": "Luís de Sousa/Arqui",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pilar_derrubado_da_rampa_de_acesso_%C3%A0_esplanada_do_forte_Duque_de_Bragan%C3%A7a_do_ilh%C3%A9u_de_Sal_Rei,_1820_(c),_ilha_da_Boa_Vista,_Cabo_Verde_-_Image_212758.jpg",
+        "originalDate": "2022-07-12",
+        "fetchedAt": "2026-11-05",
+        "width": 1512,
+        "height": 2016
+      }
+    },
+    {
+      "id": "canhoes-2022",
+      "commons": "File:Bocas de fogo navais inglesas da esplanada do forte Duque de Bragança do ilhéu de Sal Rei - 2022-07-12 - Image 213508.jpg",
+      "kind": "modern",
+      "depicts": "Canhões na esplanada do Forte Duque de Bragança",
+      "place": "Ilhéu de Sal Rei (Djéu), Boa Vista",
+      "date": "2022",
+      "focus": {
+        "x": 35,
+        "y": 62
+      },
+      "creditAs": "Luís B. de Sousa / Arquipélagos",
+      "credit": {
+        "file": "canhoes-2022.jpg",
+        "author": "Arsenal britânico",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bocas_de_fogo_navais_inglesas_da_esplanada_do_forte_Duque_de_Bragan%C3%A7a_do_ilh%C3%A9u_de_Sal_Rei_-_2022-07-12_-_Image_213508.jpg",
+        "originalDate": "2022-07-12",
+        "fetchedAt": "2026-11-05",
+        "width": 2068,
+        "height": 1582
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 9442,
+      "avgWatchTimeSec": 14.8,
+      "followersGained": 21,
+      "likes": 153,
+      "comments": 7,
+      "shares": 31
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 2898,
+      "reach": 2291,
+      "avgWatchTimeSec": 19.9,
+      "retention3s": 68.9,
+      "likes": 91,
+      "comments": 0,
+      "saves": 17,
+      "shares": 13,
+      "skipRate": 31.1
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 12482,
+      "avgWatchTimeSec": 15.4,
+      "followersGained": 47,
+      "likes": 219,
+      "comments": 7,
+      "shares": 47
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 3311,
+      "reach": 2641,
+      "avgWatchTimeSec": 19.9,
+      "retention3s": 68.9,
+      "likes": 105,
+      "comments": 0,
+      "saves": 19,
+      "shares": 15,
+      "skipRate": 31.1
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 16180,
+      "avgWatchTimeSec": 15.8,
+      "followersGained": 65,
+      "likes": 284,
+      "comments": 11,
+      "shares": 59
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 3659,
+      "reach": 2917,
+      "avgWatchTimeSec": 20,
+      "retention3s": 69.5,
+      "likes": 116,
+      "comments": 0,
+      "saves": 20,
+      "shares": 16,
+      "skipRate": 30.5
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 16938,
+      "avgWatchTimeSec": 16,
+      "followersGained": 70,
+      "likes": 303,
+      "comments": 11,
+      "shares": 62
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 3955,
+      "reach": 3058,
+      "avgWatchTimeSec": 19.9,
+      "retention3s": 69.5,
+      "likes": 128,
+      "comments": 0,
+      "saves": 22,
+      "shares": 18,
+      "skipRate": 30.5
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 17421,
+      "avgWatchTimeSec": 16,
+      "followersGained": 73,
+      "likes": 313,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4131,
+      "reach": 3211,
+      "avgWatchTimeSec": 19.9,
+      "retention3s": 69.4,
+      "likes": 137,
+      "comments": 0,
+      "saves": 22,
+      "shares": 20,
+      "skipRate": 30.6
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 17825,
+      "avgWatchTimeSec": 16,
+      "followersGained": 74,
+      "likes": 314,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4227,
+      "reach": 3269,
+      "avgWatchTimeSec": 19.8,
+      "retention3s": 69.2,
+      "likes": 145,
+      "comments": 0,
+      "saves": 23,
+      "shares": 23,
+      "skipRate": 30.8
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 18131,
+      "avgWatchTimeSec": 16.1,
+      "followersGained": 78,
+      "likes": 319,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4381,
+      "reach": 3402,
+      "avgWatchTimeSec": 19.7,
+      "retention3s": 69.1,
+      "likes": 150,
+      "comments": 0,
+      "saves": 24,
+      "shares": 23,
+      "skipRate": 30.9
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 18184,
+      "avgWatchTimeSec": 16.1,
+      "followersGained": 78,
+      "likes": 320,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4431,
+      "reach": 3423,
+      "avgWatchTimeSec": 19.7,
+      "retention3s": 69.1,
+      "likes": 150,
+      "comments": 0,
+      "saves": 24,
+      "shares": 23,
+      "skipRate": 30.9
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 18219,
+      "avgWatchTimeSec": 16.1,
+      "followersGained": 78,
+      "likes": 320,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4464,
+      "reach": 3444,
+      "avgWatchTimeSec": 19.6,
+      "retention3s": 69,
+      "likes": 150,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 18270,
+      "avgWatchTimeSec": 16.1,
+      "followersGained": 78,
+      "likes": 321,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4520,
+      "reach": 3471,
+      "avgWatchTimeSec": 19.6,
+      "retention3s": 69,
+      "likes": 150,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 18626,
+      "avgWatchTimeSec": 16.2,
+      "followersGained": 79,
+      "likes": 333,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4574,
+      "reach": 3538,
+      "avgWatchTimeSec": 19.6,
+      "retention3s": 69,
+      "likes": 151,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 18646,
+      "avgWatchTimeSec": 16.2,
+      "retention3s": 99.1,
+      "retention10s": 60.1,
+      "followersGained": 79,
+      "likes": 333,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4577,
+      "reach": 3538,
+      "avgWatchTimeSec": 19.6,
+      "retention3s": 69,
+      "likes": 151,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 18681,
+      "avgWatchTimeSec": 16.2,
+      "retention3s": 99.1,
+      "retention10s": 60.1,
+      "followersGained": 80,
+      "likes": 334,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4580,
+      "reach": 3538,
+      "avgWatchTimeSec": 19.5,
+      "retention3s": 69,
+      "likes": 151,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 18702,
+      "avgWatchTimeSec": 16.2,
+      "retention3s": 99.1,
+      "retention10s": 60.1,
+      "followersGained": 80,
+      "likes": 335,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4585,
+      "reach": 3538,
+      "avgWatchTimeSec": 19.6,
+      "retention3s": 69,
+      "likes": 151,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 18781,
+      "avgWatchTimeSec": 16.2,
+      "retention3s": 99.1,
+      "retention10s": 60.2,
+      "followersGained": 80,
+      "likes": 337,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4592,
+      "reach": 3538,
+      "avgWatchTimeSec": 19.5,
+      "retention3s": 69,
+      "likes": 152,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 18820,
+      "avgWatchTimeSec": 16.3,
+      "retention3s": 99.1,
+      "retention10s": 60.2,
+      "followersGained": 80,
+      "likes": 339,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4595,
+      "reach": 3549,
+      "avgWatchTimeSec": 19.5,
+      "retention3s": 68.9,
+      "likes": 152,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31.1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 18970,
+      "avgWatchTimeSec": 16.3,
+      "retention3s": 99.1,
+      "retention10s": 60.3,
+      "followersGained": 80,
+      "likes": 340,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4609,
+      "reach": 3555,
+      "avgWatchTimeSec": 19.5,
+      "retention3s": 68.9,
+      "likes": 152,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31.1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 19040,
+      "avgWatchTimeSec": 16.3,
+      "retention3s": 99.1,
+      "retention10s": 60.3,
+      "followersGained": 80,
+      "likes": 342,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4668,
+      "reach": 3595,
+      "avgWatchTimeSec": 19.4,
+      "retention3s": 68.7,
+      "likes": 155,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31.3
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 19065,
+      "avgWatchTimeSec": 16.3,
+      "retention3s": 99.1,
+      "retention10s": 60.3,
+      "followersGained": 80,
+      "likes": 342,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4737,
+      "reach": 3666,
+      "avgWatchTimeSec": 19.3,
+      "retention3s": 68.8,
+      "likes": 156,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31.2
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 19077,
+      "avgWatchTimeSec": 16.3,
+      "retention3s": 99.1,
+      "retention10s": 60.3,
+      "followersGained": 80,
+      "likes": 343,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4768,
+      "reach": 3690,
+      "avgWatchTimeSec": 19.3,
+      "retention3s": 68.6,
+      "likes": 157,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31.4
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 19091,
+      "avgWatchTimeSec": 16.3,
+      "retention3s": 99.1,
+      "retention10s": 60.3,
+      "followersGained": 80,
+      "likes": 343,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4785,
+      "reach": 3702,
+      "avgWatchTimeSec": 19.3,
+      "retention3s": 68.6,
+      "likes": 157,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31.4
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 19104,
+      "avgWatchTimeSec": 16.3,
+      "retention3s": 99.1,
+      "retention10s": 60.3,
+      "followersGained": 80,
+      "likes": 343,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4802,
+      "reach": 3702,
+      "avgWatchTimeSec": 19.3,
+      "retention3s": 68.7,
+      "likes": 158,
+      "comments": 0,
+      "saves": 24,
+      "shares": 24,
+      "skipRate": 31.3
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 19108,
+      "avgWatchTimeSec": 16.3,
+      "retention3s": 99.1,
+      "retention10s": 60.3,
+      "followersGained": 80,
+      "likes": 343,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4806,
+      "reach": 3708,
+      "avgWatchTimeSec": 19.3,
+      "retention3s": 68.7,
+      "likes": 159,
+      "comments": 0,
+      "saves": 25,
+      "shares": 24,
+      "skipRate": 31.3
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 19151,
+      "avgWatchTimeSec": 16.3,
+      "retention3s": 99.1,
+      "retention10s": 60.3,
+      "followersGained": 80,
+      "likes": 344,
+      "comments": 11,
+      "shares": 63
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4821,
+      "reach": 3726,
+      "avgWatchTimeSec": 19.3,
+      "retention3s": 68.7,
+      "likes": 159,
+      "comments": 0,
+      "saves": 25,
+      "shares": 24,
+      "skipRate": 31.3
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 19173,
+      "avgWatchTimeSec": 16.3,
+      "retention3s": 99.1,
+      "retention10s": 60.4,
+      "followersGained": 80,
+      "likes": 344,
+      "comments": 11,
+      "shares": 64
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4821,
+      "reach": 3726,
+      "avgWatchTimeSec": 19.3,
+      "retention3s": 68.7,
+      "likes": 159,
+      "comments": 0,
+      "saves": 25,
+      "shares": 24,
+      "skipRate": 31.3
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1774604740258545",
+      "kind": "reel",
+      "views": 19424,
+      "avgWatchTimeSec": 16.3,
+      "retention3s": 99.1,
+      "retention10s": 60.4,
+      "followersGained": 81,
+      "likes": 347,
+      "comments": 11,
+      "shares": 65
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17875443777650042",
+      "kind": "reel",
+      "views": 4850,
+      "reach": 3739,
+      "avgWatchTimeSec": 19.3,
+      "retention3s": 68.6,
+      "likes": 159,
+      "comments": 0,
+      "saves": 25,
+      "shares": 24,
+      "skipRate": 31.4
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "VjGoRPhV1lI",
+      "permalink": "https://www.youtube.com/shorts/VjGoRPhV1lI",
+      "publishedAt": "2026-11-17T13:59:34.268Z"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "1774604740258545",
+      "permalink": "https://www.facebook.com/reel/1774604740258545/",
+      "publishedAt": "2026-11-05T13:22:52+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "17875443777650042",
+      "permalink": "https://www.instagram.com/reel/DfXIbWdjkX5/",
+      "publishedAt": "2026-11-05T13:24:34+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Pirata saqueá Boa Vista tant vez ki vila inter mudá d'sítio!\n\nEntre 1815 y 1817 ilha foi saqueód várias vez pa pirata y korsário. Na kel temp Boa Vista tava ta exportá sal, algodão, gado y kal, y kel riqueza tava ta atraí ataque. Resultód: povo dexá Povoação Velha y bai morá na antig Porto Inglês, ki dpôs fká ku nome d'Sal Rei. Pa defendê ankoradouro, konstruí-se pa volta d'1820 (fonte ta dá 1818, 1820 ô 1820–1821) un forte na ilhéu em frent d'vila, ki gent d'Boa Vista ta txomá Djéu: Forte Duque de Bragança.\n\nDurant mais d'século só fká kanhão y um bokad d'muralha, tud na ruína. Na fim d'otubro d'2022 Instituto d'Património Kultural komesá obra d'reabilitasão y muzealizasão, ku dinher d'PNUD (3.508.927$00 d'un total d'4.208.927$00), y na 7 d'junho d'2023 forte foi \"devolvid\" à komunidade, na serimónia ku primer-ministro, ku passadiço d'forte té litoral y kes SETE kanhão konservód y restaurád.",
+    "pt": "Os piratas saquearam a Boa Vista tantas vezes que a vila inteira mudou de sítio!\n\nEntre 1815 e 1817 a ilha foi saqueada várias vezes por piratas e corsários. A Boa Vista exportava então sal, algodão, gado e cal, e essa riqueza atraía ataques. O resultado foi a mudança do principal núcleo urbano, da Povoação Velha para o antigo Porto Inglês, que passou a chamar-se Sal Rei. Para defender o ancoradouro construiu-se, por volta de 1820 (as fontes dão 1818, 1820 ou 1820–1821), um forte no ilhéu em frente à vila, a que na Boa Vista se chama Djéu: o Forte Duque de Bragança.\n\nDurante mais de um século só sobreviveram os canhões e algumas muralhas, em ruínas. No fim de outubro de 2022 o Instituto do Património Cultural começou as obras de reabilitação e musealização, com financiamento do PNUD (3.508.927$00 de um investimento total de 4.208.927$00), e a 7 de junho de 2023 o forte foi \"devolvido\" à comunidade, em cerimónia presidida pelo primeiro-ministro, com um passadiço do forte até ao litoral e os SETE canhões conservados e restaurados.",
+    "invite": {
+      "kea": "Bo tem família na Boa Vista? Kem ki ta lembrá d'kes kanhão na Djéu, kem ki trabadjá na obra d'2022–2023, kem ki tem fotografia antig d'Sal Rei: kontá-nu na komentário!",
+      "pt": "Tens família na Boa Vista? Quem se lembra dos canhões no Djéu, quem trabalhou nas obras de 2022–2023, quem tem fotografias antigas de Sal Rei: partilhem as vossas memórias nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Stória d'temp kolonial, kontód sem elojiu a kel rejime.",
+    "pt": "História do período colonial, contada sem elogio a esse regime.",
+    "en": "A story from the colonial period, told without praise for that regime."
+  }
+}

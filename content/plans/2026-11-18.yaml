@@ -1,0 +1,403 @@
+start: 2026-11-18
+days: 4
+createdAt: 2026-11-16
+items:
+  - id: p20261121
+    date: 2026-11-20
+    status: published
+    title: "Os baleeiros da Brava: como começou a emigração cabo-verdiana para a América"
+    hook: Os primeiros cabo-verdianos chegaram à AMÉRICA a caçar BALEIAS!
+    island: Brava
+    category: diáspora
+    era: século XIX
+    year: 1847
+    format: story
+    production: auto
+    chain: ernestina-1948
+    sources:
+      - title: "New Bedford Communities of Whaling: People of Wampanoag, African, and Portuguese Island Descent, 1825–1925 (Special Ethnographic Report; Handsman, Grover e Warrin, 2021)"
+        publisher: National Park Service (New Bedford Whaling NHP)
+        url: https://www.nps.gov/nebe/learn/historyculture/upload/NEBE_Ethnographic_1825-1925_FY22_508.pdf
+        quote: Virtually all of the pioneering emigrants to the United States came from the island of Brava, the direct result of the connections made in the nineteenth century through the whaling industry. [...] while at Brava, three American-born whalemen deserted, whereupon six Cape Verdeans (a boatsteerer, a seaman, and four greenhands) were added [...] Seventy-one of seventy-eight whalers of Portuguese descent were Cape Verdean
+        accessed: 2026-11-16
+      - title: "The last whale: rise and demise of shore-based whaling in the Cape Verde Islands (Cabral e Hazevoet), Zoologia Caboverdiana 2(1): 30-36"
+        publisher: Sociedade Caboverdiana de Zoologia
+        url: https://macaronesian.org/assets/files/file-4487d29423d008.pdf
+        quote: From the late 18th century onwards, many male inhabitants of the islands, especially those from Brava, Fogo and São Nicolau, fled the droughts and epidemics that haunted their land and embarked on American whaling ships, over the years becoming much sought after as expert harponeers, with some eventually becoming mates or captains
+        accessed: 2026-11-16
+      - title: "Nos Ku Nos: A Transnational Cape Verdean Community (Raymond A. Almeida), Festival of American Folklife 1995"
+        publisher: Smithsonian Institution (Center for Folklife and Cultural Heritage)
+        url: https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK1995_05.pdf
+        quote: As early as the 1750s, Yankee whaling ships regularly called at Cape Verde (Sanderson 1956:261) [...] Foreign ships in Cape Verdean ports offered opportunities for young men from poor families, who saw little hope for their future in the Islands.
+        accessed: 2026-11-16
+      - title: Cultural Communities
+        publisher: New Bedford Whaling Museum
+        url: https://www.whalingmuseum.org/research/research-resources/regional-history/cultural-communities/
+        quote: Beginning around 1800, increasing numbers of whalemen from the Azores and Cape Verdes, islands governed by Portugal, joined the crews of New Bedford vessels and began to make their homes in the city. [...] However, after the turn of the twentieth century, Cape Verdeans became the backbone of the whaling industry. [...] They were often willing to accept the lowest shares of the profits of a whaling voyage
+        accessed: 2026-11-16
+      - title: Cape Verdeans
+        publisher: Global Boston (Boston College)
+        url: https://globalboston.bc.edu/?p=673
+        quote: Some later settled in the whaling port of New Bedford, setting in motion a migrant stream to southeastern Massachusetts that peaked between 1890 and 1921.
+        accessed: 2026-11-16
+      - title: Foreign Relations of the United States 1879, doc. 444 (Moran a Evarts, Lisboa, 19-5-1879)
+        publisher: U.S. Department of State, Office of the Historian
+        url: https://history.state.gov/historicaldocuments/frus1879/d444
+        quote: American whaling-vessels are in the habit of contracting with crews in violation of the law in Fogo, one of the Cape de Verde Islands
+        accessed: 2026-11-16
+    images:
+      checkedAt: 2026-11-16
+      verdict: ok
+      files:
+        - commons: File:Charles W. Morgan (built 1841; ship, 3m- whaler) pierside, 1900 Nov 05 (3f2cca42-5639-4fd4-96be-695f9d446c96).tif
+          depicts: Baleeiro Charles W. Morgan no cais (época; a última viagem, 1920–21, foi comandada pelo bravense John T. Gonsalves; vertical, 4318x6000)
+          date: 1900-11-05
+          license: Public domain (NPGallery)
+        - commons: File:Lowering Boats 01.jpg
+          depicts: Baleeiros a arriar os botes para a caça, pintura de Clifford W. Ashley (época, com tripulação; 3831x2256)
+          date: "1927"
+          license: "Public domain (a confirmar: Ashley morreu em 1947)"
+        - commons: File:Whalers Fitting Out, New Bedford, Mass (NYPL b12647398-66464).tiff
+          depicts: Baleeiros a aparelhar no cais de New Bedford (época; 2464x1634)
+          date: 1903-1904
+          license: Public domain (NYPL)
+        - commons: File:Two Famous Whalers, New Bedford, Mass (NYPL b12647398-66463).tiff
+          depicts: Dois baleeiros famosos em New Bedford (época; 2464x1590)
+          date: 1903-1904
+          license: Public domain (NYPL)
+        - commons: File:Furna Cape Verde.jpg
+          depicts: Furna, Brava (foto atual; a baía-porto já existia no século XIX; 2592x1944)
+          date: 2007-11-27
+          license: Public domain (Ingo Wölbern)
+        - commons: File:Fajã de Água.jpg
+          depicts: Fajã de Água, Brava (foto atual; baía onde paravam os baleeiros; 2592x1944)
+          date: 2008-09-10
+          license: Public domain (Iwoelbern)
+    facebook:
+      kea: Bô sabia? Primeiros cabo-verdiano que chegá na América, ês bá ta caçá baleia! Desde fim de século XVIII, navio baleeiro americano tava ta pará na Brava, na Fogo e na São Nicolau pa pegá água, mantimento... e rapaz. Pa fugí de seca e de fome, mutos rapaz de Brava embarcá na ês navio. Na 1847, na Brava, trez americano fugí de baleeiro Exchange e ês pegá sês cabo-verdiano, quatro dês novato. Cabo-verdiano ficá famoso como arpoador, e uns chegá a capitão. Na 1900, quasi tud baleeiro 'português' de New Bedford era cabo-verdiano. Foi assim que nascê comunidade de New Bedford, antes de Ernestina. Na bô família, tem alguém que andá na baleia? Quem tem avô ou bisavô baleeiro, quem tem fotografia, contá-nos!
+      pt: Sabias que os primeiros cabo-verdianos a chegar à América foram caçar baleias? Desde o fim do século XVIII, os baleeiros americanos de Nantucket e New Bedford paravam na Brava, no Fogo e em São Nicolau para levar água e mantimentos, e também homens. Para fugir às secas e à miséria, muitos rapazes da Brava embarcavam nesses navios, muitas vezes com a parte mais baixa do lucro da viagem. Em 1847, na Brava, três americanos desertaram do baleeiro Exchange e entraram no lugar deles seis cabo-verdianos, quatro deles novatos. Os cabo-verdianos ganharam fama de grandes arpoadores, e alguns chegaram a imediatos e capitães. Em 1900, 71 dos 78 baleeiros de origem 'portuguesa' que saíam de New Bedford eram cabo-verdianos. Foi assim, a bordo dos baleeiros, que nasceu a comunidade cabo-verdiana de New Bedford, muito antes da Ernestina. Na tua família houve alguém que andou na baleia? Quem teve um avô ou bisavô baleeiro, quem guarda fotografias ou cartas, conte-nos nos comentários.
+      keaReviewed: false
+    why: "É o capítulo antes da Ernestina (63 mil no Facebook e 11 mil no Instagram; a Brava tem 67% de retenção aos 3 s no Instagram) e encadeia com ela (chain). A diáspora é a categoria com mais comentários e partilhas nos dois lados. Não repete o que a Ernestina já disse ('Bravas', 'Brava packets', a seca). Diz-se 'desde o fim do século XVIII' (as fontes vão de 1750 a 1811); evita-se a percentagem dos anos 1840 (as fontes não batem certo) e usa-se a de 1900 (71 de 78) ou 'a espinha dorsal da baleação depois de 1900'. Leva framing (pobreza e domínio colonial). Fecha a apontar para a Ernestina. Pormenores só com uma fonte (os polícias que fugiam nos baleeiros em 1880, deixando as espadas na praia; Severino Pierce, primeiro cabo-verdiano a comandar um baleeiro americano) ficam só para o texto do Facebook se se encontrar a 2.ª fonte. Capa: a pintura dos botes (com pessoas) ou o Charles W. Morgan (vertical)."
+    details:
+      - Em 1847, na Brava, três americanos desertaram do baleeiro Exchange e entraram seis cabo-verdianos, quatro deles novatos ('green hands') (NPS 2021; o New Bedford Whaling Museum confirma que aceitavam as partes mais baixas do lucro).
+      - Os cabo-verdianos ganharam fama como arpoadores e alguns chegaram a imediatos e capitães (Zoologia Caboverdiana 2011; NPS 2021).
+      - Em 1900, 71 dos 78 baleeiros de origem portuguesa de New Bedford eram cabo-verdianos (NPS 2021); depois de 1900 eram 'a espinha dorsal' da baleação (New Bedford Whaling Museum).
+    slug: baleeiros-brava-1847
+    collab:
+      - name: New Bedford Whaling Museum
+        instagram: "@whalingmuseum"
+        facebook: whalingmuseum
+        invitedAt: 2026-11-16
+        via: Instagram DM
+        status: accepted
+        note: Aceitou (Elton, 2026-11-19). Convite em inglês (a mensagem não menciona o Cape Verdean Museum; a do CVM menciona este). Se aceitarem, uma linha em inglês no fim da legenda do Instagram.
+      - name: Cape Verdean Museum
+        instagram: "@capeverdeanmuseumdotorg"
+        facebook: capeverdeanmuseum
+        invitedAt: 2026-11-16
+        via: Instagram DM
+        status: accepted
+        note: Não confundir com @capeverdeanmuseum (outro museu). Aceitou a 16/11 por DM e passou a seguir a página. Vídeo final (com a linha em inglês) enviado por DM a 16/11.
+  - id: p20261118
+    date: 2026-11-21
+    status: published
+    title: 8 navegadores famosos que passaram por Cabo Verde (1497–1922)
+    hook: Colombo, Vasco da Gama e Darwin passaram por Cabo Verde, e não foram os ÚNICOS!
+    island: Cabo Verde
+    category: navegação
+    era: séculos XV–XX
+    year: 1497
+    format: carousel
+    style: lista
+    production: manual
+    sources:
+      - title: A Journal of the First Voyage of Vasco da Gama 1497-1499 (trad. E. G. Ravenstein)
+        publisher: "Hakluyt Society, 1898 (Project Gutenberg #46440)"
+        url: https://www.gutenberg.org/cache/epub/46440/pg46440.txt
+        quote: The day after this, a Thursday [July 27], we arrived at the island of Samtiago [São Thiago], and joyfully anchored in the bay of Santa Maria, where we took on board meat, water and wood
+        accessed: 2026-11-16
+      - title: 525 anos da dobra do cabo da Boa Esperança, por Vasco da Gama, na viagem à Índia
+        publisher: Marinha Portuguesa / Biblioteca Central de Marinha
+        url: https://cultura.marinha.pt/pt/biblioteca_web/multimedia_web/Paginas/525-dobra-cabo-boa-esperanca-vasco-da-gama.aspx
+        quote: A primeira paragem efetuada após a partida foi na ilha de Santiago a 27 de julho, de onde partiu depois para a Serra Leoa.
+        accessed: 2026-11-16
+      - title: Select Letters of Christopher Columbus (ed. R. H. Major)
+        publisher: "Hakluyt Society (Project Gutenberg #77820)"
+        url: https://www.gutenberg.org/cache/epub/77820/pg77820.txt
+        quote: with his remaining three he steered for the Cape Verde Islands, which he reached on the 27th of June. On the 5th of July he left Boavista, and proceeded southward and westward.
+        accessed: 2026-11-16
+      - title: Christopher Columbus and the New World of His Discovery, vol. 6 (Filson Young, 1906)
+        publisher: "Project Gutenberg #4113"
+        url: https://www.gutenberg.org/cache/epub/4113/pg4113.txt
+        quote: He stayed for about a week at the Cape Verde Islands, getting in provisions and cattle, and curiously observing the life of the Portuguese lepers who came in numbers to the island of Buenavista
+        accessed: 2026-11-16
+      - title: "Vultos da Geografia do Brasil: Pero Vaz de Caminha"
+        publisher: Revista Brasileira de Geografia (IBGE)
+        url: https://rbg.ibge.gov.br/index.php/rbg/article/view/4259/3537
+        quote: Pelas dez horas de domingo, 22, avistaram as ilhas de Cabo Verde, ou melhor a ilha de São Nicolau, pela informação de PÊRO ESCOBAR.
+        accessed: 2026-11-16
+      - title: O descobrimento do Brasil por Pedro Alvares Cabral (A. A. Baldaque da Silva), com a Carta de Caminha
+        publisher: "Project Gutenberg #35131"
+        url: https://www.gutenberg.org/cache/epub/35131/pg35131.txt
+        quote: e domingo XXIJ do dito mez, a as X oras pouco mais ou menos ouuemos vista das Ilhas do cabo verde a saber da Ilha de Sam njcolaao, segundo dito de Pero Escobar, piloto
+        accessed: 2026-11-16
+      - title: Pigafetta, Primo viaggio intorno al mondo (The Philippine Islands 1493-1898, vol. 34, Blair & Robertson)
+        publisher: "Project Gutenberg #47927"
+        url: https://www.gutenberg.org/cache/epub/47927/pg47927.txt
+        quote: We charged our men when they went ashore in the boat to ask what day it was, and they told us that it was Thursday with the Portuguese. We were greatly surprised for it was Wednesday with us [...] The boat having returned to the shore again for rice, thirteen men and the boat were detained
+        accessed: 2026-11-16
+      - title: La vuelta por el Atlántico, la llegada a Sevilla de J.S. Elcano (José María Blanco Núñez)
+        publisher: Armada Española, Cuadernos Monográficos del Instituto de Historia y Cultura Naval n.º 86
+        url: https://armada.defensa.gob.es/archivo/mardigitalrevistas/cuadernosihcn/86cuaderno/Cuaderno86Cap01.pdf
+        quote: el día 9 fondeó en el puerto de Río Grande (Ribeira Grande, de la isla de Santiago); allí la expedición se dio cuenta de que la fecha que llevaba estaba equivocada en un día [...] En tierra quedaron presos trece hombres que en el plazo de unos meses regresarán a Sevilla
+        accessed: 2026-11-16
+      - title: A Summarie and True Discourse of Sir Francis Drakes West Indian Voyage (Bigges, 1589)
+        publisher: "Project Gutenberg #3334"
+        url: https://gutenberg.org/cache/epub/3334/pg3334.txt
+        quote: sailing till the 16th of the same month in the morning; on which day we descried the Island of Santiago. And in the evening we anchored the fleet between the town called the Playa or Praya and Santiago
+        accessed: 2026-10-22
+      - title: The Caribbean Raid (Kraus Sir Francis Drake Collection)
+        publisher: Library of Congress
+        url: https://web.archive.org/web/20241214011714/https://www.loc.gov/collections/sir-francis-drake/articles-and-essays/drake-biography/the-caribbean-raid/
+        quote: reached Santiago in the Cape Verde Islands on November 17th. That town was plundered and burned, and on November 29th the fleet set sail across the Atlantic.
+        accessed: 2026-10-22
+      - title: A Voyage Towards the South Pole and Round the World, vol. 1 (James Cook, 1777)
+        publisher: "Project Gutenberg #15777"
+        url: https://www.gutenberg.org/cache/epub/15777/pg15777.txt
+        quote: On the 9th, at nine o'clock in the morning, we made the island of Bonavista, bearing S.W. The next day, we passed the isle of Mayo on our right; and the same evening anchored in Port Praya in the island of St Jago
+        accessed: 2026-11-16
+      - title: Resolution and Adventure Sail South (July–September 1772)
+        publisher: Captain Cook Society
+        url: https://captaincooksociety.com/cooks-voyages/second-pacific-voyage/july-september-1772
+        quote: Cook “steer’d SSW, SW and WSW for the Island of St Jago”, and anchored in “Port Praya Bay”.
+        accessed: 2026-11-16
+      - title: Journal of Researches, 2.ª ed., cap. I (Charles Darwin, 1845)
+        publisher: John Murray (Darwin Online)
+        url: https://darwin-online.org.uk/converted/published/1845_Beagle_F14/1845_Beagle_F14.html
+        quote: On the 16th of January, 1832, we anchored at Porto Praya, in St. Jago, the chief island of the Cape de Verd archipelago.
+        accessed: 2026-10-19
+      - title: Charles Darwin's Beagle Diary (ed. Keynes)
+        publisher: Cambridge University Press (Darwin Online)
+        url: https://darwin-online.org.uk/converted/published/2001_KeynesBeagleDiary_F1925/2001_KeynesBeagleDiary_F1925.html
+        quote: Monday 16th At about 11 oclock we neared the Western coast of St Jago & by about three we anchored in the bay of Porto Praya.
+        accessed: 2026-10-19
+      - title: Cabo Verde comemora centenário da Travessia Aérea do Atlântico Sul
+        publisher: A Nação (Cabo Verde)
+        url: https://www.anacao.cv/noticia/2022/04/26/cabo-verde-comemora-centenario-da-travessia-aerea-do-atlantico-sul/
+        quote: O “Lusitânia” chegou ao Mindelo, a 05 de Abril de 1922, aos comandos de Gago Coutinho, cartógrafo da Marinha, e Sacadura Cabral [...] prosseguirem a viagem, com destino à Praia, ilha de Santiago, onde amararam a 17 de Abril
+        accessed: 2026-10-20
+      - title: Um voo de 67 dias entre Lisboa e Recife
+        publisher: Revista Pesquisa FAPESP
+        url: https://revistapesquisa.fapesp.br/um-voo-de-67-dias-entre-lisboa-e-recife/
+        quote: Fizeram escalas nas ilhas Canárias e em Cabo Verde, preparando-se para o trecho seguinte, o mais longo e difícil, totalmente sobre o mar
+        accessed: 2026-10-20
+    images:
+      checkedAt: 2026-11-16
+      verdict: ok
+      files:
+        - commons: File:D. Vasco da Gama (Livro de Lisuarte de Abreu).jpg
+          depicts: Retrato de Vasco da Gama no Livro de Lisuarte de Abreu (retrato; 1512x2242)
+          date: c. 1560
+          license: Public domain
+        - commons: File:Portrait of a Man, Said to be Christopher Columbus (born about 1446, died 1506) MET DT369.jpg
+          depicts: Retrato dito de Cristóvão Colombo, Sebastiano del Piombo, Met (retrato; 3064x3714)
+          date: "1519"
+          license: Public domain
+        - commons: File:Portrait of Pedro Alvares Cabral.jpg
+          depicts: Pedro Álvares Cabral, gravura (retrato; 1892x2839)
+          date: c. 1817
+          license: Public domain
+        - commons: File:Juan Sebastián Elcano (Museo Naval de Madrid) 01.jpg
+          depicts: Juan Sebastián Elcano, Museo Naval de Madrid (retrato; 1828x2323)
+          date: século XIX
+          license: Public domain
+        - commons: File:Detail from a map of Ortelius - Magellan's ship Victoria.png
+          depicts: A nau Victoria no mapa Maris Pacifici de Ortelius (época; 2522x1538, cortar)
+          date: "1590"
+          license: Public domain
+        - commons: File:Sir Francis Drake, 1540-96 RMG BHC2662.tiff
+          depicts: Francis Drake por Marcus Gheeraerts, o Jovem (retrato; 5002x6317; já usada no post do Drake)
+          date: "1591"
+          license: Public domain
+        - commons: File:Captain James Cook, 1728-79 RMG BHC2628.tiff
+          depicts: James Cook por Nathaniel Dance-Holland, Royal Museums Greenwich (retrato; 6131x7692)
+          date: "1776"
+          license: Public domain
+        - commons: File:Port Praya in the island St. Jago, one of the Cape de Verds. Published Feby. 1st., 1777 by Wm. Strahan in New Street (IA dr port-praya-in-the-island-st-jago-one-of-the-cape-de-verds-published-feby-00874070).jpg
+          depicts: Porto da Praia, gravura do livro da 2.ª viagem de Cook (época; 3420x3756)
+          date: "1777"
+          license: Public domain
+        - commons: File:Charles Darwin by G. Richmond.png
+          depicts: Charles Darwin, aguarela de George Richmond (retrato; 2340x3131; já usada no post do Darwin)
+          date: fim dos anos 1830
+          license: Public domain
+        - commons: File:Gago Coutinho e Sacadura Cabral.jpg
+          depicts: Sacadura Cabral e Gago Coutinho no Lusitânia (época; 2183x1460, cortar)
+          date: "1922"
+          license: Public domain
+    facebook:
+      kea: Bô sabia? Ês navegador famoso tud passá pa Cabo Verde! Vasco da Gama pará na Santiago na 1497, a caminho de Índia. Colombo passá uns dia na Boa Vista na 1498. Cabral oiá São Nicolau na 1500, um mês antes de chegá na Brasil. Na 1522, nau Victoria de Elcano pará na Santiago, e lá ês descobri que ês tinha 'perdê' um dia na volta ao mundo; 13 homes ficá prês. Despôs Drake (1585), Cook (1772), Darwin (1832), e Gago Coutinho ma Sacadura Cabral (1922). Guardá ês post pa bô mostrá bôs fidjo! Na bô família, tem algum história de um nave ou de um viajante famoso que passá na bô ilha? Contá-nos!
+      pt: "Sabias que alguns dos navegadores mais famosos da história passaram por Cabo Verde? Vasco da Gama parou em Santiago a 27 de julho de 1497, a caminho da Índia. Colombo passou cerca de uma semana nas ilhas em 1498 e partiu da Boa Vista. A frota de Pedro Álvares Cabral avistou São Nicolau a 22 de março de 1500, um mês antes de chegar ao Brasil. Em 1522, a nau Victoria, de Elcano, parou em Santiago: foi lá que perceberam que tinham 'perdido' um dia na volta ao mundo, e 13 homens ficaram presos pelos portugueses. Depois vieram Francis Drake (1585), James Cook (1772), Charles Darwin (1832) e Gago Coutinho e Sacadura Cabral (1922). Guarda este post para mostrar a alguém! E na tua família: há alguma história de um navio ou de um viajante famoso que tenha passado pela tua ilha? Quem se lembra, quem tem fotografias, conte-nos nos comentários."
+      keaReviewed: false
+    why: "Carrossel para guardar (style lista) da semana. Os temas com Cabo Verde ligado a grandes nomes e potências estrangeiras são os que mais rendem no Facebook (Mussolini/Sal 142 mil, Drake 46 mil, União Ibérica 35 mil). Os carrosséis 'historia' ficam nos 300–600 de alcance: este testa a lista para guardar. Junta 3 posts já feitos (Drake, Darwin, Coutinho e Cabral) e 5 nomes novos, e pode levar quem guarda até esses reels. 'Navegadores' em vez de 'estrangeiros': Vasco da Gama, Cabral, Coutinho e Sacadura Cabral eram portugueses. Cabral só AVISTOU São Nicolau; Colombo fica em 'Cabo Verde / Boa Vista' (as fontes divergem nas ilhas); Cook em 'agosto de 1772' (o dia varia). Itens: Vasco da Gama 1497 Santiago; Colombo 1498 Boa Vista; Cabral 1500 São Nicolau (avistou); Elcano 1522 Santiago (13 presos e o dia 'perdido'); Drake 1585 Santiago; Cook 1772 Praia; Darwin 1832 Praia; Coutinho e Cabral 1922 Mindelo e Praia. Segundo gancho (slide 2): 'Da Índia ao Brasil e à volta ao mundo: as grandes viagens passavam por Cabo Verde.' Pergunta final: 'Qual destes te surpreendeu mais?'"
+    details:
+      - "Em 1522, na nau Victoria de Elcano, em Santiago, descobriram que tinham 'perdido' um dia na volta ao mundo: para eles era quarta-feira, para os portugueses quinta (Pigafetta; Blanco Núñez)."
+      - Nessa paragem, 13 homens da Victoria ficaram presos em Santiago pelos portugueses (Pigafetta; Blanco Núñez).
+    slug: navegadores-cabo-verde-1497
+  - id: p20261120
+    date: 2026-11-24
+    status: published
+    title: "Quiz: em que ano a Cidade Velha foi declarada Património Mundial da UNESCO?"
+    hook: Em que ANO a Cidade Velha foi declarada Património Mundial?
+    island: Santiago
+    category: cultura
+    era: século XV
+    year: 1466
+    format: quiz
+    production: manual
+    sources:
+      - title: Evaluation of Cidade Velha, historic centre of Ribeira Grande (Cape Verde), No 1310 (ICOMOS, 2009)
+        publisher: ICOMOS / UNESCO World Heritage Centre
+        url: https://whc.unesco.org/archive/advisory_body_evaluation/1310.pdf
+        quote: The town of Ribeira Grande, which was later renamed Cidade Velha, was established on the island of Santiago, on the Cape Verde peninsula, by the Portuguese, starting in the late 15th century. It was the first colonial town to be built by Europeans in the tropics, as a base for their trade with sub-Saharan Africa.
+        accessed: 2026-11-16
+      - title: "O primeiro centro urbano colonial nos trópicos: Ribeira Grande (Cabo Verde), séculos XV-XVII (M. Emília Madeira Santos e Iva Cabral)"
+        publisher: Anais de História de Além-Mar VII (2006), CHAM / Universidade NOVA de Lisboa
+        url: https://revistas.rcaap.pt/aham/article/download/37719/31499/223366
+        quote: A carta régia de 1466 dota a povoação de privilégios comerciais atractivos [...] Em 1533 a Ribeira Grande recebeu a investidura em cidade e o assento do bispado de Cabo Verde.
+        accessed: 2026-11-16
+      - title: Cidade Velha, Cabo Verde
+        publisher: CyArk
+        url: https://cyark.org/projects/cidade-velha
+        quote: The first European colonial town in the tropics
+        accessed: 2026-11-16
+      - title: Cidade Velha with remarkable gains in tourism after 16 years as a Unesco World Heritage Site – IPC (25-6-2025)
+        publisher: Inforpress
+        url: https://www.inforpress.cv/en/cidade-velha-with-remarkable-gains-in-tourism-after-16-years-as-a-unesco-world-heritage-site-ipc
+        quote: declared on 26 June 2009
+        accessed: 2026-11-16
+      - title: Santo Domingo celebrates 528 years as the Dominican Republic's historic capital (5-8-2026)
+        publisher: Dominican Today
+        url: https://dominicantoday.com/santo-domingo-celebrates-528-years-as-the-dominican-republics-historic-capital/
+        quote: Founded on August 5, 1498, by Bartholomew Columbus, brother of Christopher Columbus,
+        accessed: 2026-11-16
+      - title: Marco de Fundação da Cidade
+        publisher: Prefeitura Municipal de Salvador / Fundação Gregório de Mattos
+        url: https://fgm.salvador.ba.gov.br/wp-content/uploads/2024/01/marcodafundacaodacidade-1.pdf
+        quote: A cidade foi fundada com o nome de Cidade do Salvador e foi a capital do Brasil de 1549 a 1763.
+        accessed: 2026-11-16
+    images:
+      checkedAt: 2026-11-16
+      verdict: ok
+      files:
+        - commons: File:Planta de la Ciudade Cabo Verde.jpg
+          depicts: Planta aguarelada da Ribeira Grande (Cidade Velha), Atlas de Leonardo de Ferrari (época; 7970x5749)
+          date: "1655"
+          license: Public domain
+        - commons: File:Cidade Velha-Pelourinho (4).jpg
+          depicts: Pelourinho do início do século XVI (foto atual; 2736x3648)
+          date: 2012-02-21
+          license: CC BY-SA 3.0 (Ji-Elle)
+        - commons: File:Cidade Velha Nossa Senhora do Rosário ext 2011.jpg
+          depicts: Igreja de Nossa Senhora do Rosário, fim do século XV (foto atual; 4168x2320)
+          date: 2011-01-14
+          license: CC BY-SA 3.0 (Cayambe)
+        - commons: File:Cidade Velha-Sé Catedral (3).jpg
+          depicts: Ruínas da Sé, começada a meio do século XVI (foto atual; 3648x2736)
+          date: 2012-02-21
+          license: CC BY-SA 3.0 (Ji-Elle)
+        - commons: File:Cape Verde Cidade Velha rua Banana 01.jpg
+          depicts: Casas da Rua Banana (foto atual, casas restauradas; 4030x2583)
+          date: 2011-01-14
+          license: CC BY-SA 3.0 (Cayambe)
+        - commons: File:Cidade Velha Pelourinho square b 2011.jpg
+          depicts: Largo do Pelourinho (foto atual; 3664x2376)
+          date: 2011-01-14
+          license: CC BY-SA 3.0 (Cayambe)
+    facebook:
+      kea: "QUIZ! Qual foi primeira cidade que europeus construí na trópicos? A) Santo Domingo, B) Cidade Velha (Ribeira Grande de Santiago), C) Salvador da Bahia. Comentá bô resposta antes de oiá! ... Resposta: B, Cidade Velha! Ribeira Grande nascê na fim de século XV, na ilha de Santiago, e UNESCO ta chamá-l 'primeira cidade colonial construída por europeus nos trópicos'. Santo Domingo é de 1498 e Salvador de 1549. Desde 2009 Cidade Velha é Património Mundial. Ma ês história tem um lado duro: carta régia de 1466 dá moradores direito de comerciá gente escravizada, e na fim de século XVI tava vivê lá uns 500 moradores e 5 mil escravizado. Quem é de Cidade Velha? Quem tem história ou fotografia de família de lá? Contá-nos!"
+      pt: "QUIZ! Qual foi a primeira cidade construída por europeus nos trópicos? A) Santo Domingo, B) Cidade Velha (Ribeira Grande de Santiago), C) Salvador da Bahia. Comenta a tua resposta antes de veres a solução! ... A resposta certa é a B: a Cidade Velha. A Ribeira Grande nasceu no fim do século XV, na ilha de Santiago, e a UNESCO chama-lhe 'a primeira cidade colonial construída por europeus nos trópicos'. Santo Domingo foi fundada em 1498 e Salvador em 1549. Desde 2009 a Cidade Velha é Património Mundial: o pelourinho do início do século XVI, a igreja de Nossa Senhora do Rosário, do fim do século XV, ainda de pé, e as ruínas da Sé. Esta história tem um lado duro que não se esquece: a carta régia de 1466 deu aos moradores o direito de comerciar pessoas escravizadas, e no fim do século XVI viviam ali cerca de 500 moradores e 5 mil escravizados. Quem é da Cidade Velha? Quem tem histórias ou fotografias de família de lá? Conte-nos nos comentários."
+      keaReviewed: false
+    why: "Quiz da semana (não há data do calendário entre 18 e 21/11). Opções: A) Santo Domingo (fundada em 1498), B) Cidade Velha / Ribeira Grande de Santiago (certa), C) Salvador da Bahia (1549). Resposta: a primeira cidade colonial construída por europeus nos trópicos (ICOMOS/UNESCO), Património Mundial desde 26 de junho de 2009. Diz-se 'povoada a partir do fim do século XV, carta régia de 1466'; o ano 1462 só aparece em fontes turísticas e de imprensa, por isso não entra como certo, e a data de 1520 do pelourinho também não (só 'início do século XVI'). Slides de resposta: pelourinho, igreja do Rosário (fim do século XV, ainda de pé), ruínas da Sé, a carta régia de 1466. Leva framing sobre a escravatura (a carta de 1466 dava direito a comerciar pessoas escravizadas; no fim do século XVI viviam ali cerca de 500 moradores e 5 mil escravizados, Santos e Cabral). O forte de São Filipe e o Drake ficam de fora: já há posts. Os quizzes têm pouco alcance (exceto Santa Luzia: 13 mil no Facebook); este testa uma pergunta com orgulho nacional. Capa: a planta de 1655."
+    slug: cidade-velha-quiz
+  - id: p20261119
+    date: 2026-12-09
+    status: published
+    title: Os submarinos de Hitler na baía do Tarrafal de Monte Trigo, Santo Antão (1941)
+    hook: Submarinos de HITLER encontraram-se a 200 metros de uma praia de SANTO ANTÃO, em plena guerra!
+    island: Santo Antão
+    category: defesa
+    era: século XX
+    year: 1941
+    format: story
+    production: auto
+    sources:
+      - title: "'U 111' – Interrogation of Survivors (C.B. 4051 (32)), novembro de 1941"
+        publisher: Naval Intelligence Division, Admiralty (transcrição em uboatarchive.net)
+        url: https://www.uboatarchive.net/Int/U-111INT.htm
+        quote: this meeting was to take place off the island of San Antonio, in the Cape Verde group [...] The meeting with "U 68" occurred as arranged about 200 metres from the shore. [...] "U 111" then transferred the four torpedoes in her upper deck containers to "U 68," [...] "Clyde" steadied on a firing course and at 0037-1/2 fired a bow salvo of six torpedoes [...] "U 67" struck "Clyde" right aft on No. 7 torpedo tube.
+        accessed: 2026-11-16
+      - title: British and Allied Submarine Operations in World War II, cap. X (Vice-almirante Sir Arthur Hezlet)
+        publisher: The Royal Navy Submarine Museum (2006)
+        url: https://www.rnsubmusfriends.org.uk/hezlet/volume1/chapter10.htm
+        quote: Almost at once she was ordered to proceed with all despatch to Tarrafal Bay in the Cape Verde Islands where signal intelligence indicated that U-boats were about to refuel. [...] The three U-boats had met to transfer torpedoes from U111 to U68 and a sick man from U67 to U111. U67 was damaged and had to return to base.
+        accessed: 2026-11-16
+      - title: A defesa de Cabo Verde durante a Segunda Guerra Mundial. Defesas costeiras do Porto Grande da cidade do Mindelo (dissertação de mestrado, Hugo Durão), p. 36
+        publisher: Escola Naval (Alfeite), 2020, repositório Comum/RCAAP
+        url: https://comum.rcaap.pt/server/api/core/bitstreams/177ce762-f38d-4b67-a0fc-1fdcf3dcc507/content
+        quote: No dia 27 de setembro de 1941, altura em que os conflitos no Atlântico estavam numa situação de equilíbrio, os populares do Tarrafal do Monte Trigo, na ilha de Santo Antão, constataram o aparecimento de dois submarinos bastante perto da costa. [...] Tratava-se do U-111 e do U-68, ordenados a navegar até à baía do Tarrafal por Berlim, e onde se posicionaram a cerca de 200 metros da praia.
+        accessed: 2026-11-16
+      - title: A Marinha Portuguesa e a 2.ª Guerra Mundial (Augusto Salgado), Revista Portuguesa de História Militar, ano III, n.º 4 (junho de 2023), p. 142
+        publisher: Comissão Portuguesa de História Militar (Ministério da Defesa Nacional)
+        url: https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ano3/n42023/Documents/127-146.pdf
+        quote: Em especial, após o combate naval entre três submarinos alemães e um submarino inglês, em Setembro de 1941, na Baia do Tarrafal, do Monte do Trigo na ilha de Santo Antão.
+        accessed: 2026-11-16
+      - title: HMS Clyde (N12) - River-class Submarine
+        publisher: naval-history.net
+        url: https://www.naval-history.net/xGM-Chrono-12SS-04Thames-Clyde.htm
+        quote: "(Note: This was as a result of success in decyphering enemy wireless signals in GCHQ.)"
+        accessed: 2026-11-16
+      - title: Patrol of German U-boat U-68 from 11 Sep 1941 to 25 Dec 1941
+        publisher: uboat.net
+        url: https://uboat.net/boats/patrols/patrol_480.html
+        quote: U-68 and U-111 met at a remote location, Tarafal Bay in the Cape Verde Islands at 1320 hrs.
+        accessed: 2026-11-16
+    images:
+      checkedAt: 2026-11-16
+      verdict: ok
+      files:
+        - commons: File:Beach at Tarrafal de Monte Trigo.jpg
+          depicts: Baía e praia do Tarrafal de Monte Trigo, Santo Antão, vista de cima (foto atual; a baía é a mesma; 1600x1200; tem um veleiro atual)
+          date: 2005-02-16
+          license: CC BY-SA 4.0 (Mar Tranquilidade)
+        - commons: File:Santo Antão 294A9781 Monte Trigo.jpg
+          depicts: Costa oeste de Santo Antão, aldeia de Monte Trigo vista do mar, com falésias (foto atual; aldeia vizinha da baía; 5001x3334)
+          date: 2022-05-30
+          license: CC BY-SA 4.0 (Christian Pirkl)
+        - commons: File:Panorama Tarrafal de Monte Trigo Santo Antão, Cabo Verde.jpg
+          depicts: Tarrafal de Monte Trigo com a montanha e o mar (foto atual; 2048x1536)
+          date: 2023-03-07
+          license: CC BY-SA 4.0 (Herbert wie)
+        - commons: File:Action of Hm Trawler Lady Shirley With German U-boat. September 1941, on Board Hmt Lady Shirley, during and After the Action. a Large German U-boat Surrendered As a Result of the Action of Hmt Lady Shirley. the A5796.jpg
+          depicts: Sobreviventes do U-111, um dos submarinos da baía, a bordo do Lady Shirley, outubro de 1941 (época, com pessoas; IWM A 5796; só 800x524)
+          date: "1941"
+          license: Public domain (IWM)
+        - commons: File:HMS Clyde IWM-1-.jpg
+          depicts: O submarino britânico HMS Clyde no mar (época; só 640x400)
+          date: 1942-01-30
+          license: Public domain (Royal Navy)
+        - commons: File:Bundesarchiv Bild 101II-MW-4429-09, Lorient, U-67 in Hafen einlaufend.jpg
+          depicts: O U-67, outro dos submarinos da baía, a entrar em Lorient (época, com pessoas; França; 797x499)
+          date: 1942-08-08
+          license: CC BY-SA 3.0 de (Bundesarchiv)
+    facebook:
+      kea: "Bô sabia? Na setembro de 1941, na plena Segunda Guerra Mundial, dôs submarino alemão de Hitler entrá na baía de Tarrafal de Monte Trigo, na Santo Antão, a uns 200 metro de praia. Ês tava ta passá torpedo de um pa ôte. Mas ingleses tava ta sabê: ês tinha decifrá mensagem de rádio dês alemão, e ês mandá submarino HMS Clyde. Na noite de 27 pa 28, Clyde tirá sês torpedo, ma ês falhá tud! Um terceiro submarino alemão, U-67, bate na Clyde e ês tevê que voltá pa casa. Povo de Tarrafal oiá ês submarino ta parcê pert de costa. Na bô família, alguém lembrá de história de navio ou submarino na tempo de guerra? Quem é de Monte Trigo, quem tem avô que contá, contá-nos!"
+      pt: "Sabias que, em plena Segunda Guerra Mundial, submarinos de Hitler se encontraram numa baía de Cabo Verde? A 27 de setembro de 1941, os habitantes do Tarrafal de Monte Trigo, em Santo Antão, viram dois submarinos alemães a cerca de 200 metros da praia. Eram o U-111 e o U-68: tinham vindo ali para o U-111 passar quatro torpedos ao outro, longe dos olhos dos Aliados. Mas os britânicos tinham decifrado as mensagens de rádio alemãs e mandaram o submarino HMS Clyde. Na noite de 27 para 28 de setembro, o Clyde disparou seis torpedos contra o U-68 e falhou todos. Um terceiro submarino alemão, o U-67, chocou com a popa do Clyde e teve de voltar à base. Portugal, que governava Cabo Verde, era neutro na guerra, mas as águas das ilhas não ficaram de fora dela. Na tua família, alguém contava histórias de navios ou submarinos no tempo da guerra? Quem é do Monte Trigo, quem ouviu os avós falar disto, quem tem fotografias: conte-nos nos comentários."
+      keaReviewed: true
+    why: "Segue o padrão dos posts com mais alcance no Facebook: Cabo Verde no meio da história mundial e de uma figura conhecida (aeroporto de Mussolini no Sal: 142 mil; Drake: 46 mil). Santo Antão teve a melhor retenção no Instagram (70% aos 3 s, Sinagoga). IMPORTANTE: foi em Santo Antão (baía do Tarrafal de Monte Trigo), não em São Nicolau, como eu tinha dito: as 4 fontes que nomeiam a ilha dizem Santo Antão. Leva framing (Estado Novo, neutralidade de Portugal). As fontes divergem em pormenores (quem estava doente, se o Clyde tocou no U-111, a hora): o guião fica pelo que todas dizem e diz 'na noite de 27 para 28 de setembro'. Imagens: as fotos de época dos submarinos têm menos de 800 px e vão aparecer ampliadas (o validador vai avisar); as da baía hoje são boas. Para a capa (regra de 2026-11-14) a melhor de época com pessoas é a dos sobreviventes do U-111, mas é pequena: a decidir no /produce. Pedir ao Elton o artigo 'Submarinos à vista em Cabo Verde (1941)', Revista de Marinha n.º 1014 (2020), que tem relatos da população, para content/sources/."
+    details:
+      - Os dois submarinos alemães ficaram a cerca de 200 metros da praia, e o U-111 passou 4 torpedos ao U-68 (Admiralty 1941; Durão 2020).
+      - O submarino britânico HMS Clyde disparou seis torpedos contra o U-68 e falhou todos (Admiralty 1941; Hezlet).
+      - O U-67 bateu na popa do Clyde e teve de voltar à base (Admiralty 1941; Hezlet).
+      - "Os britânicos sabiam do encontro porque tinham decifrado as mensagens de rádio alemãs (Hezlet: 'signal intelligence'; naval-history.net)."
+    slug: submarinos-tarrafal-monte-trigo-1941

@@ -1,0 +1,780 @@
+{
+  "slug": "ildo-lobo-1953",
+  "title": "Ildo Lobo, a voz d'Os Tubarões (nasceu a 25 de novembro de 1953)",
+  "status": "draft",
+  "event": {
+    "date": "1953-11-25",
+    "place": "Pedra de Lume, Sal, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Ildo Lobo tinha só 19 ano quand el bá ser VOZ d'Os Tubarões! 🇨🇻\n\nEl nascê na Pedra de Lume, na Sal, na 25 d'novembre d'1953. Na 1973 el entrá na Os Tubarões na lugar d'se prim Luís Lobo, y el foi se voz té 1994: 'Labanta braço', 'Cabral ca mori'... El morrê na 2004, y Palácio da Cultura d'Praia tem se nome.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nIldo Lobo nasceu em Pedra de Lume, no Sal, a 25 de novembro de 1953. Em 1973, com 19 anos, entrou n'Os Tubarões no lugar do primo Luís Lobo e foi a voz da banda até 1994: 'Labanta braço', 'Cabral ca mori'... Morreu em 2004, e o Palácio da Cultura da Praia tem o seu nome."
+    },
+    "en": {
+      "text": "🇬🇧\nIldo Lobo, born in Pedra de Lume, Sal, on 25 November 1953, was 19 when he became the voice of Os Tubarões (1973–1994). He died in 2004; Praia's Palácio da Cultura bears his name."
+    }
+  },
+  "question": {
+    "kea": "Bô oiá Os Tubarões ta tocá ao vivo? Bô tem fotografia d'Ildo Lobo o d'banda? Partilhá ma nós!",
+    "pt": "Viste Os Tubarões ao vivo? Tens fotografias de Ildo Lobo ou da banda? Partilha connosco!",
+    "en": "Did you see Os Tubarões live? Do you have photos of Ildo Lobo or the band? Share them with us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "IldoLobo",
+    "OsTubaroes"
+  ],
+  "facts": [
+    {
+      "claim": "Ildo Lobo nasceu a 25 de novembro de 1953 em Pedra de Lume, na ilha do Sal.",
+      "sources": [
+        "rtc-2021",
+        "forbes-2024",
+        "museu-ildo",
+        "inforpress-2024",
+        "rtp-kilimanjaro"
+      ],
+      "notes": "RTC: 'Ildo Lobo nasceu a 25 de Novembro de 1953, na localidade de Pedra de Lume, ilha do Sal.' Forbes: 'nasceu a 25 de novembro de 1953 em Pedra de Lume na Ilha do Sal'. Museu: 'Pedra de Lume, Sal, 1953' (só o ano). Inforpress: 'Nascido a 25 de Novembro de 1953, na ilha do Sal'. RTP: 'Nascido em Pedra Lume, na Ilha do Sal'."
+    },
+    {
+      "claim": "Era filho do cantor Antoninho Lobo.",
+      "sources": [
+        "museu-ildo",
+        "wmc-ildo",
+        "forbes-2024"
+      ],
+      "notes": "Museu: 'dedica à memória do pai, Antoninho Lobo, afamado cantor de serenatas no seu tempo'. World Music Central: o pai, Antoninho Lobo, 'one of Cape Verde's great singers'. Forbes: 'a influência musical do pai que era um conceituado cantor da ilha' (sem o nome). 'Cantor de serenatas' só no Museu: não se diz.",
+      "detail": true
+    },
+    {
+      "claim": "Em 1970, aos 17 anos, foi para a Praia para estudar (liceu).",
+      "sources": [
+        "rtc-2021",
+        "museu-ildo"
+      ],
+      "notes": "RTC: 'Em 1970, aos 17 anos, mudou-se para a cidade da Praia para frequentar o liceu.' Museu: 'na Praia, para onde se transferiu em 1970 para prosseguir os estudos'."
+    },
+    {
+      "claim": "Em 1973, com 19 anos, entrou n'Os Tubarões como vocalista, no lugar do primo Luís Lobo.",
+      "sources": [
+        "museu-ildo",
+        "museu-tubaroes",
+        "rtc-2021",
+        "rtp-kilimanjaro"
+      ],
+      "notes": "Museu (Ildo Lobo): 'Ildo Lobo entrou para Os Tubarões em 1973, substituindo o seu primo Luís Lobo como vocalista.' Museu (Tubarões): 'Em 1973, entra Ildo Lobo'. RTC: 'Três anos mais tarde convidaram-no para integrar o grupo musical Os Tubarões', 'onde substituiu o seu primo Luís Lobo, que era o vocalista'. RTP: 'com apenas 19 anos de idade, vocalista do grupo Os Tubarões'. 19 anos bate com as datas (nov. 1953 – 1973).",
+      "detail": true
+    },
+    {
+      "claim": "Logo depois da independência, canções d'Os Tubarões de letra política, como 'Labanta braço' e 'Cabral ca mori', ficaram famosas, na voz de Ildo Lobo.",
+      "sources": [
+        "museu-tubaroes",
+        "forbes-2024"
+      ],
+      "notes": "Museu (Tubarões): 'Recém-proclamada a independência, músicas com letras de conteúdo político explícito como \"Labanta braço\" (Alcides Spencer Brito), \"Cabral ca mori\" (Daniel Rendall) [...] fazem furor'. Forbes: 'O grupo foi conhecido por ter um importante papel na mobilização para a causa da independência de Cabo Verde, sendo Ildo Lobo a voz de canções como \"Porton di Nos Ilha\", \"Cabral ka Morri\", ou \"Labanta Brasu\"'. A grafia segue o Museu.",
+      "detail": true
+    },
+    {
+      "claim": "Foi o vocalista d'Os Tubarões de 1973 a 1994, mais de vinte anos.",
+      "sources": [
+        "museu-tubaroes",
+        "rtp-kilimanjaro"
+      ],
+      "notes": "Museu (Tubarões): 'Ildo Lobo, vocalista d'Os Tubarões de 1973 a 1994.' RTP: 'Esta relação, que iria durar mais de vinte anos'. O ano final (1994) só vem do Museu; a RTP confirma a duração. O fim oficial do grupo foi anunciado em 1996 (Museu): não se diz."
+    },
+    {
+      "claim": "A solo, o primeiro disco foi 'Nôs Morna', só de mornas e dedicado ao pai; seguiram-se 'Intelectual' (2001) e 'Incondicional' (2004).",
+      "sources": [
+        "museu-ildo",
+        "wmc-ildo",
+        "inforpress-2024",
+        "forbes-2024"
+      ],
+      "notes": "Museu: 'iniciou a sua carreira a solo com um álbum só de mornas, que dedica à memória do pai, Antoninho Lobo'; 'A seguir vem Intelectual, em 2001'; discografia: Nos morna (Lusafrica, 1997), Incondicional (2004). WMC: 'Nôs morna (Lusafrica, 1996). The record was a tribute to his father [...] composed entirely of mornas'; Intelectual 2001; Incondicional 2004. Inforpress: 'Nôs morna (1996), Intelectual (2001) e Incondicional (2004)'. O ano de Nôs Morna varia (1996 ou 1997): nos slides não se diz; no Facebook dizem-se os dois. Três discos a solo: Forbes ('A solo, gravou 3 discos') e Museu ('terceiro álbum, Incondicional')."
+    },
+    {
+      "claim": "Morreu na Praia a 20 de outubro de 2004.",
+      "sources": [
+        "inforpress-2024",
+        "forbes-2024",
+        "rtc-2021",
+        "wmc-ildo",
+        "museu-ildo"
+      ],
+      "notes": "Inforpress: 'veio a falecer a 20 de Outubro de 2004, aos seus 50 anos de idade'. Forbes: 'faleceu a 20 de outubro de 2004, aos 51 anos'. RTC: 'faleceu [...] na cidade da Praia'. WMC: morreu a 20-10-2004 em casa, na Praia. Museu: 'Praia, Santiago, 2004'. A idade varia (50 ou 51; pelas datas são 50): não se diz."
+    },
+    {
+      "claim": "Depois da sua morte, o Palácio da Cultura da Praia passou a chamar-se Palácio da Cultura Ildo Lobo.",
+      "sources": [
+        "museu-ildo",
+        "inforpress-2024",
+        "rtp-cvma"
+      ],
+      "notes": "Museu: 'Após a sua morte, o Palácio da Cultura da cidade da Praia [...] passou a denominar-se Palácio da Cultura Ildo Lobo.' Inforpress: 'várias homenagens, como a do Palácio da Cultura Ildo Lobo'. RTP Notícias: 'Palácio da Cultura Ildo Lobo, centro histórico da Praia'.",
+      "presentLink": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "museu-ildo",
+      "author": "Gláucia Nogueira",
+      "title": "Ildo Lobo",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "type": "académica",
+      "url": "https://caboverdeamusica.online/ildo-lobo/",
+      "accessed": "2026-11-20",
+      "cite": "G. Nogueira, CV & a Música (Ildo Lobo)"
+    },
+    {
+      "id": "museu-tubaroes",
+      "author": "Gláucia Nogueira",
+      "title": "Os Tubarões",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "type": "académica",
+      "url": "https://caboverdeamusica.online/tubaroes/",
+      "accessed": "2026-11-20",
+      "cite": "G. Nogueira, CV & a Música (Tubarões)"
+    },
+    {
+      "id": "rtc-2021",
+      "author": "RTC (com RCV)",
+      "title": "Cantor Ildo Lobo faleceu há 17 anos",
+      "publisher": "RTC – Rádio Televisão Caboverdiana",
+      "year": 2021,
+      "type": "imprensa",
+      "url": "https://www.rtc.cv/noticia/noticia-details/cantor-ildo-lobo-faleceu-ha-17-anos-8292",
+      "accessed": "2026-11-20",
+      "cite": "RTC (2021)"
+    },
+    {
+      "id": "inforpress-2024",
+      "author": "Inforpress",
+      "title": "Ildo Lobo: Há 20 anos silenciava uma das maiores vozes da música de Cabo Verde",
+      "publisher": "Inforpress",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://inforpress.cv/en/ildoloboh20anossilenciavaumadasmaioresvozesdamsicadecaboverde",
+      "accessed": "2026-11-20",
+      "cite": "Inforpress (2024)"
+    },
+    {
+      "id": "forbes-2024",
+      "author": "Forbes África Lusófona",
+      "title": "Ildo Lobo: 20 anos da partida de uma voz eterna",
+      "publisher": "Forbes África Lusófona",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://forbesafricalusofona.com/?p=113080",
+      "accessed": "2026-11-20",
+      "cite": "Forbes África Lusófona (2024)"
+    },
+    {
+      "id": "rtp-kilimanjaro",
+      "author": "RTP África",
+      "title": "As Noites do Kilimanjaro – Ildo Lobo (episódio 22)",
+      "publisher": "RTP Play",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/play/p5435/e933384/as-noites-do-kilimandjaro",
+      "accessed": "2026-11-20",
+      "cite": "RTP África"
+    },
+    {
+      "id": "wmc-ildo",
+      "author": "Angel Romero",
+      "title": "Artist Profiles: Ildo Lobo",
+      "publisher": "World Music Central",
+      "type": "geral",
+      "url": "https://worldmusiccentral.org/artist-profiles-ildo-lobo/",
+      "accessed": "2026-11-20",
+      "cite": "World Music Central"
+    },
+    {
+      "id": "rtp-cvma",
+      "author": "RTP Notícias",
+      "title": "Cidade da Praia recebe 14.ª edição do Cabo Verde Music Awards",
+      "publisher": "RTP Notícias",
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/cultura/cidade-da-praia-recebe-14a-edicao-do-cabo-verde-music-awards_n1659337",
+      "accessed": "2026-11-16",
+      "notes": "Aberta no planeamento (2026-11-16); só confirma o nome atual do Palácio.",
+      "cite": "RTP Notícias"
+    }
+  ],
+  "images": [
+    {
+      "id": "salinas",
+      "commons": "File:2014 Cape Verde. Sal. Saltkratern (1).JPEG",
+      "kind": "modern",
+      "depicts": "Salinas de Pedra de Lume",
+      "place": "Pedra de Lume, Sal",
+      "date": "2014",
+      "credit": {
+        "file": "salinas.jpg",
+        "author": "Daniel Åhs Karlsson",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Cape_Verde._Sal._Saltkratern_(1).JPEG",
+        "originalDate": "2014-02-22 13:12:15",
+        "fetchedAt": "2026-11-20",
+        "width": 4800,
+        "height": 3200
+      }
+    },
+    {
+      "id": "pedra-lume",
+      "commons": "File:Pedra Lume CV.jpg",
+      "kind": "modern",
+      "depicts": "Pedra de Lume",
+      "place": "Pedra de Lume, Sal",
+      "date": "2007",
+      "credit": {
+        "file": "pedra-lume.jpg",
+        "author": "Ingo Wölbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedra_Lume_CV.jpg",
+        "originalDate": "2007-10-05",
+        "fetchedAt": "2026-11-20",
+        "width": 2592,
+        "height": 1944
+      }
+    },
+    {
+      "id": "pedra-lume-porto",
+      "commons": "File:Pedra Lume Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Porto de Pedra de Lume",
+      "place": "Pedra de Lume, Sal",
+      "date": "2007",
+      "credit": {
+        "file": "pedra-lume-porto.jpg",
+        "author": "Ingo Wölbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedra_Lume_Cabo_Verde.jpg",
+        "originalDate": "2007-10-05",
+        "fetchedAt": "2026-11-20",
+        "width": 2592,
+        "height": 1944
+      }
+    },
+    {
+      "id": "praia-plateau",
+      "commons": "File:Praia-Plateau.jpg",
+      "kind": "modern",
+      "depicts": "Plateau, Praia",
+      "place": "Praia, Santiago",
+      "date": "2012",
+      "credit": {
+        "file": "praia-plateau.jpg",
+        "author": "Ji-Elle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praia-Plateau.jpg",
+        "originalDate": "Taken on 21 February 2012",
+        "fetchedAt": "2026-11-20",
+        "width": 3648,
+        "height": 2736
+      }
+    },
+    {
+      "id": "praia-cidade",
+      "commons": "File:Praia - Stadt vom Plateau.JPG",
+      "kind": "modern",
+      "depicts": "Praia vista do Plateau",
+      "place": "Praia, Santiago",
+      "date": "2016",
+      "credit": {
+        "file": "praia-cidade.jpg",
+        "author": "Franzfoto",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praia_-_Stadt_vom_Plateau.JPG",
+        "originalDate": "2016-03",
+        "fetchedAt": "2026-11-20",
+        "width": 5472,
+        "height": 3080
+      }
+    },
+    {
+      "id": "palacio",
+      "commons": "File:Praia-Palácio da Cultura Ildo Lobo.jpg",
+      "kind": "modern",
+      "depicts": "Palácio da Cultura Ildo Lobo, Praia",
+      "place": "Plateau, Praia",
+      "date": "2012",
+      "credit": {
+        "file": "palacio.jpg",
+        "author": "Ji-Elle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praia-Pal%C3%A1cio_da_Cultura_Ildo_Lobo.jpg",
+        "originalDate": "Taken on 25 February 2012",
+        "fetchedAt": "2026-11-20",
+        "width": 3648,
+        "height": 2736
+      }
+    },
+    {
+      "id": "praia-rua-pedonal",
+      "commons": "File:Rua Pedonal, Praia, Cabo Verde 01.jpg",
+      "kind": "modern",
+      "depicts": "Rua Pedonal, Plateau, Praia",
+      "place": "Plateau, Praia",
+      "date": "2025",
+      "credit": {
+        "file": "praia-rua-pedonal.jpg",
+        "author": "GualdimG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rua_Pedonal,_Praia,_Cabo_Verde_01.jpg",
+        "originalDate": "2025-02-27 12:59:21",
+        "fetchedAt": "2026-11-20",
+        "width": 1448,
+        "height": 1086
+      }
+    },
+    {
+      "id": "ildo-ancv",
+      "commons": "https://caboverdeamusica.online/ildo-lobo/",
+      "kind": "portrait",
+      "depicts": "Ildo Lobo, novo, de fato claro, a cantar de microfone na mão no meio do público (Arquivo Nacional de Cabo Verde, via Museu Virtual; versão do museu 1370x905)",
+      "place": "Cabo Verde",
+      "date": "sem data",
+      "creditAs": "ANCV/Cabo Verde & a Música-Museu Virtual",
+      "credit": {
+        "file": "ildo-ancv.jpg",
+        "author": "ANCV/Cabo Verde & a Música-Museu Virtual",
+        "license": "autorização do titular",
+        "sourceUrl": "https://caboverdeamusica.online/ildo-lobo/",
+        "site": "Cabo Verde & a Música – Museu Virtual",
+        "permission": "Cabo Verde & a Música – Museu Virtual, por mensagem no Messenger a 2026-11-24 (\"pode\") e versões em alta definição enviadas pelo museu a 2026-11-25",
+        "fetchedAt": "2026-11-25",
+        "width": 1370,
+        "height": 905
+      }
+    },
+    {
+      "id": "ildo-escritorio",
+      "commons": "https://caboverdeamusica.online/ildo-lobo/",
+      "kind": "portrait",
+      "depicts": "Ildo Lobo à secretária, de óculos, a escrever (foto de Francisco Fontes, via Museu Virtual; versão do museu 1870x1225)",
+      "place": "Cabo Verde",
+      "date": "sem data",
+      "creditAs": "Francisco Fontes/Cabo Verde & a Música-Museu Virtual",
+      "credit": {
+        "file": "ildo-escritorio.jpg",
+        "author": "Francisco Fontes/Cabo Verde & a Música-Museu Virtual",
+        "license": "autorização do titular",
+        "sourceUrl": "https://caboverdeamusica.online/ildo-lobo/",
+        "site": "Cabo Verde & a Música – Museu Virtual",
+        "permission": "Cabo Verde & a Música – Museu Virtual, por mensagem no Messenger a 2026-11-24 (\"pode\") e versões em alta definição enviadas pelo museu a 2026-11-25",
+        "fetchedAt": "2026-11-25",
+        "width": 1870,
+        "height": 1225
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Hoje Ildo Lobo tava ta fazê 73 ano. El nascê na 25 d'novembre d'1953 na Pedra de Lume, na ilha d'Sal, fidj d'Antoninho Lobo, um cantor afamód. Na 1970, ma 17 ano, el bá Praia pa estudá na liceu, y na 1973, ma só 19 ano, el entrá na Os Tubarões na lugar d'se prim Luís Lobo. Durante más d'vint ano, té 1994, el foi voz d'banda. Depôs d'independência, 'Labanta braço' y 'Cabral ca mori' fká famoze na se voz. A solo el gravá 'Nôs Morna', um disc só d'morna dedicód a se pai, y depôs 'Intelectual' (2001) y 'Incondicional' (2004). El morrê na Praia na 20 d'otubre d'2004, y Palácio da Cultura d'Praia passá ta tchmá Palácio da Cultura Ildo Lobo. Kal é bô múzica d'Ildo Lobo preferida? Bô conchê-l, bô oiá-l ta cantá ao vivo?",
+    "pt": "Hoje, Ildo Lobo faria 73 anos. Nasceu a 25 de novembro de 1953 em Pedra de Lume, na ilha do Sal, filho de Antoninho Lobo, cantor afamado no seu tempo (o Museu Virtual de Gláucia Nogueira lembra-o como cantor de serenatas). Em 1970, com 17 anos, foi para a Praia estudar no liceu e, em 1973, com apenas 19 anos, entrou n'Os Tubarões para o lugar do primo, Luís Lobo, como vocalista. Foi a voz da banda durante mais de vinte anos, até 1994. Logo depois da independência, canções de letra política como 'Labanta braço' e 'Cabral ca mori' ficaram famosas na sua voz. A solo, começou com 'Nôs Morna', um disco só de mornas dedicado à memória do pai (1996 segundo a Inforpress, 1997 segundo o Museu Virtual), e depois gravou 'Intelectual' (2001) e 'Incondicional' (2004). Morreu na Praia a 20 de outubro de 2004, e o Palácio da Cultura da Praia passou a chamar-se Palácio da Cultura Ildo Lobo. Qual é a tua música preferida de Ildo Lobo? Conheceste-o, ouviste-o cantar ao vivo?",
+    "invite": {
+      "kea": "Quem oiá Os Tubarões ao vivo, quem tem fotografia d'Ildo o d'banda na família, partilhá ma nós na comentáre!",
+      "pt": "Quem viu Os Tubarões ao vivo, quem tem fotografias de Ildo ou da banda na família, partilhe connosco nos comentários!"
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Os Tubarões cantá na temp d'fim d'kolónia; nô ta lembrá ês storia sem elogiá nenhum regime nem partide.",
+    "pt": "Os Tubarões cantaram no fim do tempo colonial; lembramos esta história sem elogiar nenhum regime nem partido.",
+    "en": "Os Tubarões sang as colonial rule ended; we remember this story without praising any regime or party."
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 6,
+      "reach": 0,
+      "followersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 1884,
+      "reach": 1258,
+      "likes": 24,
+      "comments": 0,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 586,
+      "reach": 238,
+      "followersGained": 1,
+      "likes": 25,
+      "comments": 6,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 2787,
+      "reach": 1823,
+      "likes": 30,
+      "comments": 1,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 671,
+      "reach": 286,
+      "followersGained": 1,
+      "likes": 28,
+      "comments": 7,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 2920,
+      "reach": 1933,
+      "likes": 30,
+      "comments": 1,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 690,
+      "reach": 293,
+      "followersGained": 1,
+      "likes": 29,
+      "comments": 7,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 3114,
+      "reach": 2066,
+      "likes": 30,
+      "comments": 1,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 745,
+      "reach": 316,
+      "followersGained": 1,
+      "likes": 32,
+      "comments": 7,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 3304,
+      "reach": 2173,
+      "likes": 33,
+      "comments": 1,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 775,
+      "reach": 328,
+      "followersGained": 1,
+      "likes": 33,
+      "comments": 7,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 3385,
+      "reach": 2219,
+      "likes": 34,
+      "comments": 1,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 780,
+      "reach": 331,
+      "followersGained": 1,
+      "likes": 33,
+      "comments": 7,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 3425,
+      "reach": 2243,
+      "likes": 34,
+      "comments": 1,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 783,
+      "reach": 333,
+      "followersGained": 1,
+      "likes": 33,
+      "comments": 7,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 3426,
+      "reach": 2243,
+      "likes": 34,
+      "comments": 1,
+      "shares": 4
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 789,
+      "reach": 334,
+      "followersGained": 1,
+      "likes": 33,
+      "comments": 7,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 3431,
+      "reach": 2252,
+      "likes": 34,
+      "comments": 1,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 807,
+      "reach": 336,
+      "followersGained": 1,
+      "likes": 34,
+      "comments": 7,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 3434,
+      "reach": 2252,
+      "likes": 34,
+      "comments": 1,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 811,
+      "reach": 337,
+      "followersGained": 1,
+      "likes": 34,
+      "comments": 7,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 3438,
+      "reach": 2253,
+      "likes": 34,
+      "comments": 1,
+      "shares": 6
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 820,
+      "reach": 343,
+      "followersGained": 1,
+      "likes": 35,
+      "comments": 7,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 3439,
+      "reach": 2254,
+      "likes": 34,
+      "comments": 1,
+      "shares": 4
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 821,
+      "reach": 346,
+      "followersGained": 1,
+      "likes": 35,
+      "comments": 7,
+      "saves": 1,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122122343349510288",
+      "kind": "carousel",
+      "views": 3463,
+      "reach": 2262,
+      "likes": 34,
+      "comments": 1,
+      "shares": 4
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18117110096121097",
+      "kind": "carousel",
+      "views": 824,
+      "reach": 349,
+      "followersGained": 1,
+      "likes": 35,
+      "comments": 7,
+      "saves": 1,
+      "shares": 3
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122122343349510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122122343349510288",
+      "publishedAt": "2026-11-25T13:41:26+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18117110096121097",
+      "permalink": "https://www.instagram.com/p/DgKqUXaFUZ9/",
+      "publishedAt": "2026-11-25T13:41:30+0000"
+    }
+  ]
+}

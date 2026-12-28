@@ -1,0 +1,82 @@
+start: 2026-11-08
+days: 1
+createdAt: 2026-11-02
+items:
+  - id: p20261108b
+    date: 2026-11-08
+    status: published
+    title: "Anúncio: 7 dias a explorar a diáspora de Cabo Verde (9 a 15 de novembro)"
+    hook: Há MAIS cabo-verdianos fora de Cabo Verde do que nas ilhas!
+    island: Cabo Verde
+    category: comunidade
+    era: atual
+    year: 2026
+    format: story
+    production: auto
+    chain: p20261109
+    sources:
+      - title: In Dialogue with Cabo Verde, Experts of the Committee on the Rights of Migrant Workers Ask About Residence Permits and about Investment by the Diaspora (01-04-2022)
+        publisher: Nações Unidas, Genebra (UN Geneva, Meeting Summary; intervenção do ministro Fernando Elísio Freire, chefe da delegação de Cabo Verde)
+        url: https://www.ungeneva.org/en/news-media/meeting-summary/2022/04/dialogue-cabo-verde-experts-committee-rights-migrant-workers-ask
+        quote: Around one million Cabo Verdeans and descendants lived abroad, or almost twice the total resident population.
+        accessed: 2026-11-02
+      - title: Cabo Verde firme no cuidado e defesa dos direitos da diáspora (discurso dos 50 anos da independência, julho de 2025)
+        publisher: RTP Notícias / Lusa
+        url: https://www.rtp.pt/noticias/mundo/cabo-verde-firme-no-cuidado-e-defesa-dos-direitos-da-diaspora_n1666978
+        quote: Estima-se que vivam fora do país 1,5 milhões de cabo-verdianos e descendentes, cerca do triplo da população residente no arquipélago, que ronda os 500 mil habitantes.
+        accessed: 2026-11-02
+      - title: Cabo Verde vai mapear e contar comunidade emigrada até 2026 (29-03-2023)
+        publisher: Diário de Notícias da Madeira / Lusa
+        url: https://www.dnoticias.pt/2023/3/29/354141-cabo-verde-vai-mapear-e-contar-comunidade-emigrada-ate-2026/
+        quote: mais de um milhão e meio de cabo-verdianos vive na Europa e Estados Unidos da América
+        accessed: 2026-11-02
+      - title: Cabo Verde vai mapear e contar comunidade emigrada até 2026 (projeto do INE)
+        publisher: Diário de Notícias da Madeira / Lusa
+        url: https://www.dnoticias.pt/2023/3/29/354141-cabo-verde-vai-mapear-e-contar-comunidade-emigrada-ate-2026/
+        quote: Este mapeamento vai ser conduzido pelo Instituto Nacional de Estatística de Cabo Verde
+        accessed: 2026-11-02
+      - title: Projecto de mapeamento da diáspora cabo-verdiana chega aos EUA (Pedro Mbinza, 08-12-2024)
+        publisher: Forbes África Lusófona
+        url: https://forbesafricalusofona.com/?p=117300
+        quote: A diáspora cabo-verdiana em todo o mundo, com 1,5 milhões de pessoas, representa o triplo da população residente nas ilhas
+        accessed: 2026-11-02
+      - title: Projecto de mapeamento da diáspora cabo-verdiana chega aos EUA (mais de 40 países)
+        publisher: Forbes África Lusófona
+        url: https://forbesafricalusofona.com/?p=117300
+        quote: espalhada por mais de 40 países, explicou o Instituto Nacional de Estatística (INE)
+        accessed: 2026-11-02
+    images:
+      checkedAt: 2026-11-02
+      verdict: ok
+      files:
+        - commons: File:Ernestina at sail in the New Bedford Harbor (1b653be7-155d-451f-67f2-2c246a7bc791).jpg
+          depicts: A Ernestina à vela no porto de New Bedford, o navio dos emigrantes cabo-verdianos (foto atual, 2010; já descarregada no post ernestina-1948, 2160x1440, precisa de focus)
+          date: "2010"
+          license: Public domain (NPS)
+        - commons: File:Rotterdam (Nederland) Op Katendrecht de Delistraat, SFA006008571.jpg
+          depicts: Rua Delistraat em Katendrecht, Roterdão, o bairro do cais onde desembarcavam os marinheiros cabo-verdianos, 1948 (época; vertical 1712x2448)
+          date: "1948"
+          license: Public domain (Wiel van der Randen / Spaarnestad)
+        - commons: File:Le port de Dakar - btv1b10103360k.jpg
+          depicts: Porto de Dakar, 1929 (época; BnF/Gallica, 5603x3980, precisa de focus)
+          date: "1929"
+          license: Public domain
+    facebook:
+      kea: |
+        Bô sabia? Tem MÁS kabuverdianu fora d'Kabu Verdi di ki na ilha! Governo ta stimá 1,5 milhãu d'kabuverdianu y desendent spadjód pa mund, kuaze trez vez kes 500 mil ki ta vivê na arkipélago (na 2022, na ONU, ministro Fernando Elísio Freire falá na un milhãu, kuaze dobro). Y nunka ningén kontá-s direito: INE sta fazê un mapeamento d'diáspora, país pa país, pa sabê undê ki nos gent sta, kantu ki é y komo ki es ta vivê. Pur isso, es semana nu ta bai viajá ku bzot: 7 dia, 7 parada d'diáspora. Roma y kes mdjer ki bai trabadjá na kaza d'rikus na anos 60; Burela, un vila d'peskador na Galiza undê un en kada dez pessoa tem raiz na Kabu Verdi; Roterdão y se prasa ku nom en kriol; São Tomé y kes kontratód d'rosa; Dakar, diáspora más pert y ku más d'sem ano; New Bedford y Ernestina; y un pergunta sobre Arjentina. Bô tem família fora? Na ki país? Kem ki emigrá, kem ki lembrá d'despedida na kais, kem ki tem karta o fotografia d'kes primêr ano? Kontá-nu na komentário, pa nu kontá es semana ku bzot!
+      pt: |
+        Há MAIS cabo-verdianos fora de Cabo Verde do que nas ilhas!
+        O Governo estima que vivam fora do país 1,5 milhões de cabo-verdianos e descendentes, cerca do triplo dos 500 mil que vivem no arquipélago. Em 2022, nas Nações Unidas, o ministro Fernando Elísio Freire falava em cerca de um milhão, quase o dobro: os números variam porque nunca ninguém os contou a sério. É por isso que o Instituto Nacional de Estatística está a fazer um mapeamento da diáspora, país a país, para saber onde estão os cabo-verdianos que emigraram, quantos são e como vivem.
+        Esta semana vamos viajar convosco: 7 dias, 7 paragens da diáspora. Roma e as mulheres que foram trabalhar nas casas dos ricos nos anos 1960; Burela, a vila de pescadores da Galiza onde uma em cada dez pessoas tem raízes em Cabo Verde; Roterdão e a praça com nome em crioulo; São Tomé e os contratados das roças; Dakar, a diáspora mais próxima, com mais de cem anos; New Bedford e a Ernestina; e uma pergunta sobre a Argentina.
+        Esta emigração nasceu das secas, da fome e da pobreza do tempo colonial; contamos estas histórias para que não se esqueçam.
+        Têm família fora? Em que país? Quem emigrou, quem se lembra das despedidas no cais, quem tem cartas ou fotografias dos primeiros anos? Partilhem nos comentários as memórias da vossa família, para contarmos esta semana convosco.
+      keaReviewed: true
+    why: |
+      Pedido do Elton: um post no domingo 8 a anunciar a semana da diáspora (plano de 2026-11-09, 7 propostas: Roma, Burela, Roterdão, São Tomé, Dakar, New Bedford, Argentina). Formato short (10–15 s, teaser) porque é um anúncio, não uma história: um gancho forte, uma frase com as 7 paragens (overlay `route` com os pontos reais das 7 cidades) e o convite a seguir a semana; production auto. Ilha "Cabo Verde" e categoria "comunidade" (como o post dos mil seguidores) para não chocar com Santo Antão/religião (7/11) nem Diáspora/diáspora (9/11). Sem métricas da categoria diáspora ainda (o post da Ernestina não tem recolha). Versões (regra 17): o número da diáspora varia com a fonte e a data, cerca de 1 milhão e "quase o dobro" (ministro Freire na ONU, 2022) ou 1,5 milhões e "o triplo" (Governo/Lusa, 2023–2025); o reel diz só "mais fora do que dentro" (as duas fontes concordam) e a descrição dá as duas versões. Cuidados: (1) o número "mais de 40 países" tem 1 fonte (Forbes/Lusa 2024, citando o INE): não entra como facto do guião; (2) a lista das 7 paragens depende das propostas do plano 2026-11-09 serem aprovadas: se o Elton rejeitar ou trocar alguma, o guião e a nota do Facebook mudam; (3) o resultado do mapeamento do INE ainda não saiu (prazo: fim de 2026): não dizer que a diáspora "foi contada". Fonte institucional-cv em falta: o documento "Governo em Ação: Diáspora" (governo.cv/wp-content/uploads/2026/04/diaspora.pdf) abriu mas o texto não se extrai aqui; pedir ao Elton que o guarde em content/sources/diaspora/ para substituir a imprensa. Imagens: reaproveita três já verificadas nos planos da diáspora (New Bedford/Ernestina, Katendrecht 1948, porto de Dakar 1929), todas em domínio público; a Ernestina já está descarregada em content/posts/ernestina-1948/assets/. Enquadramento (regra 18): colonialismo, secas e fome.
+    details:
+      - O Governo estima 1,5 milhões de cabo-verdianos e descendentes fora do país, cerca do triplo dos ~500 mil residentes; em 2022 o ministro Fernando Elísio Freire dizia na ONU 'cerca de um milhão, quase o dobro'. [RTP/Lusa 2025; dnoticias/Lusa 2023; UN Geneva 2022]
+      - O INE está a mapear a diáspora país a país, com as estatísticas dos países de acolhimento, para saber onde estão, quantos são e como vivem os emigrados; prazo até ao fim de 2026. [dnoticias/Lusa 2023; Forbes África Lusófona/Lusa 2024]
+    slug: semana-diaspora-2026
+    publishAs: image
+    theme:
+      name: diaspora

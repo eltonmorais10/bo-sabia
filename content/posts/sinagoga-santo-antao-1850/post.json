@@ -1,0 +1,1193 @@
+{
+  "slug": "sinagoga-santo-antao-1850",
+  "title": "A aldeia de Santo Antão que se chama Sinagoga e os judeus de Marrocos em Cabo Verde (século XIX)",
+  "status": "draft",
+  "event": {
+    "date": "meados do século XIX",
+    "place": "Sinagoga, Ponta do Sol e Ribeira Grande, Santo Antão, Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] Santo Antão tem uma aldeia chamada SINAGOGA, mas NUNCA houve uma sinagoga em Cabo Verde!",
+      "image": "ponta-do-sol-2017",
+      "screenText": "Santo Antão tem uma aldeia chamada SINAGOGA, mas NUNCA houve uma sinagoga em Cabo Verde!",
+      "textAt": "bottom"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[enthusiastic] No século dezanove chegaram judeus de MARROCOS e Gibraltar a Santo Antão, São Vicente, Boa Vista e Santiago!",
+        "image": "costa-norte-2016",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "No",
+            "text": "século XIX"
+          },
+          {
+            "type": "pin",
+            "at": "Santo",
+            "label": "Santo Antão"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "[amazed] Rezavam em casa: NUNCA construíram uma sinagoga!",
+        "image": "sinagoga-2024",
+        "transition": "zoom"
+      },
+      {
+        "id": "s4",
+        "text": "Deixaram apelidos que ainda se ouvem: Benoliel, Anahory, Auday, Wahnon, Cohen, Levy!",
+        "image": "ponta-do-sol-2015",
+        "transition": "flash"
+      },
+      {
+        "id": "s5",
+        "text": "Deixaram SETE sepulturas em Ponta do Sol e SETE na Penha de França!",
+        "image": "ponta-do-sol-2017",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "counter",
+            "at": "SETE",
+            "to": 7,
+            "suffix": " sepulturas"
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "text": "[excited] Em dois mil e dezoito, o rei de Marrocos pagou o restauro!",
+        "image": "costa-norte-2016",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "Em",
+            "text": "2018"
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "text": "O ex-primeiro-ministro Carlos Veiga é neto de um judeu de Gibraltar!",
+        "image": "ponta-do-sol-2015",
+        "transition": "zoom"
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta se a tua família tem um destes apelidos!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Santo Antão tem un aldeia ku nome SINAGOGA, má nunka tive un sinagoga na Kabu Verdi 🇨🇻\n\n🇨🇻\nNa sékulo XIX txigá judeu d'Marrokos y d'Gibraltar pa fazê komérsio, y es fká na Santo Antão, São Vicente, Boa Vista y Santiago. Es ta rezava na kasa. Es deixá apelid ki inda oje ta uví (Benoliel, Anahory, Auday, Wahnon, Cohen, Levy) y dôs semitério na Santo Antão, ku set kampa kada un, restaurád na 2018 ku dinher d'rei d'Marrokos.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nNo século XIX chegaram judeus de Marrocos e de Gibraltar para o comércio, e fixaram-se em Santo Antão, São Vicente, Boa Vista e Santiago. Rezavam em casa. Deixaram apelidos que ainda hoje se ouvem (Benoliel, Anahory, Auday, Wahnon, Cohen, Levy) e dois cemitérios em Santo Antão, com sete sepulturas cada, restaurados em 2018 com dinheiro do rei de Marrocos."
+    },
+    "en": {
+      "text": "🇬🇧\nSanto Antão has a village called Sinagoga, yet Cape Verde never had a synagogue. In the 19th century Jews came from Morocco and Gibraltar to trade, settling on Santo Antão, São Vicente, Boa Vista and Santiago. They prayed at home. They left surnames still heard today (Benoliel, Anahory, Auday, Wahnon, Cohen, Levy) and two cemeteries on Santo Antão, seven graves each, restored in 2018 with funding from the King of Morocco."
+    }
+  },
+  "question": {
+    "kea": "Bô família tem un d'es apelid? Kontá-nu!",
+    "pt": "A tua família tem um destes apelidos? Conta-nos!",
+    "en": "Does your family have one of these surnames? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "SantoAntao",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "Em Santo Antão existe, ainda hoje, uma aldeia com um pequeno porto chamada Sinagoga.",
+      "sources": [
+        "cohen-2021",
+        "aish-2026"
+      ],
+      "notes": "Cohen (2021): 'o pequeno porto da ilha de Santo Antão'; legenda 'Aldeia e porto de Sinagoga'; 'a 4 km do Concelho da Ribeira Grande em direção ao do Paul'. Aish (2026): 'On Santo Antao, there is a village called Sinagoga.' Também confirmado no Diario Judío (8-7-2026, 'En Santo Antão existe una aldea llamada Sinagoga') e no Alma de Viajante (trilho Pinhão–Lombo Branco–Sinagoga, 2023), não citados para poupar espaço na descrição. A distância de 4 km à Ribeira Grande só está em Cohen: não se usa. A foto do Commons é de março de 2024.",
+      "presentLink": true
+    },
+    {
+      "claim": "Nunca existiu uma sinagoga em Cabo Verde: os ritos faziam-se em casas particulares.",
+      "sources": [
+        "ap-2018",
+        "cohen-2021",
+        "moment-2018"
+      ],
+      "notes": "AP (2018): 'No synagogue has ever existed on the archipelago.' Cohen (2021), nota 10, cita João Nobre de Oliveira: 'nunca houve sequer uma sinagoga construída nas ilhas'; conclusão: o culto 'decorria em residências particulares'; nada indica que Sinagoga fosse lugar ou edifício de cerimónias religiosas. Moment (2018): 'never built a synagogue'. Diario Judío (2026): 'no se ha encontrado evidencia de una sinagoga en ese lugar'. A legenda do Times of Israel (2018) que diz que a aldeia tem o nome de uma sinagoga desaparecida não se usa: contraria as outras fontes."
+    },
+    {
+      "claim": "Os judeus sefarditas chegaram a meados do século XIX, vindos de Marrocos (Tânger, Tetuão, Rabat e Mogador) e de Gibraltar.",
+      "sources": [
+        "jewishgen",
+        "cohen-2021",
+        "ajc-2024",
+        "jewishnews-2017",
+        "anacao-2018"
+      ],
+      "notes": "JewishGen: 'the majority came from the Moroccan cities of Tangier, Tetouan, Rabat, and Mogador (now Essaouira)'; 'Deteriorating economic conditions in Morocco in the mid-1800's'. Cohen (2021): colónia de Santo Antão 'pela maior parte oriunda de Tânger e Gibraltar' (relatório de 1871); 'desde 1842, foram chegando'; Rabat (Benoliel) e Mogador (Brigham). AJC (2024): 'from Morocco and Gibraltar who emigrated to Cabo Verde in the middle of the 19th century'. Jewish News (2017): 'from Morocco and Gibraltar in the mid-19th century'. A Nação (2018): 'a partir de Marrocos e Gibraltar no século XIX'. Tetuão só está em JewishGen (Cohen não regista nenhum enterro de Tetuão): a lista das quatro cidades segue JewishGen e vai apoiada por Cohen em Tânger, Rabat e Mogador.",
+      "detail": true
+    },
+    {
+      "claim": "Fixaram-se sobretudo em Santo Antão, São Vicente, Boa Vista e Santiago, atraídos pelo comércio.",
+      "sources": [
+        "jewishgen",
+        "aish-2026",
+        "ap-2018"
+      ],
+      "notes": "JewishGen: 'These families landed primarily on the islands of Santo Antao, Sao Vicente, Boa Vista and Sao Tiago'. Aish (2026) e Diario Judío (2026): as mesmas quatro ilhas. AP (2018): 'coming from Morocco in the 1800s to seek economic opportunities'; JewishGen: 'Deteriorating economic conditions in Morocco'. As fontes falam de razões económicas, não de perseguição religiosa: o post não fala em perseguição."
+    },
+    {
+      "claim": "Deixaram apelidos que ainda hoje se ouvem em Cabo Verde: Benoliel, Anahory, Auday, Wahnon, Cohen, Levy (e também Benrós, Pinto, Maman, Seruya, Benathar, Benchimol).",
+      "sources": [
+        "jewishgen",
+        "moment-2018",
+        "cohen-2021",
+        "aish-2026"
+      ],
+      "notes": "JewishGen: 'Benoliel, Benrós, Benathar, Benchimol, Brigham, Auday, Anahory, Cohen, Levy, Maman, Pinto, Seruya and Wahnon'. Moment (2018): Carol Castiel reparou nos 'Jewish surnames such as Cohen, Anahory, Auday, Benoliel, Levy, Pinto and Wahnon among her non-Jewish students'. Cohen (2021): 'herança patronímica', lista de 61 apelidos com Benoliel, Benrós, Auday, Anahory, Cohen, Levy, Wahnon, Pinto. Aish (2026): 'Among them are Cohen, Levy, Auday, Benathar, Benchimol, and Seruya'. No reel só entram os seis apelidos presentes em pelo menos duas destas listas.",
+      "presentLink": true,
+      "detail": true
+    },
+    {
+      "claim": "Em Santo Antão há dois cemitérios judaicos, em Ponta do Sol e na Penha de França (Ribeira Grande), com sete sepulturas em cada um: 14 pessoas ao todo.",
+      "sources": [
+        "cohen-2021",
+        "cvjhp-2018",
+        "anacao-2018",
+        "ap-2018"
+      ],
+      "notes": "Cohen (2021): Ponta do Sol 'contém o mesmo número de campas do que o de Penha de França: 7'; Penha de França 'perfaz os 7 túmulos ali existentes', 'o primeiro cemitério privativo hebraico a ser instituído em Santo Antão'. CVJHP (2018): 'the 14 souls buried in the Ponta do Sol and Penha de França cemeteries'. A Nação (2018): '14 almas enterradas nos cemitérios da Ponta do Sol e da Penha de França'. AP (2018): cerimónia em Santo Antão 'where seven of the graves are located'. O Times of Israel (2018) fala em 'six Jewish tombstones' na Penha de França (lápides, não túmulos: Cohen conta um último jazigo sem identificação): o post segue a fonte académica.",
+      "detail": true
+    },
+    {
+      "claim": "Os dois cemitérios de Santo Antão foram restaurados e reinaugurados a 6 de novembro de 2018, na Ribeira Grande, com financiamento do rei Mohammed VI de Marrocos.",
+      "sources": [
+        "cvjhp-2018",
+        "ap-2018",
+        "anacao-2018",
+        "jewishnews-2017"
+      ],
+      "notes": "CVJHP: 'gathered in Ribeira Grande, Santo Antão on November 6, 2018, to re-dedicate two recently restored Jewish cemeteries'; 'thanks to a generous grant from H.M. King Mohammed of Morocco'. AP (6-11-2018): 'two 19th century Jewish cemeteries were rededicated in Cape Verde on Tuesday'; 'King Mohammed VI of Morocco financed the restoration of the cemeteries'. A Nação (7-11-2018): 'inauguração dos dois cemitérios judaicos recentemente restaurados'; 'doação do rei Mohhamed, do Marrocos'. Jewish News (2017): 'King Mohammed VI of Morocco has been a benefactor of the project'. O restauro do talhão judaico da Várzea (Praia) em maio de 2013 só tem a AJC (2024): fica fora.",
+      "presentLink": true
+    },
+    {
+      "claim": "Carlos Veiga, antigo primeiro-ministro de Cabo Verde, é neto (pelo lado da mãe) de James Wahnon, judeu de Gibraltar chegado a meados dos anos 1840.",
+      "sources": [
+        "moment-2018",
+        "ap-2018",
+        "aish-2026"
+      ],
+      "notes": "Moment (2018), nas palavras de Veiga: 'My grandfather on my mother's side was Jewish, who came to Cape Verde from Gibraltar in the mid-1840s.' O Times of Israel (Larry Luxner, 8-3-2018, blogs.timesofisrael.com) dá o nome, 'whose maternal grandfather — James Wahnon — was a Jew from Gibraltar', mas não entra nas fontes por a sua legenda sobre a aldeia contrariar as outras fontes. AP (2018): 'Carlos Wahnon Veiga, Cape Verde's former prime minister and current ambassador to the United States'; 'who is of Jewish descent'. Aish (2026): 'Carlos Alberto Wahnon de Carvalho Veiga, became the first democratically elected prime minister of Cabo Verde'. O nome James Wahnon só está no Times of Israel: no reel diz-se 'um judeu de Gibraltar'.",
+      "detail": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "cohen-2021",
+      "author": "Zelinda Cohen",
+      "title": "Para lá dos túmulos e da herança patronímica: práticas judaicas nas ilhas Cabo Verde",
+      "publisher": "Hamsa – Journal of Judaic and Islamic Studies, n.º 7 (OpenEdition Journals)",
+      "year": 2021,
+      "type": "académica",
+      "url": "https://journals.openedition.org/hamsa/1345",
+      "accessed": "2026-11-05",
+      "notes": "Cita a carta de 6-4-1733 do capitão-mor de Santo Antão, Cláudio Roquete da Silva (AHU, Documentos Avulsos, cx. 16, doc. 17): 'podem tomar esta ilha a partir do sitio a que chamam Sinagoga'. Esse facto (topónimo anterior aos judeus do século XIX) tem só esta fonte e por isso ficou fora do post.",
+      "cite": "Cohen, Hamsa (2021)"
+    },
+    {
+      "id": "ap-2018",
+      "author": "Amelia Nierenberg (Associated Press)",
+      "title": "19th-century Jewish graves rededicated in Cape Verde",
+      "publisher": "KSL.com (AP)",
+      "year": 2018,
+      "type": "imprensa",
+      "url": "https://www.ksl.com/article/news/world/19th-century-jewish-graves-rededicated-in-cape-verde/46421845",
+      "accessed": "2026-11-05",
+      "cite": "AP (2018)"
+    },
+    {
+      "id": "cvjhp-2018",
+      "author": "Cape Verde Jewish Heritage Project",
+      "title": "Re-dedication of Ponta do Sol and Penha de França Jewish Cemeteries, 6 November 2018",
+      "publisher": "capeverdejewishheritage.org",
+      "year": 2018,
+      "type": "geral",
+      "url": "https://capeverdejewishheritage.org/restoration-of-ponta-do-sol-and-penha-de-franca/",
+      "accessed": "2026-11-05",
+      "cite": "Cape Verde Jewish Heritage Project (2018)"
+    },
+    {
+      "id": "anacao-2018",
+      "author": "A Nação",
+      "title": "Santo Antão: Descendentes e dignitários judeus reúnem-se para honrar o legado da comunidade em Cabo Verde",
+      "publisher": "A Nação",
+      "year": 2018,
+      "type": "imprensa",
+      "url": "https://www.anacao.cv/noticia/2018/11/07/santo-antao-descendentes-dignitarios-judeus-reunem-honrar-legado-da-comunidade-cabo-verde/",
+      "accessed": "2026-11-05",
+      "cite": "A Nação (7-11-2018)"
+    },
+    {
+      "id": "jewishgen",
+      "author": "International Jewish Cemetery Project",
+      "title": "Cabo Verde (Cape Verde)",
+      "publisher": "JewishGen",
+      "type": "geral",
+      "url": "https://cdp.jewishgen.org/3uwp",
+      "accessed": "2026-11-05",
+      "cite": "JewishGen, International Jewish Cemetery Project"
+    },
+    {
+      "id": "moment-2018",
+      "author": "Rosanne Skirble",
+      "title": "Rediscovering and Restoring Cape Verde's Jewish Heritage",
+      "publisher": "Moment Magazine",
+      "year": 2018,
+      "type": "imprensa",
+      "url": "https://momentmag.com/rediscovering-and-restoring-cape-verdes-jewish-heritage",
+      "accessed": "2026-11-05",
+      "cite": "Moment Magazine (2018)"
+    },
+    {
+      "id": "ajc-2024",
+      "author": "American Jewish Committee",
+      "title": "AJC Joins Cabo Verde Officials, Jewish Community in Marking Historic Restoration of Jewish Cemetery",
+      "publisher": "AJC",
+      "year": 2024,
+      "type": "geral",
+      "url": "https://ajc.org/node/7445",
+      "accessed": "2026-11-05",
+      "cite": "AJC (2024)"
+    },
+    {
+      "id": "jewishnews-2017",
+      "author": "JTA",
+      "title": "Cape Verde lists Jewish cemeteries as heritage sites",
+      "publisher": "Jewish News (UK)",
+      "year": 2017,
+      "type": "imprensa",
+      "url": "https://www.jewishnews.co.uk/cape-verde-lists-jewish-cemeteries-as-heritage-sites/",
+      "accessed": "2026-11-05",
+      "cite": "Jewish News/JTA (2017)"
+    },
+    {
+      "id": "aish-2026",
+      "author": "Yehudis Litvak",
+      "title": "The Jewish History Behind Cabo Verde's Cinderella Run",
+      "publisher": "Aish.com",
+      "year": 2026,
+      "type": "geral",
+      "url": "https://aish.com/the-jewish-history-behind-cabo-verdes-cinderella-run/",
+      "accessed": "2026-11-05",
+      "cite": "Aish.com (2026)"
+    }
+  ],
+  "images": [
+    {
+      "id": "sinagoga-2024",
+      "commons": "File:Sinagoga - Santo Antão Cap Vert.jpg",
+      "kind": "modern",
+      "depicts": "Vista parcial da aldeia de Sinagoga, Santo Antão (foto atual)",
+      "place": "Sinagoga, Santo Antão",
+      "date": "2024",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "sinagoga-2024.jpg",
+        "author": "Jpp37",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinagoga_-_Santo_Ant%C3%A3o_Cap_Vert.jpg",
+        "originalDate": "2024-05-28",
+        "fetchedAt": "2026-11-05",
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "id": "ponta-do-sol-2015",
+      "commons": "File:Ponta do Sol, Cape Verde - panoramio.jpg",
+      "kind": "modern",
+      "depicts": "Ponta do Sol, Santo Antão, vila onde fica um dos cemitérios judaicos (foto atual)",
+      "place": "Ponta do Sol, Santo Antão",
+      "date": "2015",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "ponta-do-sol-2015.jpg",
+        "author": "Patrick Savalle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponta_do_Sol,_Cape_Verde_-_panoramio.jpg",
+        "originalDate": "Taken on 3 October 2015",
+        "fetchedAt": "2026-11-05",
+        "width": 2368,
+        "height": 3200
+      }
+    },
+    {
+      "id": "ponta-do-sol-2017",
+      "commons": "File:Ponta do Sol, Santo Antao, Cabo Verde 2017-04 --1.jpg",
+      "kind": "modern",
+      "depicts": "Vista de Ponta do Sol, Santo Antão (foto atual)",
+      "place": "Ponta do Sol, Santo Antão",
+      "date": "2017",
+      "focus": {
+        "x": 48,
+        "y": 40
+      },
+      "credit": {
+        "file": "ponta-do-sol-2017.jpg",
+        "author": "Zinneke",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponta_do_Sol,_Santo_Antao,_Cabo_Verde_2017-04_--1.jpg",
+        "originalDate": "2017-04-07 15:29:38",
+        "fetchedAt": "2026-11-05",
+        "width": 5184,
+        "height": 3456
+      }
+    },
+    {
+      "id": "costa-norte-2016",
+      "commons": "File:Ponta do Sol - Sicht auf die Nordküste.JPG",
+      "kind": "modern",
+      "depicts": "Costa norte de Santo Antão vista de Ponta do Sol, na direção da Ribeira Grande (foto atual)",
+      "place": "Ponta do Sol, Santo Antão",
+      "date": "2016",
+      "focus": {
+        "x": 48,
+        "y": 55
+      },
+      "credit": {
+        "file": "costa-norte-2016.jpg",
+        "author": "Franzfoto",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponta_do_Sol_-_Sicht_auf_die_Nordk%C3%BCste.JPG",
+        "originalDate": "2016-03",
+        "fetchedAt": "2026-11-05",
+        "width": 5472,
+        "height": 2828
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 23116,
+      "avgWatchTimeSec": 26.7,
+      "followersGained": 84,
+      "likes": 390,
+      "comments": 61,
+      "shares": 91
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 363,
+      "reach": 260,
+      "avgWatchTimeSec": 20.2,
+      "retention3s": 59.8,
+      "likes": 16,
+      "comments": 0,
+      "saves": 5,
+      "shares": 22,
+      "skipRate": 40.2
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 69640,
+      "avgWatchTimeSec": 25.4,
+      "followersGained": 299,
+      "likes": 1326,
+      "comments": 181,
+      "shares": 190
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 582,
+      "reach": 417,
+      "avgWatchTimeSec": 23.2,
+      "retention3s": 66.1,
+      "likes": 27,
+      "comments": 2,
+      "saves": 7,
+      "shares": 26,
+      "skipRate": 33.9
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 73424,
+      "avgWatchTimeSec": 25.4,
+      "followersGained": 324,
+      "likes": 1410,
+      "comments": 201,
+      "shares": 196
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 904,
+      "reach": 617,
+      "avgWatchTimeSec": 25,
+      "retention3s": 70,
+      "likes": 38,
+      "comments": 2,
+      "saves": 10,
+      "shares": 32,
+      "skipRate": 30
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 79316,
+      "avgWatchTimeSec": 25.3,
+      "followersGained": 358,
+      "likes": 1553,
+      "comments": 214,
+      "shares": 213
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1070,
+      "reach": 728,
+      "avgWatchTimeSec": 24.6,
+      "retention3s": 69.3,
+      "likes": 46,
+      "comments": 2,
+      "saves": 11,
+      "shares": 33,
+      "skipRate": 30.7
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 84009,
+      "avgWatchTimeSec": 25.2,
+      "followersGained": 379,
+      "likes": 1665,
+      "comments": 245,
+      "shares": 217
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1157,
+      "reach": 776,
+      "avgWatchTimeSec": 24.8,
+      "retention3s": 70.4,
+      "likes": 55,
+      "comments": 2,
+      "saves": 11,
+      "shares": 38,
+      "skipRate": 29.6
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 94372,
+      "avgWatchTimeSec": 24.9,
+      "followersGained": 432,
+      "likes": 1897,
+      "comments": 269,
+      "shares": 234
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1220,
+      "reach": 834,
+      "avgWatchTimeSec": 24.4,
+      "retention3s": 70,
+      "likes": 59,
+      "comments": 2,
+      "saves": 11,
+      "shares": 38,
+      "skipRate": 30
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 95920,
+      "avgWatchTimeSec": 24.8,
+      "followersGained": 441,
+      "likes": 1936,
+      "comments": 274,
+      "shares": 234
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1238,
+      "reach": 844,
+      "avgWatchTimeSec": 24.3,
+      "retention3s": 69.9,
+      "likes": 60,
+      "comments": 2,
+      "saves": 11,
+      "shares": 39,
+      "skipRate": 30.1
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 97212,
+      "avgWatchTimeSec": 24.8,
+      "followersGained": 448,
+      "likes": 1959,
+      "comments": 283,
+      "shares": 238
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1257,
+      "reach": 852,
+      "avgWatchTimeSec": 24.4,
+      "retention3s": 69.9,
+      "likes": 60,
+      "comments": 2,
+      "saves": 11,
+      "shares": 40,
+      "skipRate": 30.1
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 98109,
+      "avgWatchTimeSec": 24.8,
+      "followersGained": 454,
+      "likes": 1980,
+      "comments": 285,
+      "shares": 240
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1288,
+      "reach": 872,
+      "avgWatchTimeSec": 24.4,
+      "retention3s": 70.2,
+      "likes": 60,
+      "comments": 2,
+      "saves": 11,
+      "shares": 40,
+      "skipRate": 29.8
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 101414,
+      "avgWatchTimeSec": 24.6,
+      "followersGained": 469,
+      "likes": 2044,
+      "comments": 288,
+      "shares": 247
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1312,
+      "reach": 893,
+      "avgWatchTimeSec": 24.3,
+      "retention3s": 70.5,
+      "likes": 60,
+      "comments": 2,
+      "saves": 11,
+      "shares": 42,
+      "skipRate": 29.5
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 101851,
+      "avgWatchTimeSec": 24.6,
+      "retention3s": 98.1,
+      "retention10s": 60.1,
+      "followersGained": 475,
+      "likes": 2056,
+      "comments": 289,
+      "shares": 247
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1317,
+      "reach": 898,
+      "avgWatchTimeSec": 24.2,
+      "retention3s": 70.3,
+      "likes": 60,
+      "comments": 2,
+      "saves": 11,
+      "shares": 42,
+      "skipRate": 29.7
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 102431,
+      "avgWatchTimeSec": 24.5,
+      "retention3s": 98.1,
+      "retention10s": 60,
+      "followersGained": 479,
+      "likes": 2074,
+      "comments": 291,
+      "shares": 250
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1329,
+      "reach": 904,
+      "avgWatchTimeSec": 24.3,
+      "retention3s": 70.2,
+      "likes": 60,
+      "comments": 2,
+      "saves": 11,
+      "shares": 43,
+      "skipRate": 29.8
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 102807,
+      "avgWatchTimeSec": 24.5,
+      "retention3s": 98.1,
+      "retention10s": 60,
+      "followersGained": 481,
+      "likes": 2082,
+      "comments": 299,
+      "shares": 250
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1333,
+      "reach": 907,
+      "avgWatchTimeSec": 24.3,
+      "retention3s": 70.3,
+      "likes": 60,
+      "comments": 2,
+      "saves": 11,
+      "shares": 43,
+      "skipRate": 29.7
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 103175,
+      "avgWatchTimeSec": 24.5,
+      "retention3s": 98.1,
+      "retention10s": 60,
+      "followersGained": 482,
+      "likes": 2093,
+      "comments": 302,
+      "shares": 253
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1341,
+      "reach": 912,
+      "avgWatchTimeSec": 24.3,
+      "retention3s": 70.3,
+      "likes": 61,
+      "comments": 2,
+      "saves": 11,
+      "shares": 43,
+      "skipRate": 29.7
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 103384,
+      "avgWatchTimeSec": 24.5,
+      "retention3s": 98.1,
+      "retention10s": 60,
+      "followersGained": 486,
+      "likes": 2101,
+      "comments": 303,
+      "shares": 253
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1349,
+      "reach": 920,
+      "avgWatchTimeSec": 24.3,
+      "retention3s": 70.1,
+      "likes": 61,
+      "comments": 2,
+      "saves": 11,
+      "shares": 43,
+      "skipRate": 29.9
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 103786,
+      "avgWatchTimeSec": 24.5,
+      "retention3s": 98.1,
+      "retention10s": 60,
+      "followersGained": 488,
+      "likes": 2105,
+      "comments": 304,
+      "shares": 253
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1370,
+      "reach": 940,
+      "avgWatchTimeSec": 24.3,
+      "retention3s": 70.1,
+      "likes": 62,
+      "comments": 2,
+      "saves": 11,
+      "shares": 43,
+      "skipRate": 29.9
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 104051,
+      "avgWatchTimeSec": 24.5,
+      "retention3s": 98.1,
+      "retention10s": 60,
+      "followersGained": 488,
+      "likes": 2110,
+      "comments": 305,
+      "shares": 253
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1377,
+      "reach": 947,
+      "avgWatchTimeSec": 24.3,
+      "retention3s": 70.1,
+      "likes": 63,
+      "comments": 2,
+      "saves": 11,
+      "shares": 43,
+      "skipRate": 29.9
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 104202,
+      "avgWatchTimeSec": 24.5,
+      "retention3s": 98.1,
+      "retention10s": 60,
+      "followersGained": 488,
+      "likes": 2115,
+      "comments": 305,
+      "shares": 253
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1384,
+      "reach": 951,
+      "avgWatchTimeSec": 24.3,
+      "retention3s": 70.3,
+      "likes": 63,
+      "comments": 2,
+      "saves": 11,
+      "shares": 43,
+      "skipRate": 29.7
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 104352,
+      "avgWatchTimeSec": 24.5,
+      "retention3s": 98.1,
+      "retention10s": 60,
+      "followersGained": 488,
+      "likes": 2118,
+      "comments": 305,
+      "shares": 253
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1384,
+      "reach": 951,
+      "avgWatchTimeSec": 24.3,
+      "retention3s": 70.3,
+      "likes": 63,
+      "comments": 2,
+      "saves": 11,
+      "shares": 43,
+      "skipRate": 29.7
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 104462,
+      "avgWatchTimeSec": 24.5,
+      "retention3s": 98.1,
+      "retention10s": 60,
+      "followersGained": 489,
+      "likes": 2118,
+      "comments": 311,
+      "shares": 253
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1387,
+      "reach": 953,
+      "avgWatchTimeSec": 24.3,
+      "retention3s": 70.2,
+      "likes": 63,
+      "comments": 2,
+      "saves": 11,
+      "shares": 43,
+      "skipRate": 29.8
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 104624,
+      "avgWatchTimeSec": 24.5,
+      "retention3s": 98.1,
+      "retention10s": 60,
+      "followersGained": 489,
+      "likes": 2120,
+      "comments": 320,
+      "shares": 253
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1389,
+      "reach": 956,
+      "avgWatchTimeSec": 24.2,
+      "retention3s": 70.2,
+      "likes": 63,
+      "comments": 2,
+      "saves": 11,
+      "shares": 43,
+      "skipRate": 29.8
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 104659,
+      "avgWatchTimeSec": 24.5,
+      "retention3s": 98.1,
+      "retention10s": 60,
+      "followersGained": 490,
+      "likes": 2120,
+      "comments": 320,
+      "shares": 254
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1390,
+      "reach": 959,
+      "avgWatchTimeSec": 24.3,
+      "retention3s": 70.2,
+      "likes": 63,
+      "comments": 2,
+      "saves": 11,
+      "shares": 43,
+      "skipRate": 29.8
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 104997,
+      "avgWatchTimeSec": 24.5,
+      "retention3s": 98.1,
+      "retention10s": 59.9,
+      "followersGained": 491,
+      "likes": 2130,
+      "comments": 321,
+      "shares": 254
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1399,
+      "reach": 966,
+      "avgWatchTimeSec": 24.2,
+      "retention3s": 70.2,
+      "likes": 63,
+      "comments": 2,
+      "saves": 11,
+      "shares": 43,
+      "skipRate": 29.8
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 105071,
+      "avgWatchTimeSec": 24.5,
+      "retention3s": 98.1,
+      "retention10s": 59.9,
+      "followersGained": 491,
+      "likes": 2130,
+      "comments": 321,
+      "shares": 254
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1400,
+      "reach": 966,
+      "avgWatchTimeSec": 24.1,
+      "retention3s": 70.2,
+      "likes": 63,
+      "comments": 2,
+      "saves": 11,
+      "shares": 43,
+      "skipRate": 29.8
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2186167275308974",
+      "kind": "reel",
+      "views": 107356,
+      "avgWatchTimeSec": 24.4,
+      "retention3s": 98.1,
+      "retention10s": 59.9,
+      "followersGained": 499,
+      "likes": 2175,
+      "comments": 333,
+      "shares": 259
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18201774238387793",
+      "kind": "reel",
+      "views": 1445,
+      "reach": 996,
+      "avgWatchTimeSec": 24,
+      "retention3s": 70,
+      "likes": 65,
+      "comments": 2,
+      "saves": 12,
+      "shares": 44,
+      "skipRate": 30
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "XatoFIJhHvs",
+      "permalink": "https://www.youtube.com/shorts/XatoFIJhHvs",
+      "publishedAt": "2026-11-17T13:59:39.756Z"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "2186167275308974",
+      "permalink": "https://www.facebook.com/reel/2186167275308974/",
+      "publishedAt": "2026-11-06T20:00:07+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "18201774238387793",
+      "permalink": "https://www.instagram.com/reel/Dfaaj5wiQAp/",
+      "publishedAt": "2026-11-06T20:00:50+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Na Santo Antão tem un aldeia ku nome SINAGOGA, má nunka tive un sinagoga na Kabu Verdi! Kel aldeia, ku un porto pikinote, fka na konselho d'Ribeira Grande. Na metade d'sékulo XIX txigá na Kabu Verdi judeu sefardita d'Marrokos (Tânger, Tetuão, Rabat, Mogador) y d'Gibraltar, pa fazê komérsio, y es fká na Santo Antão, São Vicente, Boa Vista y Santiago. Es ta rezava na kasa: nunka konstruí un sinagoga na ilha. Es deixá apelid ki inda oje ta uví na Kabu Verdi: Benoliel, Benrós, Auday, Anahory, Cohen, Levy, Wahnon, Pinto. Y deixá semitério: na Ponta do Sol y na Penha de França (Ribeira Grande) tem set kampa na kada un, 14 pessoa. Na 6 d'novembre d'2018 kes dôs semitério foi restaurád y inaugurád otu vez na Ribeira Grande, ku dinher d'rei Mohammed VI d'Marrokos, ku prezensa d'governo, d'rabino-xefe d'Lisboa y d'diplomata d'Stados Unidos y d'Israel. Té un antig primer-ministro, Carlos Veiga, é net, pa lad d'mãe, d'un judeu d'Gibraltar ki txigá na anos 1840.",
+    "pt": "Em Santo Antão há uma aldeia chamada Sinagoga, mas nunca houve uma sinagoga em Cabo Verde! A aldeia, com um pequeno porto, fica no concelho da Ribeira Grande. A meio do século XIX chegaram a Cabo Verde judeus sefarditas de Marrocos (Tânger, Tetuão, Rabat, Mogador) e de Gibraltar, para o comércio, e fixaram-se em Santo Antão, São Vicente, Boa Vista e Santiago. Rezavam em casa: nunca construíram uma sinagoga nas ilhas. Deixaram apelidos que ainda hoje se ouvem em Cabo Verde: Benoliel, Benrós, Auday, Anahory, Cohen, Levy, Wahnon, Pinto. E deixaram cemitérios: em Ponta do Sol e na Penha de França (Ribeira Grande) há sete sepulturas em cada um, 14 pessoas ao todo. A 6 de novembro de 2018 esses dois cemitérios foram restaurados e reinaugurados na Ribeira Grande, com dinheiro do rei Mohammed VI de Marrocos, na presença de membros do governo, do rabino-chefe de Lisboa e de diplomatas dos Estados Unidos e de Israel. Até um antigo primeiro-ministro, Carlos Veiga, é neto, pelo lado da mãe, de um judeu de Gibraltar chegado nos anos 1840.",
+    "invite": {
+      "kea": "Bô família tem un apelid d'es lista? Kem ki ta lembrá d'kes semitério ant d'restauro, kem ki tem fotografia antig d'Ponta do Sol ô d'Sinagoga, kem ki tem storia d'un bisavô ki ben d'Marrokos ô d'Gibraltar: kontá-nu na komentário!",
+      "pt": "A tua família tem um apelido desta lista? Quem se lembra dos cemitérios antes do restauro, quem tem fotografias antigas de Ponta do Sol ou da Sinagoga, quem guarda a história de um bisavô vindo de Marrocos ou de Gibraltar: partilhem as vossas memórias nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Es é storia d'temp kolonial; nu ta kontá-l sem romantizá.",
+    "pt": "Esta é uma história do tempo colonial; contamo-la sem a romantizar.",
+    "en": "This is a story from colonial times; we tell it without romanticising it."
+  }
+}

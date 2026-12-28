@@ -1,0 +1,69 @@
+{
+  "planItem": "p20261125",
+  "style": "cronologia",
+  "timeline": {
+    "from": 1953,
+    "to": 2004
+  },
+  "slides": [
+    {
+      "image": "salinas",
+      "kicker": "Ildo Lobo · 25 de novembro de 1953",
+      "text": "Tinha só *19 anos* quando se tornou a *VOZ* d'Os Tubarões, a banda que cantou a *INDEPENDÊNCIA*!",
+      "big": true,
+      "insets": [
+        "ildo-ancv"
+      ]
+    },
+    {
+      "image": "palacio",
+      "kicker": "Faria hoje 73 anos",
+      "text": "Nasceu numa aldeia do *Sal*, e um *palácio da Praia* tem hoje o seu nome.",
+      "big": true
+    },
+    {
+      "image": "pedra-lume",
+      "kicker": "Pedra de Lume · 1953",
+      "text": "*Ildo Lobo* nasceu a *25 de novembro de 1953* em *Pedra de Lume*, na ilha do Sal, filho do cantor *Antoninho Lobo*."
+    },
+    {
+      "image": "praia-plateau",
+      "kicker": "Praia · 1970",
+      "text": "Aos *17 anos* foi para a *Praia*, para estudar no *liceu*."
+    },
+    {
+      "image": "praia-cidade",
+      "kicker": "Os Tubarões · 1973",
+      "text": "Em *1973*, com *19 anos*, entrou n'*Os Tubarões* como vocalista, no lugar do primo *Luís Lobo*."
+    },
+    {
+      "image": "praia-rua-pedonal",
+      "kicker": "Depois da independência",
+      "text": "Logo depois da *independência*, canções de letra política como *'Labanta braço'* e *'Cabral ca mori'* ficaram famosas na sua voz."
+    },
+    {
+      "image": "pedra-lume-porto",
+      "kicker": "Até 1994, depois a solo",
+      "text": "Foi a voz d'Os Tubarões até *1994*. A solo gravou *Nôs Morna*, só de mornas, dedicado ao *pai*, e depois *Intelectual* (2001) e *Incondicional* (2004)."
+    },
+    {
+      "image": "praia-plateau",
+      "kicker": "Praia · 2004",
+      "text": "Morreu na Praia a *20 de outubro de 2004*. O Palácio da Cultura da cidade passou a chamar-se *Palácio da Cultura Ildo Lobo*.",
+      "insets": [
+        "ildo-escritorio"
+      ]
+    },
+    {
+      "kicker": "Resumo",
+      "text": "De *Pedra de Lume* à *Praia*, de *1953 a 2004*: mais de *vinte anos* como voz d'*Os Tubarões* e três discos a solo.",
+      "summary": true
+    },
+    {
+      "image": "pedra-lume",
+      "kicker": "E tu?",
+      "text": "Qual é a tua música preferida de *Ildo Lobo*?",
+      "question": "Viste Os Tubarões ao vivo? Tens fotografias de Ildo ou da banda? Partilha!"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "slug": "aeroporto-sal-1939",
+  "title": "O aeroporto do Sal, construído pela Itália de Mussolini (1939)",
+  "status": "draft",
+  "event": {
+    "date": "1939-12-15",
+    "place": "Ilha do Sal, Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0,
+    "tempo": 1.15,
+    "maxPause": 0.3
+  },
+  "script": [
+    {
+      "id": "s1",
+      "text": "[excited] O aeroporto do Sal... foi construído pela Itália de Mussolini!",
+      "image": "i-amer",
+      "overlays": [
+        {
+          "type": "badge",
+          "at": "Itália",
+          "text": "1939"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "[fast-paced] Mil novecentos e trinta e nove. A LATI, companhia aérea ligada ao filho de Mussolini, quer voar de Roma ao Rio.",
+      "image": "i-alan",
+      "transition": "whip",
+      "overlays": [
+        {
+          "type": "route",
+          "at": "Roma",
+          "route": "lati-1939",
+          "to": "rio",
+          "from": "roma"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "[dramatic] Salazar deixa-os usar a ilha do Sal: a última paragem antes do oceano.",
+      "image": "deserto-sal",
+      "transition": "slide",
+      "overlays": [
+        {
+          "type": "pin",
+          "at": "Sal",
+          "label": "Ilha do Sal"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "[tense] Em menos de seis meses, montam uma pista, hangares e uma estação de rádio.",
+      "image": "monte-grande",
+      "transition": "zoom",
+      "overlays": [
+        {
+          "type": "badge",
+          "at": "seis",
+          "text": "< 6 meses"
+        },
+        {
+          "type": "icon",
+          "at": "pista",
+          "name": "plane",
+          "label": "pista"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "[excited] Em dezembro, começam os voos regulares: Roma, Sal, Brasil!",
+      "image": "i-amer",
+      "transition": "flash",
+      "overlays": [
+        {
+          "type": "badge",
+          "at": "dezembro",
+          "text": "dez. 1939"
+        },
+        {
+          "type": "route",
+          "at": "Roma",
+          "route": "lati-1939",
+          "to": "rio",
+          "from": "sal"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "[serious] Mas vem a guerra. Em dezembro de quarenta e um, pressionado pelos Estados Unidos, o Brasil corta a ligação.",
+      "image": "i-alan",
+      "transition": "whip",
+      "overlays": [
+        {
+          "type": "badge",
+          "at": "quarenta",
+          "text": "1941"
+        },
+        {
+          "type": "icon",
+          "at": "corta",
+          "name": "cross"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "[proudly] Depois da guerra, Portugal compra o aeroporto. Hoje é o Aeroporto Internacional Amílcar Cabral.",
+      "image": "sal-satelite",
+      "transition": "zoom",
+      "overlays": [
+        {
+          "type": "pin",
+          "at": "Amílcar",
+          "label": "Amílcar Cabral"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "[warmly] E dezassete anos antes, Gago Coutinho e Sacadura Cabral já tinham parado em Cabo Verde, a caminho do Brasil.",
+      "image": "lisboa-1922",
+      "transition": "slide",
+      "overlays": [
+        {
+          "type": "badge",
+          "at": "dezassete",
+          "text": "1922"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "[cheerfully] Segue o Bô Sabia, Cabo Verde, para mais!",
+      "cta": true
+    }
+  ],
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Aeroporto d'Sal foi fet pa Itália d'Mussolini 🇨🇻\n\n🇨🇻\nNa 1939, companhia italiana LATI kria voá d'Roma pa Rio, e Salazar dxá-s uzá ilha d'Sal, ultima paragem antes d'océano. Na menos d'sês mês es monta pista, hangar e stason d'rádio. Voos dura d'dezembre 1939 té dezembre 1941, ora k'Brasil, pa presão d'Merka, korta ligason. Dpos d'guera Portugal kompra aeroporto: oxe el ê Amílcar Cabral.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nEm 1939, a companhia aérea italiana LATI queria ligar Roma ao Rio e o governo de Salazar deixou-a usar a ilha do Sal, a última paragem antes do oceano. Em menos de seis meses montou-se uma pista, hangares e uma estação de rádio. Os voos duraram de dezembro de 1939 a dezembro de 1941, quando o Brasil, pressionado pelos EUA, cortou a ligação. Depois da guerra Portugal comprou o aeroporto: hoje é o Amílcar Cabral."
+    },
+    "en": {
+      "text": "🇬🇧\nIn 1939, the Italian airline LATI wanted to link Rome and Rio, and Salazar's government let it use Sal, the last stop before the ocean. In under six months a runway, hangars and a radio station went up. Flights ran from December 1939 to December 1941, when Brazil, under US pressure, cut the link. After the war Portugal bought the airport, today's Amílcar Cabral International."
+    }
+  },
+  "question": {
+    "kea": "Bo dja tinha ovi es stória?",
+    "pt": "Já conhecias esta história?",
+    "en": "Did you know this story?"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "IlhaDoSal",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "O aeródromo do Sal foi um projeto italiano de 1939, para os aviões entre Roma e a América do Sul, da companhia LATI (Linee Aeree Transcontinentali Italiane).",
+      "sources": [
+        "pegorin-2023",
+        "gov-cv",
+        "asa-cva",
+        "pezzillo-2014"
+      ]
+    },
+    {
+      "claim": "A LATI estava ligada a Bruno Mussolini, filho do ditador (dirigida por ele, segundo Pegorin).",
+      "sources": [
+        "pegorin-2023",
+        "pezzillo-2014"
+      ]
+    },
+    {
+      "claim": "O governo de Salazar (Estado Novo) deixou a LATI usar a ilha do Sal; a rota usava território português.",
+      "sources": [
+        "pegorin-2023",
+        "pezzillo-2014"
+      ]
+    },
+    {
+      "claim": "O Sal era a última escala antes da travessia do oceano até Recife (Pernambuco).",
+      "sources": [
+        "pegorin-2023",
+        "pezzillo-2014"
+      ]
+    },
+    {
+      "claim": "Em menos de seis meses (180 dias) construíram-se pista, hangares e estação de rádio.",
+      "sources": [
+        "pegorin-2023",
+        "mindelinsite-2019"
+      ]
+    },
+    {
+      "claim": "Os voos regulares começaram em dezembro de 1939 (abertura no Sal a 15 de dezembro; primeiro serviço regular Roma–Rio a 21 de dezembro).",
+      "sources": [
+        "pegorin-2023",
+        "pezzillo-2014"
+      ]
+    },
+    {
+      "claim": "Em dezembro de 1941, por pressão dos Estados Unidos, o Brasil cortou a ligação da LATI.",
+      "sources": [
+        "pezzillo-2014",
+        "pegorin-2023",
+        "salgado-2020"
+      ]
+    },
+    {
+      "claim": "Depois da guerra Portugal comprou o aeroporto, que reabriu em 1949; hoje é o Aeroporto Internacional Amílcar Cabral.",
+      "sources": [
+        "gov-cv",
+        "asa-cva",
+        "pegorin-2023"
+      ],
+      "notes": "Data da compra varia: 1947 (Governo de CV) ou 1948 (Pegorin)."
+    },
+    {
+      "claim": "Em 1922, 17 anos antes, Gago Coutinho e Sacadura Cabral pararam em São Vicente e Santiago a caminho do Brasil; Pegorin liga esse voo à posição de Cabo Verde como escala do Atlântico Sul.",
+      "sources": [
+        "pegorin-2023",
+        "fapesp-2022",
+        "bcm-gac"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "pegorin-2023",
+      "author": "Elisa Pegorin",
+      "title": "The War for the Air. Ilha do Sal airport, between Fascism and Estado Novo",
+      "publisher": "Histories of Postwar Architecture n.º 13, Universidade de Bolonha",
+      "year": 2023,
+      "url": "https://web.archive.org/web/2025id_/https://hpa.unibo.it/article/download/19250/18959/87806",
+      "accessed": "2026-10-21",
+      "cite": "Pegorin (2023)"
+    },
+    {
+      "id": "pezzillo-2014",
+      "author": "Samuel J. Pezzillo",
+      "title": "The Italian Air Service to South America, December 1939–December 1941",
+      "publisher": "Smithsonian Postal History Seminar / American Philatelic Society",
+      "year": 2014,
+      "url": "https://stamps.org/Portals/0/Symposium/PezzilloPaper.pdf",
+      "accessed": "2026-10-21",
+      "cite": "Pezzillo (2014)"
+    },
+    {
+      "id": "salgado-2020",
+      "author": "Augusto A. A. Salgado",
+      "title": "Cabo Verde e a LATI na Batalha do Atlântico Sul (resumo)",
+      "publisher": "Revista Navigator v.16 n.32, Marinha do Brasil",
+      "year": 2020,
+      "url": "https://web.archive.org/web/20250710100109/https://portaldeperiodicos.marinha.mil.br/index.php/navigator/article/view/1675",
+      "accessed": "2026-10-21",
+      "cite": "Salgado (2020)"
+    },
+    {
+      "id": "gov-cv",
+      "author": "Governo de Cabo Verde",
+      "title": "Aeroporto Internacional Amílcar Cabral (Sal)",
+      "publisher": "governo.cv",
+      "url": "https://www.governo.cv/cidadao/transportes/aeroporto-internacional-amilcar-cabral-sal/",
+      "accessed": "2026-10-21",
+      "cite": "Governo de Cabo Verde"
+    },
+    {
+      "id": "asa-cva",
+      "author": "Cabo Verde Airports",
+      "title": "Amilcar Cabral International Airport",
+      "publisher": "caboverde-airports.cv",
+      "url": "https://www.caboverde-airports.cv/?p=1637",
+      "accessed": "2026-10-21",
+      "cite": "Cabo Verde Airports"
+    },
+    {
+      "id": "mindelinsite-2019",
+      "author": "Ildo Rocha Fortes",
+      "title": "80 anos da aterragem do primeiro avião no Sal (opinião)",
+      "publisher": "Mindel Insite",
+      "year": 2019,
+      "url": "https://mindelinsite.com/opiniao/80-anos-da-aterragem-do-primeiro-aviao-no-sal/",
+      "accessed": "2026-10-21",
+      "cite": "Mindel Insite (2019)"
+    },
+    {
+      "id": "fapesp-2022",
+      "author": "Carlos Fioravanti",
+      "title": "Um voo de 67 dias entre Lisboa e Recife",
+      "publisher": "Revista Pesquisa FAPESP",
+      "year": 2022,
+      "url": "https://revistapesquisa.fapesp.br/um-voo-de-67-dias-entre-lisboa-e-recife/",
+      "accessed": "2026-10-21",
+      "cite": "Pesquisa FAPESP (2022)"
+    },
+    {
+      "id": "bcm-gac",
+      "author": "Biblioteca Central de Marinha",
+      "title": "The First South Atlantic Air Crossing",
+      "publisher": "Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/the-first-south-atlantic-air-crossing/PAXhu_v4PBXHRA",
+      "accessed": "2026-10-21",
+      "cite": "Biblioteca Central de Marinha"
+    }
+  ],
+  "images": [
+    {
+      "id": "i-amer",
+      "commons": "File:Savoia Marchetti SM.83 I-AMER.jpg",
+      "kind": "period",
+      "depicts": "Savoia-Marchetti SM.83 I-AMER da Ala Littoria Linee Atlantiche, antecessora da LATI",
+      "place": "em voo (local desconhecido)",
+      "date": "antes de 1945",
+      "creditAs": "autor desconhecido",
+      "fit": "blur",
+      "credit": {
+        "file": "i-amer.jpg",
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Savoia_Marchetti_SM.83_I-AMER.jpg",
+        "originalDate": "before 1945",
+        "fetchedAt": "2026-10-21"
+      }
+    },
+    {
+      "id": "i-alan",
+      "commons": "File:SM79 Ala Littoria.png",
+      "kind": "period",
+      "depicts": "SM.79T I-ALAN da Ala Littoria Linee Atlantiche, rota Itália–Brasil",
+      "place": "Itália",
+      "date": "1939",
+      "creditAs": "autor desconhecido",
+      "fit": "blur",
+      "credit": {
+        "file": "i-alan.png",
+        "author": "sconosciuto",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SM79_Ala_Littoria.png",
+        "originalDate": "ante 1976",
+        "fetchedAt": "2026-10-21"
+      }
+    },
+    {
+      "id": "deserto-sal",
+      "commons": "File:Desert on Sal Island.jpg",
+      "kind": "modern",
+      "depicts": "Planície deserta da ilha do Sal",
+      "place": "Ilha do Sal",
+      "date": "2019",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 75,
+        "h": 100
+      },
+      "focus": {
+        "x": 40,
+        "y": 60
+      },
+      "creditAs": "TheSokks",
+      "credit": {
+        "file": "deserto-sal.jpg",
+        "author": "TheSokks",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desert_on_Sal_Island.jpg",
+        "originalDate": "2019-12-28 13:26:47",
+        "fetchedAt": "2026-10-21"
+      }
+    },
+    {
+      "id": "monte-grande",
+      "commons": "File:Monte Grande, Sal.jpg",
+      "kind": "modern",
+      "depicts": "Monte Grande e a planície do Sal",
+      "place": "Ilha do Sal",
+      "date": "2007",
+      "focus": {
+        "x": 55,
+        "y": 50
+      },
+      "creditAs": "Ingo Wölbern",
+      "credit": {
+        "file": "monte-grande.jpg",
+        "author": "Ingo Wölbern",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Grande,_Sal.jpg",
+        "originalDate": "2007-10-05",
+        "fetchedAt": "2026-10-21"
+      }
+    },
+    {
+      "id": "sal-satelite",
+      "commons": "File:Sal Island, Cape Verde (P-070261-00-29).jpg",
+      "kind": "modern",
+      "depicts": "Espargos e a pista do aeroporto vistos do satélite",
+      "place": "Ilha do Sal",
+      "date": "2025",
+      "crop": {
+        "x": 22,
+        "y": 25,
+        "w": 50,
+        "h": 40
+      },
+      "focus": {
+        "x": 45,
+        "y": 50
+      },
+      "creditAs": "União Europeia, Copernicus",
+      "credit": {
+        "file": "sal-satelite.jpg",
+        "author": "Copernicus Sentinel-2 imagery, EK - GD DEFIS, EC - DG DEFIS, SPACETEC PARTNERS, CE - DG DEFIS",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sal_Island,_Cape_Verde_(P-070261-00-29).jpg",
+        "originalDate": "Taken on 8 December 2025",
+        "fetchedAt": "2026-10-21"
+      }
+    },
+    {
+      "id": "lisboa-1922",
+      "commons": "File:Gago Coutinho e Sacadura Cabral.jpg",
+      "kind": "period",
+      "depicts": "Sacadura Cabral e Gago Coutinho no Lusitânia",
+      "place": "Lisboa",
+      "date": "1922",
+      "focus": {
+        "x": 45,
+        "y": 40
+      },
+      "creditAs": "autor desconhecido",
+      "credit": {
+        "file": "lisboa-1922.jpg",
+        "author": "The original uploader was João Carvalho at Portuguese Wikipedia .",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gago_Coutinho_e_Sacadura_Cabral.jpg",
+        "originalDate": "28 May 2005 (original upload date)",
+        "fetchedAt": "2026-10-21"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "planItem": "p20261208",
+  "style": "historia",
+  "slides": [
+    {
+      "image": "bandeira-atual",
+      "fit": "contain",
+      "kicker": "QUIZ",
+      "text": "Em que *ano* Cabo Verde adotou a *bandeira das 10 estrelas*?",
+      "big": true
+    },
+    {
+      "image": "bandeira-1975",
+      "fit": "contain",
+      "kicker": "Desliza →",
+      "text": "Cabo Verde já teve *outra bandeira*, quase igual à da *Guiné-Bissau*.",
+      "big": true
+    },
+    {
+      "image": "bandeira-atual",
+      "fit": "contain",
+      "kicker": "Escolhe",
+      "text": "*A)* 1975\n*B)* 1980\n*C)* 1992\n*D)* 1999"
+    },
+    {
+      "kicker": "Comenta primeiro!",
+      "text": "Escreve a tua resposta nos comentários antes de passar para o slide seguinte. *A, B, C ou D?*"
+    },
+    {
+      "image": "bandeira-atual",
+      "fit": "contain",
+      "kicker": "Resposta: C",
+      "text": "*1992.* Foi nesse ano que Cabo Verde adotou a bandeira com o *círculo de 10 estrelas amarelas*."
+    },
+    {
+      "image": "bandeira-1975",
+      "fit": "contain",
+      "kicker": "Antes de 1992",
+      "text": "Desde a independência, em *1975*, a bandeira derivava da do *PAIGC* e era *muito semelhante* à da Guiné-Bissau."
+    },
+    {
+      "image": "bandeira-atual",
+      "fit": "contain",
+      "kicker": "Resumo",
+      "text": "*Resposta: C, 1992.* Até lá, de 1975 a 1992, Cabo Verde usou uma bandeira *quase igual à da Guiné-Bissau*.",
+      "summary": true
+    },
+    {
+      "image": "bandeira-1975",
+      "fit": "contain",
+      "kicker": "E tu?",
+      "text": "Acertaste? Lembras-te do dia em que a bandeira mudou? Alguém da tua família guardou a antiga? Partilha!",
+      "question": "Guarda para mais tarde"
+    }
+  ],
+  "question": {
+    "kea": "Bô asertadu? Bô ta lembra di dia ki bandera mudadu? Kenha ki gardadu bandera antigu? Partilha ku nos!",
+    "pt": "Acertaste? Lembras-te do dia em que a bandeira mudou? Alguém da tua família guardou a bandeira antiga? Partilha connosco!",
+    "en": "Did you get it right? Do you remember the day the flag changed? Did anyone in your family keep the old flag? Share with us!"
+  }
+}

@@ -1,0 +1,538 @@
+{
+  "slug": "submarinos-tarrafal-monte-trigo-1941",
+  "title": "Os submarinos de Hitler na baía do Tarrafal de Monte Trigo, Santo Antão (1941)",
+  "status": "draft",
+  "event": {
+    "date": "27 de setembro de 1941",
+    "place": "Baía do Tarrafal de Monte Trigo, Santo Antão, Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.15,
+    "maxPause": 0.3,
+    "say": {
+      "U-111": "U cento e onze",
+      "U-68": "U sessenta e oito",
+      "U-67": "U sessenta e sete",
+      "Clyde": "Cláide"
+    }
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] Submarinos de HITLER encontraram-se a duzentos metros de uma praia de SANTO ANTÃO!",
+      "image": "baia-2005",
+      "screenText": "Submarinos de HITLER encontraram-se a 200 metros de uma praia de SANTO ANTÃO!",
+      "textAt": "bottom"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[enthusiastic] A vinte e sete de setembro de mil novecentos e quarenta e um, o povo do Tarrafal de Monte Trigo viu-os pertíssimo da costa!",
+        "image": "vista-mar-2019",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "setembro",
+            "text": "27 SET 1941"
+          },
+          {
+            "type": "pin",
+            "at": "Tarrafal",
+            "label": "Tarrafal de Monte Trigo"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "Eram o U-111 e o U-68, e um passou QUATRO torpedos ao outro!",
+        "image": "sobreviventes-u111",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "counter",
+            "at": "QUATRO",
+            "to": 4,
+            "suffix": " torpedos"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "[amazed] Mas os ingleses sabiam: tinham decifrado as mensagens de rádio alemãs!",
+        "image": "monte-trigo-2022",
+        "transition": "zoom"
+      },
+      {
+        "id": "s4",
+        "text": "Nessa noite, o submarino britânico Clyde disparou SEIS torpedos contra o U-68, e falhou TODOS!",
+        "image": "clyde-1942",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "counter",
+            "at": "SEIS",
+            "to": 6,
+            "suffix": " torpedos"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "[excited] E um terceiro, o U-67, bateu na popa do Clyde e teve de voltar à base!",
+        "image": "panorama-2023",
+        "transition": "whip"
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta se alguém da tua família se lembra!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Submarinu d'Hitler incontrá-s a 200 metru d'un praia d'Santo Antão, na plena guerra!\n\n🇨🇻\nNa 27 d'setembro d'1941, na baía d'Tarrafal d'Monte Trigo, U-111 passá kuatru torpedu pa U-68. Ingles ia dixifrá ses mensajen y submarinu HMS Clyde dispará ses torpedu kontra U-68: falhá tudu! Un terseru, U-67, batê na popa d'Clyde y tevê ki voltá pa base.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nA 27 de setembro de 1941, na baía do Tarrafal de Monte Trigo, o U-111 passou quatro torpedos ao U-68, a cerca de 200 metros da praia. Os britânicos tinham decifrado as mensagens alemãs: o submarino HMS Clyde disparou seis torpedos contra o U-68 e falhou todos. Um terceiro, o U-67, bateu na popa do Clyde e teve de voltar à base."
+    },
+    "en": {
+      "text": "🇬🇧\nOn 27 September 1941, in Tarrafal de Monte Trigo bay, U-111 passed four torpedoes to U-68, about 200 metres from the beach. The British had decoded German messages: HMS Clyde fired six torpedoes at U-68 and missed them all. A third U-boat, U-67, struck Clyde's stern and had to return to base."
+    }
+  },
+  "question": {
+    "kea": "Bô família lembrá d'kel tempu? Si bô é d'Monte Trigo o bô ten fotografia, kontá-nu!",
+    "pt": "Alguém da tua família se lembra? Quem é do Monte Trigo ou tem fotografias, conta-nos!",
+    "en": "Does anyone in your family remember? From Monte Trigo or have photos? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "SantoAntao",
+    "SegundaGuerraMundial"
+  ],
+  "facts": [
+    {
+      "claim": "A 27 de setembro de 1941, o U-68 e o U-111 encontraram-se na baía do Tarrafal, em Cabo Verde.",
+      "sources": [
+        "uboat-net",
+        "hezlet",
+        "durao-2020"
+      ],
+      "notes": "uboat.net: 'U-68 and U-111 met at a remote location, Tarafal Bay in the Cape Verde Islands at 1320 hrs' (27 Sep 1941). Hezlet: Clyde chegou a 27 de setembro. Durão (2020, p. 36): 'No dia 27 de setembro de 1941'. Confirmado a 2026-11-24."
+    },
+    {
+      "claim": "A baía é a do Tarrafal de Monte Trigo, em Santo Antão, e os habitantes viram os dois submarinos perto da costa.",
+      "sources": [
+        "durao-2020",
+        "admiralty-u111",
+        "salgado-2023"
+      ],
+      "notes": "Durão (2020, p. 36, lido no PDF a 2026-11-24): 'os populares do Tarrafal do Monte Trigo, na ilha de Santo Antão, constataram o aparecimento de dois submarinos bastante perto da costa'. Admiralty (1941, lido a 2026-11-24): 'off the island of San Antonio, in the Cape Verde group'; o mesmo relatório conta (como relato não confirmado) que um homem foi de bote até aos submarinos. Salgado (2023, p. 142) diz 'Baia do Tarrafal, do Monte do Trigo na ilha de Santo Antão' (citação lida no plano a 2026-11-16; a 2026-11-24 o site defesa.gov.pt bloqueou o acesso automático). Hezlet e uboat.net só dizem 'Tarrafal Bay, Cape Verde'. Não é São Nicolau nem Santiago."
+    },
+    {
+      "claim": "Os dois submarinos ficaram a cerca de 200 metros da praia.",
+      "sources": [
+        "admiralty-u111",
+        "durao-2020"
+      ],
+      "notes": "Admiralty: 'about 200 metres from the shore'. Durão: 'a cerca de 200 metros da praia'.",
+      "detail": true
+    },
+    {
+      "claim": "O U-111 passou quatro torpedos ao U-68.",
+      "sources": [
+        "admiralty-u111",
+        "uboat-net",
+        "durao-2020"
+      ],
+      "notes": "Admiralty: 'transferred the four torpedoes in her upper deck containers to \"U 68\"'. uboat.net: four torpedoes from U-111 to U-68. Durão: 'transbordo de quatro torpedos'.",
+      "detail": true
+    },
+    {
+      "claim": "Os britânicos souberam do encontro porque tinham decifrado as mensagens de rádio alemãs.",
+      "sources": [
+        "hezlet",
+        "naval-history",
+        "uboat-net"
+      ],
+      "notes": "Hezlet: 'signal intelligence indicated that U-boats were about to refuel'. naval-history.net: 'success in decyphering enemy wireless signals in GCHQ'. uboat.net: 'Allied code-breakers had learned of the rendezvous'. Durão também: 'através do seu serviço de cifra'.",
+      "detail": true
+    },
+    {
+      "claim": "Na noite de 27 para 28 de setembro, o HMS Clyde disparou seis torpedos contra o U-68 e falhou.",
+      "sources": [
+        "admiralty-u111",
+        "hezlet",
+        "naval-history"
+      ],
+      "notes": "Admiralty: às 00h37½ 'fired a bow salvo of six torpedoes'. Hezlet: 'six torpedoes' disparados atrás do U-68, que mergulhou e escapou. naval-history.net (28 de setembro): 'torpedo attack which regrettably failed when weapons exploded prematurely'. Versões: Durão fala de 'vários torpedos' e diz que dois falharam o alvo; uboat.net diz que o Clyde abalroou o U-111, Hezlet diz que tentou e passou por cima dele. O guião fica pelo que é comum (seis torpedos, nenhum acertou); o texto do Facebook diz que as versões não coincidem em tudo."
+    },
+    {
+      "claim": "Um terceiro submarino alemão, o U-67, bateu na popa do Clyde, nessa mesma noite, e teve de voltar à base.",
+      "sources": [
+        "admiralty-u111",
+        "hezlet",
+        "durao-2020"
+      ],
+      "notes": "Admiralty: cerca das 03h30, '\"U 67\" struck \"Clyde\" right aft'; 'U 67 was obliged to return to her base'. Hezlet: 'U67 hit Clyde right aft'; 'U67 was damaged and had to return to base'. Durão: colisão violenta, o U-67 navegou até uma base alemã na França ocupada. uboat.net também confirma a colisão."
+    },
+    {
+      "claim": "O U-111 foi afundado pelo arrastão britânico Lady Shirley a 4 de outubro de 1941, e os sobreviventes foram interrogados pelos britânicos.",
+      "sources": [
+        "admiralty-u111",
+        "durao-2020"
+      ],
+      "notes": "Serve para a legenda da imagem 'sobreviventes-u111' (IWM A 5796: tripulantes de um U-boat a bordo do Lady Shirley; o IWM data-a de setembro de 1941). Admiralty: 'SUNK AT 1023 ON 4th OCTOBER, 1941', 'the sinking of \"U 111\" by H.M.S. \"Lady Shirley\"'. Durão (p. 37) diz que o U-111 foi 'posteriormente afundado' sem nomear o navio: a identificação da foto com o U-111 vem do Lady Shirley só ter afundado este U-boat, o que fica para o Elton confirmar."
+    },
+    {
+      "claim": "Portugal, que governava Cabo Verde, era oficialmente neutro na Segunda Guerra Mundial.",
+      "sources": [
+        "durao-2020",
+        "rtp-ensina",
+        "salgado-2023"
+      ],
+      "notes": "Só na frase de enquadramento. Durão (2020, p. 11): 'A situação, oficialmente conhecida, em que se encontrava o nosso país perante o conflito era de neutralidade, condicionada pelas obrigações da nossa aliança com a Inglaterra'. RTP Ensina: o governo de Salazar 'conduziu uma política de neutralidade colaborante' (primeiro com o Eixo, depois com os Aliados); por isso 'oficialmente neutro'."
+    }
+  ],
+  "sources": [
+    {
+      "id": "admiralty-u111",
+      "author": "Naval Intelligence Division, Admiralty",
+      "title": "'U 111' – Interrogation of Survivors (C.B. 4051 (32)), novembro de 1941",
+      "publisher": "Admiralty (transcrição em uboatarchive.net)",
+      "year": 1941,
+      "type": "institucional",
+      "url": "https://www.uboatarchive.net/Int/U-111INT.htm",
+      "accessed": "2026-11-24",
+      "cite": "Almirantado britânico (1941)"
+    },
+    {
+      "id": "hezlet",
+      "author": "Vice-almirante Sir Arthur Hezlet",
+      "title": "British and Allied Submarine Operations in World War II, cap. X",
+      "publisher": "The Royal Navy Submarine Museum",
+      "year": 2006,
+      "type": "institucional",
+      "url": "https://www.rnsubmusfriends.org.uk/hezlet/volume1/chapter10.htm",
+      "accessed": "2026-11-24",
+      "cite": "Hezlet (2006)"
+    },
+    {
+      "id": "durao-2020",
+      "author": "Hugo Durão",
+      "title": "A defesa de Cabo Verde durante a Segunda Guerra Mundial. Defesas costeiras do Porto Grande da cidade do Mindelo, pp. 11, 36–37",
+      "publisher": "Escola Naval (Alfeite), repositório Comum/RCAAP",
+      "year": 2020,
+      "type": "académica",
+      "url": "https://comum.rcaap.pt/server/api/core/bitstreams/177ce762-f38d-4b67-a0fc-1fdcf3dcc507/content",
+      "accessed": "2026-11-24",
+      "cite": "Durão (2020)"
+    },
+    {
+      "id": "salgado-2023",
+      "author": "Augusto Salgado",
+      "title": "A Marinha Portuguesa e a 2.ª Guerra Mundial, Revista Portuguesa de História Militar, ano III, n.º 4, p. 142",
+      "publisher": "Comissão Portuguesa de História Militar (Ministério da Defesa Nacional)",
+      "year": 2023,
+      "type": "institucional",
+      "url": "https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ano3/n42023/Documents/127-146.pdf",
+      "accessed": "2026-11-16",
+      "cite": "Salgado (2023)"
+    },
+    {
+      "id": "naval-history",
+      "author": "naval-history.net",
+      "title": "HMS Clyde (N12) - River-class Submarine",
+      "publisher": "naval-history.net",
+      "year": 2026,
+      "type": "geral",
+      "url": "https://www.naval-history.net/xGM-Chrono-12SS-04Thames-Clyde.htm",
+      "accessed": "2026-11-24",
+      "cite": "naval-history.net"
+    },
+    {
+      "id": "uboat-net",
+      "author": "uboat.net",
+      "title": "Patrol of German U-boat U-68 from 11 Sep 1941 to 25 Dec 1941",
+      "publisher": "uboat.net",
+      "year": 2026,
+      "type": "geral",
+      "url": "https://uboat.net/boats/patrols/patrol_480.html",
+      "accessed": "2026-11-24",
+      "cite": "uboat.net"
+    },
+    {
+      "id": "rtp-ensina",
+      "author": "RTP Ensina",
+      "title": "Portugal e a guerra (Cadernos da II Guerra Mundial)",
+      "publisher": "RTP – Rádio e Televisão de Portugal",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://ensina.rtp.pt/dossie/cadernos-da-ii-guerra-mundial/portugal-e-a-guerra/",
+      "accessed": "2026-11-24",
+      "cite": "RTP Ensina"
+    }
+  ],
+  "images": [
+    {
+      "id": "monte-trigo-2022",
+      "commons": "File:Santo Antão 294A9781 Monte Trigo.jpg",
+      "kind": "modern",
+      "depicts": "Costa oeste de Santo Antão, Monte Trigo vista do mar (foto atual)",
+      "place": "Monte Trigo, Santo Antão",
+      "date": "2022",
+      "focus": {
+        "x": 45,
+        "y": 50
+      },
+      "credit": {
+        "file": "monte-trigo-2022.jpg",
+        "author": "Christian Pirkl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santo_Ant%C3%A3o_294A9781_Monte_Trigo.jpg",
+        "originalDate": "2022-05-30 18:35:53",
+        "fetchedAt": "2026-11-24",
+        "width": 5001,
+        "height": 3334
+      }
+    },
+    {
+      "id": "panorama-2023",
+      "commons": "File:Panorama Tarrafal de Monte Trigo Santo Antão, Cabo Verde.jpg",
+      "kind": "modern",
+      "depicts": "Tarrafal de Monte Trigo com a montanha e o mar (foto atual)",
+      "place": "Tarrafal de Monte Trigo, Santo Antão",
+      "date": "2023",
+      "focus": {
+        "x": 32,
+        "y": 50
+      },
+      "credit": {
+        "file": "panorama-2023.jpg",
+        "author": "Herbert wie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_Tarrafal_de_Monte_Trigo_Santo_Ant%C3%A3o,_Cabo_Verde.jpg",
+        "originalDate": "2023-03-07 16:35:56",
+        "fetchedAt": "2026-11-24",
+        "width": 2048,
+        "height": 1536
+      }
+    },
+    {
+      "id": "sobreviventes-u111",
+      "commons": "File:Action of Hm Trawler Lady Shirley With German U-boat. September 1941, on Board Hmt Lady Shirley, during and After the Action. a Large German U-boat Surrendered As a Result of the Action of Hmt Lady Shirley. the A5796.jpg",
+      "kind": "period",
+      "depicts": "Tripulantes do U-boat afundado pelo arrastão britânico Lady Shirley (o U-111, um dos submarinos da baía), a bordo do arrastão, 1941 (IWM A 5796)",
+      "place": "Atlântico, a bordo do HMT Lady Shirley",
+      "date": "1941",
+      "focus": {
+        "x": 38,
+        "y": 75
+      },
+      "creditAs": "Royal Navy (IWM A 5796)",
+      "credit": {
+        "file": "sobreviventes-u111.jpg",
+        "author": "Unknown author Unknown author",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Action_of_Hm_Trawler_Lady_Shirley_With_German_U-boat._September_1941,_on_Board_Hmt_Lady_Shirley,_during_and_After_the_Action._a_Large_German_U-boat_Surrendered_As_a_Result_of_the_Action_of_Hmt_Lady_Shirley._the_A5796.jpg",
+        "originalDate": "between 1939 and 1945",
+        "fetchedAt": "2026-11-24",
+        "width": 800,
+        "height": 524
+      }
+    },
+    {
+      "id": "clyde-1942",
+      "commons": "File:HMS Clyde IWM-1-.jpg",
+      "kind": "period",
+      "depicts": "O submarino britânico HMS Clyde no mar",
+      "place": "Mar",
+      "date": "1942",
+      "focus": {
+        "x": 52,
+        "y": 50
+      },
+      "creditAs": "S. J. Beadell, Royal Navy",
+      "credit": {
+        "file": "clyde-1942.jpg",
+        "author": "Beadell, S J (Lt) - Royal Navy official photographer",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Clyde_IWM-1-.jpg",
+        "originalDate": "1942-01-30",
+        "fetchedAt": "2026-11-24",
+        "width": 640,
+        "height": 400
+      }
+    },
+    {
+      "id": "vista-mar-2019",
+      "commons": "File:View from Tarrafal de Monte Trigo towards the sea.jpg",
+      "kind": "modern",
+      "depicts": "O mar visto do Tarrafal de Monte Trigo, Santo Antão (foto atual; a baía é a mesma)",
+      "place": "Tarrafal de Monte Trigo, Santo Antão",
+      "date": "2019",
+      "focus": {
+        "x": 62,
+        "y": 45
+      },
+      "credit": {
+        "file": "vista-mar-2019.jpg",
+        "author": "Mar Tranquilidade",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Tarrafal_de_Monte_Trigo_towards_the_sea.jpg",
+        "originalDate": "2019-12-09",
+        "fetchedAt": "2026-11-24",
+        "width": 3072,
+        "height": 2304
+      }
+    },
+    {
+      "id": "baia-2005",
+      "commons": "File:Beach at Tarrafal de Monte Trigo.jpg",
+      "kind": "modern",
+      "depicts": "Baía e praia do Tarrafal de Monte Trigo, Santo Antão (foto atual; a baía é a mesma)",
+      "place": "Tarrafal de Monte Trigo, Santo Antão",
+      "date": "2005",
+      "focus": {
+        "x": 56,
+        "y": 50
+      },
+      "credit": {
+        "file": "baia-2005.jpg",
+        "author": "Mar Tranquilidade",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beach_at_Tarrafal_de_Monte_Trigo.jpg",
+        "originalDate": "2005-02-16 17:33:21",
+        "fetchedAt": "2026-11-24",
+        "width": 1600,
+        "height": 1200
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "950536598025287",
+      "kind": "reel",
+      "views": 0,
+      "avgWatchTimeSec": 0,
+      "followersGained": 0,
+      "likes": 0
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "950536598025287",
+      "kind": "reel",
+      "views": 28583,
+      "avgWatchTimeSec": 19.4,
+      "retention3s": 98,
+      "retention10s": 62.6,
+      "followersGained": 53,
+      "likes": 355,
+      "comments": 16,
+      "shares": 85
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136785244811174",
+      "kind": "reel",
+      "views": 473,
+      "reach": 298,
+      "avgWatchTimeSec": 21.3,
+      "retention3s": 62,
+      "likes": 15,
+      "comments": 0,
+      "saves": 6,
+      "shares": 5,
+      "skipRate": 38
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "950536598025287",
+      "kind": "reel",
+      "views": 64445,
+      "avgWatchTimeSec": 18.1,
+      "retention3s": 97.9,
+      "retention10s": 61.1,
+      "followersGained": 125,
+      "likes": 808,
+      "comments": 55,
+      "shares": 135
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18136785244811174",
+      "kind": "reel",
+      "views": 784,
+      "reach": 485,
+      "avgWatchTimeSec": 21.5,
+      "retention3s": 63,
+      "likes": 29,
+      "comments": 0,
+      "saves": 10,
+      "shares": 11,
+      "skipRate": 37
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "xX_LWMoXZko",
+      "permalink": "https://www.youtube.com/shorts/xX_LWMoXZko",
+      "publishedAt": "2026-12-09T17:16:51.149Z"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "950536598025287",
+      "permalink": "https://www.facebook.com/reel/950536598025287/",
+      "publishedAt": "2026-12-09T17:12:29+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "18136785244811174",
+      "permalink": "https://www.instagram.com/reel/DgvFvfEjS_L/",
+      "publishedAt": "2026-12-09T17:14:19+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Na 27 d'setembro d'1941, na plena Segunda Guerra Mundial, povo d'Tarrafal d'Monte Trigo, na Santo Antão, odjá dôs submarinu alemão a uns 200 metru d'praia: U-111 y U-68. Es ta bá la pa U-111 passá kuatru torpedu pa U-68. Ma ingles ia dixifrá mensajen d'rádio alemã y mandá submarinu HMS Clyde. Na noti d'27 pa 28, Clyde dispará ses torpedu kontra U-68 y falhá tudu. Más tard, na kel mésmu noti, un terseru submarinu alemão, U-67, batê na popa d'Clyde; U-67 fká stragód y el tevê ki voltá pa base. Na terra, poku djenti dá kónta d'kombate.",
+    "pt": "Sabias que, em plena Segunda Guerra Mundial, submarinos alemães se encontraram numa baía de Santo Antão? A 27 de setembro de 1941, os habitantes do Tarrafal de Monte Trigo viram dois submarinos, o U-111 e o U-68, a cerca de 200 metros da praia. Tinham ido ali para o U-111 passar quatro torpedos ao U-68. Mas os britânicos tinham decifrado as mensagens de rádio alemãs e mandaram o submarino HMS Clyde. Pouco depois da meia-noite de 27 para 28 de setembro, o Clyde disparou seis torpedos contra o U-68 e falhou todos. Mais tarde, nessa mesma noite, um terceiro submarino alemão, o U-67, bateu na popa do Clyde; o U-67 ficou danificado e teve de voltar à base. As versões não coincidem em tudo: os relatórios britânicos falam de seis torpedos, a dissertação de Hugo Durão (Escola Naval, 2020), que segue um artigo da Revista de Marinha, fala de vários torpedos e diz que, em terra, poucos deram pelo combate. Uma semana depois, a 4 de outubro, o U-111 foi afundado por um arrastão britânico, o Lady Shirley; a fotografia de época mostra tripulantes desse U-boat a bordo do arrastão.",
+    "invite": {
+      "kea": "Si bô família ten stória d'navio o d'submarinu d'kel tempu, si bô é d'Monte Trigo, si bô lembrá o bô ten fotografia, partilhá ku nos na komentáriu.",
+      "pt": "Se a tua família tem histórias de navios ou submarinos desse tempo, se és do Monte Trigo, se te lembras ou guardas fotografias, partilha connosco nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Stória d'guerra na mar, sen elójiu a rejime nazi nen a otu. Portugal, ki ta governaba Kabu Verdi, éra ofisialmenti neutru.",
+    "pt": "História de guerra no mar, sem elogio ao regime nazi nem a nenhum outro. Portugal, que governava Cabo Verde, era oficialmente neutro.",
+    "en": "A story of war at sea, with no praise for the Nazi regime or any other. Portugal, which ruled Cape Verde, was officially neutral."
+  },
+  "cover": {
+    "image": "baia-2005"
+  }
+}

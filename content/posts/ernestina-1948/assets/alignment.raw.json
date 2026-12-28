@@ -1,0 +1,558 @@
+{
+  "textHash": "53895bdd54be6cda",
+  "duration": 56.32,
+  "words": [
+    {
+      "text": "Cabo",
+      "start": 0.21,
+      "end": 0.32
+    },
+    {
+      "text": "Verde",
+      "start": 0.4,
+      "end": 0.8
+    },
+    {
+      "text": "OFERECEU",
+      "start": 0.933,
+      "end": 1.52
+    },
+    {
+      "text": "um",
+      "start": 1.547,
+      "end": 1.6
+    },
+    {
+      "text": "navio",
+      "start": 1.66,
+      "end": 2
+    },
+    {
+      "text": "aos",
+      "start": 2.06,
+      "end": 2.24
+    },
+    {
+      "text": "Estados",
+      "start": 2.28,
+      "end": 2.56
+    },
+    {
+      "text": "Unidos,",
+      "start": 2.64,
+      "end": 3.4
+    },
+    {
+      "text": "e",
+      "start": 3.54,
+      "end": 3.68
+    },
+    {
+      "text": "ele",
+      "start": 3.72,
+      "end": 3.84
+    },
+    {
+      "text": "ainda",
+      "start": 3.893,
+      "end": 4.16
+    },
+    {
+      "text": "navega!",
+      "start": 4.24,
+      "end": 4.88
+    },
+    {
+      "text": "Na",
+      "start": 6.213,
+      "end": 6.24
+    },
+    {
+      "text": "América",
+      "start": 6.31,
+      "end": 6.8
+    },
+    {
+      "text": "chamavam",
+      "start": 6.864,
+      "end": 7.6
+    },
+    {
+      "text": "BRAVAS",
+      "start": 7.74,
+      "end": 8.48
+    },
+    {
+      "text": "aos",
+      "start": 8.66,
+      "end": 9.2
+    },
+    {
+      "text": "cabo-verdianos,",
+      "start": 9.248,
+      "end": 10.16
+    },
+    {
+      "text": "e",
+      "start": 10.52,
+      "end": 10.88
+    },
+    {
+      "text": "aos",
+      "start": 10.92,
+      "end": 11.04
+    },
+    {
+      "text": "seus",
+      "start": 11.088,
+      "end": 11.28
+    },
+    {
+      "text": "navios,",
+      "start": 11.34,
+      "end": 11.84
+    },
+    {
+      "text": "Brava",
+      "start": 12.133,
+      "end": 12.96
+    },
+    {
+      "text": "packets.",
+      "start": 13.06,
+      "end": 14.32
+    },
+    {
+      "text": "O",
+      "start": 14.953,
+      "end": 14.96
+    },
+    {
+      "text": "último",
+      "start": 15.04,
+      "end": 15.52
+    },
+    {
+      "text": "foi",
+      "start": 15.62,
+      "end": 15.92
+    },
+    {
+      "text": "a",
+      "start": 16,
+      "end": 16.08
+    },
+    {
+      "text": "ERNESTINA,",
+      "start": 16.24,
+      "end": 17.76
+    },
+    {
+      "text": "uma",
+      "start": 17.82,
+      "end": 18
+    },
+    {
+      "text": "escuna",
+      "start": 18.06,
+      "end": 18.48
+    },
+    {
+      "text": "de",
+      "start": 18.667,
+      "end": 19.04
+    },
+    {
+      "text": "mil",
+      "start": 19.12,
+      "end": 19.36
+    },
+    {
+      "text": "oitocentos",
+      "start": 19.4,
+      "end": 19.92
+    },
+    {
+      "text": "e",
+      "start": 19.96,
+      "end": 20
+    },
+    {
+      "text": "noventa",
+      "start": 20.053,
+      "end": 20.4
+    },
+    {
+      "text": "e",
+      "start": 20.44,
+      "end": 20.48
+    },
+    {
+      "text": "quatro!",
+      "start": 20.507,
+      "end": 20.96
+    },
+    {
+      "text": "O",
+      "start": 22.31,
+      "end": 22.32
+    },
+    {
+      "text": "capitão",
+      "start": 22.373,
+      "end": 22.8
+    },
+    {
+      "text": "Henrique",
+      "start": 22.84,
+      "end": 23.2
+    },
+    {
+      "text": "Mendes",
+      "start": 23.248,
+      "end": 23.6
+    },
+    {
+      "text": "comprou-a",
+      "start": 23.728,
+      "end": 24.64
+    },
+    {
+      "text": "e",
+      "start": 24.88,
+      "end": 25.12
+    },
+    {
+      "text": "deu-lhe",
+      "start": 25.147,
+      "end": 25.36
+    },
+    {
+      "text": "o",
+      "start": 25.4,
+      "end": 25.44
+    },
+    {
+      "text": "nome",
+      "start": 25.504,
+      "end": 25.76
+    },
+    {
+      "text": "da",
+      "start": 25.787,
+      "end": 25.84
+    },
+    {
+      "text": "filha!",
+      "start": 25.92,
+      "end": 26.4
+    },
+    {
+      "text": "Em",
+      "start": 27.587,
+      "end": 27.6
+    },
+    {
+      "text": "quarenta",
+      "start": 27.653,
+      "end": 28.08
+    },
+    {
+      "text": "e",
+      "start": 28.12,
+      "end": 28.16
+    },
+    {
+      "text": "nove",
+      "start": 28.213,
+      "end": 28.8
+    },
+    {
+      "text": "partiu",
+      "start": 28.864,
+      "end": 29.2
+    },
+    {
+      "text": "da",
+      "start": 29.253,
+      "end": 29.36
+    },
+    {
+      "text": "Brava",
+      "start": 29.413,
+      "end": 29.76
+    },
+    {
+      "text": "com",
+      "start": 29.82,
+      "end": 30
+    },
+    {
+      "text": "só",
+      "start": 30.133,
+      "end": 30.4
+    },
+    {
+      "text": "CINCO",
+      "start": 30.72,
+      "end": 31.36
+    },
+    {
+      "text": "passageiros,",
+      "start": 31.44,
+      "end": 32.8
+    },
+    {
+      "text": "e",
+      "start": 32.88,
+      "end": 32.96
+    },
+    {
+      "text": "até",
+      "start": 33.04,
+      "end": 33.28
+    },
+    {
+      "text": "sessenta",
+      "start": 33.328,
+      "end": 33.76
+    },
+    {
+      "text": "e",
+      "start": 33.84,
+      "end": 33.92
+    },
+    {
+      "text": "cinco",
+      "start": 33.987,
+      "end": 34.32
+    },
+    {
+      "text": "levou",
+      "start": 34.5,
+      "end": 35.12
+    },
+    {
+      "text": "emigrantes",
+      "start": 35.2,
+      "end": 35.92
+    },
+    {
+      "text": "à",
+      "start": 36.04,
+      "end": 36.16
+    },
+    {
+      "text": "América!",
+      "start": 36.24,
+      "end": 36.88
+    },
+    {
+      "text": "Depois",
+      "start": 38.684,
+      "end": 38.8
+    },
+    {
+      "text": "da",
+      "start": 38.827,
+      "end": 38.88
+    },
+    {
+      "text": "independência,",
+      "start": 38.933,
+      "end": 40.16
+    },
+    {
+      "text": "Cabo",
+      "start": 40.2,
+      "end": 40.4
+    },
+    {
+      "text": "Verde",
+      "start": 40.467,
+      "end": 40.8
+    },
+    {
+      "text": "ofereceu-a",
+      "start": 40.907,
+      "end": 41.76
+    },
+    {
+      "text": "aos",
+      "start": 41.82,
+      "end": 42
+    },
+    {
+      "text": "Estados",
+      "start": 42.05,
+      "end": 42.4
+    },
+    {
+      "text": "Unidos",
+      "start": 42.457,
+      "end": 42.8
+    },
+    {
+      "text": "em",
+      "start": 42.88,
+      "end": 43.04
+    },
+    {
+      "text": "oitenta",
+      "start": 43.08,
+      "end": 43.44
+    },
+    {
+      "text": "e",
+      "start": 43.48,
+      "end": 43.52
+    },
+    {
+      "text": "dois.",
+      "start": 43.584,
+      "end": 44.08
+    },
+    {
+      "text": "Ainda",
+      "start": 45.35,
+      "end": 45.6
+    },
+    {
+      "text": "hoje",
+      "start": 45.648,
+      "end": 45.84
+    },
+    {
+      "text": "navega,",
+      "start": 45.936,
+      "end": 46.56
+    },
+    {
+      "text": "e",
+      "start": 46.92,
+      "end": 47.28
+    },
+    {
+      "text": "esteve",
+      "start": 47.344,
+      "end": 47.68
+    },
+    {
+      "text": "na",
+      "start": 47.733,
+      "end": 47.84
+    },
+    {
+      "text": "nota",
+      "start": 47.92,
+      "end": 48.24
+    },
+    {
+      "text": "de",
+      "start": 48.453,
+      "end": 48.88
+    },
+    {
+      "text": "DUZENTOS",
+      "start": 48.987,
+      "end": 49.52
+    },
+    {
+      "text": "escudos!",
+      "start": 49.6,
+      "end": 50.24
+    },
+    {
+      "text": "Comenta",
+      "start": 51.89,
+      "end": 52.32
+    },
+    {
+      "text": "se",
+      "start": 52.533,
+      "end": 52.96
+    },
+    {
+      "text": "a",
+      "start": 53,
+      "end": 53.04
+    },
+    {
+      "text": "tua",
+      "start": 53.08,
+      "end": 53.2
+    },
+    {
+      "text": "família",
+      "start": 53.26,
+      "end": 53.76
+    },
+    {
+      "text": "viajou",
+      "start": 53.82,
+      "end": 54.32
+    },
+    {
+      "text": "num",
+      "start": 54.46,
+      "end": 54.88
+    },
+    {
+      "text": "paquete",
+      "start": 54.96,
+      "end": 55.44
+    },
+    {
+      "text": "da",
+      "start": 55.547,
+      "end": 55.76
+    },
+    {
+      "text": "Brava!",
+      "start": 55.813,
+      "end": 56.32
+    }
+  ],
+  "segments": [
+    {
+      "id": "hook",
+      "start": 0.21,
+      "end": 4.88
+    },
+    {
+      "id": "s1",
+      "start": 6.213,
+      "end": 14.32
+    },
+    {
+      "id": "s2",
+      "start": 14.953,
+      "end": 20.96
+    },
+    {
+      "id": "s3",
+      "start": 22.31,
+      "end": 26.4
+    },
+    {
+      "id": "s4",
+      "start": 27.587,
+      "end": 36.88
+    },
+    {
+      "id": "s5",
+      "start": 38.684,
+      "end": 44.08
+    },
+    {
+      "id": "s6",
+      "start": 45.35,
+      "end": 50.24
+    },
+    {
+      "id": "cta",
+      "start": 51.89,
+      "end": 56.32
+    }
+  ]
+}

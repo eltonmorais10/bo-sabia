@@ -1,0 +1,908 @@
+{
+  "textHash": "2d538370718a5f2f",
+  "duration": 85.692,
+  "words": [
+    {
+      "text": "O",
+      "start": 0.07,
+      "end": 0.08
+    },
+    {
+      "text": "primeiro",
+      "start": 0.124,
+      "end": 0.48
+    },
+    {
+      "text": "voo",
+      "start": 0.56,
+      "end": 0.88
+    },
+    {
+      "text": "a",
+      "start": 1,
+      "end": 1.12
+    },
+    {
+      "text": "atravessar",
+      "start": 1.187,
+      "end": 1.76
+    },
+    {
+      "text": "o",
+      "start": 1.8,
+      "end": 1.84
+    },
+    {
+      "text": "Atlântico",
+      "start": 1.9,
+      "end": 2.4
+    },
+    {
+      "text": "Sul",
+      "start": 2.5,
+      "end": 2.8
+    },
+    {
+      "text": "parou",
+      "start": 3,
+      "end": 3.68
+    },
+    {
+      "text": "em",
+      "start": 3.733,
+      "end": 3.84
+    },
+    {
+      "text": "Mindelo.",
+      "start": 3.904,
+      "end": 4.56
+    },
+    {
+      "text": "Em",
+      "start": 6.07,
+      "end": 6.083
+    },
+    {
+      "text": "mil",
+      "start": 6.123,
+      "end": 6.243
+    },
+    {
+      "text": "novecentos",
+      "start": 6.296,
+      "end": 6.723
+    },
+    {
+      "text": "e",
+      "start": 6.803,
+      "end": 6.883
+    },
+    {
+      "text": "vinte",
+      "start": 6.923,
+      "end": 7.043
+    },
+    {
+      "text": "e",
+      "start": 7.123,
+      "end": 7.203
+    },
+    {
+      "text": "dois,",
+      "start": 7.267,
+      "end": 7.603
+    },
+    {
+      "text": "Sacadura",
+      "start": 7.823,
+      "end": 8.723
+    },
+    {
+      "text": "Cabral",
+      "start": 8.783,
+      "end": 9.203
+    },
+    {
+      "text": "e",
+      "start": 9.243,
+      "end": 9.283
+    },
+    {
+      "text": "Gago",
+      "start": 9.363,
+      "end": 9.683
+    },
+    {
+      "text": "Coutinho",
+      "start": 9.747,
+      "end": 10.323
+    },
+    {
+      "text": "partiram",
+      "start": 10.437,
+      "end": 11.203
+    },
+    {
+      "text": "de",
+      "start": 11.23,
+      "end": 11.283
+    },
+    {
+      "text": "Lisboa",
+      "start": 11.343,
+      "end": 11.763
+    },
+    {
+      "text": "num",
+      "start": 11.803,
+      "end": 11.923
+    },
+    {
+      "text": "pequeno",
+      "start": 11.971,
+      "end": 12.323
+    },
+    {
+      "text": "hidroavião,",
+      "start": 12.403,
+      "end": 13.443
+    },
+    {
+      "text": "o",
+      "start": 13.483,
+      "end": 13.523
+    },
+    {
+      "text": "Lusitânia,",
+      "start": 13.603,
+      "end": 14.883
+    },
+    {
+      "text": "rumo",
+      "start": 14.983,
+      "end": 15.363
+    },
+    {
+      "text": "ao",
+      "start": 15.47,
+      "end": 15.683
+    },
+    {
+      "text": "Rio",
+      "start": 15.743,
+      "end": 15.923
+    },
+    {
+      "text": "de",
+      "start": 15.95,
+      "end": 16.003
+    },
+    {
+      "text": "Janeiro.",
+      "start": 16.063,
+      "end": 16.563
+    },
+    {
+      "text": "A",
+      "start": 18.073,
+      "end": 18.083
+    },
+    {
+      "text": "cinco",
+      "start": 18.123,
+      "end": 18.323
+    },
+    {
+      "text": "de",
+      "start": 18.376,
+      "end": 18.483
+    },
+    {
+      "text": "abril,",
+      "start": 18.55,
+      "end": 18.963
+    },
+    {
+      "text": "amarou",
+      "start": 19.176,
+      "end": 19.843
+    },
+    {
+      "text": "na",
+      "start": 19.87,
+      "end": 19.923
+    },
+    {
+      "text": "baía",
+      "start": 19.976,
+      "end": 20.243
+    },
+    {
+      "text": "de",
+      "start": 20.296,
+      "end": 20.403
+    },
+    {
+      "text": "Mindelo,",
+      "start": 20.451,
+      "end": 20.963
+    },
+    {
+      "text": "em",
+      "start": 21.07,
+      "end": 21.283
+    },
+    {
+      "text": "São",
+      "start": 21.343,
+      "end": 21.523
+    },
+    {
+      "text": "Vicente.",
+      "start": 21.583,
+      "end": 22.243
+    },
+    {
+      "text": "E",
+      "start": 23.291,
+      "end": 23.315
+    },
+    {
+      "text": "ficou",
+      "start": 23.327,
+      "end": 23.443
+    },
+    {
+      "text": "ali",
+      "start": 23.503,
+      "end": 23.683
+    },
+    {
+      "text": "quase",
+      "start": 23.736,
+      "end": 24.083
+    },
+    {
+      "text": "duas",
+      "start": 24.131,
+      "end": 24.323
+    },
+    {
+      "text": "semanas,",
+      "start": 24.413,
+      "end": 25.323
+    },
+    {
+      "text": "em",
+      "start": 25.416,
+      "end": 25.603
+    },
+    {
+      "text": "reparações.",
+      "start": 25.683,
+      "end": 26.643
+    },
+    {
+      "text": "A",
+      "start": 27.99,
+      "end": 28.003
+    },
+    {
+      "text": "dezassete",
+      "start": 28.043,
+      "end": 28.403
+    },
+    {
+      "text": "de",
+      "start": 28.456,
+      "end": 28.563
+    },
+    {
+      "text": "abril,",
+      "start": 28.63,
+      "end": 29.043
+    },
+    {
+      "text": "passou",
+      "start": 29.187,
+      "end": 29.843
+    },
+    {
+      "text": "para",
+      "start": 29.875,
+      "end": 30.003
+    },
+    {
+      "text": "a",
+      "start": 30.043,
+      "end": 30.083
+    },
+    {
+      "text": "Praia.",
+      "start": 30.163,
+      "end": 30.723
+    },
+    {
+      "text": "Era",
+      "start": 30.923,
+      "end": 31.523
+    },
+    {
+      "text": "a",
+      "start": 31.563,
+      "end": 31.603
+    },
+    {
+      "text": "última",
+      "start": 31.66,
+      "end": 32.003
+    },
+    {
+      "text": "escala",
+      "start": 32.063,
+      "end": 32.483
+    },
+    {
+      "text": "antes",
+      "start": 32.63,
+      "end": 33.363
+    },
+    {
+      "text": "do",
+      "start": 33.39,
+      "end": 33.443
+    },
+    {
+      "text": "oceano.",
+      "start": 33.523,
+      "end": 34.696
+    },
+    {
+      "text": "No",
+      "start": 35.99,
+      "end": 36.003
+    },
+    {
+      "text": "dia",
+      "start": 36.063,
+      "end": 36.243
+    },
+    {
+      "text": "seguinte,",
+      "start": 36.303,
+      "end": 37.203
+    },
+    {
+      "text": "partiram",
+      "start": 37.249,
+      "end": 37.603
+    },
+    {
+      "text": "para",
+      "start": 37.635,
+      "end": 37.763
+    },
+    {
+      "text": "os",
+      "start": 37.816,
+      "end": 37.923
+    },
+    {
+      "text": "Penedos",
+      "start": 37.963,
+      "end": 38.403
+    },
+    {
+      "text": "de",
+      "start": 38.43,
+      "end": 38.483
+    },
+    {
+      "text": "São",
+      "start": 38.523,
+      "end": 38.643
+    },
+    {
+      "text": "Pedro",
+      "start": 38.696,
+      "end": 38.963
+    },
+    {
+      "text": "e",
+      "start": 39.023,
+      "end": 39.083
+    },
+    {
+      "text": "São",
+      "start": 39.113,
+      "end": 39.203
+    },
+    {
+      "text": "Paulo:",
+      "start": 39.27,
+      "end": 40.163
+    },
+    {
+      "text": "quase",
+      "start": 40.19,
+      "end": 40.563
+    },
+    {
+      "text": "mil",
+      "start": 40.663,
+      "end": 40.963
+    },
+    {
+      "text": "e",
+      "start": 41.083,
+      "end": 41.203
+    },
+    {
+      "text": "setecentos",
+      "start": 41.263,
+      "end": 41.843
+    },
+    {
+      "text": "quilómetros",
+      "start": 41.891,
+      "end": 42.483
+    },
+    {
+      "text": "de",
+      "start": 42.51,
+      "end": 42.563
+    },
+    {
+      "text": "mar,",
+      "start": 42.643,
+      "end": 42.963
+    },
+    {
+      "text": "sem",
+      "start": 43.143,
+      "end": 43.683
+    },
+    {
+      "text": "terra",
+      "start": 43.75,
+      "end": 44.083
+    },
+    {
+      "text": "à",
+      "start": 44.123,
+      "end": 44.163
+    },
+    {
+      "text": "vista.",
+      "start": 44.243,
+      "end": 45.523
+    },
+    {
+      "text": "Gago",
+      "start": 46.474,
+      "end": 46.727
+    },
+    {
+      "text": "Coutinho",
+      "start": 46.791,
+      "end": 47.367
+    },
+    {
+      "text": "navegava",
+      "start": 47.46,
+      "end": 48.167
+    },
+    {
+      "text": "pelos",
+      "start": 48.22,
+      "end": 48.487
+    },
+    {
+      "text": "astros,",
+      "start": 48.587,
+      "end": 49.367
+    },
+    {
+      "text": "com",
+      "start": 49.407,
+      "end": 49.527
+    },
+    {
+      "text": "um",
+      "start": 49.554,
+      "end": 49.607
+    },
+    {
+      "text": "sextante",
+      "start": 49.703,
+      "end": 50.407
+    },
+    {
+      "text": "que",
+      "start": 50.427,
+      "end": 50.487
+    },
+    {
+      "text": "ele",
+      "start": 50.527,
+      "end": 50.647
+    },
+    {
+      "text": "próprio",
+      "start": 50.711,
+      "end": 51.127
+    },
+    {
+      "text": "adaptou.",
+      "start": 51.194,
+      "end": 51.767
+    },
+    {
+      "text": "Chegaram",
+      "start": 53.247,
+      "end": 53.527
+    },
+    {
+      "text": "ao",
+      "start": 53.554,
+      "end": 53.607
+    },
+    {
+      "text": "fim",
+      "start": 53.707,
+      "end": 54.007
+    },
+    {
+      "text": "de",
+      "start": 54.167,
+      "end": 54.487
+    },
+    {
+      "text": "onze",
+      "start": 54.551,
+      "end": 54.807
+    },
+    {
+      "text": "horas,",
+      "start": 54.874,
+      "end": 55.287
+    },
+    {
+      "text": "quase",
+      "start": 55.314,
+      "end": 55.607
+    },
+    {
+      "text": "sem",
+      "start": 55.667,
+      "end": 55.847
+    },
+    {
+      "text": "gasolina.",
+      "start": 55.907,
+      "end": 56.567
+    },
+    {
+      "text": "Mas,",
+      "start": 57.747,
+      "end": 57.927
+    },
+    {
+      "text": "ao",
+      "start": 58.087,
+      "end": 58.407
+    },
+    {
+      "text": "amarar",
+      "start": 58.46,
+      "end": 58.887
+    },
+    {
+      "text": "no",
+      "start": 58.94,
+      "end": 59.047
+    },
+    {
+      "text": "mar",
+      "start": 59.087,
+      "end": 59.207
+    },
+    {
+      "text": "agitado,",
+      "start": 59.287,
+      "end": 60.247
+    },
+    {
+      "text": "uma",
+      "start": 60.307,
+      "end": 60.487
+    },
+    {
+      "text": "onda",
+      "start": 60.567,
+      "end": 60.807
+    },
+    {
+      "text": "partiu",
+      "start": 60.871,
+      "end": 61.207
+    },
+    {
+      "text": "um",
+      "start": 61.234,
+      "end": 61.287
+    },
+    {
+      "text": "flutuador,",
+      "start": 61.34,
+      "end": 62.087
+    },
+    {
+      "text": "e",
+      "start": 62.407,
+      "end": 62.727
+    },
+    {
+      "text": "o",
+      "start": 62.767,
+      "end": 62.807
+    },
+    {
+      "text": "Lusitânia",
+      "start": 62.887,
+      "end": 63.607
+    },
+    {
+      "text": "afundou-se.",
+      "start": 63.874,
+      "end": 65.047
+    },
+    {
+      "text": "Um",
+      "start": 66.709,
+      "end": 66.727
+    },
+    {
+      "text": "segundo",
+      "start": 66.787,
+      "end": 67.207
+    },
+    {
+      "text": "hidroavião",
+      "start": 67.267,
+      "end": 68.007
+    },
+    {
+      "text": "também",
+      "start": 68.064,
+      "end": 68.407
+    },
+    {
+      "text": "caiu",
+      "start": 68.447,
+      "end": 68.727
+    },
+    {
+      "text": "ao",
+      "start": 68.78,
+      "end": 68.887
+    },
+    {
+      "text": "mar,",
+      "start": 68.967,
+      "end": 69.607
+    },
+    {
+      "text": "com",
+      "start": 69.627,
+      "end": 69.687
+    },
+    {
+      "text": "o",
+      "start": 69.727,
+      "end": 69.767
+    },
+    {
+      "text": "motor",
+      "start": 69.834,
+      "end": 70.167
+    },
+    {
+      "text": "avariado.",
+      "start": 70.207,
+      "end": 70.887
+    },
+    {
+      "text": "Só",
+      "start": 72.152,
+      "end": 72.167
+    },
+    {
+      "text": "o",
+      "start": 72.247,
+      "end": 72.327
+    },
+    {
+      "text": "terceiro,",
+      "start": 72.387,
+      "end": 73.207
+    },
+    {
+      "text": "o",
+      "start": 73.247,
+      "end": 73.287
+    },
+    {
+      "text": "Santa",
+      "start": 73.354,
+      "end": 73.687
+    },
+    {
+      "text": "Cruz,",
+      "start": 73.799,
+      "end": 74.647
+    },
+    {
+      "text": "chegou",
+      "start": 74.695,
+      "end": 74.967
+    },
+    {
+      "text": "ao",
+      "start": 75.02,
+      "end": 75.127
+    },
+    {
+      "text": "Rio",
+      "start": 75.187,
+      "end": 75.367
+    },
+    {
+      "text": "de",
+      "start": 75.394,
+      "end": 75.447
+    },
+    {
+      "text": "Janeiro,",
+      "start": 75.507,
+      "end": 76.247
+    },
+    {
+      "text": "a",
+      "start": 76.287,
+      "end": 76.327
+    },
+    {
+      "text": "dezassete",
+      "start": 76.387,
+      "end": 76.887
+    },
+    {
+      "text": "de",
+      "start": 76.94,
+      "end": 77.047
+    },
+    {
+      "text": "junho.",
+      "start": 77.127,
+      "end": 77.527
+    },
+    {
+      "text": "Cabo",
+      "start": 78.881,
+      "end": 79.051
+    },
+    {
+      "text": "Verde",
+      "start": 79.131,
+      "end": 79.531
+    },
+    {
+      "text": "fez",
+      "start": 79.691,
+      "end": 80.091
+    },
+    {
+      "text": "parte",
+      "start": 80.158,
+      "end": 80.491
+    },
+    {
+      "text": "desta",
+      "start": 80.544,
+      "end": 80.811
+    },
+    {
+      "text": "história.",
+      "start": 80.864,
+      "end": 81.371
+    },
+    {
+      "text": "Segue",
+      "start": 82.542,
+      "end": 82.652
+    },
+    {
+      "text": "o",
+      "start": 82.692,
+      "end": 82.732
+    },
+    {
+      "text": "Bô",
+      "start": 82.772,
+      "end": 82.892
+    },
+    {
+      "text": "Sabia,",
+      "start": 82.972,
+      "end": 83.532
+    },
+    {
+      "text": "Cabo",
+      "start": 83.652,
+      "end": 84.092
+    },
+    {
+      "text": "Verde,",
+      "start": 84.159,
+      "end": 84.812
+    },
+    {
+      "text": "para",
+      "start": 84.876,
+      "end": 85.132
+    },
+    {
+      "text": "mais.",
+      "start": 85.212,
+      "end": 85.692
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "start": 0.07,
+      "end": 4.56
+    },
+    {
+      "id": "s2",
+      "start": 6.07,
+      "end": 16.563
+    },
+    {
+      "id": "s3",
+      "start": 18.073,
+      "end": 26.643
+    },
+    {
+      "id": "s4",
+      "start": 27.99,
+      "end": 34.696
+    },
+    {
+      "id": "s5",
+      "start": 35.99,
+      "end": 51.767
+    },
+    {
+      "id": "s6",
+      "start": 53.247,
+      "end": 65.047
+    },
+    {
+      "id": "s7",
+      "start": 66.709,
+      "end": 77.527
+    },
+    {
+      "id": "s8",
+      "start": 78.881,
+      "end": 81.371
+    },
+    {
+      "id": "s9",
+      "start": 82.542,
+      "end": 85.692
+    }
+  ]
+}

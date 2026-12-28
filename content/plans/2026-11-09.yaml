@@ -1,0 +1,630 @@
+start: 2026-11-09
+days: 7
+createdAt: 2026-11-02
+items:
+  - id: p20261109
+    date: 2026-11-09
+    status: published
+    title: "Roma: as cabo-verdianas que chegaram primeiro (anos 1960)"
+    hook: Milhares de cabo-verdianas chegaram a Roma nos anos 60 para trabalhar nas casas dos ricos, e eram quase todas MULHERES!
+    island: Diáspora
+    category: diáspora
+    era: século XX
+    year: 1963
+    format: story
+    production: auto
+    sources:
+      - title: "'Entirely white'? Female immigrants and domestic work in Italy (1960s–1970s) (A. Gissi, Modern Italy 29(2), 2024)"
+        publisher: Cambridge University Press
+        url: https://doi.org/10.1017/mit.2024.5
+        quote: By 1975, no fewer than 6,000 arrivals from the Cape Verde islands were registered 'only in Rome'
+        accessed: 2026-11-02
+      - title: "'Entirely white'? Female immigrants and domestic work in Italy (origem: capuchinhos e pilotos da Alitalia)"
+        publisher: Cambridge University Press
+        url: https://doi.org/10.1017/mit.2024.5
+        quote: is still attributed exclusively to the mediation of the Capuchin mission [...] when pilots from the national airline Alitalia brought two local girls to Italy to work as maids
+        accessed: 2026-11-02
+      - title: "Donne che abitano le distanze: modellare le identità nello spazio domestico (Neusa Tsimba, Lares 3-2023, reimpresso em L'Indiscreto, 3-10-2024)"
+        publisher: L'Indiscreto / Olschki
+        url: https://www.indiscreto.org/donne-che-abitano-le-distanze-modellare-le-identita-nello-spazio-domestico/
+        quote: La prima catena ebbe origine sull'isola di Sal [...] nacque dal contatto con alcuni piloti di Alitalia [...] Questi organizzavano la partenza di gruppi di donne capoverdiane [...] famiglie italiane residenti a Roma, Napoli, Genova, Torino e Milano
+        accessed: 2026-11-02
+      - title: "Immigrants from Cabo Verde in Italy: History and Paths of Socio-educative Integration (Clara Silva, Journal of Cape Verdean Studies 2(1), 2015)"
+        publisher: Bridgewater State University
+        url: https://vc.bridgew.edu/jcvs/vol2/iss1/4
+        quote: In the late eighties, the Cape Verdean community migrated to Italy was still composed of more than 90% of women.
+        accessed: 2026-11-02
+      - title: "Cape Verdean Women on the Move: 'Immigration Shopping' in Italy and Europe (J. Andall, Modern Italy 4(2), 1999)"
+        publisher: Cambridge University Press
+        url: https://www.cambridge.org/core/journals/modern-italy/article/cape-verdean-women-on-the-move-immigration-shopping-in-italy-and-europe/ED6F3764602D5471EA3A6FDA5B9E8C7F
+        quote: estimated that by 1972 there were approximately 3400 Cape Verdean women working in Italy
+        accessed: 2026-11-02
+      - title: "Malas de sonhos e saudade: família e mobilidade entre cabo-verdianos na Itália (C. F. Bongianino, MÉTIS 11(22), 2012)"
+        publisher: Universidade de Caxias do Sul
+        url: https://sou.ucs.br/etc/revistas/index.php/metis/article/view/1519
+        quote: Desde a década de 1960, a Itália oferece aos cabo-verdianos (principalmente às mulheres),
+        accessed: 2026-11-02
+      - title: La storia d'Italia negli occhi delle donne di Capoverde (Igiaba Scego, 15-09-2020)
+        publisher: Domani
+        url: https://www.editorialedomani.it/politica/italia/la-storia-ditalia-negli-occhi-delle-donne-di-capoverde-i45wfb4n
+        quote: Sono arrivate a partire dagli anni Sessanta, facevano le governanti, spesso in condizioni di sfruttamento.
+        accessed: 2026-11-02
+      - title: Una radio ponte tra le onde (Radio mon amour, 6)
+        publisher: RSI Radiotelevisione svizzera (14-08-2020)
+        url: https://www.rsi.ch/info/oltre-la-news/Una-radio-ponte-tra-le-onde--1222702.html
+        quote: migliaia di donne arrivate in Italia tra gli anni '60 e '90 [...] destinate a lavorare come domestiche nelle case dell'alta borghesia romana
+        accessed: 2026-11-02
+    images:
+      checkedAt: 2026-11-02
+      verdict: ok
+      files:
+        - commons: File:Scalinata di Trinità dei Monti, 1970 - Archivio Accademia delle Scienze Torino, Millon 66 28 352.jpg
+          depicts: Escadaria da Praça de Espanha, Roma, em 1970 (época; Henry A. Millon)
+          date: "1970"
+          license: Public domain
+        - commons: File:Piazza Sant'Ignazio, 1970 - Archivio Accademia delle Scienze Torino, Millon 49 18 261.jpg
+          depicts: Praça Sant'Ignazio, Roma, em 1970 (época)
+          date: "1970"
+          license: Public domain
+        - commons: File:Palazzo Farnese interno cortile, ca. 1960 - Archivio Accademia delle Scienze Torino, Millon 48 13 198.jpg
+          depicts: Pátio do Palácio Farnese, Roma, c. 1960 (época; palácio da alta burguesia/aristocracia romana)
+          date: c. 1960
+          license: Public domain (PD-1996)
+        - commons: File:Facciata della chiesa di Santa Caterina dei Senesi in Via Giulia, 1970 - Archivio Accademia delle Scienze Torino, Millon 66 28 376.jpg
+          depicts: Fachada na Via Giulia, Roma, 1970 (época; formato paisagem, precisa de focus)
+          date: "1970"
+          license: Public domain
+    facebook:
+      kea: |
+        Bô sabia? Primêr grand emigrason d'Kabu Verdi pa Itália foi kuaze só d'MDJER! Dzd'anos 60, mil d'kabuverdiana bai pa Roma pa trabadjá na kaza d'família rika, komo empregada doméstika. Es storia tem dôs versãu: un ta dzê ma tud komesá ku frade kapuchinho italiano ki tava na Kabu Verdi, ki ta organizava partida d'grupe d'mdjer; ôte ta dzê ma primêr kadeia komesá na Sal, kuand pilote d'Alitalia levá dôs rapariga pa Itália pa trabadjá na kaza. Na 1972 ta falava-se na 3400 mdjer kabuverdiana na Itália; na 1975 un jornal italiano skrevê ma dja tinha 6 mil só na Roma. Inda na fim d'anos 80, mas d'90% d'komunidade era mdjer. Muitas trabadjá na kondisãu dur, longe d'fidje, ta mandá dinher pa kaza. Es é storia d'kolonialismo y d'pobreza ki obrigá gent a sai, ka é storia pa gabá. Bô tem mãe, tia, avó ki foi pa Itália? Kem ki lembrá d'kes karta, d'kes mala, d'kes fotografia d'Roma? Kontá-nu na komentário!
+      pt: |
+        A primeira grande emigração de Cabo Verde para Itália foi quase só de mulheres!
+        A partir dos anos 1960, milhares de cabo-verdianas partiram para Roma para trabalhar como empregadas domésticas nas casas de famílias ricas. A história tem duas versões: uma atribui o começo aos frades capuchinhos italianos que estavam em Cabo Verde e organizavam a partida de grupos de mulheres; outra conta que a primeira cadeia nasceu no Sal, quando pilotos da Alitalia levaram duas raparigas para trabalhar em casas italianas. As duas cadeias levaram mulheres para Roma, Nápoles, Génova, Turim e Milão.
+        Os números variam: em 1972 estimavam-se cerca de 3400 cabo-verdianas a trabalhar em Itália; em 1975 um jornal italiano registava 6 mil chegadas só em Roma. No fim dos anos 1980 a comunidade ainda era mais de 90% feminina. Muitas trabalharam em condições de exploração, longe dos filhos, a mandar dinheiro para as ilhas.
+        Esta emigração nasceu da pobreza e do abandono colonial das ilhas; contamos esta história para que não se esqueça.
+        Tens uma mãe, uma tia ou uma avó que foi para Itália? Quem se lembra das cartas, das malas, das fotografias de Roma? Quem lá trabalhou, quem tem memórias ou fotografias dessa altura: partilhem nos comentários.
+      keaReviewed: true
+    why: |
+      Abre a semana da diáspora com a história menos conhecida e mais surpreendente: uma emigração quase só feminina. Formato story (30–45 s) porque precisa de contar as duas versões da origem (regra 17: capuchinhos vs pilotos da Alitalia) e dar os números como intervalo (3400 em 1972 / 6000 em 1975), não como um só. Sem métricas da categoria diáspora ainda (o post da Ernestina não tem recolha); segue as regras de equilíbrio. Cuidados: (1) NÃO dizer que foi "a primeira emigração feminina de Cabo Verde": as fontes dizem só que foi "quase exclusivamente feminina" e pioneira da emigração para Itália. (2) São Nicolau como ilha dos capuchinhos só tem 1 fonte aberta (Tsimba): ilha fica "Diáspora" e o guião não a nomeia; o Sal como origem da cadeia da Alitalia tem Tsimba + Gissi (Gissi diz "local girls"). (3) Nomes dos frades (Padre Gesualdo), a "primeira" mulher (Mariscica), a OMCVI/Radio Bleza e a escola portuguesa de Roma (1971) têm 1 fonte cada: ficam fora. (4) Enquadramento obrigatório (regra 18): colonialismo e exploração laboral (Scego: "condizioni di sfruttamento"). Imagens: só arquitetura de Roma de 1960–1970 (Millon, domínio público); não há fotos livres das próprias mulheres. Falta de fonte cabo-verdiana: pedir ao Elton o livro "Cabo-verdianas de Itália" (Silva & Jesus, 2020, Univ. de Florença, acesso aberto, não abriu) para content/sources/.
+    details:
+      - "Ainda no fim dos anos 1980 a comunidade cabo-verdiana em Itália era mais de 90% mulheres. [Silva 2015 (vc.bridgew.edu); Scego 2020 (Domani) e RSI 2020: 'migliaia di donne']"
+      - "Duas cadeias de recrutamento: a missão dos capuchinhos italianos e os pilotos da Alitalia, que levaram duas raparigas do Sal para trabalhar como empregadas. [Gissi 2024 (doi.org/10.1017/mit.2024.5); Tsimba 2024 (indiscreto.org)]"
+      - "Trabalhavam nas casas da alta burguesia romana; em 1975 um jornal registava 6 mil chegadas só em Roma (1 fonte para o número: Gissi, citando La Stampa; Carreira dá 3400 em 1972, via Andall). [RSI 2020; Silva 2015 ('bourgeois families')]"
+    slug: cabo-verdianas-roma-1963
+    theme:
+      name: diaspora
+      to: roma
+    localLanguage: it
+  - id: p20261110
+    date: 2026-11-10
+    status: published
+    title: "Burela: a vila galega onde uma em cada dez pessoas é de Cabo Verde (1978)"
+    hook: Numa vila de pescadores da Galiza, uma em cada dez pessoas tem raízes em Cabo Verde!
+    island: Santiago
+    category: economia
+    era: século XX
+    year: 1978
+    format: carousel
+    production: manual
+    sources:
+      - title: España - Cabo Verde, casi un derbi en Burela (Alfonso Pato, 14-06-2026)
+        publisher: elDiario.es
+        url: https://www.eldiario.es/mundial-2026/espana-cabo-verde-derbi-burela_1_13300895.html
+        quote: El pueblo de Burela [...] apenas llega a los 10.000 habitantes. De ellos, alrededor del 10% de la población es originaria de Cabo Verde.
+        accessed: 2026-11-02
+      - title: España - Cabo Verde, casi un derbi en Burela (chegada em 1978)
+        publisher: elDiario.es
+        url: https://www.eldiario.es/mundial-2026/espana-cabo-verde-derbi-burela_1_13300895.html
+        quote: Mi padre llegó en 1978 para trabajar en la construcción de la fábrica de Alúmina y años después vino mi madre y nací yo [...] su padre procedía de la Isla de Santiago y conocía bien el mar
+        accessed: 2026-11-02
+      - title: '"Empatamos, pero es como si ganásemos el Mundial": Burela celebra el primer España - Cabo Verde de la historia (15-06-2026)'
+        publisher: elDiario.es
+        url: https://www.eldiario.es/mundial-2026/empatamos-si-ganasemos-mundial-burela-celebra-primer-espana-cabo-verde-historia_1_13306893.html
+        quote: casi el 10% de su población de apenas 10.000 habitantes es de origen caboverdiano [...] fue de los primeros caboverdianos en llegar a Burela a finales de los 70 [...] integrante del grupo caboverdiano Batuko Tabanka
+        accessed: 2026-11-02
+      - title: "En el España-Cabo Verde, un pequeño pueblo de Galicia tenía el corazón partido por la mitad: Burela (Carlos Prego, 17-06-2026)"
+        publisher: Xataka / Magnet
+        url: https://www.xataka.com/magnet/espana-se-estrena-mundial-partido-cabo-verde-hay-remoto-pueblo-galicia-que-se-vive-como-derbi
+        quote: Mi padre, oriundo de Porto Mosquito, en la isla de Santiago, vino en 1978 para trabajar en la construcción de Alúmina. [...] Le gustó el mar y acabó vinculado a la pesca.
+        accessed: 2026-11-02
+      - title: Cabo Verde, fábula de sal (27-03-2023)
+        publisher: Público / Luzes
+        url: https://www.publico.es/luzes/cabo-verde-fabula-sal.html
+        quote: grabamos en Burela a las Batuko Tabanka, el grupo de mujeres caboverdianas que la Asociación de Escritores en Lingua Galega (AELG) nombró Maestras de la Memoria, capitaneadas por Antonina Semedo
+        accessed: 2026-11-02
+      - title: "Caboverdianas en Burela (1978/2008): migración, relacións de xénero e intervención social (tese de doutoramento de Luzia Oca González, 2013)"
+        publisher: Universidade de Santiago de Compostela (portal de investigação)
+        url: https://investigacion.usc.gal/investigadores/262665/tesis?lang=en
+        quote: "Caboverdianas en Burela (1978/2008): migración, relacións de xénero e intervención social"
+        accessed: 2026-11-02
+      - title: Sus Majestades los Reyes visitan el Concello de Burela (Lugo) (17-06-2025)
+        publisher: Casa de S.M. el Rey
+        url: https://www.casareal.es/EN/ArchivoMultimedia/Paginas/archivo-multimedia_archivos-videos-detalle.aspx?data=6253
+        quote: un barco de la flota del Gran Sol, que estaba descargando pescado [...] de diversas nacionalidades, como Indonesia, Perú y Cabo Verde
+        accessed: 2026-11-02
+      - title: Luis Planas elogia el papel de las cofradías de pescadores como modelo de economía social (12-12-2024)
+        publisher: La Moncloa / Ministerio de Agricultura, Pesca y Alimentación
+        url: https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/agricultura/paginas/2024/121224-planas-cofradias-economia-social.aspx
+        quote: en Burela hay actualmente censadas personas de 42 nacionalidades [...] Esta cofradía, con más de 300 socios, cuenta con una flota de 82 barcos [...] El puerto de Burela es el segundo mayor de Galicia, después del de Vigo
+        accessed: 2026-11-02
+    images:
+      checkedAt: 2026-11-02
+      verdict: ok
+      files:
+        - commons: File:Barcos.001 - Burela.jpg
+          depicts: Barcos no porto de Burela, Lugo (foto atual; o porto existia em 1978)
+          date: "2024"
+          license: CC BY-SA 4.0 (Fernando Losada Rodríguez)
+        - commons: File:Barcos.004 - Burela.jpg
+          depicts: Barcos no porto de Burela (foto atual)
+          date: "2024"
+          license: CC BY-SA 4.0 (Fernando Losada Rodríguez)
+        - commons: File:Porto de Burela.JPG
+          depicts: Porto de Burela (foto atual)
+          date: "2015"
+          license: CC BY-SA 4.0 (Elisardojm)
+        - commons: File:Porto Mosquito 294A1587 Stgo CV.jpg
+          depicts: Aldeia de Porto Mosquito, Ribeira Grande de Santiago, terra de origem de uma família pioneira (foto atual)
+          date: "2022"
+          license: CC BY-SA 4.0 (Christian Pirkl)
+    facebook:
+      kea: |
+        Bô sabia? Na Galiza, na nort d'Espanha, tem un vila d'peskador ond un en kada dez pessoa tem raiz na Kabu Verdi: Burela! Es vila tem más o menos 10 mil pessoa, y kuaze 10% é kabuverdianu o fidje d'kabuverdianu. Primêrs txegá na fim d'anos 70. Un d'es, pai d'Manuel Mendes, saí d'Porto Mosquito, na Santiago, na 1978, pa trabadjá na konstrusãu d'fábrika d'Alúmina; el gostá d'mar y kabá na peska. Oxe porte d'Burela é segunde maior d'Galiza, ku 82 barku na konfraria y gent d'42 nasionalidade, y na barku d'Gran Sol ta trabadjá kabuverdianu. Y tem Batuko Tabanka, grupe d'mdjer kabuverdiana d'Burela, ku Antonina Semedo à frente, ki Asosiasãu d'Skritor Galego txomá "Mestra d'Memória". Bô tem família na Burela o na Galiza? Kem ki foi d'primêrs, kem ki trabadjá na Alúmina o na mar, kem ki tem fotografia d'kes anos? Kontá-nu na komentário!
+      pt: |
+        Numa vila de pescadores da Galiza, no norte de Espanha, uma em cada dez pessoas tem raízes em Cabo Verde: Burela!
+        A vila tem cerca de 10 mil habitantes e perto de 10% são cabo-verdianos ou filhos de cabo-verdianos. Os primeiros chegaram no fim dos anos 1970. Um deles, o pai de Manuel Mendes, saiu de Porto Mosquito, na ilha de Santiago, em 1978, para trabalhar na construção da fábrica da Alúmina; gostou do mar e acabou na pesca. Hoje o porto de Burela é o segundo maior da Galiza, com 82 barcos na confraria e gente de 42 nacionalidades, e nos barcos do Gran Sol trabalham cabo-verdianos.
+        E há as Batuko Tabanka, o grupo de mulheres cabo-verdianas de Burela, lideradas por Antonina Semedo, a quem a Associação de Escritores em Língua Galega chamou "Mestras da Memória".
+        Tens família em Burela ou na Galiza? Quem foi dos primeiros, quem trabalhou na Alúmina ou no mar, quem tem fotografias desses anos? Partilhem as vossas memórias nos comentários.
+      keaReviewed: true
+    why: |
+      Espanha é o país da semana com a história mais "de vila": uma comunidade concentrada, com nomes e um grupo de batuko reconhecido pela Galiza. Carrossel (4–6 slides) porque há vários factos curtos (10%, 1978, Alúmina → pesca, porto, Batuko Tabanka) e só fotos atuais, que funcionam melhor em slides do que num reel. Ilha Santiago com reserva: só a família Mendes (2 sites, mesmo testemunho) dá Santiago/Porto Mosquito; o post diz "uma família pioneira veio de Santiago", não "a maioria". Cuidados: (1) ninguém fala de navios ou armadores a recrutar: a porta de entrada foi a construção da fábrica da Alúmina (hoje Alcoa, San Cibrao) e depois o mar; (2) o nome da aldeia Porto Mosquito só está na Xataka (1 fonte): no slide dizer "da ilha de Santiago"; (3) a AELG "Mestras da Memória" só na Público/Luzes (1 fonte): pode referir-se o grupo e Antonina (2 fontes) e a distinção fica para a descrição, com cautela; (4) 2600 cabo-verdianos em Espanha (INE 2022) e "Burela é mais uma ilha do arquipélago" (PR Neves) têm 1 fonte: ficam fora. Fontes quase todas de imprensa (aviso esperado); a fonte académica (tese de Luzia Oca, USC) só dá o título; recomendar ao Elton o capítulo "Galiza e Cabo Verde: quatro décadas de encontro en Burela" (Oca, 2019) para content/sources/.
+    details:
+      - Cerca de 10% dos ~10 mil habitantes de Burela são de origem cabo-verdiana. [elDiario 14/6 e 15/6/2026; Xataka 17/6/2026]
+      - Os primeiros chegaram no fim dos anos 1970; o pai de Manuel Mendes veio de Santiago em 1978 para construir a fábrica da Alúmina e acabou na pesca. [elDiario 14/6; Xataka; tese USC (1978/2008)]
+      - "Batuko Tabanka: grupo de mulheres cabo-verdianas de Burela, lideradas por Antonina Semedo. [Público/Luzes 2023; elDiario 15/6/2026]"
+    slug: burela-1978
+    theme:
+      name: diaspora
+      to: burela
+    localLanguage: es
+  - id: p20261111
+    date: 2026-11-11
+    status: published
+    title: "Roterdão: a praça com nome em crioulo e a primeira editora de música cabo-verdiana (1965)"
+    hook: "Uma praça de Roterdão tem nome em CRIOULO: a Pracinha d'Quebrôd, a praça dos marinheiros de bolsos vazios!"
+    island: Diáspora
+    category: música
+    era: século XX
+    year: 1965
+    format: story
+    production: auto
+    chain: cesaria-evora-2004
+    sources:
+      - title: "Kaapverdianen in Rotterdam 1: Het ontstaan van de Kaapverdiaanse gemeenschap (lição do Stadsarchief Rotterdam)"
+        publisher: Stadsarchief Rotterdam (via LessonUp)
+        url: https://www.lessonup.com/nl/lesson/Lrou9KzKrwb5Z85Fr
+        quote: Het komt snel bekend te staan als Pracinha d'Quebrod, Portugees voor Zeeman's Plattezakken Plein. [...] In 2001 wordt een straatnaambordje met de naam Pracinha d'Quebrôd op het plein onthuld.
+        accessed: 2026-11-02
+      - title: "São João transformeert het Heemraadsplein in klein Kaapverdië: 'Het is gewoon feest!' (23-06-2025)"
+        publisher: OPEN Rotterdam
+        url: https://openrotterdam.nl/sao-joao-transformeert-het-heemraadsplein-in-klein-kaapverdie-het-is-gewoon-feest/
+        quote: Vanaf de jaren vijftig kwamen veel Kaapverdiaanse zeelieden via de Rotterdamse havens aan land en verbleven zij vooral in Rotterdam-West. [...] In 2001 kreeg het een Kaapverdiaans straatnaambord. De naam 'Pracinha d'Quebrôd' verwijst naar zeelieden die zonder geld op het plein samenkwamen.
+        accessed: 2026-11-02
+      - title: Hoe muziek een Kaapverdiaanse gemeenschap vormde in Rotterdam (fev. 2023; investigação de Seger Kersbergen)
+        publisher: Universiteit Leiden
+        url: https://www.universiteitleiden.nl/nieuws/2023/02/hoe-muziek-een-kaapverdiaanse-gemeenschap-vormde-in-rotterdam
+        quote: begint met de komst van de eerste zeelieden in de jaren vijftig [...] De huidige Kaapverdiaanse gemeenschap in Rotterdam wordt geschat op 20.000 tot 30.000 mensen.
+        accessed: 2026-11-02
+      - title: Hoe muziek een Kaapverdiaanse gemeenschap vormde in Rotterdam (Morabeza Records)
+        publisher: Universiteit Leiden
+        url: https://www.universiteitleiden.nl/nieuws/2023/02/hoe-muziek-een-kaapverdiaanse-gemeenschap-vormde-in-rotterdam
+        quote: al in 1965 werd in Rotterdam het Kaapverdiaanse platenlabel Morabeza Records opgericht door João Silva [...] Ook richtte hij de band Voz de Cabo Verde, de stem van Kaapverdië, op.
+        accessed: 2026-11-02
+      - title: De Kaapverdiaanse bands die Rotterdam lieten trillen (Marciëlle van der Kraan, 15-06-2023)
+        publisher: Mare (Universiteit Leiden)
+        url: https://www.mareonline.nl/wetenschap/de-kaapverdiaanse-bands-die-rotterdam-lieten-trillen
+        quote: De migratie begon vanaf de jaren vijftig. [...] Kaapverdische zeelieden kwamen vaak naar Rotterdam zonder een cent op zak. [...] Silva richtte Morabeza Records – eerst onder de naam Casa Silva – op
+        accessed: 2026-11-02
+      - title: "Di 24 juni: Van Kaap tot Kaap – kick-off bijzonder Kaapverdiaans project"
+        publisher: Verhalenhuis Belvédère (Roterdão)
+        url: https://verhalenhuisrotterdam.nl/di-24-juni-van-kaap-tot-kaap-kick-off-bijzonder-kaapverdiaans-project/
+        quote: In 2025 bestaat de aanwezigheid van Kaapverdianen in Rotterdam 75 jaar [...] Het aantal Kaapverdianen in Rotterdam bedraagt inmiddels meer dan 30.000
+        accessed: 2026-11-02
+      - title: Rotterdam youngsters & seniors to embark on Dutch tall ship 'De Eendracht' to Cabo Verde to celebrate 75 years of friendship (22-10-2024)
+        publisher: AJOT
+        url: https://ajot.com/news/rotterdam-youngsters-seniors-embark-on-tall-ship-de-eendracht-to-cabo-verde-to-celebrate-75-years-of-friendship
+        quote: Porto Grande was the original departure point of thousands of young sailors to Rotterdam. [...] Morabeza Records was founded in 1965
+        accessed: 2026-11-02
+    images:
+      checkedAt: 2026-11-02
+      verdict: ok
+      files:
+        - commons: File:Straatnaambordje Heemraadsplein (bijgenaamd Pracinha d'Quebrôd) in Rotterdam.jpg
+          depicts: Placa de rua do Heemraadsplein com o nome Pracinha d'Quebrôd (foto atual do próprio marco de 2001; formato paisagem, precisa de focus)
+          date: "2023"
+          license: CC0 (Michzondag)
+        - commons: File:2024 Heemraadsplein, Rotterdam gezien vanaf de zuidwestelijke zijde.jpg
+          depicts: O Heemraadsplein hoje (foto atual; a praça já existia nos anos 1950)
+          date: "2024"
+          license: CC BY-SA 2.0 (Marcel Douwe Dekker)
+        - commons: File:Rotterdam (Nederland) Op Katendrecht de Delistraat, SFA006008571.jpg
+          depicts: Rua Delistraat em Katendrecht, o bairro do cais onde desembarcavam os marinheiros, 1948 (época; vertical)
+          date: "1948"
+          license: Public domain (Wiel van der Randen / Spaarnestad)
+        - commons: File:Rotterdam (Nederland) De Oceanbar op Katendrecht, SFA006008566.jpg
+          depicts: Bar de marinheiros em Katendrecht, Roterdão, 1948 (época; vertical)
+          date: "1948"
+          license: Public domain (Wiel van der Randen / Spaarnestad)
+        - commons: File:Luchtfoto havengebied Rotterdam - Tarwewijk, Maashaven, Katendrecht, RijnhavenNL-RtSA 4121 624-1-01.jpg
+          depicts: Vista aérea do porto de Roterdão com Katendrecht, Rijnhaven e Maashaven, 1957 (época)
+          date: "1957"
+          license: CC0 (Ary Groeneveld / Stadsarchief Rotterdam)
+        - commons: File:Zicht op schepen in het Boerengat met links de Nieuwe Maas en rechts de Admiraliteitskade 1958.jpg
+          depicts: Navios no porto de Roterdão, 1958 (época)
+          date: "1958"
+          license: CC0 (Ary Groeneveld / Stadsarchief Rotterdam)
+    facebook:
+      kea: |
+        Bô sabia? Na Roterdão tem un prasa ku nom en kriol: Pracinha d'Quebrôd, prasa d'marinher ki ta txegava sem un tostãu na bolse! Dzd'anos 50, mil d'marinher kabuverdianu bai pará na porte d'Roterdão, embarkód na navi olandês, y fiká na Roterdão-West. Es ta juntava na Heemraadsplein, y na 2001 Kámara d'Roterdão pô la un plaka d'rua ku nom en kriol. Na 1965, João Silva fundá na Roterdão Morabeza Records, primêr editora d'múzika kabuverdiana (ki primêr txomava Casa Silva), y bánda Voz de Cabo Verde. Oxe ta kontá-se 20 a 30 mil kabuverdianu na Roterdão y arredor, y na 2025 komunidade fazê 75 ano. Tud ano, São João ta transformá Heemraadsplein na un Kabu Verdi pikinin. Bô tem pai, tiu, avô ki embarká pa Olanda? Kem ki lembrá d'Casa Silva, d'kes disku d'Morabeza, d'kes pensãu d'marinher? Kem ki tem fotografia d'kes anos na Roterdão? Kontá-nu na komentário!
+      pt: |
+        Em Roterdão há uma praça com nome em crioulo: a Pracinha d'Quebrôd, a praça dos marinheiros que chegavam sem um tostão no bolso!
+        A partir dos anos 1950, milhares de marinheiros cabo-verdianos, embarcados em navios holandeses, desembarcaram no porto de Roterdão e ficaram a viver em Roterdão-Oeste. Juntavam-se no Heemraadsplein, e em 2001 a praça recebeu uma placa de rua com o nome em crioulo. Em 1965, João Silva fundou em Roterdão a Morabeza Records, a editora de música cabo-verdiana que começou com o nome Casa Silva, e a banda Voz de Cabo Verde.
+        Hoje contam-se entre 20 e 30 mil cabo-verdianos em Roterdão e arredores, e em 2025 a comunidade fez 75 anos. Todos os anos o São João transforma o Heemraadsplein numa pequena Cabo Verde.
+        Tens um pai, um tio ou um avô que embarcou para a Holanda? Quem se lembra da Casa Silva, dos discos da Morabeza, das pensões de marinheiros? Quem tem fotografias desses anos em Roterdão? Partilhem as vossas memórias nos comentários.
+      keaReviewed: true
+    why: |
+      Responde à ideia em espera "A comunidade cabo verdiana em Roterdão" (backlog) e encadeia com o post da Cesária (a música da diáspora como fio: Morabeza Records, Voz de Cabo Verde). Story (30–45 s) com categoria música para não repetir "diáspora" em dias seguidos e porque o corpo gira à volta da editora de 1965. Cuidados: (1) não existe nas fontes abertas um "monumento" à comunidade: o marco é a placa de rua de 2001, e não se sabe quem a descerrou; (2) ilha de origem predominante não confirmada (Porto Grande é o porto de partida, AJOT, 1 fonte): ilha fica "Diáspora"; (3) números divergem (20 mil em toda a Holanda / 20–30 mil / mais de 30 mil em Roterdão): dizer "20 a 30 mil"; (4) Pension Delta, família Van Dijk, Van Nelle/Heineken, navios HAL/KNSM/Nedlloyd e os "navizinhos" do São João têm 1 fonte cada: ficam fora do guião. Imagens: época (Katendrecht 1948, porto 1957–58, Stadsarchief/Spaarnestad, domínio público/CC0) e a placa atual.
+    details:
+      - A placa 'Pracinha d'Quebrôd' no Heemraadsplein foi inaugurada em 2001; o nome quer dizer a pracinha dos marinheiros de bolsos vazios. [Stadsarchief Rotterdam/LessonUp; OPEN Rotterdam 2025]
+      - Em 1965 João Silva fundou em Roterdão a Morabeza Records (primeiro Casa Silva) e a banda Voz de Cabo Verde. [Universiteit Leiden 2023; Mare 2023; AJOT 2024]
+      - Os marinheiros chegaram a partir dos anos 1950, muitas vezes sem um cêntimo; a comunidade fez 75 anos em 2025. [Universiteit Leiden; Mare; Verhalenhuis Belvédère; OPEN Rotterdam]
+    slug: roterdao-pracinha-1965
+    theme:
+      name: diaspora
+      to: roterdao
+    localLanguage: nl
+  - id: p20261112
+    date: 2026-11-12
+    status: published
+    title: "São Tomé: os contratados cabo-verdianos das roças (1903–1975)"
+    hook: Milhares de cabo-verdianos foram contratados para as roças de cacau de São Tomé, e muitos nunca mais voltaram!
+    island: Cabo Verde
+    category: colonialismo
+    era: século XX
+    year: 1947
+    format: carousel
+    production: manual
+    chain: desastre-assistencia-1949
+    sources:
+      - title: Os contratados de São Tomé (Jorge Montezinho, 06-08-2023)
+        publisher: Expresso das Ilhas
+        url: https://expressodasilhas.cv/pais/2023/08/06/os-contratados-de-sao-tome/87080
+        quote: O recrutamento de serviçais de Cabo Verde e de Moçambique começou apenas em 1903 e em 1908, respectivamente. [...] As maiores roças, como Água Izé, Monte Café, Santa Margarida e Rio do Ouro, empregavam entre 2.500 e 4.000 serviçais.
+        accessed: 2026-11-02
+      - title: Os contratados de São Tomé (testemunhos e pensões)
+        publisher: Expresso das Ilhas
+        url: https://expressodasilhas.cv/pais/2023/08/06/os-contratados-de-sao-tome/87080
+        quote: Os antigos contratados e os seus descendentes, maioritariamente cabo-verdianos, em 2012 representavam 8,5 % da população total de 187.000.
+        accessed: 2026-11-02
+      - title: "A migração caboverdiana para São Tomé e Príncipe: condições de vida e percepções (Shirley Freitas, Manuele Bandeira e Ana Lívia Agostinho, Cadernos de Linguística 2(4), 2021)"
+        publisher: Abralin
+        url: https://cadernos.abralin.org/index.php/cadernos/article/download/482/524
+        quote: entre 1900 e 1922, 23.978 caboverdianos contratados foram para STP [...] Somando as cifras dos três períodos, chega-se a um total de 79.392 pessoas [...] segundo o censo de 2012, 1/3 dos habitantes de STP são caboverdianos ou seus descendentes
+        accessed: 2026-11-02
+      - title: Mobilidades e territórios impensáveis. Contranarrativas e afetos de cabo-verdianos nas roças de São Tomé e Príncipe (Carla Indira Semedo, Revista de Antropologia 64(1), 2021)
+        publisher: Universidade de São Paulo
+        url: https://revistas.usp.br/ra/article/view/184478
+        quote: foi sempre considerada no arquipélago como uma deportação ou mais propriamente uma condenação a degredo [...] gente vinha no porão como saco
+        accessed: 2026-11-02
+      - title: '"No porão do navio como saco!": temporalidades e modos de trabalho das roças santomenses (Carla Indira Semedo, Revista de Antropologia 68, 2025)'
+        publisher: Universidade de São Paulo
+        url: https://revistas.usp.br/ra/article/view/216789
+        quote: São Tomé e Principe foi o palco de experiências de dor, de explorações e tentativas de desumanização.
+        accessed: 2026-11-02
+      - title: A Emigração para o Sul (Brito-Semedo, 31-12-2024)
+        publisher: Expresso das Ilhas
+        url: https://expressodasilhas.cv/opiniao/2024/12/31/a-emigracao-para-o-sul/94907
+        quote: Durante as grandes levas de emigração em 1903 e 1904, mais de 4.700 cabo-verdianos foram enviados para a colónia [...] A experiência da emigração para São Tomé foi amplamente rejeitada desde o início pelos cabo-verdianos
+        accessed: 2026-11-02
+      - title: "'S. Tomé -- Os Últimos Contratados', do cabo-verdiano Leão Lopes, exibido hoje no Vaticano (2011)"
+        publisher: RTP / Lusa
+        url: https://www.rtp.pt/noticias/cultura/s-tome-os-ultimos-contratados-do-cabo-verdiano-leao-lopes-exibido-hoje-no-vaticano_n498885
+        quote: nunca conseguiram voltar ao país [...] abandonados à sua sorte [...] Nunca mais soubemos deles.
+        accessed: 2026-11-02
+      - title: "Diáspora: Comunidade cabo-verdiana em São Tomé e Príncipe pede maior inclusão e ligação ao país (Inforpress, 14-05-2026)"
+        publisher: Inforpress (via Balai)
+        url: https://www.balai.cv/noticias/diaspora-comunidade-cabo-verdiana-em-sao-tome-e-principe-pede-maior-inclusao-e-ligacao-ao-pais/
+        quote: Em São Tomé e Príncipe, estima-se que cerca de três mil cabo-verdianos e seus descendentes residam
+        accessed: 2026-11-02
+      - title: "As Roças de São Tomé: Quando a UNESCO também reconhece a memória de Cabo Verde (António Delgado Medina, 04-08-2026)"
+        publisher: A Nação
+        url: https://www.anacao.cv/noticia/2026/08/04/as-rocas-de-sao-tome-quando-a-unesco-tambem-reconhece-a-memoria-de-cabo-verde/
+        quote: milhares de homens e mulheres cabo-verdianos [...] migração forçada e em formas de trabalho coercivo
+        accessed: 2026-11-02
+      - title: São Tomé e Cabo Verde querem discutir com Portugal situação dos antigos contratados (Lusa, 28-08-2007)
+        publisher: Jornal de Notícias
+        url: https://www.jn.pt/arquivo/artigo/caboverde-sao-tome-e-cabo-verde-querem-discutir-com-portugal-situacao-dos-antigos-contratados/710194
+        quote: É entendimento dos dois governos que os idosos que outrora trabalharam das roças têm necessidade de uma protecção na velhice
+        accessed: 2026-11-02
+      - title: "Cabo Verde: emergência de um país devido à fome (Vera Duarte Pina, 07-07-2025)"
+        publisher: Meer
+        url: https://www.meer.com/pt/92006-cabo-verde-emergencia-de-um-pais-devido-a-fome
+        quote: De 1941 a 43 e de 1947 a 48 a então Província Ultramarina de Cabo Verde experimentou 2 das piores fomes [...] Essas fomes também determinaram uma emigração forçada de caboverdianos para irem trabalhar nas roças de cacau em São Tomé
+        accessed: 2026-11-02
+    images:
+      checkedAt: 2026-11-02
+      verdict: ok
+      files:
+        - commons: File:São Tomé - Grupo de servicaes de roça - Contract workers on a roça.jpg
+          depicts: Grupo de serviçais numa roça de São Tomé, c. 1910 (época; só 1281x814, confirmar se chega para 1080x1350)
+          date: c. 1910
+          license: Public domain
+        - commons: File:Roça Monte Café - Condução de Cacau para Fermentação.jpg
+          depicts: Roça Monte Café, transporte do cacau, postal c. 1910 (época; roça com serviçais cabo-verdianos segundo o Expresso das Ilhas; 1572x1010)
+          date: c. 1910
+          license: Public domain
+        - commons: File:Chegada do Cacoa para os Taboleiros - Roça Boa Entrada (Edicao de Casa Parisienne, S. Thomé).jpg
+          depicts: Roça Boa Entrada, chegada do cacau aos tabuleiros, postal c. 1910 (época; 1625x1060)
+          date: c. 1910
+          license: Public domain
+        - commons: File:Roça Amparo - Entrada dos terreiros.jpg
+          depicts: Roça Amparo, entrada dos terreiros, postal c. 1905 (época; 1625x1045)
+          date: c. 1905
+          license: Public domain
+        - commons: File:Roça Agostinho Neto (São Tomé) (8).jpg
+          depicts: Roça Agostinho Neto hoje (foto atual, 5472x3648; página do ficheiro não aberta pelo agente, confirmar antes de descarregar)
+          date: "2019"
+          license: CC BY-SA 4.0 (Ji-Elle)
+    facebook:
+      kea: |
+        Bô sabia? Mil d'kabuverdianu foi kontratód pa roça d'kakau d'São Tomé, y muitos nunka más voltá. Rekrutament d'"serviçal" d'Kabu Verdi komesá na 1903; só entre 1900 y 1922 foi kuaze 24 mil pessoa, y, ta somá tud períodu, un studu ta kontá más d'79 mil. Grands roça, komo Água Izé, Monte Café, Santa Margarida y Rio do Ouro, tinha entre 2500 y 4000 serviçal. Na fomi d'1941–43 y d'1947–48, ir pa São Tomé era muitas vez únika saída, mas na ilhas gent ta vía kel viajen komo un degredo: "gente vinha no porão como saco", ta kontá kem foi. Trabadju era dur y ku forsa; un antropóloga kabuverdiana ta falá d'"dor, exploração e tentativas de desumanização". Muitos fiká la: na 2012 antigos kontratód y se desendent era 8,5% d'populasãu d'São Tomé (otru fonte ta dzê té un terso); na 2026 ta stimá-se uns 3 mil kabuverdianu y desendent. Es é storia d'kolonialismo y d'trabadju forsód, ki nu ta kontá pa nu ka skecê. Bô tem algen na família ki foi pa São Tomé? Kem ki voltá, kem ki nunka más voltá, kem ki tem karta, fotografia o lembrança d'kes roça? Kontá-nu na komentário!
+      pt: |
+        Milhares de cabo-verdianos foram contratados para as roças de cacau de São Tomé, e muitos nunca mais voltaram.
+        O recrutamento de "serviçais" em Cabo Verde começou em 1903; só entre 1900 e 1922 foram quase 24 mil pessoas e, somando todos os períodos, um estudo conta mais de 79 mil. As maiores roças, como Água Izé, Monte Café, Santa Margarida e Rio do Ouro, tinham entre 2500 e 4000 serviçais. Nas fomes de 1941–43 e de 1947–48, ir para São Tomé era muitas vezes a única saída, mas nas ilhas essa viagem era vista como um degredo: "gente vinha no porão como saco", contam os que foram. O trabalho era duro e coercivo; uma antropóloga cabo-verdiana fala de "dor, explorações e tentativas de desumanização".
+        Muitos ficaram lá: em 2012 os antigos contratados e os seus descendentes eram 8,5% da população de São Tomé (outra fonte fala em até um terço); em 2026 estimam-se cerca de 3 mil cabo-verdianos e descendentes. Os dois governos pedem desde 2004 a Portugal uma proteção na velhice para os antigos contratados.
+        Esta é uma história de colonialismo e de trabalho forçado, que contamos para que não se esqueça.
+        Tens alguém na família que foi para São Tomé? Quem voltou, quem nunca mais voltou, quem tem cartas, fotografias ou memórias das roças? Partilhem nos comentários.
+      keaReviewed: true
+    why: |
+      É a diáspora mais dolorosa e mais presente na memória das famílias (o público do Facebook, mais velho, tem avós e tios que foram "pa São Tomé"), e liga-se ao post do Desastre da Assistência (fome de 1947–48). Carrossel porque é um tema para ler devagar, com enquadramento, e porque as imagens de época são postais de 1905–1910 (domínio público), melhores em slides. Máximo cuidado: (1) regra 18 obrigatória: trabalho coercivo, colonialismo, fomes, sem tom neutro para o sistema das roças; (2) números divergentes (regra 17): 79.392 (Carreira 1984 via Abralin) é a única cifra total aberta; os 4.700 de 1903–04 têm 1 fonte; a comunidade de hoje vai de 3 mil (Inforpress 2026) a 8,5% (Expresso 2023) a um terço (Abralin, censo 2012): dizer as versões; (3) salários, prazos de contrato e mortalidade não têm fonte aberta: ficam fora; (4) os testemunhos com nome (Rosa, José do Fogo, Nhazinha, Lourença Sanches) e o navio Ambrizete têm 1 fonte cada: só com atribuição explícita ou fora; (5) "Roça Agostinho Neto = antiga Rio do Ouro" é presentLink com 1 fonte: não usar; a foto atual entra só como "uma roça hoje"; (6) inscrição das roças na UNESCO (26-07-2026) só na A Nação: fica fora. Imagens: os postais têm 1010–1060 px de altura, abaixo do ideal para 1080x1350; o validador pode avisar de ampliação. Alternativa: fotos atuais de Ji-Elle (2019) das roças. Fontes académicas em PDF (Seibert, CES) não abriram; sugerir ao Elton guardar em content/sources/ o capítulo de Carreira (1984) ou Seibert.
+    details:
+      - As maiores roças (Água Izé, Monte Café, Santa Margarida, Rio do Ouro) tinham entre 2500 e 4000 serviçais; o recrutamento em Cabo Verde começou em 1903. [Expresso das Ilhas 2023; Abralin 2021 (chegada em 1903); Brito-Semedo 2024 (levas de 1903–04)]
+      - "'Gente vinha no porão como saco': a viagem era vista nas ilhas como um degredo. [Semedo 2021 e Semedo 2025 (mesma autora, USP); Brito-Semedo 2024 ('amplamente rejeitada desde o início')]"
+      - As fomes de 1941–43 e 1947–48 empurraram a emigração forçada para as roças. [Meer 2025; Expresso das Ilhas 2023/2024]
+    slug: contratados-sao-tome-1903
+    theme:
+      name: diaspora
+      to: sao-tome
+  - id: p20261113
+    date: 2026-11-13
+    status: published
+    title: "Dakar: a diáspora mais próxima, há mais de cem anos (anos 1960)"
+    hook: Há mais de CEM ANOS que cabo-verdianos vivem em Dakar, e hoje são dezenas de milhares, uma das comunidades mais integradas da diáspora!
+    island: Diáspora
+    category: trabalho
+    era: século XX
+    year: 1960
+    format: story
+    production: auto
+    sources:
+      - title: Decreto Presidencial n.º 15/2021, de 21 de julho (B.O. I Série, n.º 72, Suplemento)
+        publisher: Boletim Oficial da República de Cabo Verde (INCV)
+        url: https://boe.incv.cv/Bulletins/Download/3831
+        quote: Laços que, desde o início do século XX, têm sido revitalizados pelo regresso de cabo-verdianos ao local de origem ancestral, particularmente às cidades de Dacar e Thyés, criando uma das mais bem integradas comunidades emigradas.
+        accessed: 2026-11-02
+      - title: Governo financia Casa da Cultura de Cabo Verde no Senegal (18-05-2010)
+        publisher: Governo de Cabo Verde
+        url: https://www.governo.cv/governo-financia-casa-da-cultura-de-cabo-verde-no-senegal/
+        quote: cuja presença naquela cidade data de 1940 [...] Hoje em menor número, perto de 600 [...] em tempos foi das mais importantes e activas no Senegal e em África
+        accessed: 2026-11-02
+      - title: '"O Senegal é um dos países da CEDEAO que melhor compreende a nossa situação de insularidade" (entrevista ao embaixador Hermínio Moniz, 23-06-2024)'
+        publisher: Expresso das Ilhas
+        url: https://expressodasilhas.cv/pais/2024/06/23/o-senegal-e-um-dos-paises-da-cedeao-que-melhor-compreende-a-nossa-situacao-de-insularidade/92064
+        quote: Na década de 80 já se falava em 35 mil cabo-verdianos [...] para 45 mil a 50 mil cabo-verdianos e descendentes [...] Temos um número considerável de médicos
+        accessed: 2026-11-02
+      - title: A Emigração para o Sul (Brito-Semedo, 31-12-2024)
+        publisher: Expresso das Ilhas
+        url: https://expressodasilhas.cv/opiniao/2024/12/31/a-emigracao-para-o-sul/94907
+        quote: Dakar tornou-se um destino importante devido à sua proximidade [...] O fluxo migratório para esta cidade atingiu o auge nos anos 1960
+        accessed: 2026-11-02
+      - title: Emigração cabo-verdiana para Senegal, nos anos 60 do século passado no navio Novas de Alegria (Bruno Spencer, 16-05-2021)
+        publisher: Expresso das Ilhas
+        url: https://expressodasilhas.cv/opiniao/2021/05/16/emigracao-cabo-verdiana-para-senegal-nos-anos-60-do-seculo-passado-no-navio-novas-de-alegria/74786
+        quote: A viagem de Novas de Alegria era Praia-Dakar e vice-versa. [...] A embarcação só podia levar carga e não passageiros. [...] Novas de Alegria levava, às vezes, mais de 30 passageiros. [...] um dos trabalhos que mais se empregava a mão de obra cabo-verdiana no Senegal era pintura.
+        accessed: 2026-11-02
+      - title: "Les Capverdiens au Sénégal : l'histoire d'une grande migration ! (Aïda Ngom, 09-07-2024)"
+        publisher: au-senegal.com
+        url: https://au-senegal.com/les-capverdiens-au-senegal-l-histoire-d-une-grande-migration,17081.html
+        quote: On estime que plus de 42 000 Capverdiens vivent sur le sol sénégalais, essentiellement à Dakar. [...] Entre 1960 et 1973, le pays a connu une grande vague de déplacement spontané en raison d'une grave sécheresse.
+        accessed: 2026-11-02
+      - title: Faleceu o médico Daniel Neves, tido como um dos pilares da comunidade cabo-verdiana no Senegal (12-02-2023)
+        publisher: A Nação
+        url: https://www.anacao.cv/noticia/2023/02/12/faleceu-o-medico-daniel-neves-tido-como-um-dos-pilares-da-comunidade-cabo-verdiana-no-senegal/
+        quote: o médico cirurgião cabo-verdiano, Daniel Neves [...] Faleceu este Sábado, em Dakar, aos 86 anos [...] um dos pilares da comunidade cabo-verdiana no Senegal
+        accessed: 2026-11-02
+    images:
+      checkedAt: 2026-11-02
+      verdict: ok
+      files:
+        - commons: File:Le port de Dakar - btv1b10103360k.jpg
+          depicts: Porto de Dakar com armazéns, 1929 (época; BnF/Gallica)
+          date: "1929"
+          license: Public domain
+        - commons: File:Dakar Palais du Gouvernement Général.jpg
+          depicts: Palácio do Governo-Geral da AOF em Dakar, hoje Palais de la République, postal de Edmond Fortier (época)
+          date: antes de 1924
+          license: Public domain
+        - commons: File:Arachide - 1er Secco sur le port de Dakar. Sénégal, A.O.F - btv1b10122450t (1 of 2).jpg
+          depicts: Armazém de amendoim no porto de Dakar (época, publicado antes de 1931; formato vertical; data exata a confirmar a olho)
+          date: século XX (antes de 1931)
+          license: Public domain
+        - commons: File:Le marché de Dakar (Sénégal) - btv1b10124381t.jpg
+          depicts: Mercado de Dakar, postal (época; só 1598 px de altura, usar com cover ampliado ou trocar)
+          date: século XX (antes de 1931)
+          license: Public domain
+    facebook:
+      kea: |
+        Bô sabia? Diáspora más pert d'Kabu Verdi ta na Dakar, y dja tem más d'sem ano! Dzd'komese d'sékulo XX ki kabuverdianu ta bai pa Dakar y pa Thiès; Boletim Ofisial d'Kabu Verdi ta txomá-l "un d'komunidade emigrada más ben integrada". Grand vaga foi na anos 60, dpos d'independênsia d'Senegal, kuand muita gent bai trabadjá na konstrusãu. Na anos 80 dja ta falava-se na 35 mil kabuverdianu; oxe embaxada ta stimá 45 a 50 mil kabuverdianu y desendent, kuaze tud na Dakar. Tem muita médiku kabuverdianu na Dakar, komo Daniel Neves, sirurjiãu, ki morrê na 2023 ku 86 ano y ki era un d'pilar d'komunidade. Na Thiès, komunidade dja foi d'más ativa d'Áfrika y oxe tem Kaza d'Kultura d'Kabu Verdi. Es emigrason nasê d'seka y d'pobreza d'tempe kolonial; nu ta kontá-l pa nu ka skecê. Bô tem família na Dakar? Kem ki foi na anos 60, kem ki lembrá d'kes navi ki ta fazia Praia–Dakar, kem ki tem fotografia? Kontá-nu na komentário!
+      pt: |
+        A diáspora mais próxima de Cabo Verde está em Dakar, e já tem mais de cem anos!
+        Desde o início do século XX que cabo-verdianos partem para Dakar e para Thiès; o Boletim Oficial de Cabo Verde chama-lhe "uma das mais bem integradas comunidades emigradas". A grande vaga foi nos anos 1960, depois da independência do Senegal, quando muita gente foi trabalhar na construção. Nos anos 1980 já se falava em 35 mil cabo-verdianos; hoje a embaixada estima 45 a 50 mil cabo-verdianos e descendentes, quase todos em Dakar (outras fontes dizem 42 mil).
+        Há muitos médicos cabo-verdianos em Dakar, como Daniel Neves, cirurgião, que morreu em 2023 aos 86 anos e era um dos pilares da comunidade. Em Thiès, a comunidade foi das mais ativas de África e tem hoje uma Casa da Cultura de Cabo Verde.
+        Esta emigração nasceu das secas e da pobreza do tempo colonial; contamos esta história para que não se esqueça.
+        Tens família em Dakar? Quem foi nos anos 1960, quem se lembra dos navios que faziam a Praia–Dakar, quem tem fotografias? Partilhem as vossas memórias nos comentários.
+      keaReviewed: true
+    why: |
+      Senegal é a diáspora africana e mais próxima, quase nunca contada, e tem a melhor fonte da semana: o Boletim Oficial (institucional-cv). Story (30–45 s) com categoria trabalho (construção, pintura, médicos) para separar de "diáspora" nos dias vizinhos. Cuidados: (1) ilha de origem predominante não confirmada; (2) o navio Novas de Alegria (bandeira do Panamá, "só carga" mas mais de 30 passageiros, embarque em Santa Cruz a fugir à PIDE) e a pintura como ofício principal têm 1 fonte (Spencer; Brito-Semedo nomeia o navio no mesmo jornal): não entram como factos do guião até haver 2.ª fonte, só a pergunta da nota do Facebook os evoca; (3) o presidente da Câmara de Dakar "de origem cabo-verdiana" tem 1 fonte: fica fora; (4) a "Cité Cap-Verdienne" (1945) é contraditória na própria fonte: não usar; (5) números divergem (35 mil nos anos 80 / 42 mil / 45–50 mil): dizer "dezenas de milhares" no reel e as versões na descrição. Enquadramento (regra 18): seca e pobreza colonial, PIDE. Fonte académica mais forte (Elisa Andrade 1973, IDEP Dakar, repositório UNECA) não abriu: sugerir ao Elton guardá-la em content/sources/. Imagens de época do porto e da cidade (BnF, domínio público); duas com data vaga ("antes de 1931"), a confirmar a olho.
+    details:
+      - Há muitos médicos cabo-verdianos em Dakar; o cirurgião Daniel Neves morreu em 2023, aos 86 anos, 'um dos pilares da comunidade'. [Expresso das Ilhas 2024 (embaixador); A Nação 2023]
+      - O auge da emigração para Dakar foi nos anos 1960; entre 1960 e 1973 houve uma grande vaga por causa da seca. [Brito-Semedo, Expresso das Ilhas 2024; au-senegal.com 2024; embaixador Moniz 2024]
+      - "Em Thiès a presença cabo-verdiana data de 1940 e a comunidade foi 'das mais importantes e activas' de África; em 2010 eram perto de 600 e o Governo financiou uma Casa da Cultura (1 fonte: governo.cv; o B.O. 2021 confirma Thiès como polo). [governo.cv 2010; B.O. 2021]"
+    slug: cabo-verdianos-dakar-1960
+    theme:
+      name: diaspora
+      to: dakar
+    localLanguage: fr
+  - id: p20261114
+    date: 2026-11-14
+    status: published
+    title: "New Bedford: a Ernestina e os 'Bravas' da América, em carrossel"
+    hook: Cabo Verde OFERECEU um navio aos Estados Unidos, e ele ainda navega a partir de New Bedford!
+    island: Brava
+    category: diáspora
+    era: século XX
+    year: 1948
+    format: carousel
+    production: manual
+    repurposeOf: ernestina-1948
+    sources:
+      - title: History | Schooner Ernestina-Morrissey
+        publisher: Schooner Ernestina-Morrissey Association
+        url: https://www.ernestina.org/about/about-ernestina/history/
+        quote: ERNESTINA was the last sailing ship, in regular service, to carry immigrants across the Atlantic to the United States, and the last of a series of Cape Verde packets to carry on this trade in the middle years of the 20th Century.
+        accessed: 2026-10-26
+      - title: "S.Res.373 (119th Congress): 50th anniversary of the independence of the Republic of Cabo Verde"
+        publisher: U.S. Senate (govinfo.gov)
+        url: https://www.govinfo.gov/content/pkg/BILLS-119sres373is/html/BILLS-119sres373is.htm
+        quote: the schooner Ernestina-Morrissey, originally launched in 1894 as the Effie M. Morrissey, was the last sailing vessel to bring immigrants to the United States from the archipelago of Cabo Verde
+        accessed: 2026-10-26
+      - title: "Ernestina-Morrissey: History"
+        publisher: Massachusetts Maritime Academy
+        url: https://www.maritime.edu/fleet/ernestina-morrissey/history
+        quote: In 1982, the Republic of Cape Verde gave the Commonwealth of Massachusetts Ernestina , "as a gift and symbol of cooperation".
+        accessed: 2026-10-26
+      - title: New Bedford Communities of Whaling, 1825–1925 (Special Ethnographic Report)
+        publisher: National Park Service
+        url: https://www.nps.gov/nebe/learn/historyculture/upload/NEBE_Ethnographic_1825-1925_FY22_508.pdf
+        quote: the vessels commonly known as "Brava packets," mostly because they often sailed to and from that island
+        accessed: 2026-10-26
+      - title: Cape Verdean Immigration to Rhode Island (EnCompass)
+        publisher: Rhode Island Historical Society
+        url: https://encompass.rihs.org/immigration-to-rhode-island/primary-sources/cape-verdean-immigration-to-rhode-island/
+        quote: early Cape Verdeans in America were often referred to as "Bravas."
+        accessed: 2026-10-26
+      - title: Cape Verdeans
+        publisher: Boston College, Global Boston
+        url: https://globalboston.bc.edu/?p=673
+        quote: Coming mainly from the islands of Brava and Fogo, the early migrants were disproportionately male, often migrating seasonally on packet ships run by Cape Verdean companies.
+        accessed: 2026-10-26
+    images:
+      checkedAt: 2026-10-26
+      verdict: ok
+      files:
+        - commons: File:Ernestina at sail in the New Bedford Harbor (1b653be7-155d-451f-67f2-2c246a7bc791).jpg
+          depicts: A Ernestina à vela no porto de New Bedford (já descarregada no post ernestina-1948)
+          date: século XX
+          license: Public domain (NPS)
+        - commons: File:Furna Cape Verde 2.jpg
+          depicts: Porto da Furna (Brava), de onde partiam os paquetes (foto atual; já no post)
+          date: "2001"
+          license: Public domain
+    facebook:
+      kea: |
+        Bô sabia? Na Nova Inglaterra, primêrs kabuverdianu ta txomada "Bravas", pamodi maioria ta vinha d'ilha Brava! Es ta bai na "Brava packets", kes paket kabuverdianu ki, entre 1892 y 1965, levá gent, karga y karta entre ilhas y New Bedford y Providence. Últim veler d'es tud foi Ernestina: kapitãu Henrique Mendes kumprá-l y pô-l nom d'se fidja. Na primêr viajen ku passajer, na 1949, el saí d'Brava ku sô sinku passajer y txegá Providence na 8 d'agost. Dpos d'independênsia, Kabu Verdi restaurá Ernestina y oferesê-l a povu d'Stados Unidos: el txegá New Bedford na agost d'1982. Y inda oxe el ta navegá: na 2025 fazê viajen ku studant a partir d'New Bedford! Es semana nu ta kontá diáspora d'Kabu Verdi na 7 país; es é parada na Amérika. Bô tem família na New Bedford, Brockton, Providence? Kem ki viajá na Ernestina o noutro paket, kem ki lembrá, kem ki tem fotografia? Kontá-nu na komentário!
+      pt: |
+        Na Nova Inglaterra, os primeiros cabo-verdianos eram chamados "Bravas", porque a maioria vinha da ilha Brava!
+        Iam nos "Brava packets", os paquetes cabo-verdianos que, entre 1892 e 1965, levaram pessoas, carga e correio entre as ilhas e New Bedford e Providence. O último veleiro em serviço regular foi a Ernestina: o capitão Henrique Mendes comprou-a e deu-lhe o nome da filha. Na primeira viagem com passageiros, em 1949, saiu da Brava com só cinco passageiros e chegou a Providence a 8 de agosto. Depois da independência, Cabo Verde restaurou a Ernestina e ofereceu-a ao povo dos Estados Unidos: chegou a New Bedford em agosto de 1982. E ainda hoje navega: em 2025 fez viagens com estudantes a partir de New Bedford!
+        Esta semana contamos a diáspora de Cabo Verde em sete países; esta é a paragem na América.
+        Tens família em New Bedford, Brockton ou Providence? Quem viajou na Ernestina ou noutro paquete, quem se lembra, quem tem fotografias? Partilhem as vossas memórias nos comentários.
+      keaReviewed: true
+    why: |
+      Dia de reaproveitamento da semana: os EUA são a diáspora mais antiga e conhecida, e a Ernestina (story de 28/10, sem métricas recolhidas ainda) é o melhor post já feito sobre a diáspora. Em carrossel para o Facebook, centrado em New Bedford e nos "Bravas", reaproveita os factos, fontes e imagens já verificados do post ernestina-1948 (content/posts/ernestina-1948/carousel.json a criar; 4–6 slides). Nenhum facto novo: tudo o que entra está no post.json. Fontes acima são as do plano de 2026-10-27 (abertas a 26/10).
+    details:
+      - Os primeiros cabo-verdianos na América eram chamados 'Bravas'. [RIHS; NPS 'Brava packets']
+      - A Ernestina foi oferecida por Cabo Verde aos EUA em 1982 e ainda navega. [Mass. Maritime Academy; Senado dos EUA 2025]
+    slug: ernestina-1948
+    theme:
+      name: diaspora
+      to: new-bedford
+  - id: p20261115
+    date: 2026-11-15
+    status: published
+    title: "Quiz: em que país da América do Sul os cabo-verdianos entraram como 'portugueses'?"
+    hook: Em que país da América do Sul os cabo-verdianos entraram durante décadas nos registos como PORTUGUESES?
+    island: Diáspora
+    category: navegação
+    era: século XX
+    year: 1927
+    format: quiz
+    production: manual
+    sources:
+      - title: "Argentina vs Cabo Verde: la historia oculta que une al país africano con los puertos argentinos (Yasmin Ali, 29-06-2026)"
+        publisher: Canal 26
+        url: https://www.canal26.com/historia/2026/06/29/argentina-vs-cabo-verde-la-historia-oculta-que-une-al-pais-africano-con-los-puertos-argentinos/
+        quote: La llegada de caboverdianos a la Argentina comenzó hacia fines del siglo XIX [...] no siempre aparecían como caboverdianos, sino como portugueses [...] La Asociación Caboverdeana de Ensenada, fundada en 1927
+        accessed: 2026-11-02
+      - title: ¿Cuál es el vínculo secreto entre Argentina y Cabo Verde…? (16-06-2026)
+        publisher: Los Andes
+        url: https://www.losandes.com.ar/por-las-redes/cual-es-el-vinculo-secreto-argentina-y-cabo-verde-que-exploto-el-historico-empate-el-mundial-n5994992
+        quote: Todos ingresaron al país con nacionalidad portuguesa debido a que Cabo Verde permanecía bajo dominio colonial. [...] fundada el 13 de agosto de 1932
+        accessed: 2026-11-02
+      - title: Euforia en Dock Sud por el histórico debut de Cabo Verde en un Mundial (Sarah Mota, 15-06-2026)
+        publisher: La Nación
+        url: https://www.lanacion.com.ar/sociedad/euforia-en-dock-sud-por-el-historico-debut-de-cabo-verde-en-un-mundial-nid15062026/
+        quote: "Los caboverdianos comenzaron a llegar a la Argentina hacia fines del siglo XIX [...] Muchos encontraron refugio en los puertos argentinos: Bahía Blanca, Mar del Plata, Ensenada y Dock Sud [...] La nuestra fue fundada el 13 de agosto de 1932"
+        accessed: 2026-11-02
+      - title: Dock Sud, Buenos Aires (Mercedes Sayagues, 18-10-2024)
+        publisher: The Continent
+        url: https://continent.substack.com/p/dock-sud-buenos-aires
+        quote: Cabo Verdeans first arrived in Argentina in the late 19th century to work in the whaling fleets. [...] They have an estimated 30,000 descendants today. [...] working as sailors, mechanics, cooks and stevedores for the government merchant, oil and fishing fleets.
+        accessed: 2026-11-02
+      - title: "Cabo Verde: la sorpresa mundialista que se siente en Argentina (Florencia Baudracco, 28-06-2026)"
+        publisher: La Izquierda Diario
+        url: https://www.izquierdadiario.es/Cabo-Verde-la-sorpresa-mundialista-que-se-siente-en-Argentina
+        quote: hay hoy aproximadamente 30.000 habitantes de este país en Argentina [...] Durante décadas, la comunidad caboverdeana fue invisibilizada tanto desde afuera como desde adentro de la colectividad
+        accessed: 2026-11-02
+      - title: "Mundial 2026: el estrecho vínculo entre Argentina y Cabo Verde (María Luz Stella, 03-07-2026)"
+        publisher: DEF Online
+        url: https://defonline.com.ar/internacionales/mundial-2026-el-estrecho-vinculo-entre-argentina-y-cabo-verde-proximos-rivales/
+        quote: La llegada de caboverdianos al país comenzó hacia fines del siglo XIX [...] Buena parte de sus trabajadores se desempeñó en la Marina Mercante, la Flota de Mar
+        accessed: 2026-11-02
+    images:
+      checkedAt: 2026-11-02
+      verdict: ok
+      files:
+        - commons: File:Ensenada de Barragan Puente Giratorio.jpg
+          depicts: Ponte giratória do Porto La Plata, em Ensenada, inaugurada em 1913, que os marinheiros cabo-verdianos de 1927 conheciam (foto atual)
+          date: "2017"
+          license: CC BY-SA 4.0 (AurelianodeMacondo)
+        - commons: File:Admiralty Chart No 1751 Puerto de la Plata Puerto de Buenos Aires, Published 1935.jpg
+          depicts: Carta náutica dos portos de La Plata (Ensenada) e Buenos Aires, 1935 (época; confirmar a olho o pormenor de Ensenada/Dock Sud)
+          date: "1935"
+          license: Public domain (UKHO)
+    facebook:
+      kea: |
+        Pergunta d'oje: en ki país d'Amérika d'Sul kabuverdianu entrá durante dékada na rejistu komo PORTUGÊS? Resposta: Arjentina! Primêrs kabuverdianu txegá la na fim d'sékulo XIX, marinher ki fiká na porte: Ensenada, Dock Sud, Bahía Blanca, Mar del Plata. Komo Kabu Verdi era kolónia, tud entrá ku nasionalidade portuguesa, y pur isso komunidade fiká "invizível" na rejistu ofisial durante dékada. Es trabadjá na Marinha Merkant, na frota d'Stadu, komo marinher, mekániku, kuzinher y stivador. Na Ensenada, asosiasãu kabuverdiana foi fundada na 1927; na Dock Sud, Sociedad de Socorros Mutuos Unión Caboverdeana na 13 d'agost d'1932 (otru fonte ta dzê 1933). Oxe ta kontá-se uns 30 mil desendent d'kabuverdianu na Arjentina, y na 2026 es vê Kabu Verdi jogá kontra Arjentina na Mundial! Bô tem família na Arjentina? Kem ki sabê d'un bisavô ki embarká y nunka más voltá, kem ki tem karta o fotografia d'Ensenada o d'Dock Sud? Kontá-nu na komentário!
+      pt: |
+        Pergunta de hoje: em que país da América do Sul os cabo-verdianos entraram, durante décadas, nos registos como PORTUGUESES? Resposta: a Argentina!
+        Os primeiros cabo-verdianos chegaram lá no fim do século XIX, marinheiros que ficaram nos portos: Ensenada, Dock Sud, Bahía Blanca, Mar del Plata. Como Cabo Verde era colónia, todos entraram com nacionalidade portuguesa, e por isso a comunidade ficou "invisível" nos registos oficiais durante décadas. Trabalharam na Marinha Mercante e nas frotas do Estado, como marinheiros, mecânicos, cozinheiros e estivadores.
+        Em Ensenada, a associação cabo-verdiana foi fundada em 1927; em Dock Sud, a Sociedad de Socorros Mutuos Unión Caboverdeana nasceu a 13 de agosto de 1932 (outra fonte diz 1933). Hoje contam-se cerca de 30 mil descendentes de cabo-verdianos na Argentina, e em 2026 viram Cabo Verde jogar contra a Argentina no Mundial!
+        Esta emigração nasceu da pobreza e das secas do tempo colonial; contamos esta história para que não se esqueça.
+        Tens família na Argentina? Quem sabe de um bisavô que embarcou e nunca mais voltou, quem tem cartas ou fotografias de Ensenada ou de Dock Sud? Partilhem as vossas memórias nos comentários.
+      keaReviewed: true
+    why: |
+      Não há data no calendário nesta semana, por isso o post de data dá lugar a um quiz, e a Argentina é o país certo para isso: a resposta surpreende (América do Sul, não do Norte) e a "invisibilidade" como portugueses é um facto com 3 fontes. Fecha a semana. Quiz (imagem única) porque o Commons não tem fotos de época de Dock Sud/Ensenada com licença livre: só a ponte de 1913 (foto atual) e a carta náutica de 1935. Categoria navegação (marinheiros, Marinha Mercante) para não repetir "diáspora" a seguir ao carrossel da Ernestina. Cuidados: (1) ilha de origem (São Vicente e Santo Antão) só na Los Andes: não usar; (2) Dock Sud 1932 (La Nación, Los Andes) vs 1933 (Canal 26): dizer as duas; (3) Manuel Ribeiro e as 15 laranjas, os nadadores de 1913, os rapazes de 16–17 anos de 1947 e as "100 famílias" têm 1 fonte: ficam fora; (4) "as associações mais antigas da diáspora no mundo" é duvidoso (há mais antigas nos EUA): não usar. Todas as fontes são imprensa (aviso esperado); a obra de Marta Maffia (CONICET/UNLP) não abriu, recomendar ao Elton guardá-la em content/sources/. Enquadramento (regra 18): colonialismo.
+    details:
+      - Entravam com nacionalidade portuguesa e por isso ficaram invisíveis nos registos. [Canal 26 29/6/2026; Los Andes 16/6/2026; Izquierda Diario 28/6/2026]
+      - Associação de Ensenada fundada em 1927; a de Dock Sud a 13 de agosto de 1932 (ou 1933). [Canal 26; La Nación; Los Andes]
+    slug: argentina-quiz-1927
+    theme:
+      name: diaspora

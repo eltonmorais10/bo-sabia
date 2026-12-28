@@ -1,0 +1,93 @@
+start: 2026-12-05
+days: 1
+createdAt: 2026-11-16
+items:
+  - id: p20261205
+    date: 2026-12-05
+    status: published
+    title: "O outro Tarrafal: os deportados da Madeira em São Nicolau (1931)"
+    hook: Antes do campo do Tarrafal em Santiago, a ditadura tentou montar um campo de presos políticos noutro Tarrafal, em SÃO NICOLAU!
+    island: São Nicolau
+    category: política
+    era: século XX
+    year: 1931
+    format: story
+    production: auto
+    chain: tarrafal-1936
+    sources:
+      - title: "Campos de concentração em Cabo Verde: as ilhas como espaços de deportação e de prisão no Estado Novo (Victor Barros)"
+        publisher: Imprensa da Universidade de Coimbra, 2009
+        url: https://dl.uc.pt/bitstream/10316.2/2578/1/os_campos_de_concentra_o_de_cabo_verde_2009.pdf
+        quote: O “campo de concentração” de São Nicolau foi concebido na sequência da necessidade de internamento dos revolucionários que tomaram parte activa na revolta da Madeira de 1931 [...] os deportados foram transferidos, em princípios de Junho do mesmo ano (1931), para a ilha de São Nicolau e, imediatamente, internados no edifício do antigo Seminário-Liceu [...] a guarda dos deportados era assegurada por uma força indígena vinda de Angola e por um destacamento de Lisboa, constituído por cerca de quarenta guardas-civis [...] onde já estão levantadas 4 casas desmontáveis, adquiridas no estrangeiro [...] foram armadas umas casas desmontáveis que, posteriormente, foram transferidas para o Tarrafal de Santiago no início da fundação da colónia penal instalada, em 1936 [...] (170 presos políticos) [...] o que a Ditadura Militar ensaiou, em 1931, no Tarrafal de S. Nicolau, seria finalmente materializado de forma metódica pelo Estado Novo, em 1936, no Tarrafal da ilha de Santiago
+        accessed: 2026-11-16
+      - title: Primeiro campo de concentração em Cabo Verde, que recebeu 400 deportados da Madeira, à espera de ser museu (Lusa, 3-10-2022)
+        publisher: DNOTICIAS.PT
+        url: https://www.dnoticias.pt/2022/10/3/330399-primeiro-campo-de-concentracao-em-cabo-verde-que-recebeu-400-deportados-da-madeira-a-espera-de-ser-museu/
+        quote: Após maio de 1931 começaram a chegar a São Nicolau os deportados portugueses, instalados no então Seminário-Liceu na vila de Ribeira Brava [...] "Foi-se edificar de raiz um campo de concentração em Tarrafal de São Nicolau, que eram pré-fabricados de madeira, de origem alemã". [...] essas casernas, cujas marcas das fundações ainda podem ser reconhecidas em São Nicolau, foram desmontadas e transportadas para Santiago. [...] O campo de concentração desapareceu tão rapidamente como surgiu em São Nicolau, depois de o regime português decretar uma amnistia em 05 de dezembro de 1932, embora a maioria proibida de sair da ilha.
+        accessed: 2026-11-16
+      - title: General Sousa Dias deportado para S. Tomé, Açores, Madeira e Cabo Verde (opinião, 22-9-2026)
+        publisher: DNOTICIAS.PT
+        url: https://www.dnoticias.pt/2026/9/22/506373-general-sousa-dias-deportado-para-s-tome-acores-madeira-e-cabo-verde/
+        quote: em 6 de Junho de 1931, embarcou para S. Nicolau, onde chegou no dia seguinte, ao anoitecer. Levado para o edifício do Seminário/Prisão um velho casarão aí chegaram a estar, ao todo, «cerca de 170 presos políticos», guardados pela «força indígena vinda de Angola» e «40 guardas civis, com dois subchefes e um chefe», idos de Lisboa
+        accessed: 2026-11-16
+      - title: Adalberto Gastão de Sousa Dias
+        publisher: Museu do Aljube – Resistência e Liberdade (Lisboa)
+        url: https://www.museudoaljube.pt/en/doc/adalberto-gastao-de-sousa-dias-2/
+        quote: he was contacted to lead a new revolutionary movement in April 1931 and appointed military governor of Madeira by the Revolutionary Junta. When the insurrection was defeated, Sousa Dias was dismissed without any pension, rights or honours, arrested again, and deported to Cape Verde, where he was interned in the Concentration Camp for Political Prisoners of São Nicolau
+        accessed: 2026-11-16
+      - title: Afonso de Moura
+        publisher: Museu do Aljube – Resistência e Liberdade (Lisboa)
+        url: https://museudoaljube.pt/?p=6642
+        quote: He was deported to Cape Verde on 6 June 1931, in the steamship Pedro Gomes. Due to the poor hygiene and health conditions, and suffering from high fevers, he died on 7 December 1931, six months after arriving at the island of São Nicolau, Cape Verde, where he was deported.
+        accessed: 2026-11-16
+      - title: Filhos de madeirense deportado para Cabo Verde há 80 anos reencontram-se (Lusa, 11-7-2022)
+        publisher: DNOTICIAS.PT
+        url: https://www.dnoticias.pt/2022/7/11/319280-filhos-de-madeirense-deportado-para-cabo-verde-ha-80-anos-reencontram-se/
+        quote: Joaquim nasceu na vila de Ribeira Brava, em 07 de agosto de 1932, filho de Joaquim Pinheiro Villa, um dos primeiros deportados políticos da ilha da Madeira para São Nicolau, no ano anterior. [...] "A ilha era uma prisão, naquela altura".
+        accessed: 2026-11-16
+      - title: "The Madeira Uprising of 1931: From Flour Revolt to Rebellion (6-11-2025)"
+        publisher: Times of Madeira
+        url: https://www.timesofmadeira.com/madeira-uprising-started-93-years-ago
+        quote: On April 4th, 1931, the Madeira uprising - also known as the Island Revolt, or the Revolt of the Deported - unfolded in Madeira. [...] General Sousa Dias and many other rebel soldiers were sent to Cape Verde.
+        accessed: 2026-11-16
+    images:
+      checkedAt: 2026-11-16
+      verdict: ok
+      files:
+        - commons: File:Seminary Ribeira Brava São Nicolau, Cabo Verde.jpg
+          depicts: Edifício do antigo Seminário-Liceu, Ribeira Brava, presídio em 1931 (foto atual; 2048x1536; a descrição do Commons tem erros, usar só a foto)
+          date: 2023-02-24
+          license: CC BY-SA 4.0 (Herbert wie)
+        - commons: File:Panorama Tarrafal São Nicolau, Cabo Verde.jpg
+          depicts: Vila do Tarrafal de São Nicolau (foto atual; 2048x1536; o sítio exato do campo não está identificado)
+          date: 2023-02-26
+          license: CC BY-SA 4.0 (Herbert wie)
+        - commons: File:View Ribeira Brava São Nicolau, Cabo Verde.jpg
+          depicts: Panorâmica da Ribeira Brava (foto atual; 2048x1536)
+          date: 2023-02-23
+          license: CC BY-SA 4.0 (Herbert wie)
+        - commons: File:Junta Governativa Militar da Revolta da Madeira - 1931-04-04 - Image 225509.jpg
+          depicts: Junta Militar da Revolta da Madeira, com o general Sousa Dias, Funchal (época, com pessoas; 2048x1152)
+          date: 1931-04-04
+          license: Public domain (Perestrellos Photographos)
+        - commons: File:Deportados da Revolta da Madeira no Lazareto - 1931-05-05 - Image 225517.jpg
+          depicts: Deportados da Revolta da Madeira no Lazareto do Funchal, antes da partida (época, com pessoas; 765x491, pequena)
+          date: 1931-05-05
+          license: Public domain
+    facebook:
+      kea: "Bô sabia? Antes de campo de Tarrafal na Santiago, ditadura tentá montá um campo de preso político na ôte Tarrafal: na São Nicolau! Despôs de revolta de Madeira, na abril de 1931, revoltoso foi deportod pa Cabo Verde. Na junho de 1931, uns 170 preso ficá fechod na antigo Seminário de Ribeira Brava, entre ês general Sousa Dias. Na Tarrafal de São Nicolau ês armá casa de madeira desmontável, comprod na estrangeiro. Ma ma amnistia de 5 de dezembro de 1932 campo foi abandonod, e na 1936 ês casa foi levod pa campo de Tarrafal na Santiago. Um dês deportod, oleiro Afonso de Moura, morrê na São Nicolau sês mês despôs de chegá. Contamos ês história pa lembrá quem ditadura prendê, sem elogiá ês regime. Na bô família, alguém lembrá dês preso de 1931? Quem é de Ribeira Brava ou de Tarrafal, contá-nos!"
+      pt: "Sabias que, antes do campo do Tarrafal em Santiago, a ditadura portuguesa tentou montar um campo de presos políticos noutro Tarrafal, em São Nicolau? Depois da revolta da Madeira, em abril de 1931, os revoltosos foram deportados para Cabo Verde. Em junho de 1931, cerca de 170 presos políticos ficaram fechados no antigo Seminário-Liceu da Ribeira Brava, entre eles o general Sousa Dias, chefe da revolta, guardados por uma força vinda de Angola e por cerca de 40 guardas-civis de Lisboa. No Tarrafal de São Nicolau levantaram-se casas de madeira desmontáveis, compradas no estrangeiro. Com a amnistia de 5 de dezembro de 1932 o campo foi abandonado, e em 1936 essas casas foram levadas para o novo campo do Tarrafal, em Santiago. Segundo o Museu do Aljube, o oleiro e escultor Afonso de Moura morreu em São Nicolau seis meses depois de chegar; segundo a Lusa, o deportado Joaquim Pinheiro Villa casou na ilha e teve um filho na Ribeira Brava em 1932: 'A ilha era uma prisão, naquela altura.' Contamos esta história para lembrar quem a ditadura prendeu e deportou, sem qualquer elogio a esse regime. Na tua família, alguém se lembra dos presos de 1931? Quem é da Ribeira Brava ou do Tarrafal, quem ouviu os avós contar, quem tem fotografias, conte-nos nos comentários."
+      keaReviewed: true
+    why: "Substitui 'O legado italiano no Sal', que caiu: não há um ângulo novo com 2 fontes e imagens (o tema das cabo-verdianas levadas pelos pilotos italianos já está no post de Roma). Este liga ao post do Tarrafal de Santiago (chain) e acrescenta o que o post do seminário deixou de fora por só ter uma fonte: as casas desmontáveis de São Nicolau foram levadas para o Tarrafal de Santiago em 1936 (agora com Barros 2009 e Lusa 2022). A política teve 17,8 mil visualizações médias no Facebook. O guião diz 'tentou montar um campo' (Barros: as obras ficaram pelas fundações e poucas casas), não 'funcionou um campo'. Números: cerca de 170 presos no seminário (Barros, das cartas de Sousa Dias); '400 deportados para Cabo Verde' só numa fonte, fica de fora. Amnistia de 5 de dezembro de 1932. Pormenores com uma só fonte (Afonso de Moura, oleiro de Coimbra, morreu em São Nicolau seis meses depois de chegar; Joaquim Pinheiro Villa casou na ilha e teve um filho na Ribeira Brava em 1932: 'A ilha era uma prisão') só no texto do Facebook, atribuídos. Leva framing: 'Contamos esta história para lembrar quem a ditadura prendeu e deportou, sem qualquer elogio a esse regime.' Fotos atuais de São Nicolau com 1536 px de altura (ampliação de 1,25x); as de época são da Madeira, origem da história. Capa (regra de 2026-11-14): a foto da Junta de 1931, com pessoas. Mudado de 25/11 para 5/12 a pedido do Elton (25/11 ficou para Ildo Lobo)."
+    details:
+      - O general Sousa Dias, chefe da revolta da Madeira, ficou preso no antigo seminário da Ribeira Brava, com cerca de 170 presos políticos, guardados por uma força vinda de Angola e por cerca de 40 guardas-civis de Lisboa (Barros 2009; DNOTICIAS 2026).
+      - "No Tarrafal de São Nicolau levantaram-se casas de madeira desmontáveis, compradas no estrangeiro, num sítio com '3 raquíticas árvores' (Barros 2009; Lusa 2022: 'de origem alemã')."
+      - Depois da amnistia de 5 de dezembro de 1932 o campo foi abandonado, e em 1936 essas casas foram levadas para o novo campo do Tarrafal, em Santiago (Barros 2009; Lusa 2022).
+    collab:
+      - name: Museu do Aljube
+        instagram: "@museualjube"
+        facebook: museudoaljube
+        invitedAt: 2026-11-16
+        via: Instagram DM
+        status: invited
+    slug: tarrafal-sao-nicolau-1931

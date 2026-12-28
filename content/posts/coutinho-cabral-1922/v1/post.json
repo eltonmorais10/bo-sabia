@@ -1,0 +1,466 @@
+{
+  "slug": "coutinho-cabral-1922",
+  "title": "A primeira travessia aérea do Atlântico Sul passou por Cabo Verde (1922)",
+  "status": "draft",
+  "event": {
+    "date": "1922-04-05",
+    "place": "Mindelo (São Vicente) e Praia (Santiago), Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt"
+  },
+  "script": [
+    {
+      "id": "s1",
+      "text": "[curious] O primeiro voo a atravessar o Atlântico Sul parou em Mindelo.",
+      "image": "vitral"
+    },
+    {
+      "id": "s2",
+      "text": "[storytelling] Em mil novecentos e vinte e dois, Sacadura Cabral e Gago Coutinho partiram de Lisboa num pequeno hidroavião, o Lusitânia, rumo ao Rio de Janeiro.",
+      "image": "lisboa-1922"
+    },
+    {
+      "id": "s3",
+      "text": "[warmly] A cinco de abril, amarou na baía de Mindelo, em São Vicente. [short pause] E ficou ali quase duas semanas, em reparações.",
+      "image": "monte-cara"
+    },
+    {
+      "id": "s4",
+      "text": "[serious] A dezassete de abril, passou para a Praia. Era a última escala antes do oceano.",
+      "image": "praia-bateria"
+    },
+    {
+      "id": "s5",
+      "text": "[tense] No dia seguinte, partiram para os Penedos de São Pedro e São Paulo: quase mil e setecentos quilómetros de mar, sem terra à vista. [short pause] Gago Coutinho navegava pelos astros, com um sextante que ele próprio adaptou.",
+      "image": "coutinho"
+    },
+    {
+      "id": "s6",
+      "text": "[tense] Chegaram ao fim de onze horas, quase sem gasolina. [serious] Mas, ao amarar no mar agitado, uma onda partiu um flutuador, e o Lusitânia afundou-se.",
+      "image": "penedos"
+    },
+    {
+      "id": "s7",
+      "text": "[serious] Um segundo hidroavião também caiu ao mar, com o motor avariado. [short pause] [hopeful] Só o terceiro, o Santa Cruz, chegou ao Rio de Janeiro, a dezassete de junho.",
+      "image": "rio-1922"
+    },
+    {
+      "id": "s8",
+      "text": "[warmly] Cabo Verde fez parte desta história.",
+      "image": "mindelo-1905"
+    },
+    {
+      "id": "s9",
+      "text": "[cheerfully] Segue o Bô Sabia, Cabo Verde, para mais.",
+      "cta": true
+    }
+  ],
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Primer voo ke travesá Atlântic Sul parâ na Mindelo 🇨🇻\n\n🇨🇻\nNa 1922, Sacadura Cabral ke Gago Coutinho faze primer travesia d'Atlântic Sul d'avion. Hidroavion Lusitânia mará na baía d'Mindelo dia 5 d'abril e el fká kuaze dos semana na Soncente, ta konsertá. D'Praia, ultima eskala, el voá 1680 km té Penedos d'São Pedro e São Paulo, ta guía pa strela e pa sol. El afundá ora k'el mará. Un segund avion tambê kai na mar; só terseru, Santa Cruz, txegá na Rio, dia 17 d'junh.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nEm 1922, Sacadura Cabral e Gago Coutinho fizeram a primeira travessia aérea do Atlântico Sul. O hidroavião Lusitânia amarou em Mindelo a 5 de abril e ficou quase duas semanas em São Vicente, em reparações. Da Praia, a última escala, voou 1680 km até aos Penedos de São Pedro e São Paulo, guiado pelos astros. Afundou-se ao amarar. Um segundo avião também caiu ao mar; só o terceiro, o Santa Cruz, chegou ao Rio, a 17 de junho."
+    },
+    "en": {
+      "text": "🇬🇧\nIn 1922, Sacadura Cabral and Gago Coutinho made the first flight across the South Atlantic. Their seaplane, the Lusitânia, landed in Mindelo on 5 April and spent almost two weeks in São Vicente for repairs. From Praia, its last stop, it flew 1,680 km to the St Peter and St Paul Rocks using celestial navigation. It sank on landing. A second plane was also lost at sea; only the third, the Santa Cruz, reached Rio, on 17 June."
+    }
+  },
+  "question": {
+    "kea": "Bo tava ta sabê ma Mindelo fazê parte d'es viagem?",
+    "pt": "Sabias que Mindelo fez parte desta viagem?",
+    "en": "Did you know Mindelo was part of this flight?"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Mindelo",
+    "SaoVicente",
+    "Praia",
+    "GagoCoutinho",
+    "SacaduraCabral",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "Em 1922 Sacadura Cabral e Gago Coutinho fizeram a primeira travessia aérea do Atlântico Sul: partiram de Lisboa a 30 de março no hidroavião Lusitânia, rumo ao Rio de Janeiro.",
+      "sources": [
+        "marinha-97",
+        "fapesp-2022",
+        "historynet-2019"
+      ]
+    },
+    {
+      "claim": "O Lusitânia amarou em São Vicente (Mindelo) a 5 de abril de 1922, vindo de Gando (Gran Canaria).",
+      "sources": [
+        "rm-1972",
+        "bispo-2022"
+      ]
+    },
+    {
+      "claim": "Ficou em São Vicente até 17 de abril (quase duas semanas), em reparações e manutenção.",
+      "sources": [
+        "rm-1972",
+        "bispo-2022",
+        "anacao-2022",
+        "bcm-gac"
+      ],
+      "notes": "A HistoryNet atribui a demora ao mau tempo."
+    },
+    {
+      "claim": "A 17 de abril passou de São Vicente para a Praia (Santiago), última escala antes da etapa oceânica; partiu da Praia a 18 de abril.",
+      "sources": [
+        "rm-1972",
+        "bispo-2022",
+        "daroz-2022"
+      ]
+    },
+    {
+      "claim": "A etapa Praia–Penedos de São Pedro e São Paulo tinha cerca de 1680 km, toda sobre o mar.",
+      "sources": [
+        "bispo-2022",
+        "fapesp-2022"
+      ]
+    },
+    {
+      "claim": "A navegação foi feita pelos astros, com um sextante adaptado por Gago Coutinho (com horizonte artificial).",
+      "sources": [
+        "fapesp-2022",
+        "historynet-2019",
+        "bcm-gac"
+      ]
+    },
+    {
+      "claim": "Chegaram aos Penedos ao fim de cerca de 11 horas, quase sem combustível.",
+      "sources": [
+        "fapesp-2022",
+        "bispo-2022"
+      ]
+    },
+    {
+      "claim": "Ao amarar no mar agitado, uma onda partiu um flutuador e o Lusitânia afundou-se.",
+      "sources": [
+        "fapesp-2022",
+        "bcm-gac"
+      ]
+    },
+    {
+      "claim": "O segundo hidroavião (Fairey n.º 16) caiu ao mar por avaria no motor.",
+      "sources": [
+        "ctt-2022",
+        "museu-marinha-en",
+        "historynet-2019"
+      ]
+    },
+    {
+      "claim": "O terceiro hidroavião, o Santa Cruz, chegou ao Rio de Janeiro a 17 de junho de 1922.",
+      "sources": [
+        "museu-marinha-en",
+        "fapesp-2022",
+        "historynet-2019"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "marinha-97",
+      "author": "Direção Cultural da Marinha / Museu de Marinha",
+      "title": "1.ª Travessia Aérea do Atlântico Sul | 97 anos",
+      "publisher": "Marinha Portuguesa",
+      "year": 2019,
+      "url": "https://cultura.marinha.pt/pt/museumarinha_web/multimedia_web/Paginas/travessia-atlantico-sul-97-anos.aspx",
+      "accessed": "2026-10-20",
+      "cite": "Museu de Marinha"
+    },
+    {
+      "id": "museu-marinha-en",
+      "author": "Museu de Marinha",
+      "title": "Naval Aviation – First Air Crossing of the South Atlantic",
+      "publisher": "Marinha Portuguesa",
+      "url": "https://cultura.marinha.pt/en/museumarinha_web/exposicoes_web/pavilhao-galeotas/Pages/aviacao-naval-travessia-aerea-atlantico.aspx",
+      "accessed": "2026-10-20",
+      "cite": "Museu de Marinha"
+    },
+    {
+      "id": "fapesp-2022",
+      "author": "Carlos Fioravanti",
+      "title": "Um voo de 67 dias entre Lisboa e Recife",
+      "publisher": "Revista Pesquisa FAPESP",
+      "year": 2022,
+      "url": "https://revistapesquisa.fapesp.br/um-voo-de-67-dias-entre-lisboa-e-recife/",
+      "accessed": "2026-10-20",
+      "cite": "Pesquisa FAPESP (2022)"
+    },
+    {
+      "id": "historynet-2019",
+      "author": "Derek O'Connor",
+      "title": "Forgotten First Flight Across the South Atlantic",
+      "publisher": "HistoryNet / Aviation History",
+      "year": 2019,
+      "url": "https://historynet.com/forgotten-transatlantic-odyssey-cabral-and-coutinho/",
+      "accessed": "2026-10-20",
+      "cite": "HistoryNet (2019)"
+    },
+    {
+      "id": "ctt-2022",
+      "author": "CTT / Comissão Aeronaval 100TAAS",
+      "title": "Pagela – 1.ª Travessia Aérea do Atlântico Sul",
+      "publisher": "CTT Correios de Portugal",
+      "year": 2022,
+      "url": "https://ctt.pt/contentAsset/raw-data/c5701c85-424a-4675-9fb7-6ea52c43e600/ficheiro/7f3d3be9-0969-44ac-921b-80dd3ce87e2c/export/Pagela_travessia_do_atlantico_WEB.pdf",
+      "accessed": "2026-10-20",
+      "cite": "CTT (2022)"
+    },
+    {
+      "id": "bispo-2022",
+      "author": "António de Jesus Bispo",
+      "title": "Algumas Notas sobre a Primeira Travessia Aérea do Atlântico Sul",
+      "publisher": "Revista Militar n.º 2644",
+      "year": 2022,
+      "url": "https://www.revistamilitar.pt/artigo/1634",
+      "accessed": "2026-10-20",
+      "cite": "Revista Militar (1972, 2022)"
+    },
+    {
+      "id": "rm-1972",
+      "author": "Revista Militar",
+      "title": "Cinquentenário da I Travessia Aérea do Atlântico-Sul",
+      "publisher": "Revista Militar n.º 6",
+      "year": 1972,
+      "url": "https://www.revistamilitar.pt/artigo/1642",
+      "accessed": "2026-10-20",
+      "cite": "Revista Militar (1972, 2022)"
+    },
+    {
+      "id": "daroz-2022",
+      "author": "Carlos Roberto Carvalho Daróz",
+      "title": "A inédita travessia aérea Lisboa-Rio de Janeiro de 1922: uma visão brasileira pelo olhar da imprensa",
+      "publisher": "Revista Militar n.º 2644",
+      "year": 2022,
+      "url": "https://www.revistamilitar.pt/artigo/1636",
+      "accessed": "2026-10-20",
+      "cite": "Revista Militar (1972, 2022)"
+    },
+    {
+      "id": "bcm-gac",
+      "author": "Biblioteca Central de Marinha",
+      "title": "The First South Atlantic Air Crossing",
+      "publisher": "Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/the-first-south-atlantic-air-crossing/PAXhu_v4PBXHRA",
+      "accessed": "2026-10-20",
+      "cite": "Biblioteca Central de Marinha"
+    },
+    {
+      "id": "anacao-2022",
+      "author": "A Nação",
+      "title": "Cabo Verde comemora centenário da Travessia Aérea do Atlântico Sul",
+      "publisher": "A Nação (Cabo Verde)",
+      "year": 2022,
+      "url": "https://www.anacao.cv/noticia/2022/04/26/cabo-verde-comemora-centenario-da-travessia-aerea-do-atlantico-sul/",
+      "accessed": "2026-10-20",
+      "cite": "A Nação (2022)"
+    }
+  ],
+  "images": [
+    {
+      "id": "vitral",
+      "commons": "File:Vitral (Pedro Álvares Cabral, Gago Coutinho e Sacadura Cabral), Sociedade de Geografia de Lisboa.png",
+      "kind": "period",
+      "depicts": "Vitral comemorativo da travessia, Sociedade de Geografia de Lisboa",
+      "place": "Lisboa",
+      "date": "1922",
+      "focus": {
+        "x": 50,
+        "y": 40
+      },
+      "creditAs": "Ricardo Leone",
+      "credit": {
+        "file": "vitral.png",
+        "author": "Ricardo Leone",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vitral_(Pedro_%C3%81lvares_Cabral,_Gago_Coutinho_e_Sacadura_Cabral),_Sociedade_de_Geografia_de_Lisboa.png",
+        "originalDate": "1922",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "lisboa-1922",
+      "commons": "File:Gago Coutinho e Sacadura Cabral.jpg",
+      "kind": "period",
+      "depicts": "Sacadura Cabral e Gago Coutinho no Lusitânia, partida de Lisboa",
+      "place": "Lisboa",
+      "date": "1922",
+      "focus": {
+        "x": 45,
+        "y": 40
+      },
+      "creditAs": "autor desconhecido",
+      "credit": {
+        "file": "lisboa-1922.jpg",
+        "author": "The original uploader was João Carvalho at Portuguese Wikipedia .",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gago_Coutinho_e_Sacadura_Cabral.jpg",
+        "originalDate": "28 May 2005 (original upload date)",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "monte-cara",
+      "commons": "File:Monte cara.JPG",
+      "kind": "modern",
+      "depicts": "Monte Cara visto da baía de Mindelo",
+      "place": "Mindelo, São Vicente",
+      "date": "2012",
+      "focus": {
+        "x": 55,
+        "y": 45
+      },
+      "creditAs": "Cuenqui",
+      "credit": {
+        "file": "monte-cara.jpg",
+        "author": "Cuenqui",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_cara.JPG",
+        "originalDate": "2012-11-08 15:03:20",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "praia-bateria",
+      "commons": "File:Cabo Verde - S. Thiago - Bateria, asset Z1i9ncgAUCoR6bFDPwwXQMO4.jpg",
+      "kind": "period",
+      "depicts": "Bateria de canhões no Plateau, Praia (postal)",
+      "place": "Praia, Santiago",
+      "date": "antes de 1930",
+      "crop": {
+        "x": 0,
+        "y": 10,
+        "w": 100,
+        "h": 90
+      },
+      "focus": {
+        "x": 35,
+        "y": 55
+      },
+      "creditAs": "postal, MAS Antuérpia",
+      "credit": {
+        "file": "praia-bateria.jpg",
+        "author": "Unknown author Unknown author",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabo_Verde_-_S._Thiago_-_Bateria,_asset_Z1i9ncgAUCoR6bFDPwwXQMO4.jpg",
+        "originalDate": "Unknown date",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "coutinho",
+      "commons": "File:Gago Coutinho e Sacadura Cabral.jpg",
+      "kind": "period",
+      "depicts": "Gago Coutinho, navegador, no Lusitânia",
+      "place": "Lisboa",
+      "date": "1922",
+      "crop": {
+        "x": 44,
+        "y": 0,
+        "w": 42,
+        "h": 100
+      },
+      "focus": {
+        "x": 50,
+        "y": 40
+      },
+      "creditAs": "autor desconhecido",
+      "credit": {
+        "file": "coutinho.jpg",
+        "author": "The original uploader was João Carvalho at Portuguese Wikipedia .",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gago_Coutinho_e_Sacadura_Cabral.jpg",
+        "originalDate": "28 May 2005 (original upload date)",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "penedos",
+      "commons": "File:Atobás no rochedo Arquipélago de São Pedro e São Paulo.jpg",
+      "kind": "modern",
+      "depicts": "Penedos de São Pedro e São Paulo",
+      "place": "Arquipélago de São Pedro e São Paulo",
+      "date": "2017",
+      "focus": {
+        "x": 38,
+        "y": 50
+      },
+      "creditAs": "Canindé Soares",
+      "credit": {
+        "file": "penedos.jpg",
+        "author": "Canindé Soares",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atob%C3%A1s_no_rochedo_Arquip%C3%A9lago_de_S%C3%A3o_Pedro_e_S%C3%A3o_Paulo.jpg",
+        "originalDate": "2017-06-24 13:44:49",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "rio-1922",
+      "commons": "File:Recepção de Gago Coutinho e Sacadura Cabral (007ALA098).jpg",
+      "kind": "period",
+      "depicts": "Receção aos aviadores na baía de Guanabara, Rio de Janeiro",
+      "place": "Rio de Janeiro",
+      "date": "1922",
+      "crop": {
+        "x": 35,
+        "y": 3,
+        "w": 34,
+        "h": 94
+      },
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "creditAs": "Instituto Moreira Salles",
+      "credit": {
+        "file": "rio-1922.jpg",
+        "author": "Núcleo de digitalização / IMS",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Recep%C3%A7%C3%A3o_de_Gago_Coutinho_e_Sacadura_Cabral_(007ALA098).jpg",
+        "originalDate": "between circa 1916 and circa 1926",
+        "fetchedAt": "2026-10-20"
+      }
+    },
+    {
+      "id": "mindelo-1905",
+      "commons": "File:JRD - Mindelo, Washington Head, S. Vicente, Cabo Verde.jpg",
+      "kind": "period",
+      "depicts": "Mindelo e a baía do Porto Grande (postal)",
+      "place": "Mindelo, São Vicente",
+      "date": "1905",
+      "crop": {
+        "x": 2,
+        "y": 2,
+        "w": 96,
+        "h": 80
+      },
+      "focus": {
+        "x": 55,
+        "y": 40
+      },
+      "creditAs": "postal, col. Jill R. Dias",
+      "credit": {
+        "file": "mindelo-1905.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_Mindelo,_Washington_Head,_S._Vicente,_Cabo_Verde.jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-10-20"
+      }
+    }
+  ]
+}

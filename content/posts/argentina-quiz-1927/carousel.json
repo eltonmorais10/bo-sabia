@@ -1,0 +1,37 @@
+{
+  "planItem": "p20261115",
+  "slides": [
+    {
+      "image": "carta-1935",
+      "kicker": "QUIZ",
+      "text": "Em que país da *América do Sul* os cabo-verdianos entraram, durante décadas, nos registos como *PORTUGUESES*?",
+      "big": true
+    },
+    {
+      "image": "pescadores-mdp-1910",
+      "fit": "contain",
+      "kicker": "Escolhe",
+      "text": "*A)* Brasil\n*B)* Argentina\n*C)* Uruguai"
+    },
+    {
+      "kicker": "Comenta primeiro!",
+      "text": "Escreve a tua resposta nos comentários antes de passar para o slide seguinte. *A, B ou C?*"
+    },
+    {
+      "image": "ponte-ensenada",
+      "kicker": "Resposta: B",
+      "text": "*Argentina!* Desde o fim do século XIX, marinheiros ficaram nos portos: Ensenada, Dock Sud, Mar del Plata. Como Cabo Verde era colónia, entravam como *portugueses*."
+    },
+    {
+      "image": "carta-1935",
+      "kicker": "1927 · 1932",
+      "text": "Associação de Ensenada: *1927*. Unión Caboverdeana de Dock Sud: *13 de agosto de 1932*. Hoje, cerca de *30 mil* descendentes na Argentina.",
+      "question": "Tens família na Argentina? Quem embarcou, quem se lembra, quem tem fotografias? Partilha!"
+    }
+  ],
+  "question": {
+    "kea": "Kal ê bo resposta? Bô tem família na Arjentina? Kem ki embarká, kem ki lembrá, kem ki tem fotografia? Partilhá!",
+    "pt": "Qual é a tua resposta? Tens família na Argentina? Quem embarcou, quem se lembra, quem tem fotografias? Partilha!",
+    "en": "What's your answer? Do you have family in Argentina? Who sailed, who remembers, who has photos? Share!"
+  }
+}

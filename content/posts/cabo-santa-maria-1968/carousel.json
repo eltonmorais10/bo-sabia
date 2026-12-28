@@ -1,0 +1,42 @@
+{
+  "planItem": "p20261102",
+  "slides": [
+    {
+      "image": "casco-2023",
+      "kicker": "Boa Vista, 1968",
+      "text": "Um navio espanhol encalhou numa praia da Boa Vista em *1968* e ainda hoje está lá!",
+      "big": true
+    },
+    {
+      "image": "casco-2010",
+      "kicker": "1 de setembro de 1968",
+      "text": "Na madrugada, o cargueiro *Cabo Santa Maria*, da companhia Ybarra, de Sevilha, encalhou na Praia de Atalanta, na costa norte da ilha, a caminho da América do Sul."
+    },
+    {
+      "image": "destrocos-2018",
+      "kicker": "O SOS",
+      "text": "Do Mindelo saiu um rebocador, mas não teve força para o tirar da areia. A tripulação saiu ilesa. A causa do acidente *nunca foi revelada*."
+    },
+    {
+      "image": "casco-2009",
+      "kicker": "A carga",
+      "text": "Levava comida, bebidas, melões, carros desportivos, presentes do governo de Franco e *quatro sinos* para uma catedral no Brasil."
+    },
+    {
+      "image": "casco-2023-b",
+      "kicker": "«Pão por Deus»",
+      "text": "*Quase toda a população* da Boa Vista foi descarregar o navio à mão. Num tempo de fome, a comida acabou nas mesas da ilha: o povo chamou-lhe *«Pão por Deus»*."
+    },
+    {
+      "image": "casco-2010",
+      "kicker": "Hoje",
+      "text": "Desde então a praia chama-se Praia de Cabo Santa Maria. O casco *ainda lá está*, cada vez mais comido pela ferrugem e pelo mar.",
+      "question": "A tua família descarregou o navio? Partilha memórias e fotografias!"
+    }
+  ],
+  "question": {
+    "kea": "Bo família diskaregá kel naviu? Bo ta lembrá d'kel tempu, o bo tem fotografia d'naviu inda interu? Partilhá ku nos!",
+    "pt": "A tua família descarregou o navio? Lembras-te desse tempo, ou tens fotografias do navio ainda inteiro? Partilha connosco!",
+    "en": "Did your family help unload the ship? Any memories or photos of it still whole? Share them with us!"
+  }
+}

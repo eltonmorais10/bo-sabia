@@ -1,0 +1,73 @@
+{
+  "planItem": "p20261124",
+  "style": "lista",
+  "slides": [
+    {
+      "image": "mapa-1667",
+      "focus": {
+        "x": 0,
+        "y": 40
+      },
+      "kicker": "Os nomes das ilhas · 1460–1462",
+      "text": "Quatro ilhas de Cabo Verde têm um *CALENDÁRIO* escondido no nome!",
+      "big": true
+    },
+    {
+      "image": "oeste-1667",
+      "kicker": "Diz a tradição",
+      "text": "São Nicolau, Santa Luzia, Santo Antão e São Vicente: cada uma terá sido achada no *DIA do seu santo*.",
+      "big": true,
+      "focus": {
+        "x": 50,
+        "y": 80
+      }
+    },
+    {
+      "image": "santiago-fogo-1746",
+      "kicker": "Santiago e Fogo · 1 de maio de 1460",
+      "text": "As primeiras ilhas terão sido achadas a *1 de maio de 1460*, dia de *São Tiago e São Filipe*. Daí Santiago, e o Fogo chamou-se primeiro *São Filipe*."
+    },
+    {
+      "image": "nicolau-1667",
+      "kicker": "São Nicolau · 6 de dezembro",
+      "text": "*São Nicolau* tem festa a *6 de dezembro*. Pela ordem dos nomes, terá sido a primeira das quatro, num inverno: o de *1461–62*, para a maioria dos historiadores."
+    },
+    {
+      "image": "luzia-1667",
+      "kicker": "Santa Luzia · 13 de dezembro",
+      "text": "Uma semana depois, a *13 de dezembro*, é o dia de *Santa Luzia*: a ilha pequena entre São Vicente e São Nicolau."
+    },
+    {
+      "image": "antao-1667",
+      "kicker": "Santo Antão · 17 de janeiro de 1462",
+      "text": "Segundo a tradição oral, *Santo Antão* foi achada a *17 de janeiro de 1462*. Na carta régia de 1462 aparece como *Santo António*. O 17 de janeiro é hoje o *Dia da ilha*."
+    },
+    {
+      "image": "vicente-1667",
+      "kicker": "São Vicente · 22 de janeiro de 1462",
+      "text": "A última terá sido *São Vicente*, a *22 de janeiro de 1462*: mais de um mês depois de São Nicolau. Talvez uma *viagem de exploração*, ilha a ilha."
+    },
+    {
+      "image": "leste-1667",
+      "kicker": "E as outras?",
+      "text": "Em 1460, a *Boa Vista* era *São Cristóvão*, o *Sal* era *Lana* e o *Maio* era *das Maias*. A *Brava* já aparece como Brava em 1462.",
+      "fit": "contain"
+    },
+    {
+      "kicker": "Resumo",
+      "text": "*Santiago* e *São Filipe* em maio; *São Nicolau*, *Santa Luzia*, *Santo Antão* e *São Vicente* no inverno. Os nomes contam *quando* as ilhas foram achadas. As datas vêm dos nomes, não de documentos da época.",
+      "summary": true
+    },
+    {
+      "image": "blaeu-1667",
+      "kicker": "E tu?",
+      "text": "Sabias porque é que a *tua ilha* tem esse nome? Na tua família conta-se alguma história sobre o nome da tua ilha ou da tua zona?",
+      "question": "Conta-nos nos comentários!"
+    }
+  ],
+  "question": {
+    "kea": "Bô sabia pamód ki bô ilha tem ês nome? Na bô família ta kontá algun stória sobre nome de bô ilha o de bô zona? Kontá-nu!",
+    "pt": "Sabias porque é que a tua ilha tem esse nome? Na tua família conta-se alguma história sobre o nome da tua ilha ou da tua zona? Conta-nos!",
+    "en": "Did you know why your island has its name? Does your family tell any story about the name of your island or your village? Tell us!"
+  }
+}

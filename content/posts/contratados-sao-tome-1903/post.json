@@ -1,0 +1,980 @@
+{
+  "slug": "contratados-sao-tome-1903",
+  "title": "São Tomé: os contratados cabo-verdianos das roças (1903–1975)",
+  "status": "draft",
+  "event": {
+    "date": "1903",
+    "place": "Roças de São Tomé e Príncipe (a partir de Cabo Verde)"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Mil d'kabuverdianu foi kontratód pa roça d'kakau d'São Tomé, y txeu nunka más voltá 🇨🇻\n\n🇨🇻\nRekrutament d'«serviçal» komesá na 1903 y dura té pert d'1975. Na fomi d'anu 40, kontrat era txeu vez únik saída. Na ilha es era odjód manera degredo: ta dzê ma algen «bai pa Sul». «Gente vinha no porão como saco», ta lembrá kes ki bai. Txeu fká na São Tomé.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nO recrutamento de «serviçais» começou em 1903 e durou até perto de 1975. Nas fomes dos anos 40, o contrato era muitas vezes a única saída. Nas ilhas era visto como degredo: dizia-se que alguém foi «para o Sul». «Gente vinha no porão como saco», lembram os que foram. Muitos ficaram em São Tomé."
+    },
+    "en": {
+      "text": "🇬🇧\nRecruitment of «serviçais» (contract workers) began in 1903 and lasted until close to 1975. In the famines of the 1940s, the contract was often the only way out. On the islands it was seen as exile: people said someone went «to the South». «People came in the hold like sacks», those who went remember. Many stayed in São Tomé."
+    }
+  },
+  "theme": {
+    "name": "diaspora",
+    "to": "sao-tome"
+  },
+  "question": {
+    "kea": "Bô tem algen na família ki foi pa São Tomé? Kem ki voltá, kem ki fká? Kontá-nu bo lembrança!",
+    "pt": "Tens alguém na família que foi para São Tomé? Quem voltou, quem ficou? Partilha as memórias!",
+    "en": "Did anyone in your family go to São Tomé? Share their story!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "SaoTome",
+    "BoSabia",
+    "HistoriaDeCaboVerde",
+    "Contratados"
+  ],
+  "facts": [
+    {
+      "claim": "Milhares de cabo-verdianos foram contratados para trabalhar nas roças de cacau e café de São Tomé e Príncipe.",
+      "sources": [
+        "abralin-2021",
+        "anacao-2026",
+        "brito-semedo-2024",
+        "semedo-2021"
+      ],
+      "notes": "Só o Abralin (2021) dá números, com dados de Carreira (1984) citados por Semedo (2016): 23.978 entre 1900 e 1922, 20.884 entre 1940 e 1949, 34.530 entre 1950 e 1973, total 79.392. Nenhuma outra fonte aberta confirma estes números (a Wikipédia fala em cerca de 80.000 entre 1900 e 1970, mas a fonte que cita, WorldAtlas, não o diz). Por isso os textos dizem só «milhares». Brito-Semedo (2024): mais de 4.700 enviados nas levas de 1903 e 1904 (só esta fonte)."
+    },
+    {
+      "claim": "Muitos contratados nunca voltaram a Cabo Verde: depois da independência de São Tomé e Príncipe, em 1975, ficaram lá.",
+      "sources": [
+        "rtp-2011",
+        "abralin-2021",
+        "anacao-2026"
+      ],
+      "notes": "RTP/Lusa (2011): os que chegaram pouco antes da independência «nunca conseguiram voltar ao país», «abandonados à sua sorte». Abralin: «Muitos caboverdianos se mantiveram em STP após a independência em 1975». A Nação (2026): «Alguns regressaram. Muitos outros permaneceram»."
+    },
+    {
+      "claim": "O recrutamento organizado de cabo-verdianos como serviçais para as roças de São Tomé e Príncipe começou em 1903.",
+      "sources": [
+        "expresso-2023",
+        "abralin-2021",
+        "semedo-2020",
+        "semedo-sa-2020"
+      ],
+      "notes": "Expresso das Ilhas: «O recrutamento de serviçais de Cabo Verde [...] começou apenas em 1903». Abralin (citando Feio 2016): a chegada tem início em 1903. A data do diploma varia: 8 de fevereiro de 1903 (Semedo, Sociologia & Antropologia 2020) ou 28 de fevereiro de 1903, Boletim Oficial de São Tomé n.º 9 (Semedo, CEPESE 2020). Houve envios antes: Semedo (CEPESE 2020) cita uma portaria régia de 18 de maio de 1864 que mandava levar «até 1 000 indivíduos» para São Tomé e Príncipe (só esta fonte; fora dos textos). Por isso os textos dizem «recrutamento organizado» e não «primeira ida»."
+    },
+    {
+      "claim": "A emigração contratada para São Tomé durou até perto da independência de 1975: os últimos chegaram poucos anos antes.",
+      "sources": [
+        "rtp-2011",
+        "abralin-2021",
+        "inforpress-2026"
+      ],
+      "notes": "RTP/Lusa: emigrantes que chegaram «pouco antes da independência (1975)». Abralin: o último período contado vai de 1950 a 1973. Inforpress (2026): Natália Lopes chegou a São Tomé em 1970 e trabalhou nas roças de cacau."
+    },
+    {
+      "claim": "As fomes de 1941–43 e 1947–48, que mataram cerca de 45 mil pessoas em Cabo Verde, empurraram muitos cabo-verdianos para o contrato nas roças de São Tomé.",
+      "sources": [
+        "meer-2025",
+        "expresso-2023",
+        "anacao-2026",
+        "abralin-2021",
+        "semedo-2020"
+      ],
+      "notes": "Cerca de 45 mil mortos: Meer (2025) e Expresso das Ilhas (2023). Meer: «Essas fomes também determinaram uma emigração forçada de caboverdianos para irem trabalhar nas roças de cacau em São Tomé». A Nação (2026): «empurrados pelas secas sucessivas, pelas crises alimentares». Abralin: as crises de fome foram «propulsoras da migração», que teve mais contratados nas décadas de 30, 40 e 50. Semedo (CEPESE 2020) cita Nhu Bana, contratado nos anos 1940 aos 16 anos: «gente vendeu cabeça para não morrer de fome».",
+      "detail": true
+    },
+    {
+      "claim": "Nas ilhas, ir para as roças era visto como uma condenação a degredo: não se dizia que alguém embarcou para São Tomé, mas «para o Sul».",
+      "sources": [
+        "semedo-2021",
+        "semedo-2020",
+        "brito-semedo-2024"
+      ],
+      "notes": "Semedo (2021 e 2020) cita Carreira: a ida para as roças «foi sempre considerada no arquipélago como uma deportação ou mais propriamente uma condenação a degredo», «não se dizia que alguém embarcou para S.Tomé, mas que embarcou para o Sul». Brito-Semedo (2024), «A Emigração para o Sul», fala em «São Tomé e outros destinos do Sul» e diz que a emigração para São Tomé «foi amplamente rejeitada desde o início pelos cabo-verdianos». As duas primeiras são da mesma autora e ambas vêm de Carreira (1983/1984), que não foi aberto.",
+      "detail": true
+    },
+    {
+      "claim": "Antigos contratados recordam a viagem nos porões dos navios: «gente vinha no porão como saco».",
+      "sources": [
+        "semedo-sa-2020",
+        "semedo-2021",
+        "semedo-2025"
+      ],
+      "notes": "Expressão de interlocutores da antropóloga Carla Indira Semedo (Sociologia & Antropologia 2020: «As precárias condições nos porões dos barcos/navios que as transportavam (gente vinha no porão como saco)»; Revista de Antropologia 2021, mesmo passo; título do artigo de 2025 «No porão do navio como saco!»). As três são da mesma autora: não são independentes. Usa-se como citação atribuída a quem foi.",
+      "detail": true
+    },
+    {
+      "claim": "O trabalho nas roças era coercivo e duro, com castigos físicos.",
+      "sources": [
+        "anacao-2026",
+        "abralin-2021",
+        "expresso-2023",
+        "brito-semedo-2024",
+        "semedo-sa-2020"
+      ],
+      "notes": "A Nação (2026): «formas de trabalho coercivo». Abralin (citando Berthet 2016): uma monografia de Henrique Galvão e Carlos Selvagem (1950–51) descreve o regime nas roças em 1940 com «condições de trabalho desumanas e castigos físicos frequentes» (só esta fonte; fora dos textos). Expresso das Ilhas (2023): testemunho de Rosa sobre castigos com chicote; José: «Éramos escravos de outro tipo» (só esta fonte). Brito-Semedo: condições «muitas vezes descritas como forçadas». Semedo (2020): «o castigo do trabalho no mato, a violência e os maus-tratos»."
+    },
+    {
+      "claim": "Antigos contratados e investigadores descrevem o trabalho nas roças como uma forma de escravidão em pleno século XX; um antigo contratado disse ao Expresso das Ilhas: «Éramos escravos de outro tipo».",
+      "sources": [
+        "expresso-2023",
+        "semedo-sa-2020",
+        "semedo-2021",
+        "semedo-2025"
+      ],
+      "notes": "A frase «Éramos escravos de outro tipo» é de José, entrevistado no Expresso das Ilhas (2023): citação atribuída, uma fonte. Semedo (2020): «mão de obra barata e escravizada [...] em pleno século XX»; Semedo (2021): «tentativas de práticas escravistas irrompiam na vida das pessoas cabo-verdianas em pleno século XX»; Semedo (2025, resumo): condições de trabalho análogas à escravidão.",
+      "detail": true
+    },
+    {
+      "claim": "Hoje vivem em São Tomé e Príncipe antigos contratados e muitos descendentes de cabo-verdianos; as estimativas variam muito: 8,5% da população em 2012, um terço segundo o censo de 2012 citado num estudo, ou cerca de 3 mil pessoas numa estimativa de 2026.",
+      "sources": [
+        "expresso-2023",
+        "abralin-2021",
+        "inforpress-2026"
+      ],
+      "notes": "Três versões, cada uma com uma fonte (regra 17): Expresso das Ilhas (2023): antigos contratados e descendentes «em 2012 representavam 8,5 % da população total de 187.000»; Abralin (citando Semedo 2016): «segundo o censo de 2012, 1/3 dos habitantes de STP são caboverdianos ou seus descendentes»; Inforpress (2026): «cerca de três mil cabo-verdianos e seus descendentes», com associações a dizer que podem ser mais.",
+      "presentLink": true
+    },
+    {
+      "claim": "O Estado cabo-verdiano paga hoje uma pensão social a antigos contratados idosos que vivem em São Tomé.",
+      "sources": [
+        "expresso-2023",
+        "inforpress-2026"
+      ],
+      "notes": "Expresso das Ilhas (2023): Rosa «Recebe a pensão de Cabo Verde»; em 2019, 1.200 idosos cabo-verdianos recebiam uma pensão trimestral. Inforpress (2026): Natália Lopes recebe uma «pensão social [...] atribuída pelo Estado cabo-verdiano». JN/Lusa (2007): os governos de Cabo Verde e de São Tomé pediam desde 2004 a Portugal apoio para a «protecção na velhice» dos antigos contratados (só esta fonte).",
+      "presentLink": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "abralin-2021",
+      "author": "Shirley Freitas, Manuele Bandeira e Ana Lívia Agostinho",
+      "title": "A migração caboverdiana para São Tomé e Príncipe: condições de vida e percepções",
+      "publisher": "Cadernos de Linguística (Abralin), v. 2, n. 4",
+      "year": 2021,
+      "type": "académica",
+      "url": "https://cadernos.abralin.org/index.php/cadernos/article/download/482/524",
+      "accessed": "2026-11-10",
+      "cite": "Freitas, Bandeira e Agostinho (2021)"
+    },
+    {
+      "id": "semedo-2021",
+      "author": "Carla Indira Semedo",
+      "title": "Mobilidades e territórios impensáveis. Contranarrativas e afetos de cabo-verdianos nas roças de São Tomé e Príncipe",
+      "publisher": "Revista de Antropologia (USP), v. 64, n. 1",
+      "year": 2021,
+      "type": "académica",
+      "url": "https://revistas.usp.br/ra/article/download/184478/171093/484571",
+      "accessed": "2026-11-10",
+      "cite": "Semedo (2020, 2021, 2025)"
+    },
+    {
+      "id": "semedo-sa-2020",
+      "author": "Carla Indira Carvalho Semedo",
+      "title": "«Somos descendentes!» Contranarrativas e agenciamentos musicais dos coletivos de tchabeta na roça Agostinho Neto (São Tomé e Príncipe)",
+      "publisher": "Sociologia & Antropologia, v. 10, n. 3",
+      "year": 2020,
+      "type": "académica",
+      "url": "https://www.scielo.br/j/sant/a/PPFYMqmTmtQ8cvYtLvxxmXC/?lang=pt",
+      "accessed": "2026-11-10",
+      "cite": "Semedo (2020, 2021, 2025)"
+    },
+    {
+      "id": "semedo-2020",
+      "author": "Carla Indira Carvalho Semedo",
+      "title": "A experiência migratória de cabo-verdianos para as roças de São Tomé e Príncipe: pesquisa de campo",
+      "publisher": "População e Sociedade (CEPESE), vol. 34, pp. 87-106",
+      "year": 2020,
+      "type": "académica",
+      "url": "https://www.cepese.pt/portal/pt/populacao-e-sociedade/edicoes/populacao-e-sociedade-n-o-34/a-experiencia-migratoria-de-cabo-verdianos-para-as-rocas-de-sao-tome-e-principe-pesquisa-de-campo/pdf-a-experiencia-migratoria-de-cabo-verdianos-para-as-rocas-de-sao-tome-e-principe-pesquisa-de-campo/@@display-file/file/Revista%2034_Artigo%207.pdf",
+      "accessed": "2026-11-10",
+      "cite": "Semedo (2020, 2021, 2025)"
+    },
+    {
+      "id": "semedo-2025",
+      "author": "Carla Indira Semedo",
+      "title": "«No porão do navio como saco!»: temporalidades e modos de trabalho das roças santomenses",
+      "publisher": "Revista de Antropologia (USP), v. 68",
+      "year": 2025,
+      "type": "académica",
+      "url": "https://revistas.usp.br/ra/article/view/216789",
+      "accessed": "2026-11-10",
+      "notes": "Só o resumo está aberto na página.",
+      "cite": "Semedo (2020, 2021, 2025)"
+    },
+    {
+      "id": "expresso-2023",
+      "author": "Jorge Montezinho",
+      "title": "Os contratados de São Tomé",
+      "publisher": "Expresso das Ilhas",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/pais/2023/08/06/os-contratados-de-sao-tome/87080",
+      "accessed": "2026-11-10",
+      "cite": "Expresso das Ilhas (2023, 2024)"
+    },
+    {
+      "id": "brito-semedo-2024",
+      "author": "Brito-Semedo",
+      "title": "A Emigração para o Sul",
+      "publisher": "Expresso das Ilhas (opinião)",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/opiniao/2024/12/31/a-emigracao-para-o-sul/94907",
+      "accessed": "2026-11-10",
+      "cite": "Expresso das Ilhas (2023, 2024)"
+    },
+    {
+      "id": "anacao-2026",
+      "author": "António Delgado Medina",
+      "title": "As Roças de São Tomé: Quando a UNESCO também reconhece a memória de Cabo Verde",
+      "publisher": "A Nação (opinião)",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.anacao.cv/noticia/2026/08/04/as-rocas-de-sao-tome-quando-a-unesco-tambem-reconhece-a-memoria-de-cabo-verde/",
+      "accessed": "2026-11-10",
+      "cite": "A Nação (2026)"
+    },
+    {
+      "id": "rtp-2011",
+      "author": "Lusa",
+      "title": "'S. Tomé - Os Últimos Contratados', do cabo-verdiano Leão Lopes, exibido hoje no Vaticano",
+      "publisher": "RTP Notícias",
+      "year": 2011,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/cultura/s-tome-os-ultimos-contratados-do-cabo-verdiano-leao-lopes-exibido-hoje-no-vaticano_n498885",
+      "accessed": "2026-11-10",
+      "cite": "RTP/Lusa (2011)"
+    },
+    {
+      "id": "inforpress-2026",
+      "author": "Inforpress",
+      "title": "Diáspora: Comunidade cabo-verdiana em São Tomé e Príncipe pede maior inclusão e ligação ao país",
+      "publisher": "Balai.cv (Inforpress)",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.balai.cv/noticias/diaspora-comunidade-cabo-verdiana-em-sao-tome-e-principe-pede-maior-inclusao-e-ligacao-ao-pais/",
+      "accessed": "2026-11-10",
+      "cite": "Inforpress (2026)"
+    },
+    {
+      "id": "meer-2025",
+      "author": "Vera Duarte Pina",
+      "title": "Cabo Verde: emergência de um país devido à fome",
+      "publisher": "Meer",
+      "year": 2025,
+      "type": "geral",
+      "url": "https://www.meer.com/pt/92006-cabo-verde-emergencia-de-um-pais-devido-a-fome",
+      "accessed": "2026-11-10",
+      "cite": "Vera Duarte, Meer (2025)"
+    },
+    {
+      "id": "jn-2007",
+      "author": "Lusa",
+      "title": "São Tomé e Cabo Verde querem discutir com Portugal situação dos antigos contratados",
+      "publisher": "Jornal de Notícias",
+      "year": 2007,
+      "type": "imprensa",
+      "url": "https://www.jn.pt/arquivo/artigo/caboverde-sao-tome-e-cabo-verde-querem-discutir-com-portugal-situacao-dos-antigos-contratados/710194",
+      "accessed": "2026-11-10",
+      "notes": "Citada só nas notas do facto das pensões (pedido a Portugal desde 2004).",
+      "cite": "JN/Lusa (2007)"
+    }
+  ],
+  "images": [
+    {
+      "id": "servicais-1910",
+      "commons": "File:São Tomé - Grupo de servicaes de roça - Contract workers on a roça.jpg",
+      "kind": "period",
+      "depicts": "Grupo de serviçais numa roça de São Tomé (postal)",
+      "place": "São Tomé",
+      "date": "c. 1910",
+      "credit": {
+        "file": "servicais-1910.jpg",
+        "author": "Government of São Tomé und Príncipe",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Tom%C3%A9_-_Grupo_de_servicaes_de_ro%C3%A7a_-_Contract_workers_on_a_ro%C3%A7a.jpg",
+        "originalDate": "ca 1910",
+        "fetchedAt": "2026-11-10",
+        "width": 1281,
+        "height": 814
+      }
+    },
+    {
+      "id": "amparo-1905",
+      "commons": "File:Roça Amparo - Entrada dos terreiros.jpg",
+      "kind": "period",
+      "depicts": "Roça Amparo, entrada dos terreiros (postal)",
+      "place": "Roça Amparo, São Tomé",
+      "date": "c. 1905",
+      "creditAs": "postal «A Ilustradora»",
+      "credit": {
+        "file": "amparo-1905.jpg",
+        "author": "Oilu Tradora G v",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ro%C3%A7a_Amparo_-_Entrada_dos_terreiros.jpg",
+        "originalDate": "circa 1905",
+        "fetchedAt": "2026-11-10",
+        "width": 1625,
+        "height": 1045
+      }
+    },
+    {
+      "id": "monte-cafe-2019-b",
+      "commons": "File:Infrastructures de l'ancienne roça de Monte Café (São Tomé) (21).jpg",
+      "kind": "modern",
+      "depicts": "Edifícios da antiga Roça Monte Café",
+      "place": "Roça Monte Café, São Tomé",
+      "date": "2019",
+      "credit": {
+        "file": "monte-cafe-2019-b.jpg",
+        "author": "Ji-Elle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Infrastructures_de_l%27ancienne_ro%C3%A7a_de_Monte_Caf%C3%A9_(S%C3%A3o_Tom%C3%A9)_(21).jpg",
+        "originalDate": "2019-01-20 17:00:13",
+        "fetchedAt": "2026-11-10",
+        "width": 5472,
+        "height": 3648
+      }
+    },
+    {
+      "id": "agua-ize-ponte",
+      "commons": "File:Roça Água Izé - Ponte de carga e descarga.jpg",
+      "kind": "period",
+      "depicts": "Roça Água Izé, ponte de carga e descarga (postal)",
+      "place": "Roça Água Izé, São Tomé",
+      "date": "c. 1920",
+      "credit": {
+        "file": "agua-ize-ponte.jpg",
+        "author": "Auspício MENESES (edit.)",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ro%C3%A7a_%C3%81gua_Iz%C3%A9_-_Ponte_de_carga_e_descarga.jpg",
+        "originalDate": "ca 1920",
+        "fetchedAt": "2026-11-10",
+        "width": 1439,
+        "height": 799
+      }
+    },
+    {
+      "id": "sulfatacao-1920",
+      "commons": "File:Sulphation squad, Diogo Vaz Plantation, São Tomé e Príncipe, early 1920s.png",
+      "kind": "period",
+      "depicts": "Brigada de sulfatação de trabalhadores na Roça Diogo Vaz",
+      "place": "Roça Diogo Vaz, São Tomé",
+      "date": "início dos anos 1920",
+      "creditAs": "CEAUP, Colecção Castelo-Branco e Faria",
+      "credit": {
+        "file": "sulfatacao-1920.png",
+        "author": "Photographer and date are unknown. From a collection of photographs provided by the Colecção Ângela Camila Castelo-Branco e António Faria to the Centro de Estudos Africanos da Universidade do Porto, Porto, Portugal. Published by Beatriz Valverde Contreras and Alexander Keese The Art of Running Away: Escapes and Flight Movements During the Great Depression in São Tomé e Príncipe, 1930–1936. in International Review of Social History , Volume 66 , Issue 3 , December 2021 , pp. 357 - 388. Distributed under the terms of the Creative Commons Attribution licence ( https://creativecommons.org/licenses/by/4.0/ ).",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sulphation_squad,_Diogo_Vaz_Plantation,_S%C3%A3o_Tom%C3%A9_e_Pr%C3%ADncipe,_early_1920s.png",
+        "originalDate": "early 1920s",
+        "fetchedAt": "2026-11-10",
+        "width": 1290,
+        "height": 905
+      }
+    },
+    {
+      "id": "agostinho-neto-2019",
+      "commons": "File:Roça Agostinho Neto (São Tomé) (2).jpg",
+      "kind": "modern",
+      "depicts": "Roça Agostinho Neto, no norte da ilha de São Tomé",
+      "place": "Roça Agostinho Neto, São Tomé",
+      "date": "2019",
+      "credit": {
+        "file": "agostinho-neto-2019.jpg",
+        "author": "Ji-Elle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ro%C3%A7a_Agostinho_Neto_(S%C3%A3o_Tom%C3%A9)_(2).jpg",
+        "originalDate": "2019-01-27 15:47:13",
+        "fetchedAt": "2026-11-10",
+        "width": 5472,
+        "height": 3648
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Mil d'kabuverdianu foi kontratód pa roça d'kakau y kafé d'São Tomé y Príncipe, y txeu nunka más voltá.\n\nRekrutament organizód d'«serviçal» na Kabu Verdi komesá na 1903 y dura kuaze tud sékul XX: kes últim txegá pouk an antes d'independênsia, na 1975. Na fomi d'1941–43 y 1947–48, ki matá uns 45 mil pesoa na ilha, kontrat pa São Tomé era txeu vez únik saída. Un ómi ki bai na anu 40, ku 16 an, ta lembrá: «gente vendeu cabeça para não morrer de fome».\n\nNa ilha, kel viajen era odjód manera un degredo, un kondenasãu sen krim. Gent ka ta dzê «el bai pa São Tomé», mas «el bai pa Sul». Kes ki bai ta kontá ma, na navi, «gente vinha no porão como saco». Na roça, trabadju era forsód y dur, ku kastig físik. Un antig kontratód rezumí: «Éramos escravos de outro tipo».\n\nDepos d'1975, txeu fká la. Oxe inda tem antig kontratód y txeu desendent na São Tomé, mas kes númer ta muda txeu: 8,5% d'populasãu na 2012 sigund un fonte, un tersu sigund otu, uns 3 mil sigund un stimativa d'2026. Kabu Verdi ta pagá un pensãu sosial a kes antig kontratód ki inda ta vivê la.",
+    "pt": "Milhares de cabo-verdianos foram contratados para as roças de cacau e café de São Tomé e Príncipe, e muitos nunca mais voltaram.\n\nO recrutamento organizado de «serviçais» em Cabo Verde começou em 1903 e durou quase todo o século XX: os últimos chegaram poucos anos antes da independência, em 1975. Nas fomes de 1941–43 e 1947–48, que mataram cerca de 45 mil pessoas nas ilhas, o contrato para São Tomé era muitas vezes a única saída. Um homem que foi nos anos 40, aos 16 anos, lembra: «gente vendeu cabeça para não morrer de fome».\n\nNas ilhas, essa viagem era vista como um degredo, uma condenação sem crime. Não se dizia que alguém embarcou para São Tomé, mas «para o Sul». Os que foram contam que, nos navios, «gente vinha no porão como saco». Nas roças, o trabalho era forçado e duro, com castigos físicos. Um antigo contratado resumiu: «Éramos escravos de outro tipo».\n\nDepois de 1975, muitos ficaram. Ainda hoje vivem em São Tomé antigos contratados e muitos descendentes, mas os números variam muito: 8,5% da população em 2012 segundo uma fonte, um terço segundo outra, cerca de 3 mil segundo uma estimativa de 2026. Cabo Verde paga uma pensão social aos antigos contratados que lá vivem.",
+    "invite": {
+      "kea": "Bô tem algen na família ki foi pa São Tomé? Kem ki voltá, kem ki fká la, kem ki tem karta, fotografia o lembrança d'kes roça? Kontá-nu na komentáriu.",
+      "pt": "Tens alguém na família que foi para São Tomé? Quem voltou, quem ficou, quem tem cartas, fotografias ou memórias das roças? Partilha connosco nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Es é storia d'kolonialismo y trabadju forsód, kontód sen nenhun elojiu a regime kolonial.",
+    "pt": "Uma história de colonialismo e trabalho forçado, contada sem qualquer elogio ao regime colonial.",
+    "en": "A story of colonialism and forced labour, told with no praise for the colonial regime."
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 81,
+      "reach": 59,
+      "likes": 0,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 194,
+      "reach": 71,
+      "followersGained": 0,
+      "likes": 12,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 511,
+      "reach": 310,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 609,
+      "reach": 254,
+      "followersGained": 0,
+      "likes": 27,
+      "comments": 2,
+      "saves": 3,
+      "shares": 4
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 517,
+      "reach": 313,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 627,
+      "reach": 262,
+      "followersGained": 0,
+      "likes": 29,
+      "comments": 2,
+      "saves": 3,
+      "shares": 4
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 528,
+      "reach": 314,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 640,
+      "reach": 263,
+      "followersGained": 0,
+      "likes": 29,
+      "comments": 2,
+      "saves": 3,
+      "shares": 4
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 528,
+      "reach": 314,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 655,
+      "reach": 272,
+      "followersGained": 0,
+      "likes": 31,
+      "comments": 2,
+      "saves": 4,
+      "shares": 5
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 550,
+      "reach": 323,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 695,
+      "reach": 296,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 2,
+      "saves": 5,
+      "shares": 9
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 552,
+      "reach": 326,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 703,
+      "reach": 300,
+      "followersGained": 0,
+      "likes": 34,
+      "comments": 2,
+      "saves": 5,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 554,
+      "reach": 328,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 715,
+      "reach": 307,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 558,
+      "reach": 330,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 718,
+      "reach": 308,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 558,
+      "reach": 330,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 719,
+      "reach": 309,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 560,
+      "reach": 331,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 719,
+      "reach": 309,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 564,
+      "reach": 335,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 720,
+      "reach": 310,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 570,
+      "reach": 338,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 720,
+      "reach": 312,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 572,
+      "reach": 340,
+      "likes": 3,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 722,
+      "reach": 313,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 573,
+      "reach": 340,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 722,
+      "reach": 313,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 573,
+      "reach": 340,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 723,
+      "reach": 314,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 575,
+      "reach": 341,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 723,
+      "reach": 314,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 576,
+      "reach": 342,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 723,
+      "reach": 314,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 578,
+      "reach": 342,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 725,
+      "reach": 315,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 578,
+      "reach": 342,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 725,
+      "reach": 315,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117786517510288",
+      "kind": "carousel",
+      "views": 583,
+      "reach": 347,
+      "likes": 3,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18135067633706302",
+      "kind": "carousel",
+      "views": 725,
+      "reach": 315,
+      "followersGained": 0,
+      "likes": 35,
+      "comments": 2,
+      "saves": 6,
+      "shares": 10
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122117786517510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122117786517510288",
+      "publishedAt": "2026-11-12T12:32:41+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18135067633706302",
+      "permalink": "https://www.instagram.com/p/DfpEHczllzv/",
+      "publishedAt": "2026-11-12T12:32:45+0000"
+    }
+  ]
+}

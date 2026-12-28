@@ -1,0 +1,381 @@
+{
+  "slug": "mil-seguidores-2026",
+  "title": "1000 seguidores no Facebook: obrigado!",
+  "status": "draft",
+  "event": {
+    "date": "2026-10-26",
+    "place": "Facebook"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "reviewed": true,
+      "text": "Nu ultrapassá MIL seguidor na Facebook: obrigadu! 🇨🇻\n\n🇨🇻\nObrigadu a tud ês ki ta lê, ta komentá e ta partilhá. Txeu d'kes midjor pormenor ben d'bôs: memória, fotografia e korresãu ki djudá-nu kontá midjor."
+    },
+    "pt": {
+      "text": "🇵🇹\nPassámos os mil seguidores no Facebook: obrigado! Obrigado a todos os que leem, comentam e partilham. Muitos dos melhores pormenores vieram de vocês: memórias, fotografias e correções que nos ajudaram a contar melhor."
+    },
+    "en": {
+      "text": "🇬🇧\nWe've passed 1,000 followers on Facebook: thank you! Thanks to everyone who reads, comments and shares. Many of the best details came from you: memories, photos and corrections that helped us tell these stories better."
+    }
+  },
+  "question": {
+    "kea": "Ki stória d'Kabu Verdi bo kré pa nu kontá a seguir? Ki memória d'bo família bo ta guardá?",
+    "pt": "Que história de Cabo Verde queres que contemos a seguir? Que memória de família guardas?",
+    "en": "Which Cape Verdean story should we tell next? What family memory do you keep?"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "HistoriaDeCaboVerde",
+    "Obrigado"
+  ],
+  "facts": [],
+  "sources": [],
+  "images": [],
+  "facebook": {
+    "kea": "Nu ultrapassá mil seguidor na Facebook! Obrigadu a tud ês ki ta lê, ta komentá e ta partilhá. Na kes últimu dia nu kontá stória d'Darwin na Santiago, d'avion d'Gago Coutinho ku Sacadura Cabral, d'aeroporto d'Sal, d'Drake, d'vulkãu d'Fogo, d'Tarrafal e d'Cesária. Txeu d'kes midjor pormenor ben d'bôs: memória, fotografia e até korresãu ki djudá-nu kontá midjor.",
+    "pt": "Passámos os mil seguidores no Facebook! Obrigado a todos os que leem, comentam e partilham. Nestes dias contámos a passagem de Darwin por Santiago, o voo de Gago Coutinho e Sacadura Cabral, o aeroporto do Sal, o ataque de Drake, o vulcão do Fogo, o Tarrafal e a Cesária. Muitos dos melhores pormenores vieram de vocês: memórias, fotografias e até correções que nos ajudaram a contar melhor.",
+    "invite": {
+      "kea": "Ki stória d'Kabu Verdi bo kré pa nu kontá a seguir? Ki memória d'bo família bo ta guardá? Partilhá ku nos na komentáriu.",
+      "pt": "Que história de Cabo Verde querem que contemos a seguir? Que memória de família guardam? Partilhem connosco nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 105,
+      "reach": 57,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 110,
+      "reach": 60,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 113,
+      "reach": 63,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 124,
+      "reach": 67,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 129,
+      "reach": 71,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 129,
+      "reach": 71,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 129,
+      "reach": 71,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 138,
+      "reach": 76,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 139,
+      "reach": 77,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 140,
+      "reach": 78,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 140,
+      "reach": 78,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 146,
+      "reach": 80,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 146,
+      "reach": 80,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 148,
+      "reach": 81,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 149,
+      "reach": 82,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 149,
+      "reach": 82,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 149,
+      "reach": 82,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 149,
+      "reach": 82,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 149,
+      "reach": 82,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 151,
+      "reach": 83,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 151,
+      "reach": 83,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 151,
+      "reach": 83,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 151,
+      "reach": 83,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 152,
+      "reach": 83,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 152,
+      "reach": 83,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 152,
+      "reach": 83,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122111386251510288",
+      "kind": "carousel",
+      "views": 153,
+      "reach": 84,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122111386251510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122111386251510288",
+      "publishedAt": "2026-10-27T18:00:21+0000"
+    }
+  ]
+}

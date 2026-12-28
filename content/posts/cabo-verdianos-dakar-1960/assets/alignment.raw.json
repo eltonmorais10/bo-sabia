@@ -1,0 +1,558 @@
+{
+  "textHash": "1eee43fa400fee6e",
+  "duration": 52.721,
+  "words": [
+    {
+      "text": "Há",
+      "start": 0.072,
+      "end": 0.16
+    },
+    {
+      "text": "mais",
+      "start": 0.224,
+      "end": 0.48
+    },
+    {
+      "text": "de",
+      "start": 0.56,
+      "end": 0.72
+    },
+    {
+      "text": "CEM",
+      "start": 0.76,
+      "end": 0.96
+    },
+    {
+      "text": "ANOS",
+      "start": 1.04,
+      "end": 1.44
+    },
+    {
+      "text": "que",
+      "start": 1.54,
+      "end": 1.84
+    },
+    {
+      "text": "cabo-verdianos",
+      "start": 1.904,
+      "end": 2.88
+    },
+    {
+      "text": "vivem",
+      "start": 2.92,
+      "end": 3.2
+    },
+    {
+      "text": "em",
+      "start": 3.227,
+      "end": 3.28
+    },
+    {
+      "text": "DAKAR,",
+      "start": 3.32,
+      "end": 4.64
+    },
+    {
+      "text": "e",
+      "start": 4.72,
+      "end": 4.8
+    },
+    {
+      "text": "hoje",
+      "start": 4.88,
+      "end": 5.2
+    },
+    {
+      "text": "são",
+      "start": 5.4,
+      "end": 6
+    },
+    {
+      "text": "DEZENAS",
+      "start": 6.187,
+      "end": 6.88
+    },
+    {
+      "text": "DE",
+      "start": 6.907,
+      "end": 6.96
+    },
+    {
+      "text": "MILHARES!",
+      "start": 7.02,
+      "end": 7.6
+    },
+    {
+      "text": "No",
+      "start": 8.871,
+      "end": 8.88
+    },
+    {
+      "text": "início",
+      "start": 8.933,
+      "end": 9.28
+    },
+    {
+      "text": "do",
+      "start": 9.307,
+      "end": 9.36
+    },
+    {
+      "text": "século",
+      "start": 9.413,
+      "end": 9.68
+    },
+    {
+      "text": "vinte,",
+      "start": 9.8,
+      "end": 10.64
+    },
+    {
+      "text": "Dakar",
+      "start": 10.7,
+      "end": 11.04
+    },
+    {
+      "text": "já",
+      "start": 11.093,
+      "end": 11.2
+    },
+    {
+      "text": "era",
+      "start": 11.24,
+      "end": 11.36
+    },
+    {
+      "text": "destino,",
+      "start": 11.45,
+      "end": 12.4
+    },
+    {
+      "text": "tão",
+      "start": 12.48,
+      "end": 12.72
+    },
+    {
+      "text": "PERTO",
+      "start": 12.76,
+      "end": 13.2
+    },
+    {
+      "text": "que",
+      "start": 13.34,
+      "end": 13.76
+    },
+    {
+      "text": "se",
+      "start": 13.813,
+      "end": 13.92
+    },
+    {
+      "text": "ia",
+      "start": 14.027,
+      "end": 14.24
+    },
+    {
+      "text": "e",
+      "start": 14.48,
+      "end": 14.72
+    },
+    {
+      "text": "voltava!",
+      "start": 14.768,
+      "end": 15.36
+    },
+    {
+      "text": "Era",
+      "start": 15.62,
+      "end": 16.4
+    },
+    {
+      "text": "uma",
+      "start": 16.46,
+      "end": 16.64
+    },
+    {
+      "text": "FUGA:",
+      "start": 16.72,
+      "end": 17.2
+    },
+    {
+      "text": "partiam",
+      "start": 17.376,
+      "end": 18.24
+    },
+    {
+      "text": "às",
+      "start": 18.293,
+      "end": 18.4
+    },
+    {
+      "text": "escondidas",
+      "start": 18.453,
+      "end": 19.04
+    },
+    {
+      "text": "da",
+      "start": 19.067,
+      "end": 19.12
+    },
+    {
+      "text": "vigilância",
+      "start": 19.187,
+      "end": 19.76
+    },
+    {
+      "text": "portuguesa,",
+      "start": 19.808,
+      "end": 20.56
+    },
+    {
+      "text": "a",
+      "start": 20.76,
+      "end": 20.96
+    },
+    {
+      "text": "fugir",
+      "start": 21.02,
+      "end": 21.36
+    },
+    {
+      "text": "da",
+      "start": 21.387,
+      "end": 21.44
+    },
+    {
+      "text": "fome!",
+      "start": 21.52,
+      "end": 21.92
+    },
+    {
+      "text": "Nos",
+      "start": 23.09,
+      "end": 23.12
+    },
+    {
+      "text": "anos",
+      "start": 23.168,
+      "end": 23.36
+    },
+    {
+      "text": "sessenta,",
+      "start": 23.392,
+      "end": 23.92
+    },
+    {
+      "text": "com",
+      "start": 24.02,
+      "end": 24.32
+    },
+    {
+      "text": "a",
+      "start": 24.36,
+      "end": 24.4
+    },
+    {
+      "text": "seca,",
+      "start": 24.507,
+      "end": 24.96
+    },
+    {
+      "text": "partiu",
+      "start": 25.088,
+      "end": 25.76
+    },
+    {
+      "text": "a",
+      "start": 25.96,
+      "end": 26.16
+    },
+    {
+      "text": "MAIOR",
+      "start": 26.293,
+      "end": 26.96
+    },
+    {
+      "text": "vaga!",
+      "start": 27.16,
+      "end": 27.76
+    },
+    {
+      "text": "Iam",
+      "start": 28.16,
+      "end": 28.72
+    },
+    {
+      "text": "em",
+      "start": 28.747,
+      "end": 28.8
+    },
+    {
+      "text": "navios",
+      "start": 28.86,
+      "end": 29.2
+    },
+    {
+      "text": "cabo-verdianos",
+      "start": 29.264,
+      "end": 30.08
+    },
+    {
+      "text": "como",
+      "start": 30.144,
+      "end": 30.4
+    },
+    {
+      "text": "o",
+      "start": 30.64,
+      "end": 30.88
+    },
+    {
+      "text": "NOVAS",
+      "start": 30.96,
+      "end": 31.36
+    },
+    {
+      "text": "DE",
+      "start": 31.387,
+      "end": 31.44
+    },
+    {
+      "text": "ALEGRIA,",
+      "start": 31.48,
+      "end": 32.08
+    },
+    {
+      "text": "na",
+      "start": 32.213,
+      "end": 32.48
+    },
+    {
+      "text": "carreira",
+      "start": 32.52,
+      "end": 32.96
+    },
+    {
+      "text": "Praia–Dakar!",
+      "start": 33.1,
+      "end": 34.32
+    },
+    {
+      "text": "Dali,",
+      "start": 34.88,
+      "end": 35.84
+    },
+    {
+      "text": "muitos",
+      "start": 35.968,
+      "end": 36.56
+    },
+    {
+      "text": "seguiram",
+      "start": 36.594,
+      "end": 36.96
+    },
+    {
+      "text": "para",
+      "start": 36.976,
+      "end": 37.04
+    },
+    {
+      "text": "a",
+      "start": 37.08,
+      "end": 37.12
+    },
+    {
+      "text": "Costa",
+      "start": 37.173,
+      "end": 37.44
+    },
+    {
+      "text": "do",
+      "start": 37.493,
+      "end": 37.6
+    },
+    {
+      "text": "Marfim",
+      "start": 37.66,
+      "end": 38.16
+    },
+    {
+      "text": "e",
+      "start": 38.32,
+      "end": 38.48
+    },
+    {
+      "text": "o",
+      "start": 38.56,
+      "end": 38.64
+    },
+    {
+      "text": "Gabão!",
+      "start": 38.68,
+      "end": 39.04
+    },
+    {
+      "text": "O",
+      "start": 40.148,
+      "end": 40.161
+    },
+    {
+      "text": "Boletim",
+      "start": 40.214,
+      "end": 40.561
+    },
+    {
+      "text": "Oficial",
+      "start": 40.614,
+      "end": 41.281
+    },
+    {
+      "text": "chama-lhe",
+      "start": 41.441,
+      "end": 42.081
+    },
+    {
+      "text": "uma",
+      "start": 42.201,
+      "end": 42.561
+    },
+    {
+      "text": "das",
+      "start": 42.601,
+      "end": 42.721
+    },
+    {
+      "text": "comunidades",
+      "start": 42.774,
+      "end": 43.441
+    },
+    {
+      "text": "emigradas",
+      "start": 43.494,
+      "end": 44.481
+    },
+    {
+      "text": "MAIS",
+      "start": 44.588,
+      "end": 45.041
+    },
+    {
+      "text": "bem",
+      "start": 45.181,
+      "end": 45.601
+    },
+    {
+      "text": "integradas!",
+      "start": 45.67,
+      "end": 47.041
+    },
+    {
+      "text": "Comenta",
+      "start": 47.651,
+      "end": 48.081
+    },
+    {
+      "text": "se",
+      "start": 48.214,
+      "end": 48.481
+    },
+    {
+      "text": "alguém",
+      "start": 48.534,
+      "end": 48.801
+    },
+    {
+      "text": "da",
+      "start": 48.828,
+      "end": 48.881
+    },
+    {
+      "text": "tua",
+      "start": 48.921,
+      "end": 49.041
+    },
+    {
+      "text": "família",
+      "start": 49.121,
+      "end": 49.681
+    },
+    {
+      "text": "foi",
+      "start": 49.741,
+      "end": 49.921
+    },
+    {
+      "text": "para",
+      "start": 49.953,
+      "end": 50.081
+    },
+    {
+      "text": "Dakar,",
+      "start": 50.161,
+      "end": 50.801
+    },
+    {
+      "text": "e",
+      "start": 51.041,
+      "end": 51.281
+    },
+    {
+      "text": "se",
+      "start": 51.334,
+      "end": 51.441
+    },
+    {
+      "text": "tens",
+      "start": 51.505,
+      "end": 51.761
+    },
+    {
+      "text": "fotografias!",
+      "start": 51.814,
+      "end": 52.721
+    }
+  ],
+  "segments": [
+    {
+      "id": "hook",
+      "start": 0.072,
+      "end": 7.6
+    },
+    {
+      "id": "s1",
+      "start": 8.871,
+      "end": 15.36
+    },
+    {
+      "id": "s2",
+      "start": 15.62,
+      "end": 21.92
+    },
+    {
+      "id": "s3",
+      "start": 23.09,
+      "end": 27.76
+    },
+    {
+      "id": "s4",
+      "start": 28.16,
+      "end": 34.32
+    },
+    {
+      "id": "s5",
+      "start": 34.88,
+      "end": 39.04
+    },
+    {
+      "id": "s6",
+      "start": 40.148,
+      "end": 47.041
+    },
+    {
+      "id": "cta",
+      "start": 47.651,
+      "end": 52.721
+    }
+  ]
+}

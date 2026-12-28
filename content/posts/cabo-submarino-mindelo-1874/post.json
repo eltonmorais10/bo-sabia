@@ -1,0 +1,1251 @@
+{
+  "slug": "cabo-submarino-mindelo-1874",
+  "title": "O cabo submarino que ligou o Mindelo ao Brasil e à Europa (1874)",
+  "status": "draft",
+  "event": {
+    "date": "1874",
+    "place": "Porto Grande, Mindelo, São Vicente, Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] O Mindelo já falava com o BRASIL e a EUROPA por um cabo no fundo do mar, em 1874!",
+      "image": "reclus-1892",
+      "screenText": "O Mindelo já falava com o BRASIL e a EUROPA por um cabo no fundo do mar, em 1874!",
+      "textAt": "bottom"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[enthusiastic] Nesse ano chegou ao Porto Grande o cabo telegráfico!",
+        "image": "mapa-1863",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "Nesse",
+            "text": "1874"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "De Carcavelos, perto de Lisboa, pela Madeira e São Vicente, até Pernambuco!",
+        "image": "imray-1884",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "route",
+            "at": "De",
+            "route": "cabo-1874",
+            "to": "pernambuco",
+            "from": "carcavelos"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "[amazed] A companhia era inglesa: a Brazilian Submarine Telegraph, depois chamada WESTERN!",
+        "image": "reclus-1892",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "companhia",
+            "label": "Porto Grande"
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "text": "Em mil novecentos e doze, a estação tinha uns CEM empregados europeus, quase todos ingleses!",
+        "image": "western-postal",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "Em",
+            "text": "1912"
+          },
+          {
+            "type": "counter",
+            "at": "CEM",
+            "to": 100,
+            "suffix": " empregados"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "[enthusiastic] Foram eles que trouxeram o críquete e o golfe!",
+        "image": "western-postal",
+        "transition": "whip"
+      },
+      {
+        "id": "s6",
+        "text": "Mas porto, carvão e cabo eram ingleses; aos cabo-verdianos ficava o trabalho braçal.",
+        "image": "imray-1884",
+        "transition": "zoom"
+      }
+    ],
+    "cta": {
+      "text": "[excited] Comenta se já ouviste falar da Western em São Vicente, ou se alguém da tua família lá trabalhou!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Mindelo dja ta falava ku Brasil y ku Europa pa un kabu na fund d'mar, na 1874 🇨🇻\n\n🇨🇻\nNa 1874 un kabu telegráfiku txigá na Porto Grande: di Carcavelos, pert d'Lisboa, pa Madeira y São Vicente, té Pernambuco. Kompanhia era inglês, Brazilian Submarine Telegraph, ki Mindelo dipôs fiká ta txomá \"Western\". Na 1912 stasãu tinha uns 100 empregód europeu, kuaze tud inglês.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nEm 1874 um cabo telegráfico chegou ao Porto Grande: de Carcavelos, perto de Lisboa, pela Madeira e São Vicente, até Pernambuco. A companhia era inglesa, a Brazilian Submarine Telegraph, que o Mindelo depois conheceu como \"a Western\". Em 1912 a estação tinha uns 100 empregados europeus, quase todos ingleses."
+    },
+    "en": {
+      "text": "🇬🇧\nIn 1874 a telegraph cable reached Porto Grande: from Carcavelos, near Lisbon, via Madeira and São Vicente to Pernambuco. The company was British, the Brazilian Submarine Telegraph, known in Mindelo as \"the Western\". In 1912 the station had some 100 European employees, almost all English."
+    }
+  },
+  "question": {
+    "kea": "Algen d'bo família trabadjá na Western o ta lembrá d'telégrafu? Kontá-nu!",
+    "pt": "Alguém da tua família trabalhou na Western ou se lembra do telégrafo? Conta-nos!",
+    "en": "Did anyone in your family work at the Western or remember the telegraph? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Mindelo",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "Em 1874 um cabo telegráfico submarino ligou São Vicente (Porto Grande, Mindelo) à Europa e ao Brasil: foi o primeiro cabo submarino entre a Europa e a América do Sul.",
+      "sources": [
+        "rmg-stc15",
+        "figueiredo-2023",
+        "fapesp-2024",
+        "cmsv-povoamento"
+      ],
+      "notes": "RMG: 'Cables laid from Lisbon to Pernambuco touching at Madeira and St Vincent, 1873-1874'. Figueiredo: 'The first submarine cable to connect Europe with South America landed in Brazil at the turn of 1873 to 1874'; 'The cable connected Carcavelos, Portugal, with Recife, via Madeira and Cape Verde'. FAPESP: 'com conexões na Ilha da Madeira e em Cabo Verde'; Jornal do Recife de 23 de junho de 1874. CMSV (citação copiada no plano, 2026-10-30): 'em junho de 1874 [...] veio o Telégrafo-Cabo Submarino [...] veio unir Cabo Verde com a Ilha de Madeira, Portugal, Pernambuco'. O mês (junho) só se usa no Facebook, com CMSV e FAPESP."
+    },
+    {
+      "claim": "O cabo ia de Carcavelos, perto de Lisboa, à Madeira, de lá a São Vicente e de São Vicente a Pernambuco, no Brasil.",
+      "sources": [
+        "rmg-stc15",
+        "figueiredo-2023",
+        "fapesp-2024",
+        "camara-1872"
+      ],
+      "notes": "RMG: 'from Lisbon to Pernambuco touching at Madeira and St Vincent'. Figueiredo: 'Carcavelos, Portugal, with Recife, via Madeira and Cape Verde'. FAPESP: 'a praia de Carcavelos, a 21 quilômetros de Lisboa' até 'a capital pernambucana', com conexões na Madeira e em Cabo Verde. Decreto 5.058 (1872): tarifas 'da costa do Brasil para a de Portugal', 'para a ilha da Madeira' e 'para a Ilha de S. Vicente de Cabo Verde'. A praia da Matiota como ponto de amarração tem só uma fonte (Melo, 'primeiros habitantes da Praia da Matiota' eram ingleses das carvoeiras, não do cabo): não se diz.",
+      "detail": true
+    },
+    {
+      "claim": "A companhia era britânica, a Brazilian Submarine Telegraph Company (criada em 1873, sobre a concessão do barão de Mauá de 1872); fundiu-se depois na Western Telegraph Company, nome por que a empresa ficou conhecida no Mindelo.",
+      "sources": [
+        "fapesp-2024",
+        "figueiredo-2023",
+        "pgr-1906",
+        "camara-1872",
+        "buala-cordeiro"
+      ],
+      "notes": "FAPESP: 'Instalado e operado pela Brazilian Submarine Telegraph Company'; Pender 'criou a WBTC e a Brazilian Submarine Telegraph Company (BSTC)', que 'se fundiriam na Western Telegraph Company (WTC)', com a concessão do barão de Mauá. Figueiredo: 'Brazilian Submarine Telegraph Co. was established in 1873'; 'predecessors of the Western Company'. PGR (1906): 'The Western Telegraph, sucessora da The Brazilian Telegraph C.ª, nos termos da carta de lei de 11 de maio de 1872'. Decreto 5.058 de 16/08/1872: 'Autoriza o barão de Mauá a estabelecer e explorar um cabo telegraphico submarino entre o Imperio do Brasil e o reino de Portugal e suas possessões'. Buala: 'A Western Telegragh Company foi uma das empresas mais importantes de S. Vicente'. Em 1874 o nome era Brazilian Submarine; 'Western' é posterior, por isso o guião diz 'depois conheceu como'."
+    },
+    {
+      "claim": "Em 1912 trabalhavam na estação telegráfica do Mindelo cerca de 100 empregados europeus, na maioria ingleses.",
+      "sources": [
+        "buala-cordeiro",
+        "freitag-2013"
+      ],
+      "notes": "Buala (cita Immanuel Friedlaender, visita de 1912, publicado em 1914): 'Nos serviços da estação telegráfica ocupam-se uns 100 empregados europeus, na maioria ingleses.' der Freitag: 'Die Western Telegraph, in der mehr als hundert Angestellte die telegrafische Kommunikation [...]'. O número é de 1912 (ano da visita de Friedlaender), não de 1874: o guião diz 'em 1912'.",
+      "detail": true
+    },
+    {
+      "claim": "Os ingleses do Mindelo (das carvoeiras e do telégrafo) introduziram o críquete e o golfe na ilha.",
+      "sources": [
+        "melo-2012",
+        "buala-cordeiro"
+      ],
+      "notes": "Melo: 'o primeiro a organizar uma equipe de cricket no arquipélago foi o inglês John Miller, da companhia Miller's & Cory's'; equipas de 'funcionários da Wilson & Sons e da Western Telegraph'; 'já no século XIX um grupo de ingleses construiu um campo [de golfe] na Ilha de São Vicente'. Buala: 'Introduziram o golfe o críquete, o futebol e o ténis'. O nome de John Miller e o campo da antiga Salina têm só uma fonte (Melo): não entram no guião.",
+      "detail": true
+    },
+    {
+      "claim": "O porto, as carvoeiras e o cabo estavam nas mãos de companhias inglesas; aos trabalhadores cabo-verdianos cabia o trabalho braçal, com vínculo precário.",
+      "sources": [
+        "melo-2012",
+        "buala-cordeiro",
+        "freitag-2013"
+      ],
+      "notes": "Melo: 'a cidade do Mindelo é, ao inverso, filha da hegemonia inglesa'; 'de nacional só mesmo a bandeira e uma parte da tripulação; de resto, tudo era inglês'; 'muitas companhias de capital inglês'. Buala: 'Com as companhias carvoeiras, tinham os trabalhadores braçais um vínculo laboral precário'; em 1890 'cerca de 2000 trabalhadores são despedidos pelas carvoeiras'. der Freitag: 'die englischen Direktoren und Angestellten der Kohlefirmen und der Western Telegraph Company'. Este facto sustenta o enquadramento (framing)."
+    },
+    {
+      "claim": "A concessão do cabo Brasil–Portugal foi dada em 1872 ao barão de Mauá, com prazo até 31 de dezembro de 1874, e previa tarifas próprias para telegramas até à ilha de S. Vicente de Cabo Verde.",
+      "sources": [
+        "camara-1872",
+        "fapesp-2024"
+      ],
+      "notes": "Decreto 5.058 de 16/08/1872: 'A linha do Brasil ao continente portuguez deverá estar completa antes ou até 31 de Dezembro de 1874'; '80 francos para a Ilha de S. Vicente de Cabo Verde'. FAPESP: a fusão na Western Telegraph fez-se 'usando uma concessão obtida pelo barão de Mauá'. O valor de 80 francos só está no decreto: não se usa."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cmsv-povoamento",
+      "author": "Câmara Municipal de São Vicente",
+      "title": "Povoamento de São Vicente",
+      "publisher": "cmsv.cv (cita Manuel Nascimento Ramos, Mindelo D'Outrora, 2003)",
+      "type": "institucional-cv",
+      "url": "https://cmsv.cv/povoamento-de-sao-vicente/",
+      "accessed": "2026-10-30",
+      "notes": "Aberta e citada no plano a 2026-10-30. A 2026-11-02 o site devolveu erro 500 em todas as tentativas; nenhum facto depende só desta fonte.",
+      "cite": "Câmara Municipal de São Vicente, 'Povoamento de São Vicente'"
+    },
+    {
+      "id": "rmg-stc15",
+      "author": "Royal Museums Greenwich",
+      "title": "Brazilian Submarine Telegraph Company: Cables laid from Lisbon to Pernambuco touching at Madeira and St Vincent, 1873-1874 (STC/15)",
+      "publisher": "National Maritime Museum, Greenwich",
+      "year": "1873–1874",
+      "type": "institucional",
+      "url": "https://rmg.co.uk/collections/objects/rmgc-object-1138162",
+      "accessed": "2026-11-02",
+      "cite": "Royal Museums Greenwich, STC/15"
+    },
+    {
+      "id": "figueiredo-2023",
+      "author": "Ruy Cézar Campos Figueiredo",
+      "title": "Um cabo submarino na maré abolicionista: infraestrutura de mídia contra a escravidão no Ceará (1873-1888)",
+      "publisher": "Revista de História (USP), n.º 182",
+      "year": 2023,
+      "type": "académica",
+      "url": "https://www.scielo.br/j/rh/a/StKnQpWcWxBxCbmmzKgxqQj/?lang=en",
+      "accessed": "2026-11-02",
+      "cite": "Figueiredo, Revista de História (2023)"
+    },
+    {
+      "id": "fapesp-2024",
+      "author": "Sarah Schmidt",
+      "title": "O primeiro cabo telegráfico transatlântico no Brasil",
+      "publisher": "Pesquisa FAPESP, ed. 338",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://revistapesquisa.fapesp.br/o-primeiro-cabo-telegrafico-transatlantico-no-brasil/",
+      "accessed": "2026-11-02",
+      "cite": "Pesquisa FAPESP (2024)"
+    },
+    {
+      "id": "melo-2012",
+      "author": "Victor Andrade de Melo",
+      "title": "O ethos inglês e a identidade local: o cricket e o golfe em Cabo Verde",
+      "publisher": "Motriz, Revista de Educação Física, v. 18, n. 1",
+      "year": 2012,
+      "type": "académica",
+      "url": "https://www.scielo.br/j/motriz/a/pCDWbddLZnnMmFkjsZqqnZd/?lang=pt",
+      "accessed": "2026-11-02",
+      "cite": "Melo, Motriz (2012)"
+    },
+    {
+      "id": "buala-cordeiro",
+      "author": "Ana Cordeiro",
+      "title": "Mindelo: entre a Ficção e a Realidade",
+      "publisher": "Buala (texto de 2003; cita Immanuel Friedlaender, 1914)",
+      "year": 2010,
+      "type": "geral",
+      "url": "https://www.buala.org/pt/cidade/mindelo-entre-a-ficcao-e-a-realidade",
+      "accessed": "2026-11-02",
+      "cite": "Cordeiro, Buala (2010)"
+    },
+    {
+      "id": "freitag-2013",
+      "author": "Costa Esmeralda",
+      "title": "Abschied und Neuanfang (1)",
+      "publisher": "der Freitag",
+      "year": 2013,
+      "type": "imprensa",
+      "url": "https://www.freitag.de/autoren/costa-esmeralda/abschied-und-neuanfang-1",
+      "accessed": "2026-11-02",
+      "cite": "der Freitag (2013)"
+    },
+    {
+      "id": "pgr-1906",
+      "author": "Procuradoria-Geral da República, Arquivo Histórico",
+      "title": "Processo relativo a dúvidas sobre se a isenção de impostos concedida à companhia The Western Telegraph compreende também a isenção de impostos municipais (PT/AHPGR/PGR/04/070/233)",
+      "publisher": "Arquivo Histórico da Procuradoria-Geral da República",
+      "year": 1906,
+      "type": "institucional",
+      "url": "https://arquivohistorico.ministeriopublico.pt/index.php/processo-relativo-a-duvidas-sobre-se-a-isencao-de-impostos-concedida-a-companhia-the-western-telegraph-compreende-tambem-a-isencao-de-impostos-municipais",
+      "accessed": "2026-11-02",
+      "cite": "Arquivo Histórico da PGR (1906)"
+    },
+    {
+      "id": "camara-1872",
+      "author": "Império do Brasil",
+      "title": "Decreto n.º 5.058, de 16 de agosto de 1872 (concessão do cabo submarino Brasil–Portugal ao barão de Mauá)",
+      "publisher": "Câmara dos Deputados do Brasil, Legislação Informatizada",
+      "year": 1872,
+      "type": "institucional",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-5058-16-agosto-1872-551366-publicacaooriginal-67875-pe.html",
+      "accessed": "2026-11-02",
+      "cite": "Decreto n.º 5.058 (Brasil, 1872)"
+    }
+  ],
+  "images": [
+    {
+      "id": "reclus-1892",
+      "commons": "File:AFR V3 D117 General View of Porto-Grande St Vincent Island.jpg",
+      "kind": "period",
+      "depicts": "Vista geral do Porto Grande, São Vicente, gravura de Élisée Reclus, Africa vol. III",
+      "place": "Porto Grande, Mindelo, São Vicente",
+      "date": "1892",
+      "focus": {
+        "x": 50,
+        "y": 55
+      },
+      "creditAs": "Élisée Reclus, Africa vol. III",
+      "credit": {
+        "file": "reclus-1892.jpg",
+        "author": "Élisee Reclus, Translated by Augustus Henry Keane, 1833-1912",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:AFR_V3_D117_General_View_of_Porto-Grande_St_Vincent_Island.jpg",
+        "originalDate": "1892-06-12",
+        "fetchedAt": "2026-11-02",
+        "width": 3492,
+        "height": 2391
+      }
+    },
+    {
+      "id": "mapa-1863",
+      "commons": "File:São Vicente 1863.jpg",
+      "kind": "period",
+      "depicts": "Mapa manuscrito da ilha de São Vicente, de Alphons Stübel",
+      "place": "São Vicente",
+      "date": "1863",
+      "crop": {
+        "x": 3.5,
+        "y": 2.5,
+        "w": 93,
+        "h": 88.5
+      },
+      "focus": {
+        "x": 50,
+        "y": 48
+      },
+      "creditAs": "Alphons Stübel",
+      "credit": {
+        "file": "mapa-1863.jpg",
+        "author": "Stübel, Alphons",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Vicente_1863.jpg",
+        "originalDate": "1863",
+        "fetchedAt": "2026-11-02",
+        "width": 5549,
+        "height": 4550
+      }
+    },
+    {
+      "id": "imray-1884",
+      "commons": "File:IMRAY(1884) p0173 CAPE VERDES, PORTO GRANDE.jpg",
+      "kind": "period",
+      "depicts": "Carta do Porto Grande, Atlantic Ocean Pilot (Imray)",
+      "place": "Porto Grande, Mindelo, São Vicente",
+      "date": "1884",
+      "focus": {
+        "x": 50,
+        "y": 55
+      },
+      "creditAs": "Imray, Atlantic Ocean Pilot",
+      "credit": {
+        "file": "imray-1884.jpg",
+        "author": "This file is from the Mechanical Curator collection , a set of over 1 million images scanned from out-of-copyright books and released to Flickr Commons by the British Library in London, England. View image on Flickr View all images from book View catalogue entry for book .",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMRAY(1884)_p0173_CAPE_VERDES,_PORTO_GRANDE.jpg",
+        "originalDate": "1884",
+        "fetchedAt": "2026-11-02",
+        "width": 1603,
+        "height": 2664
+      }
+    },
+    {
+      "id": "western-postal",
+      "commons": "File:JRD - S. Vicente, Cabo Verde – Estação do Cabo Submarino (Western Telegraph Company).jpg",
+      "kind": "period",
+      "depicts": "Postal 'Estação do Cabo Submarino (Western Telegraph Company)', S. Vicente",
+      "place": "Mindelo, São Vicente",
+      "date": "anos 1900",
+      "focus": {
+        "x": 40,
+        "y": 45
+      },
+      "creditAs": "postal, coleção Jill R. Dias",
+      "credit": {
+        "file": "western-postal.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_S._Vicente,_Cabo_Verde_%E2%80%93_Esta%C3%A7%C3%A3o_do_Cabo_Submarino_(Western_Telegraph_Company).jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-11-02",
+        "width": 960,
+        "height": 629
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 14726,
+      "avgWatchTimeSec": 16.1,
+      "followersGained": 58,
+      "likes": 293,
+      "comments": 30,
+      "shares": 50
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1167,
+      "reach": 982,
+      "avgWatchTimeSec": 12,
+      "retention3s": 54.9,
+      "likes": 29,
+      "comments": 0,
+      "saves": 4,
+      "shares": 13,
+      "skipRate": 45.1
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 15758,
+      "avgWatchTimeSec": 16.4,
+      "followersGained": 61,
+      "likes": 325,
+      "comments": 30,
+      "shares": 52
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1210,
+      "reach": 1011,
+      "avgWatchTimeSec": 12.5,
+      "retention3s": 56.1,
+      "likes": 33,
+      "comments": 0,
+      "saves": 4,
+      "shares": 13,
+      "skipRate": 43.9
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 18172,
+      "avgWatchTimeSec": 17,
+      "followersGained": 84,
+      "likes": 376,
+      "comments": 31,
+      "shares": 57
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1225,
+      "reach": 1023,
+      "avgWatchTimeSec": 12.5,
+      "retention3s": 56.2,
+      "likes": 33,
+      "comments": 0,
+      "saves": 4,
+      "shares": 13,
+      "skipRate": 43.8
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 22224,
+      "avgWatchTimeSec": 17.1,
+      "followersGained": 114,
+      "likes": 478,
+      "comments": 31,
+      "shares": 78
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1308,
+      "reach": 1091,
+      "avgWatchTimeSec": 13.2,
+      "retention3s": 57.7,
+      "likes": 36,
+      "comments": 0,
+      "saves": 4,
+      "shares": 13,
+      "skipRate": 42.3
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 23052,
+      "avgWatchTimeSec": 17.2,
+      "followersGained": 119,
+      "likes": 510,
+      "comments": 34,
+      "shares": 84
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1469,
+      "reach": 1211,
+      "avgWatchTimeSec": 14.3,
+      "retention3s": 59.6,
+      "likes": 45,
+      "comments": 0,
+      "saves": 4,
+      "shares": 17,
+      "skipRate": 40.4
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 23723,
+      "avgWatchTimeSec": 17.3,
+      "followersGained": 131,
+      "likes": 531,
+      "comments": 36,
+      "shares": 85
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1547,
+      "reach": 1275,
+      "avgWatchTimeSec": 14.5,
+      "retention3s": 60.3,
+      "likes": 47,
+      "comments": 0,
+      "saves": 4,
+      "shares": 18,
+      "skipRate": 39.7
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 24390,
+      "avgWatchTimeSec": 17.3,
+      "followersGained": 136,
+      "likes": 545,
+      "comments": 37,
+      "shares": 85
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1575,
+      "reach": 1307,
+      "avgWatchTimeSec": 14.7,
+      "retention3s": 60.4,
+      "likes": 50,
+      "comments": 0,
+      "saves": 4,
+      "shares": 18,
+      "skipRate": 39.6
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 28940,
+      "avgWatchTimeSec": 17.6,
+      "followersGained": 164,
+      "likes": 652,
+      "comments": 39,
+      "shares": 94
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1687,
+      "reach": 1396,
+      "avgWatchTimeSec": 14.2,
+      "retention3s": 58.7,
+      "likes": 52,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 41.3
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 29845,
+      "avgWatchTimeSec": 17.6,
+      "followersGained": 172,
+      "likes": 676,
+      "comments": 39,
+      "shares": 96
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1692,
+      "reach": 1402,
+      "avgWatchTimeSec": 14.2,
+      "retention3s": 58.6,
+      "likes": 52,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 41.4
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 30882,
+      "avgWatchTimeSec": 17.6,
+      "followersGained": 175,
+      "likes": 687,
+      "comments": 41,
+      "shares": 104
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1698,
+      "reach": 1404,
+      "avgWatchTimeSec": 14.3,
+      "retention3s": 58.7,
+      "likes": 52,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 41.3
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 31334,
+      "avgWatchTimeSec": 17.6,
+      "followersGained": 176,
+      "likes": 693,
+      "comments": 41,
+      "shares": 104
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1702,
+      "reach": 1406,
+      "avgWatchTimeSec": 14.2,
+      "retention3s": 58.8,
+      "likes": 52,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 41.2
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 33808,
+      "avgWatchTimeSec": 17.6,
+      "followersGained": 189,
+      "likes": 744,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1716,
+      "reach": 1412,
+      "avgWatchTimeSec": 14.3,
+      "retention3s": 59,
+      "likes": 52,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 41
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 33929,
+      "avgWatchTimeSec": 17.6,
+      "retention3s": 98.2,
+      "retention10s": 57.5,
+      "followersGained": 189,
+      "likes": 748,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1721,
+      "reach": 1416,
+      "avgWatchTimeSec": 14.3,
+      "retention3s": 59.1,
+      "likes": 52,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.9
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34065,
+      "avgWatchTimeSec": 17.6,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 189,
+      "likes": 752,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1721,
+      "reach": 1416,
+      "avgWatchTimeSec": 14.3,
+      "retention3s": 59.1,
+      "likes": 52,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.9
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34116,
+      "avgWatchTimeSec": 17.6,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 189,
+      "likes": 753,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1723,
+      "reach": 1416,
+      "avgWatchTimeSec": 14.3,
+      "retention3s": 59.1,
+      "likes": 52,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.9
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34175,
+      "avgWatchTimeSec": 17.6,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 189,
+      "likes": 753,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1727,
+      "reach": 1418,
+      "avgWatchTimeSec": 14.4,
+      "retention3s": 59.2,
+      "likes": 52,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.8
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34212,
+      "avgWatchTimeSec": 17.6,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 190,
+      "likes": 755,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1729,
+      "reach": 1422,
+      "avgWatchTimeSec": 14.4,
+      "retention3s": 59.2,
+      "likes": 52,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.8
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34350,
+      "avgWatchTimeSec": 17.7,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 190,
+      "likes": 759,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1743,
+      "reach": 1430,
+      "avgWatchTimeSec": 14.5,
+      "retention3s": 59.2,
+      "likes": 53,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.8
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34456,
+      "avgWatchTimeSec": 17.7,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 192,
+      "likes": 762,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1749,
+      "reach": 1436,
+      "avgWatchTimeSec": 14.5,
+      "retention3s": 59.2,
+      "likes": 53,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.8
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34482,
+      "avgWatchTimeSec": 17.7,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 192,
+      "likes": 762,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1751,
+      "reach": 1436,
+      "avgWatchTimeSec": 14.5,
+      "retention3s": 59.2,
+      "likes": 53,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.8
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34500,
+      "avgWatchTimeSec": 17.7,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 192,
+      "likes": 763,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1751,
+      "reach": 1436,
+      "avgWatchTimeSec": 14.5,
+      "retention3s": 59.2,
+      "likes": 53,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.8
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34522,
+      "avgWatchTimeSec": 17.7,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 192,
+      "likes": 763,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1753,
+      "reach": 1436,
+      "avgWatchTimeSec": 14.5,
+      "retention3s": 59.3,
+      "likes": 53,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.7
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34539,
+      "avgWatchTimeSec": 17.7,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 192,
+      "likes": 763,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1753,
+      "reach": 1436,
+      "avgWatchTimeSec": 14.5,
+      "retention3s": 59.3,
+      "likes": 53,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.7
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34547,
+      "avgWatchTimeSec": 17.7,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 192,
+      "likes": 763,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1753,
+      "reach": 1436,
+      "avgWatchTimeSec": 14.5,
+      "retention3s": 59.3,
+      "likes": 53,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.7
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34615,
+      "avgWatchTimeSec": 17.7,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 192,
+      "likes": 764,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1756,
+      "reach": 1438,
+      "avgWatchTimeSec": 14.5,
+      "retention3s": 59.4,
+      "likes": 53,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.6
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34622,
+      "avgWatchTimeSec": 17.7,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 192,
+      "likes": 764,
+      "comments": 41,
+      "shares": 113
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1761,
+      "reach": 1438,
+      "avgWatchTimeSec": 14.8,
+      "retention3s": 59.4,
+      "likes": 53,
+      "comments": 0,
+      "saves": 3,
+      "shares": 19,
+      "skipRate": 40.6
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "2373804809824240",
+      "kind": "reel",
+      "views": 34959,
+      "avgWatchTimeSec": 17.7,
+      "retention3s": 98.2,
+      "retention10s": 57.6,
+      "followersGained": 193,
+      "likes": 775,
+      "comments": 41,
+      "shares": 114
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17915521962504484",
+      "kind": "reel",
+      "views": 1788,
+      "reach": 1462,
+      "avgWatchTimeSec": 14.7,
+      "retention3s": 59.2,
+      "likes": 54,
+      "comments": 0,
+      "saves": 4,
+      "shares": 20,
+      "skipRate": 40.8
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "Uuy58d1fCfA",
+      "permalink": "https://www.youtube.com/shorts/Uuy58d1fCfA",
+      "publishedAt": "2026-11-17T13:00:25.309Z"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "2373804809824240",
+      "permalink": "https://www.facebook.com/reel/2373804809824240/",
+      "publishedAt": "2026-11-03T10:00:10+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "17915521962504484",
+      "permalink": "https://www.instagram.com/reel/DfRngW5CKR5/",
+      "publishedAt": "2026-11-03T10:00:46+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Na junhu d'1874, Mindelo fiká ligód a mund! Un kabu telegráfiku pasá pa fund d'mar y txigá na Porto Grande: el ta ben di Carcavelos, pert d'Lisboa, pasá pa Madeira, pa São Vicente, y bai té Pernambuco, na Brasil. Era primer kabu submarinu ki ligá Europa ku Amérika d'Sul. Kompanhia era inglês, Brazilian Submarine Telegraph Company, kriód na 1873 ku konsesãu ki imperadôr d'Brasil dá na 1872 pa barãu d'Mauá; dipôs kel kompanhia funtá na Western Telegraph Company, y tud gent na Mindelo fiká ta txomá-l \"Western\". Ku kabu ben inglês: na 1912, kuandu alemãu Immanuel Friedlaender vizitá ilha, stasãu telegráfika tinha uns 100 empregód europeu, kuaze tud inglês. Foi ês inglês, d'kabu y d'karvoera, ki trazê kríkete y golfe pa Mindelo. Mas kel progres ka foi pa tud: portu, karvãu y kabu era d'kompanhia inglês, y pa trabadjadôr kabuverdianu ta fiká trabadju brasal, ku vínkulu prekáriu, na tempu kolonial.",
+    "pt": "Em junho de 1874 o Mindelo ficou ligado ao mundo! Um cabo telegráfico passou pelo fundo do mar e chegou ao Porto Grande: vinha de Carcavelos, perto de Lisboa, passava pela Madeira e por São Vicente e ia até Pernambuco, no Brasil. Foi o primeiro cabo submarino a ligar a Europa à América do Sul. A companhia era inglesa, a Brazilian Submarine Telegraph Company, criada em 1873 sobre a concessão que o imperador do Brasil dera em 1872 ao barão de Mauá; mais tarde fundiu-se na Western Telegraph Company, e no Mindelo toda a gente passou a chamar-lhe \"a Western\". Com o cabo vieram os ingleses: em 1912, quando o alemão Immanuel Friedlaender visitou a ilha, a estação telegráfica tinha uns 100 empregados europeus, quase todos ingleses. Foram esses ingleses, do cabo e das carvoeiras, que trouxeram o críquete e o golfe para o Mindelo. Mas esse progresso não era para todos: o porto, o carvão e o cabo eram de companhias inglesas, e aos trabalhadores cabo-verdianos cabia o trabalho braçal, com vínculo precário, no tempo colonial.",
+    "invite": {
+      "kea": "Bo família tevê algen ki trabadjá na Western o na karvoera? Bo ta lembrá d'prédiu d'kabu, d'kes inglês, d'tempu d'telégrafu? Si bo tem fotografia o stória d'kes tempu, partilhá ku nos na komentáriu.",
+      "pt": "A tua família teve alguém que trabalhou na Western ou nas carvoeiras? Lembras-te do edifício do cabo, dos ingleses, do tempo do telégrafo? Se tens fotografias ou histórias desse tempo, partilha connosco nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Es é storia d'tempu kolonial, kuandu Porto Grande ta trabadjá pa kompanhia inglês; nu ta kontá-l sen saudadi.",
+    "pt": "Esta é uma história do tempo colonial, em que o Porto Grande trabalhava para companhias inglesas; contamo-la sem saudade.",
+    "en": "This is a story from colonial times, when Porto Grande worked for British companies; we tell it without nostalgia."
+  }
+}

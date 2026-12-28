@@ -1,0 +1,53 @@
+{
+  "planItem": "p20261120",
+  "slides": [
+    {
+      "image": "planta-1655",
+      "kicker": "QUIZ",
+      "text": "Em que *ANO* a Cidade Velha foi declarada *Património Mundial*?",
+      "big": true
+    },
+    {
+      "image": "planta-1655",
+      "kicker": "Desliza →",
+      "text": "1999, 2009 ou 2019? *Só um* ano está certo.",
+      "big": true
+    },
+    {
+      "image": "pelourinho",
+      "kicker": "Escolhe",
+      "text": "*A)* 1999\n*B)* 2009\n*C)* 2019"
+    },
+    {
+      "kicker": "Comenta primeiro!",
+      "text": "Escreve a tua resposta nos comentários antes de passar para o slide seguinte. *A, B ou C?*"
+    },
+    {
+      "image": "igreja-rosario",
+      "kicker": "Resposta: B",
+      "text": "*2009!* A Cidade Velha (Ribeira Grande), na ilha de Santiago, é *Património Mundial da UNESCO* desde *26 de junho de 2009*."
+    },
+    {
+      "image": "pelourinho",
+      "kicker": "O lado duro",
+      "text": "Foi um dos primeiros e mais importantes pontos do *tráfico transatlântico de pessoas escravizadas*. Contamos esta história *para que não se esqueça*."
+    },
+    {
+      "image": "planta-1655",
+      "kicker": "Resumo",
+      "text": "*Resposta: B.* Cidade Velha, em Santiago: Património Mundial da UNESCO desde *2009*.",
+      "summary": true
+    },
+    {
+      "image": "igreja-rosario",
+      "kicker": "E tu?",
+      "text": "Acertaste à primeira? Tens família na Cidade Velha? Quem se lembra, quem tem fotografias? Partilha!",
+      "question": "Guarda para mais tarde"
+    }
+  ],
+  "question": {
+    "kea": "Bô asertá? Bô tem família na Cidade Velha? Kem ki lembrá, kem ki tem fotografia? Partilhá ku nos!",
+    "pt": "Acertaste? Tens família na Cidade Velha? Quem se lembra, quem tem fotografias? Partilha connosco!",
+    "en": "Did you get it right? Do you have family in Cidade Velha? Who remembers, who has photos? Share with us!"
+  }
+}

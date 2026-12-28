@@ -1,0 +1,628 @@
+{
+  "textHash": "f6456cd0a6e600ca",
+  "duration": 61.448,
+  "words": [
+    {
+      "text": "Sabias",
+      "start": 0.14,
+      "end": 0.64
+    },
+    {
+      "text": "que",
+      "start": 0.7,
+      "end": 0.88
+    },
+    {
+      "text": "a",
+      "start": 1,
+      "end": 1.12
+    },
+    {
+      "text": "grande",
+      "start": 1.177,
+      "end": 1.52
+    },
+    {
+      "text": "viagem",
+      "start": 1.573,
+      "end": 2.08
+    },
+    {
+      "text": "científica",
+      "start": 2.147,
+      "end": 2.96
+    },
+    {
+      "text": "de",
+      "start": 3.067,
+      "end": 3.28
+    },
+    {
+      "text": "Charles",
+      "start": 3.33,
+      "end": 3.68
+    },
+    {
+      "text": "Darwin",
+      "start": 3.771,
+      "end": 4.32
+    },
+    {
+      "text": "começou",
+      "start": 4.467,
+      "end": 5.44
+    },
+    {
+      "text": "em",
+      "start": 5.627,
+      "end": 6
+    },
+    {
+      "text": "Cabo",
+      "start": 6.06,
+      "end": 6.32
+    },
+    {
+      "text": "Verde?",
+      "start": 6.4,
+      "end": 6.879
+    },
+    {
+      "text": "Em",
+      "start": 8.389,
+      "end": 8.4
+    },
+    {
+      "text": "mil",
+      "start": 8.44,
+      "end": 8.56
+    },
+    {
+      "text": "oitocentos",
+      "start": 8.6,
+      "end": 9.04
+    },
+    {
+      "text": "e",
+      "start": 9.08,
+      "end": 9.12
+    },
+    {
+      "text": "trinta",
+      "start": 9.173,
+      "end": 9.44
+    },
+    {
+      "text": "e",
+      "start": 9.48,
+      "end": 9.52
+    },
+    {
+      "text": "dois,",
+      "start": 9.568,
+      "end": 10.08
+    },
+    {
+      "text": "o",
+      "start": 10.36,
+      "end": 10.64
+    },
+    {
+      "text": "navio",
+      "start": 10.72,
+      "end": 11.04
+    },
+    {
+      "text": "em",
+      "start": 11.093,
+      "end": 11.2
+    },
+    {
+      "text": "que",
+      "start": 11.22,
+      "end": 11.28
+    },
+    {
+      "text": "Darwin",
+      "start": 11.349,
+      "end": 11.76
+    },
+    {
+      "text": "viajava",
+      "start": 11.82,
+      "end": 12.48
+    },
+    {
+      "text": "devia",
+      "start": 12.66,
+      "end": 13.28
+    },
+    {
+      "text": "parar",
+      "start": 13.34,
+      "end": 13.84
+    },
+    {
+      "text": "em",
+      "start": 13.947,
+      "end": 14.16
+    },
+    {
+      "text": "Tenerife.",
+      "start": 14.2,
+      "end": 15.4
+    },
+    {
+      "text": "Mas",
+      "start": 16.1,
+      "end": 16.16
+    },
+    {
+      "text": "uma",
+      "start": 16.22,
+      "end": 16.4
+    },
+    {
+      "text": "quarentena",
+      "start": 16.427,
+      "end": 16.88
+    },
+    {
+      "text": "de",
+      "start": 16.933,
+      "end": 17.04
+    },
+    {
+      "text": "cólera",
+      "start": 17.093,
+      "end": 17.6
+    },
+    {
+      "text": "obrigou-o",
+      "start": 17.733,
+      "end": 18.64
+    },
+    {
+      "text": "a",
+      "start": 18.8,
+      "end": 18.96
+    },
+    {
+      "text": "seguir",
+      "start": 19.006,
+      "end": 19.28
+    },
+    {
+      "text": "viagem.",
+      "start": 19.36,
+      "end": 19.92
+    },
+    {
+      "text": "A",
+      "start": 21.486,
+      "end": 21.606
+    },
+    {
+      "text": "primeira",
+      "start": 21.633,
+      "end": 21.846
+    },
+    {
+      "text": "terra",
+      "start": 21.913,
+      "end": 22.246
+    },
+    {
+      "text": "que",
+      "start": 22.286,
+      "end": 22.406
+    },
+    {
+      "text": "Darwin",
+      "start": 22.463,
+      "end": 22.806
+    },
+    {
+      "text": "pisou",
+      "start": 22.886,
+      "end": 23.286
+    },
+    {
+      "text": "foi",
+      "start": 23.506,
+      "end": 24.166
+    },
+    {
+      "text": "Santiago,",
+      "start": 24.246,
+      "end": 25.526
+    },
+    {
+      "text": "aqui",
+      "start": 25.59,
+      "end": 25.846
+    },
+    {
+      "text": "na",
+      "start": 25.873,
+      "end": 25.926
+    },
+    {
+      "text": "Praia.",
+      "start": 25.986,
+      "end": 26.486
+    },
+    {
+      "text": "Nas",
+      "start": 27.742,
+      "end": 27.766
+    },
+    {
+      "text": "falésias",
+      "start": 27.826,
+      "end": 28.406
+    },
+    {
+      "text": "do",
+      "start": 28.433,
+      "end": 28.486
+    },
+    {
+      "text": "Ilhéu",
+      "start": 28.513,
+      "end": 28.766
+    },
+    {
+      "text": "de",
+      "start": 28.779,
+      "end": 28.806
+    },
+    {
+      "text": "Santa",
+      "start": 28.859,
+      "end": 29.126
+    },
+    {
+      "text": "Maria,",
+      "start": 29.193,
+      "end": 29.606
+    },
+    {
+      "text": "viu",
+      "start": 29.899,
+      "end": 30.566
+    },
+    {
+      "text": "uma",
+      "start": 30.606,
+      "end": 30.726
+    },
+    {
+      "text": "faixa",
+      "start": 30.779,
+      "end": 31.206
+    },
+    {
+      "text": "branca",
+      "start": 31.254,
+      "end": 31.606
+    },
+    {
+      "text": "de",
+      "start": 31.659,
+      "end": 31.766
+    },
+    {
+      "text": "conchas",
+      "start": 31.826,
+      "end": 32.166
+    },
+    {
+      "text": "marinhas...",
+      "start": 32.233,
+      "end": 34.005
+    },
+    {
+      "text": "bem",
+      "start": 34.151,
+      "end": 34.166
+    },
+    {
+      "text": "acima",
+      "start": 34.246,
+      "end": 34.566
+    },
+    {
+      "text": "do",
+      "start": 34.619,
+      "end": 34.726
+    },
+    {
+      "text": "mar.",
+      "start": 34.826,
+      "end": 35.286
+    },
+    {
+      "text": "Percebeu",
+      "start": 36.696,
+      "end": 36.966
+    },
+    {
+      "text": "que",
+      "start": 36.986,
+      "end": 37.046
+    },
+    {
+      "text": "aquela",
+      "start": 37.086,
+      "end": 37.366
+    },
+    {
+      "text": "terra",
+      "start": 37.446,
+      "end": 37.846
+    },
+    {
+      "text": "já",
+      "start": 38.113,
+      "end": 38.646
+    },
+    {
+      "text": "tinha",
+      "start": 38.699,
+      "end": 38.966
+    },
+    {
+      "text": "sido",
+      "start": 39.03,
+      "end": 39.286
+    },
+    {
+      "text": "fundo",
+      "start": 39.366,
+      "end": 39.766
+    },
+    {
+      "text": "do",
+      "start": 39.819,
+      "end": 39.926
+    },
+    {
+      "text": "mar,",
+      "start": 40.026,
+      "end": 40.406
+    },
+    {
+      "text": "e",
+      "start": 40.886,
+      "end": 41.366
+    },
+    {
+      "text": "que",
+      "start": 41.406,
+      "end": 41.526
+    },
+    {
+      "text": "tinha",
+      "start": 41.566,
+      "end": 41.766
+    },
+    {
+      "text": "subido",
+      "start": 41.846,
+      "end": 42.326
+    },
+    {
+      "text": "devagar,",
+      "start": 42.506,
+      "end": 43.686
+    },
+    {
+      "text": "ao",
+      "start": 43.926,
+      "end": 44.406
+    },
+    {
+      "text": "longo",
+      "start": 44.454,
+      "end": 44.726
+    },
+    {
+      "text": "de",
+      "start": 44.753,
+      "end": 44.806
+    },
+    {
+      "text": "muito",
+      "start": 44.886,
+      "end": 45.286
+    },
+    {
+      "text": "tempo.",
+      "start": 45.366,
+      "end": 45.846
+    },
+    {
+      "text": "E",
+      "start": 47.466,
+      "end": 47.486
+    },
+    {
+      "text": "foi",
+      "start": 47.496,
+      "end": 47.526
+    },
+    {
+      "text": "aqui",
+      "start": 47.654,
+      "end": 48.166
+    },
+    {
+      "text": "que",
+      "start": 48.346,
+      "end": 48.886
+    },
+    {
+      "text": "lhe",
+      "start": 48.926,
+      "end": 49.046
+    },
+    {
+      "text": "surgiu,",
+      "start": 49.086,
+      "end": 49.566
+    },
+    {
+      "text": "pela",
+      "start": 49.59,
+      "end": 49.686
+    },
+    {
+      "text": "primeira",
+      "start": 49.73,
+      "end": 50.086
+    },
+    {
+      "text": "vez,",
+      "start": 50.206,
+      "end": 51.046
+    },
+    {
+      "text": "a",
+      "start": 51.166,
+      "end": 51.286
+    },
+    {
+      "text": "ideia",
+      "start": 51.346,
+      "end": 51.686
+    },
+    {
+      "text": "de",
+      "start": 51.713,
+      "end": 51.766
+    },
+    {
+      "text": "escrever",
+      "start": 51.806,
+      "end": 52.166
+    },
+    {
+      "text": "um",
+      "start": 52.219,
+      "end": 52.326
+    },
+    {
+      "text": "livro.",
+      "start": 52.393,
+      "end": 52.806
+    },
+    {
+      "text": "Cabo",
+      "start": 54.508,
+      "end": 54.648
+    },
+    {
+      "text": "Verde",
+      "start": 54.728,
+      "end": 55.128
+    },
+    {
+      "text": "fez",
+      "start": 55.261,
+      "end": 55.608
+    },
+    {
+      "text": "parte",
+      "start": 55.675,
+      "end": 56.008
+    },
+    {
+      "text": "desta",
+      "start": 56.075,
+      "end": 56.408
+    },
+    {
+      "text": "história.",
+      "start": 56.47,
+      "end": 57.448
+    },
+    {
+      "text": "Segue",
+      "start": 58.144,
+      "end": 58.248
+    },
+    {
+      "text": "o",
+      "start": 58.288,
+      "end": 58.328
+    },
+    {
+      "text": "Bô",
+      "start": 58.368,
+      "end": 58.488
+    },
+    {
+      "text": "Sabia,",
+      "start": 58.548,
+      "end": 59.248
+    },
+    {
+      "text": "Cabo",
+      "start": 59.318,
+      "end": 59.808
+    },
+    {
+      "text": "Verde,",
+      "start": 59.855,
+      "end": 60.448
+    },
+    {
+      "text": "para",
+      "start": 60.52,
+      "end": 60.808
+    },
+    {
+      "text": "mais.",
+      "start": 60.904,
+      "end": 61.448
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "start": 0.14,
+      "end": 6.879
+    },
+    {
+      "id": "s2",
+      "start": 8.389,
+      "end": 19.92
+    },
+    {
+      "id": "s3",
+      "start": 21.486,
+      "end": 26.486
+    },
+    {
+      "id": "s4",
+      "start": 27.742,
+      "end": 35.286
+    },
+    {
+      "id": "s5",
+      "start": 36.696,
+      "end": 52.806
+    },
+    {
+      "id": "s6",
+      "start": 54.508,
+      "end": 57.448
+    },
+    {
+      "id": "s7",
+      "start": 58.144,
+      "end": 61.448
+    }
+  ]
+}

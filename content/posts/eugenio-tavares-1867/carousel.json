@@ -1,0 +1,59 @@
+{
+  "planItem": "p20261201",
+  "style": "historia",
+  "slides": [
+    {
+      "image": "furna-porto",
+      "kicker": "Eugénio Tavares · 1867–1930",
+      "text": "O poeta da nota de *2000 escudos* foi acusado de *roubar o Estado* e só foi *ABSOLVIDO* vinte anos depois!",
+      "big": true
+    },
+    {
+      "image": "nb-aparelhar",
+      "kicker": "Da Brava para a América",
+      "text": "Perseguido, fugiu para o *exílio* nos Estados Unidos, e lá fundou um *JORNAL*.",
+      "big": true
+    },
+    {
+      "image": "faja-baia",
+      "kicker": "Brava · 1867",
+      "text": "*Eugénio Tavares* nasceu na Brava a *18 de outubro de 1867*. A mãe morreu no parto. Tornou-se *funcionário da Fazenda Pública* e escrevia nos jornais."
+    },
+    {
+      "image": "faja",
+      "kicker": "Fim do século XIX",
+      "text": "Quando escreveu sobre a *fome em Santiago*, as autoridades coloniais *proibiram-no* de falar dela na imprensa. Depois, acusaram-no de um *desfalque* na Fazenda."
+    },
+    {
+      "image": "furna",
+      "kicker": "Brava · 1900",
+      "text": "A *Fundação Eugénio Tavares* diz que a acusação foi *inventada* para o perseguir. Em *1900*, ele partiu para o *exílio* nos Estados Unidos."
+    },
+    {
+      "image": "nb-baleeiros",
+      "kicker": "New Bedford · 1900–1910",
+      "text": "Em *New Bedford*, no Massachusetts, fundou o jornal *A Alvorada* e escreveu também para jornais de outros países, como o *Brasil*."
+    },
+    {
+      "image": "faja-baia",
+      "kicker": "1910–1921",
+      "text": "Voltou a Cabo Verde com a *República*, em 1910. Mas o processo continuou e chegou a ser *preso*. Só em *1921* foi julgado e *absolvido*."
+    },
+    {
+      "image": "nova-sintra",
+      "kicker": "Brava · 1930",
+      "text": "Morreu na Brava em *1930*. Deixou mornas como *'Hora di bai'*. Em *1932*, as suas mornas saíram em livro em Lisboa: *Mornas – Cantigas Crioulas*."
+    },
+    {
+      "kicker": "Resumo",
+      "text": "Poeta, jornalista, exilado, preso e *absolvido*. A sua casa em Nova Sintra é hoje *museu* (2006), e o *18 de outubro*, dia em que nasceu, é o *Dia Nacional da Cultura*.",
+      "summary": true
+    },
+    {
+      "image": "faja",
+      "kicker": "E tu?",
+      "text": "Qual é a tua morna preferida de *Eugénio Tavares*?",
+      "question": "Na tua família, quem cantava as mornas dele? Tens fotografias antigas da Brava? Partilha!"
+    }
+  ]
+}

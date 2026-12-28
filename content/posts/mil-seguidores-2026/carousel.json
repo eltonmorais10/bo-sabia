@@ -1,0 +1,27 @@
+{
+  "slides": [
+    {
+      "kicker": "Obrigado!",
+      "text": "Já somos *mais de 1000* no Facebook!",
+      "big": true
+    },
+    {
+      "kicker": "O que já contámos",
+      "text": "Darwin em Santiago · Gago Coutinho e Sacadura Cabral · o aeroporto do Sal · o ataque de Drake · o vulcão do Fogo · o Tarrafal · *Cesária Évora*"
+    },
+    {
+      "kicker": "Vocês contam melhor",
+      "text": "Muitos dos melhores pormenores vieram de vocês: *memórias, fotografias e correções.*"
+    },
+    {
+      "kicker": "E agora?",
+      "text": "Que história de Cabo Verde querem que contemos a seguir?",
+      "question": "Que memória de família guardas? Conta nos comentários!"
+    }
+  ],
+  "question": {
+    "kea": "Ki stória d'Kabu Verdi bo kré pa nu kontá a seguir? Ki memória d'bo família bo ta guardá?",
+    "pt": "Que história de Cabo Verde queres que contemos a seguir? Que memória de família guardas?",
+    "en": "Which Cape Verdean story should we tell next? What family memory do you keep?"
+  }
+}

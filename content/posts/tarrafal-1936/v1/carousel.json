@@ -1,0 +1,44 @@
+{
+  "planItem": "p20261025",
+  "slides": [
+    {
+      "image": "portao",
+      "kicker": "Tarrafal, Santiago",
+      "text": "Em Cabo Verde houve um campo de concentração a que os presos chamavam *«Campo da Morte Lenta»*.",
+      "big": true
+    },
+    {
+      "image": "cela-disciplinar",
+      "kicker": "1936",
+      "text": "A ditadura de Salazar abriu-o para presos políticos portugueses. Os primeiros chegaram em outubro de 1936."
+    },
+    {
+      "image": "celas",
+      "kicker": "Mais de 30 mortos",
+      "text": "Até 1954, morreram ali mais de 30 presos políticos portugueses."
+    },
+    {
+      "kicker": "A «Frigideira»",
+      "text": "O castigo mais temido era uma *caixa de betão exposta ao sol*, de propósito escaldante."
+    },
+    {
+      "image": "holandinha",
+      "kicker": "1961 → 1974",
+      "text": "Reabriu no início dos anos 60 como Campo de Chão Bom, para anticolonialistas de Angola, Guiné-Bissau e Cabo Verde. Fechou a 1 de maio de 1974."
+    },
+    {
+      "kicker": "Hoje",
+      "text": "É o *Museu da Resistência*, um lugar de memória em Cabo Verde.",
+      "question": "Já visitaste o Museu da Resistência? Comenta!"
+    }
+  ],
+  "question": {
+    "kea": "Bo dja bai Muzeu d'Rezistênsia?",
+    "pt": "Já visitaste o Museu da Resistência?",
+    "en": "Have you visited the Museum of Resistance?"
+  },
+  "facebook": {
+    "kea": "Na Kabu Verdi teve un kampu d'konsentrasãu ki prezu ta txomá 'Kampu d'Morte Lenta'. Na otubre d'1936, ditadura d'Salazar abrí-l na Tarrafal, na Santiago, pa prezu polítiku purtugês, e té 1954 morrê la más d'30. Kel kastigu más temídu era 'Frigideira', un kaxa d'betãu na sol. Na kumesu d'anus 60 el torná abrí kumu Kampu d'Trabadju d'Chão Bom, pa antikolonialista d'Angola, Guiné-Bissau e Kabu Verdi, e el só fitxá na 1 d'maio d'1974. Oxe el ê Muzeu d'Rezistênsia. Bo dja bai la? Kuze ke bo sintí?",
+    "pt": "Em Cabo Verde houve um campo de concentração a que os presos chamavam \"Campo da Morte Lenta\". Em outubro de 1936, a ditadura de Salazar abriu-o no Tarrafal, em Santiago, para presos políticos portugueses, e até 1954 morreram ali mais de 30. O castigo mais temido era a \"Frigideira\", uma caixa de betão exposta ao sol. No início dos anos 60 reabriu como Campo de Trabalho de Chão Bom, para anticolonialistas de Angola, Guiné-Bissau e Cabo Verde, e só fechou a 1 de maio de 1974. Hoje é o Museu da Resistência. Já o visitaste? O que sentiste?"
+  }
+}

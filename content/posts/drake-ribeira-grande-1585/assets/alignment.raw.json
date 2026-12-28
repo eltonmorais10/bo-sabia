@@ -1,0 +1,208 @@
+{
+  "textHash": "9a5f2bc3195ef2de",
+  "duration": 19.84,
+  "words": [
+    {
+      "text": "O",
+      "start": 0.072,
+      "end": 0.08
+    },
+    {
+      "text": "pirata",
+      "start": 0.14,
+      "end": 0.64
+    },
+    {
+      "text": "mais",
+      "start": 0.72,
+      "end": 1.04
+    },
+    {
+      "text": "famoso",
+      "start": 1.1,
+      "end": 1.52
+    },
+    {
+      "text": "de",
+      "start": 1.547,
+      "end": 1.6
+    },
+    {
+      "text": "INGLATERRA",
+      "start": 1.653,
+      "end": 2.4
+    },
+    {
+      "text": "atacou",
+      "start": 2.64,
+      "end": 3.36
+    },
+    {
+      "text": "Cabo",
+      "start": 3.42,
+      "end": 3.68
+    },
+    {
+      "text": "Verde!",
+      "start": 3.747,
+      "end": 4.16
+    },
+    {
+      "text": "Francis",
+      "start": 5.45,
+      "end": 5.52
+    },
+    {
+      "text": "Drake",
+      "start": 5.587,
+      "end": 5.92
+    },
+    {
+      "text": "chegou",
+      "start": 5.968,
+      "end": 6.32
+    },
+    {
+      "text": "com",
+      "start": 6.38,
+      "end": 6.56
+    },
+    {
+      "text": "mais",
+      "start": 6.656,
+      "end": 7.04
+    },
+    {
+      "text": "de",
+      "start": 7.12,
+      "end": 7.28
+    },
+    {
+      "text": "vinte",
+      "start": 7.32,
+      "end": 7.52
+    },
+    {
+      "text": "navios!",
+      "start": 7.62,
+      "end": 8.4
+    },
+    {
+      "text": "Ficou",
+      "start": 9.03,
+      "end": 9.36
+    },
+    {
+      "text": "duas",
+      "start": 9.472,
+      "end": 9.92
+    },
+    {
+      "text": "semanas",
+      "start": 10,
+      "end": 10.56
+    },
+    {
+      "text": "e",
+      "start": 10.88,
+      "end": 11.2
+    },
+    {
+      "text": "INCENDIOU",
+      "start": 11.4,
+      "end": 12.64
+    },
+    {
+      "text": "a",
+      "start": 12.84,
+      "end": 13.04
+    },
+    {
+      "text": "Ribeira",
+      "start": 13.12,
+      "end": 13.52
+    },
+    {
+      "text": "Grande,",
+      "start": 13.577,
+      "end": 14.56
+    },
+    {
+      "text": "então",
+      "start": 14.627,
+      "end": 14.96
+    },
+    {
+      "text": "a",
+      "start": 15,
+      "end": 15.04
+    },
+    {
+      "text": "capital!",
+      "start": 15.11,
+      "end": 15.68
+    },
+    {
+      "text": "Partilha",
+      "start": 16.928,
+      "end": 17.2
+    },
+    {
+      "text": "com",
+      "start": 17.24,
+      "end": 17.36
+    },
+    {
+      "text": "quem",
+      "start": 17.392,
+      "end": 17.52
+    },
+    {
+      "text": "já",
+      "start": 17.573,
+      "end": 17.68
+    },
+    {
+      "text": "visitou",
+      "start": 17.747,
+      "end": 18.24
+    },
+    {
+      "text": "a",
+      "start": 18.48,
+      "end": 18.72
+    },
+    {
+      "text": "Cidade",
+      "start": 18.76,
+      "end": 19.12
+    },
+    {
+      "text": "Velha!",
+      "start": 19.18,
+      "end": 19.84
+    }
+  ],
+  "segments": [
+    {
+      "id": "hook",
+      "start": 0.072,
+      "end": 4.16
+    },
+    {
+      "id": "s1",
+      "start": 5.45,
+      "end": 8.4
+    },
+    {
+      "id": "s2",
+      "start": 9.03,
+      "end": 15.68
+    },
+    {
+      "id": "cta",
+      "start": 16.928,
+      "end": 19.84
+    }
+  ]
+}

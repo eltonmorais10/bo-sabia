@@ -1,0 +1,63 @@
+{
+  "planItem": "p20261217",
+  "style": "cronologia",
+  "timeline": {
+    "from": 2011,
+    "to": 2026
+  },
+  "slides": [
+    {
+      "image": "close-up",
+      "kicker": "15 anos sem Cesária Évora",
+      "text": "A nota de 2000 escudos com a cara da *CIZE* foi eleita a *MELHOR* nota de África!",
+      "big": true
+    },
+    {
+      "image": "concerto-2",
+      "kicker": "17 de dezembro de 2011",
+      "text": "A *Diva dos Pés Descalços* deixou-nos há *15 anos*, mas continua a *circular* em Cabo Verde. Desliza →",
+      "big": true
+    },
+    {
+      "image": "porto-1973",
+      "kicker": "Mindelo · 2011",
+      "text": "Cesária Évora morreu a *17 de dezembro de 2011*, aos *70 anos*, no *Mindelo*."
+    },
+    {
+      "image": "palco-musico",
+      "kicker": "Cize, a Diva dos Pés Descalços",
+      "text": "Os amigos chamavam-lhe *Cize*. Era a *Diva dos Pés Descalços* porque cantava sempre *sem sapatos*."
+    },
+    {
+      "image": "concerto",
+      "kicker": "Nota de 2000 escudos · 2014",
+      "text": "O Banco de Cabo Verde tem uma nota de *2000 escudos* em honra dela, com emissão de *2014*."
+    },
+    {
+      "image": "palco-sao-joao",
+      "kicker": "Versão nova · 2024",
+      "text": "Em *2024* saiu uma *versão nova* da nota, outra vez com a Cesária, segundo a imprensa cabo-verdiana."
+    },
+    {
+      "image": "baia-por-do-sol",
+      "kicker": "Prémio · 2026",
+      "text": "Em *2026*, num concurso do *IBNS Mosaic* com notas de *42 países africanos*, ganhou *Melhor Nota Africana em Circulação*."
+    },
+    {
+      "kicker": "Resumo",
+      "text": "De *2011 a 2026*: a Cize partiu há *15 anos* e a *nota de 2000 escudos* em sua honra foi eleita a *melhor de África*.",
+      "summary": true
+    },
+    {
+      "image": "close-up",
+      "kicker": "E tu?",
+      "text": "Alguma vez *viste a Cize cantar*? Já tens a nota de 2000 escudos na carteira?",
+      "question": "Alguém da tua família a viu cantar no Mindelo? Partilha memórias e fotografias!"
+    }
+  ],
+  "question": {
+    "kea": "Algen di bo família odja Cize ta kantá na Mindelu? Partilha memória ku fotografia!",
+    "pt": "Alguém da tua família viu a Cize cantar no Mindelo? Partilha memórias e fotografias!",
+    "en": "Did anyone in your family see Cize sing in Mindelo? Share memories and photos!"
+  }
+}

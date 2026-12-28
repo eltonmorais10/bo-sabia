@@ -1,0 +1,661 @@
+{
+  "slug": "bleza-dia-da-morna-1905",
+  "title": "B.Léza e o Dia Nacional da Morna",
+  "status": "draft",
+  "event": {
+    "date": "1905-12-03",
+    "place": "Mindelo, São Vicente"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3,
+    "say": {
+      "B.LÉZA": "BÊ LÉZA",
+      "B.Léza": "Bê Léza"
+    }
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] A morna tem um DIA NACIONAL, e é o aniversário de um só homem: B.LÉZA!",
+      "image": "mindelo-postal",
+      "screenText": "A morna tem um DIA NACIONAL, e é o aniversário de um só homem: B.LÉZA!"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[warmly] Francisco Xavier da Cruz nasceu no MINDELO, a 3 de dezembro de 1905.",
+        "image": "rua-lisboa",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "MINDELO",
+            "label": "Mindelo, São Vicente"
+          },
+          {
+            "type": "badge",
+            "at": "1905",
+            "text": "3-12-1905"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "[enthusiastic] No Porto Grande ouvia os MARINHEIROS brasileiros que paravam na ilha.",
+        "image": "mindelo-baia",
+        "transition": "slide"
+      },
+      {
+        "id": "s3",
+        "text": "[amazed] E trouxe para a morna o MEIO-TOM, um acorde de passagem que ainda hoje lhe dá aquele som!",
+        "image": "mindelo-postal",
+        "transition": "zoom"
+      },
+      {
+        "id": "s4",
+        "text": "[proudly] Em 1940 foi a LISBOA com um grupo de músicos, e lá escreveu 'Ondas sagradas di Tejo'.",
+        "image": "mapa-exposicao",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "1940",
+            "text": "1940"
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "[excited] Escreveu 'Miss Perfumado', o nome do disco que levou CESÁRIA ao mundo!",
+        "image": "cesaria",
+        "transition": "flash",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "CESÁRIA",
+            "text": "1992"
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "text": "[proudly] Em 2018, o Parlamento fez do seu aniversário o DIA NACIONAL DA MORNA!",
+        "image": "radio-barlavento",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "2018",
+            "text": "2018"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[warmly] Comenta qual é a tua morna preferida de B.Léza!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Morna tem um Dia Nacional, y é aniversáre d'um só ome: B.Léza! 🇨🇻\n\nFrancisco Xavier da Cruz nascê na Mindelo na 3 d'dezembre d'1905. Na Porto Grande el uvi marinher brasilere, y el trazê pa morna meio-tom. El escrevê 'Miss Perfumado' y 'Eclipse'. Na 2018 Parlamento fazê d'se aniversáre Dia Nacional d'Morna.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nA morna tem um Dia Nacional, e é o aniversário de um só homem: B.Léza. Francisco Xavier da Cruz nasceu no Mindelo a 3 de dezembro de 1905. É-lhe atribuído o 'meio-tom' brasileiro, que ouviu aos marinheiros do Porto Grande. Escreveu 'Miss Perfumado' e 'Eclipse'. Em 2018, o Parlamento fez do 3 de dezembro o Dia Nacional da Morna.\nEm colaboração com @cmsaovicente"
+    },
+    "en": {
+      "text": "🇬🇧\nCape Verde's National Morna Day is one man's birthday: B.Léza, born in Mindelo on 3 December 1905. He is credited with bringing the Brazilian 'half tone' into morna, and wrote 'Miss Perfumado'."
+    }
+  },
+  "question": {
+    "kea": "Qual é bô morna d'B.Léza preferide? Na bô família, quem ta cantaba-l?",
+    "pt": "Qual é a tua morna preferida de B.Léza? Na tua família, quem as cantava?",
+    "en": "What is your favourite B.Léza morna?"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Morna",
+    "Mindelo"
+  ],
+  "facts": [
+    {
+      "claim": "O 3 de dezembro, data do nascimento de Francisco Xavier da Cruz, B.Léza, é o Dia Nacional da Morna, instituído pela Assembleia Nacional (lei aprovada a 27 de fevereiro de 2018).",
+      "sources": [
+        "lei-2018",
+        "ipc-morna",
+        "dn-lusa-2018",
+        "expresso-2025"
+      ],
+      "notes": "Lei n.º 26/IX/2018: 'É instituído o dia 3 de dezembro, data do nascimento de Francisco Xavier da Cruz, B. LÉZA, como o \"Dia Nacional da Morna\"'; aprovada a 27-2-2018. IPC: 'a 27 de fevereiro de 2018, a casa magna nacional, instituiu o dia 3 de dezembro'. Foi o parlamento, não o Governo.",
+      "presentLink": true
+    },
+    {
+      "claim": "B.Léza nasceu no Mindelo, São Vicente, a 3 de dezembro de 1905, e morreu em 1958.",
+      "sources": [
+        "anacao-2019",
+        "museu-bleza",
+        "lei-2018",
+        "dn-lusa-2018"
+      ],
+      "notes": "A Nação: 'nasceu na ilha de São Vicente em 03 de Dezembro de 1905 e morreu a 14 de Junho de 1958'. Museu Virtual: 'Mindelo, São Vicente, 1905 – Mindelo, São Vicente, 1958'. DN/Lusa: '(1905 - 1958)'."
+    },
+    {
+      "claim": "É atribuída a B.Léza a introdução na morna do 'meio-tom' brasileiro, um acorde de passagem, por influência da música brasileira que conheceu através dos marinheiros brasileiros que paravam no Porto Grande.",
+      "sources": [
+        "museu-bleza",
+        "vibrant-2011",
+        "anacao-2019"
+      ],
+      "notes": "Museu Virtual: 'a transitional chord [...] also called a \"half tone\" [...] attributed to the influence of Brazilian music, with which the composer came into contact through the sailors who regularly called at Porto Grande'. Vibrant (Dias 2011), citando Baltasar Lopes: 'B.Léza then introduced, through the influence of Brazilian music, [...] a chord transition', 'here called Brazilian half tone', 'There were many Brazilian ships that stopped here at the port'. A Nação: 'inovador da morna, ao introduzir o chamado \"meio-tom\" brasileiro'.",
+      "detail": true
+    },
+    {
+      "claim": "O meio-tom (acordes de transição) continua a ser uma marca da morna tocada à viola.",
+      "sources": [
+        "ipc-morna",
+        "vibrant-2011"
+      ],
+      "notes": "IPC (dossier do Património): 'o violão, o instrumento de excelência da morna, permitindo [...] a ampla utilização de acordes de transição (meio-tom)'. Vibrant: 'here called Brazilian half tone' (designação ainda usada).",
+      "presentLink": true
+    },
+    {
+      "claim": "Em 1940 B.Léza foi a Lisboa com um grupo de músicos para a Exposição do Mundo Português e lá escreveu 'Ondas sagradas di Tejo'.",
+      "sources": [
+        "anacao-2019",
+        "museu-bleza"
+      ],
+      "notes": "A Nação: 'participar na Exposição do Mundo Português (Lisboa), em 1940, como integrante de um grupo de músicos. Foi aqui que escreveu, por exemplo, \"Ondas sagradas di Tejo\"'. Museu Virtual: 'In 1940, he traveled to Portugal to participate in the Portuguese World Exhibition, leading a group of five musicians'. O número de músicos (cinco) só tem o Museu: não se diz. Leva framing (Estado Novo).",
+      "detail": true
+    },
+    {
+      "claim": "B.Léza escreveu 'Miss Perfumado', que deu nome ao álbum de Cesária Évora de 1992 com que começou o seu sucesso internacional.",
+      "sources": [
+        "anacao-2019",
+        "museu-bleza",
+        "latinolife",
+        "qobuz-missperfumado"
+      ],
+      "notes": "A Nação e Museu Virtual põem 'Miss Perfumado' entre as mornas de B.Léza. Latinolife: 'the international success of Cesária Évora, which began with the album Miss Perfumado (1992)'. Créditos da Lusafrica (Qobuz, ed. 20.º aniversário): a faixa-título \"Miss Perfumado\" é de B.Leza (compositor e autor). Os números de vendas variam entre fontes: não se dizem."
+    },
+    {
+      "claim": "Em 2019 a morna foi inscrita pela UNESCO na Lista Representativa do Património Cultural Imaterial da Humanidade.",
+      "sources": [
+        "ipc-morna",
+        "anacao-2019"
+      ],
+      "notes": "IPC: '11 de dezembro de 2019 [...] Na 14ª sessão do Comité Intergovernamental [...] em Bogotá [...] a Morna entrou para a Lista Representativa da UNESCO'. A Nação (caderno de 5-12-2019) noticia a candidatura e a decisão iminente. Só no texto do Facebook."
+    }
+  ],
+  "sources": [
+    {
+      "id": "lei-2018",
+      "author": "Assembleia Nacional de Cabo Verde",
+      "title": "Lei n.º 26/IX/2018, de 6 de abril (Dia Nacional da Morna)",
+      "publisher": "Boletim Oficial da República de Cabo Verde, I Série n.º 20 (INCV)",
+      "year": 2018,
+      "type": "institucional-cv",
+      "url": "https://boe.incv.cv/Bulletins/Download/2500",
+      "accessed": "2026-11-16",
+      "cite": "Lei n.º 26/IX/2018, Boletim Oficial"
+    },
+    {
+      "id": "ipc-morna",
+      "author": "Instituto do Património Cultural",
+      "title": "Morna – Património Cultural Imaterial da Humanidade",
+      "publisher": "IPC",
+      "type": "institucional-cv",
+      "url": "https://ipc.cv/patromonio-imaterial/morna-patrimonio-cultural-imaterial-da-humanidade/",
+      "accessed": "2026-11-16",
+      "cite": "IPC, Morna – Património da Humanidade"
+    },
+    {
+      "id": "anacao-2019",
+      "author": "A Nação",
+      "title": "B. Leza, o rei da morna (Caderno Morna, n.º 641)",
+      "publisher": "A Nação",
+      "year": 2019,
+      "type": "imprensa",
+      "url": "https://anacao.cv//wp-content/uploads/2020/09/641-12122019-Caderno_Morna.pdf",
+      "accessed": "2026-11-16",
+      "cite": "A Nação, n.º 641 (2019)"
+    },
+    {
+      "id": "museu-bleza",
+      "author": "Gláucia Nogueira",
+      "title": "B.Léza",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/?p=4411",
+      "accessed": "2026-11-16",
+      "cite": "Gláucia Nogueira, Cabo Verde & a Música"
+    },
+    {
+      "id": "vibrant-2011",
+      "author": "Juliana Braz Dias",
+      "title": "Cape Verde and Brazil musical connections",
+      "publisher": "Vibrant: Virtual Brazilian Anthropology 8(1)",
+      "year": 2011,
+      "type": "académica",
+      "url": "https://www.scielo.br/j/vb/a/7BvFj5M6QYjCFNnfQfM6crQ/?lang=en",
+      "accessed": "2026-11-16",
+      "cite": "Dias, Vibrant (2011)"
+    },
+    {
+      "id": "dn-lusa-2018",
+      "author": "Lusa",
+      "title": "Cabo Verde elege 2019 como ano da morna que deverá ser Património Mundial",
+      "publisher": "Diário de Notícias",
+      "year": 2018,
+      "type": "imprensa",
+      "url": "https://www.dn.pt/lusa/interior/cabo-verde-elege-2019-como-ano-da-morna-que-devera-ser-patrimonio-mundial--10272245.html",
+      "accessed": "2026-11-16",
+      "cite": "Lusa/DN (2018)"
+    },
+    {
+      "id": "expresso-2025",
+      "author": "Expresso das Ilhas",
+      "title": "Cabo Verde celebra a Morna com actividades culturais",
+      "publisher": "Expresso das Ilhas",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2025/12/03/cabo-verde-celebra-a-morna-com-actividades-culturais/100240",
+      "accessed": "2026-11-16",
+      "cite": "Expresso das Ilhas (2025)"
+    },
+    {
+      "id": "latinolife",
+      "author": "Graham Douglas",
+      "title": "Uncovering B.Léza - Cesaria Evora's songwriter",
+      "publisher": "Latinolife",
+      "type": "imprensa",
+      "url": "https://www.latinolife.co.uk/articles/uncovering-bleza-cesaria-evoras-songwriter",
+      "accessed": "2026-11-16",
+      "cite": "Latinolife"
+    },
+    {
+      "id": "qobuz-missperfumado",
+      "author": "Lusafrica",
+      "title": "Miss Perfumado (20th Anniversary Edition), créditos das faixas",
+      "publisher": "Qobuz",
+      "year": 2012,
+      "type": "geral",
+      "url": "https://www.qobuz.com/pt-pt/album/miss-perfumado-20th-anniversary-edition-cesaria-evora/3567256624024",
+      "accessed": "2026-11-16",
+      "notes": "Faixa \"Miss Perfumado\": B.Leza, compositor e autor; ℗ Lusafrica.",
+      "cite": "Lusafrica, Miss Perfumado (1992)"
+    }
+  ],
+  "images": [
+    {
+      "id": "mindelo-postal",
+      "commons": "File:JRD - Mindelo, Washington Head, S. Vicente, Cabo Verde.jpg",
+      "kind": "period",
+      "depicts": "Mindelo e o Monte Cara, postal antigo",
+      "place": "Mindelo, São Vicente",
+      "date": "anos 1900",
+      "credit": {
+        "file": "mindelo-postal.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_Mindelo,_Washington_Head,_S._Vicente,_Cabo_Verde.jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-11-16",
+        "width": 960,
+        "height": 615
+      }
+    },
+    {
+      "id": "rua-lisboa",
+      "commons": "File:Nov. 2022, Mindelo 1.jpg",
+      "kind": "modern",
+      "depicts": "Rua de Lisboa, no centro do Mindelo (foto atual)",
+      "place": "Mindelo, São Vicente",
+      "date": "2022",
+      "credit": {
+        "file": "rua-lisboa.jpg",
+        "author": "Joehawkins",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nov._2022,_Mindelo_1.jpg",
+        "originalDate": "2022-10-07 12:24:41",
+        "fetchedAt": "2026-11-16",
+        "width": 3024,
+        "height": 4032
+      }
+    },
+    {
+      "id": "mindelo-baia",
+      "commons": "File:Mindelo (S Vicente, Cabo Verde).JPG",
+      "kind": "modern",
+      "depicts": "A baía do Porto Grande e o Mindelo vistos do Fortim (foto atual)",
+      "place": "Mindelo, São Vicente",
+      "date": "2007",
+      "credit": {
+        "file": "mindelo-baia.jpg",
+        "author": "Manuel de Sousa",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mindelo_(S_Vicente,_Cabo_Verde).JPG",
+        "originalDate": "2007-08-30",
+        "fetchedAt": "2026-11-16",
+        "width": 1929,
+        "height": 1286
+      }
+    },
+    {
+      "id": "mapa-exposicao",
+      "commons": "File:Mapa exposição do mundo português.jpg",
+      "kind": "period",
+      "depicts": "Mapa da Exposição do Mundo Português, Lisboa",
+      "place": "Belém, Lisboa",
+      "date": "1940",
+      "credit": {
+        "file": "mapa-exposicao.jpg",
+        "author": "E. Anahory",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapa_exposi%C3%A7%C3%A3o_do_mundo_portugu%C3%AAs.jpg",
+        "originalDate": "1940",
+        "fetchedAt": "2026-11-16",
+        "width": 2409,
+        "height": 1649
+      }
+    },
+    {
+      "id": "cesaria",
+      "commons": "File:Cesária Évora (2457851527).jpg",
+      "kind": "modern",
+      "depicts": "Cesária Évora em concerto em São Paulo",
+      "place": "São Paulo, Brasil",
+      "date": "2008",
+      "credit": {
+        "file": "cesaria.jpg",
+        "author": "As fotos da Virada!",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2457851527).jpg",
+        "originalDate": "2008-04-26 19:37",
+        "fetchedAt": "2026-11-16",
+        "width": 2592,
+        "height": 3872
+      }
+    },
+    {
+      "id": "radio-barlavento",
+      "commons": "File:Plaque commemorating Radio Barlavento.jpg",
+      "kind": "modern",
+      "depicts": "Placa no local da antiga Rádio Barlavento, Mindelo (foto atual)",
+      "place": "Mindelo, São Vicente",
+      "date": "2018",
+      "credit": {
+        "file": "radio-barlavento.jpg",
+        "author": "Csiklet",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaque_commemorating_Radio_Barlavento.jpg",
+        "originalDate": "2018-01-20 16:17:30",
+        "fetchedAt": "2026-11-16",
+        "width": 1280,
+        "height": 877
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18115216901264970",
+      "kind": "reel",
+      "views": 26,
+      "reach": 4,
+      "avgWatchTimeSec": 3.8,
+      "retention3s": 85,
+      "likes": 2,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0,
+      "skipRate": 15
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1147685778186627",
+      "kind": "reel",
+      "views": 18,
+      "avgWatchTimeSec": 6.2,
+      "followersGained": 0,
+      "likes": 0
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18115216901264970",
+      "kind": "reel",
+      "views": 2192,
+      "reach": 1725,
+      "avgWatchTimeSec": 9.5,
+      "retention3s": 41.4,
+      "likes": 123,
+      "comments": 6,
+      "saves": 22,
+      "shares": 23,
+      "skipRate": 58.6
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1147685778186627",
+      "kind": "reel",
+      "views": 7913,
+      "avgWatchTimeSec": 15.2,
+      "retention3s": 98.1,
+      "retention10s": 52.1,
+      "followersGained": 19,
+      "likes": 221,
+      "comments": 31,
+      "shares": 51
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18115216901264970",
+      "kind": "reel",
+      "views": 2327,
+      "reach": 1820,
+      "avgWatchTimeSec": 9.5,
+      "retention3s": 41.3,
+      "likes": 127,
+      "comments": 6,
+      "saves": 24,
+      "shares": 23,
+      "skipRate": 58.7
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1147685778186627",
+      "kind": "reel",
+      "views": 11205,
+      "avgWatchTimeSec": 15.3,
+      "retention3s": 98.1,
+      "retention10s": 52.8,
+      "followersGained": 28,
+      "likes": 311,
+      "comments": 49,
+      "shares": 64
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18115216901264970",
+      "kind": "reel",
+      "views": 2339,
+      "reach": 1833,
+      "avgWatchTimeSec": 9.5,
+      "retention3s": 41.3,
+      "likes": 127,
+      "comments": 6,
+      "saves": 24,
+      "shares": 23,
+      "skipRate": 58.7
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1147685778186627",
+      "kind": "reel",
+      "views": 11625,
+      "avgWatchTimeSec": 15.3,
+      "retention3s": 98.2,
+      "retention10s": 52.7,
+      "followersGained": 28,
+      "likes": 323,
+      "comments": 51,
+      "shares": 66
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18115216901264970",
+      "kind": "reel",
+      "views": 2423,
+      "reach": 1880,
+      "avgWatchTimeSec": 9.6,
+      "retention3s": 41.8,
+      "likes": 130,
+      "comments": 6,
+      "saves": 23,
+      "shares": 23,
+      "skipRate": 58.2
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1147685778186627",
+      "kind": "reel",
+      "views": 14913,
+      "avgWatchTimeSec": 15,
+      "retention3s": 98.1,
+      "retention10s": 52.2,
+      "followersGained": 39,
+      "likes": 412,
+      "comments": 72,
+      "shares": 81
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18115216901264970",
+      "kind": "reel",
+      "views": 2433,
+      "reach": 1890,
+      "avgWatchTimeSec": 9.6,
+      "retention3s": 41.8,
+      "likes": 130,
+      "comments": 6,
+      "saves": 23,
+      "shares": 23,
+      "skipRate": 58.2
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1147685778186627",
+      "kind": "reel",
+      "views": 15347,
+      "avgWatchTimeSec": 14.9,
+      "retention3s": 98.1,
+      "retention10s": 52.2,
+      "followersGained": 42,
+      "likes": 421,
+      "comments": 72,
+      "shares": 83
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18115216901264970",
+      "kind": "reel",
+      "views": 2653,
+      "reach": 2096,
+      "avgWatchTimeSec": 9.2,
+      "retention3s": 40.5,
+      "likes": 134,
+      "comments": 7,
+      "saves": 23,
+      "shares": 26,
+      "skipRate": 59.5
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1147685778186627",
+      "kind": "reel",
+      "views": 17499,
+      "avgWatchTimeSec": 15,
+      "retention3s": 98.1,
+      "retention10s": 52.2,
+      "followersGained": 54,
+      "likes": 481,
+      "comments": 84,
+      "shares": 92
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "Br1hgf-rdK8",
+      "permalink": "https://www.youtube.com/shorts/Br1hgf-rdK8",
+      "publishedAt": "2026-12-03T16:41:39.935Z"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "18115216901264970",
+      "permalink": "https://www.instagram.com/reel/Dgfi6HDusjD/",
+      "publishedAt": "2026-12-03T16:22:24+0000"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "1147685778186627",
+      "permalink": "https://www.facebook.com/reel/1147685778186627/",
+      "publishedAt": "2026-12-03T16:22:31+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Hoje é Dia Nacional de Morna! Bô sabia que ês dia é aniversário de um só home? Francisco Xavier da Cruz, B.Léza, nascê na Mindelo na 3 de dezembro de 1905. Ele trazê pa morna 'meio-tom' brasileiro, que ele aprendê ma marinheiro brasileiro que tava ta pará na Porto Grande. Ele escrevê 'Miss Perfumado', 'Eclipse', 'Lua nha testemunha'... Na 1940 ele bá Lisboa ma um grupo de músico. Ele morrê na 1958. Na 2018 Parlamento escolhê sê aniversário pa Dia Nacional de Morna, e na 2019 morna bem ser Património de Humanidade. Qual é bô morna de B.Léza preferida? Na bô família, quem cantava sês morna? Quem tem gravação ou fotografia antiga? Contá-nos!",
+    "pt": "Hoje é o Dia Nacional da Morna! Sabias que este dia é o aniversário de um só homem? Francisco Xavier da Cruz, B.Léza, nasceu no Mindelo a 3 de dezembro de 1905. É-lhe atribuído o 'meio-tom' brasileiro que entrou na morna, um acorde de passagem que aprendeu com os marinheiros brasileiros que paravam no Porto Grande. Escreveu 'Miss Perfumado', 'Eclipse', 'Lua nha testemunha' e tantas outras; 'Miss Perfumado' deu nome ao disco de 1992 com que Cesária Évora conquistou o mundo. Em 1940 foi a Lisboa com um grupo de músicos e lá escreveu 'Ondas sagradas di Tejo'. Morreu em 1958. Em 2018, o Parlamento escolheu o seu aniversário para Dia Nacional da Morna, e em 2019 a morna tornou-se Património Cultural Imaterial da Humanidade. Qual é a tua morna preferida de B.Léza? Na tua família, quem as cantava? Quem tem gravações ou fotografias antigas? Conte-nos nos comentários.\nEm colaboração com a Câmara Municipal de São Vicente.",
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Exposição d'Mundo Português d'1940 foi propaganda d'Estado Novo, ki ta mostraba kolónias; na kel tenpu Kabu Verdi era un kolónia portugés.",
+    "pt": "A Exposição do Mundo Português, em 1940, foi propaganda do Estado Novo, que exibia as colónias; Cabo Verde era então uma colónia portuguesa.",
+    "en": "The 1940 Portuguese World Exhibition was propaganda for the Estado Novo dictatorship, showcasing its colonies; Cape Verde was then a Portuguese colony."
+  },
+  "cover": {
+    "image": "mindelo-postal"
+  }
+}

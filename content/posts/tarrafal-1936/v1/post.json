@@ -1,0 +1,244 @@
+{
+  "slug": "tarrafal-1936",
+  "title": "Tarrafal, o \"Campo da Morte Lenta\" (1936–1974)",
+  "status": "draft",
+  "event": {
+    "date": "1936-10-29",
+    "place": "Tarrafal, ilha de Santiago, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Na Kabu Verdi teve un kampu d'konsentrasãu ki prezu ta txomá 'Kampu d'Morte Lenta' 🇨🇻\n\n🇨🇻\nNa otubre d'1936, ditadura d'Salazar abrí na Tarrafal, na Santiago, un kampu pa prezu polítiku purtugês. Té 1954 morrê la más d'30. Kel kastigu más temídu era 'Frigideira', un kaxa d'betãu na sol. Na kumesu d'anus 60 el torná abrí kumu Kampu d'Trabadju d'Chão Bom, pa antikolonialista d'Angola, Guiné-Bissau e Kabu Verdi, e el fitxá na 1 d'maio d'1974. Oxe el ê Muzeu d'Rezistênsia.",
+      "reviewed": false
+    },
+    "pt": {
+      "text": "🇵🇹\nEm outubro de 1936, a ditadura de Salazar abriu no Tarrafal, em Santiago, um campo para presos políticos portugueses. Até 1954 morreram ali mais de 30. O castigo mais temido era a \"Frigideira\", uma caixa de betão exposta ao sol. No início dos anos 60 reabriu como Campo de Trabalho de Chão Bom, para anticolonialistas de Angola, Guiné-Bissau e Cabo Verde, e fechou a 1 de maio de 1974. Hoje é o Museu da Resistência."
+    },
+    "en": {
+      "text": "🇬🇧\nIn October 1936, Salazar's dictatorship opened a camp for Portuguese political prisoners in Tarrafal, Santiago. More than 30 died there by 1954. The most feared punishment was the \"Frigideira\" (frying pan), a concrete box in the sun. In the early 1960s it reopened as the Chão Bom labour camp for anti-colonial fighters from Angola, Guinea-Bissau and Cape Verde, and closed on 1 May 1974. Today it is the Museum of Resistance."
+    }
+  },
+  "question": {
+    "kea": "Bo dja bai Muzeu d'Rezistênsia?",
+    "pt": "Já visitaste o Museu da Resistência?",
+    "en": "Have you visited the Museum of Resistance?"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Tarrafal",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "O campo do Tarrafal era conhecido como \"Campo da Morte Lenta\".",
+      "sources": [
+        "bbc-correio-2024",
+        "rtp-libertacao-2024"
+      ]
+    },
+    {
+      "claim": "Foi aberto pela ditadura de Salazar em outubro de 1936 para presos políticos portugueses.",
+      "sources": [
+        "dn-tarrafal",
+        "rtp-memorial",
+        "bbc-correio-2024"
+      ]
+    },
+    {
+      "claim": "Até 1954 morreram ali mais de 30 presos políticos portugueses.",
+      "sources": [
+        "bbc-correio-2024",
+        "rtp-memorial",
+        "dn-tarrafal"
+      ],
+      "notes": "32 (DN, lápide), 33 (BBC), 34 (RTP): por isso 'mais de 30'."
+    },
+    {
+      "claim": "O castigo mais temido era a \"Frigideira\", uma caixa de betão exposta ao sol.",
+      "sources": [
+        "dnoticias-frigideira-2026",
+        "bbc-correio-2024"
+      ],
+      "notes": "Os 60 graus só aparecem na BBC: ficaram de fora."
+    },
+    {
+      "claim": "Fechou em 1954 e reabriu no início dos anos 60 como Campo de Trabalho de Chão Bom, para anticolonialistas de Angola, Guiné-Bissau e Cabo Verde; fechou a 1 de maio de 1974.",
+      "sources": [
+        "bbc-correio-2024",
+        "rtp-libertacao-2024",
+        "rtp-memorial"
+      ],
+      "notes": "Reabertura: 1961 (BBC) ou 1962 (RTP/Lusa)."
+    },
+    {
+      "claim": "O antigo campo é hoje o Museu da Resistência (desde 2000).",
+      "sources": [
+        "rtp-memorial",
+        "rtp-libertacao-2024"
+      ],
+      "presentLink": true,
+      "notes": "Ambas da Lusa; procurar uma fonte do IPC/Museu da Resistência."
+    }
+  ],
+  "sources": [
+    {
+      "id": "bbc-correio-2024",
+      "author": "BBC News Brasil",
+      "title": "Revolução dos Cravos: o campo de concentração usado pela ditadura salazarista contra adversários do regime",
+      "publisher": "Correio Braziliense",
+      "year": 2024,
+      "url": "https://www.correiobraziliense.com.br/mundo/2024/04/6844497-revolucao-dos-cravos-o-campo-de-concentracao-usado-pela-ditadura-salazarista-contra-adversarios-do-regime.html",
+      "accessed": "2026-10-23",
+      "cite": "BBC News Brasil (2024)",
+      "type": "imprensa"
+    },
+    {
+      "id": "rtp-memorial",
+      "author": "Lusa",
+      "title": "Memorial quer recordar os que passaram e morreram no campo do Tarrafal",
+      "publisher": "RTP",
+      "url": "https://www.rtp.pt/noticias/mundo/memorial-quer-recordar-os-que-passaram-e-morreram-no-campo-do-tarrafal_n1209153",
+      "accessed": "2026-10-23",
+      "cite": "RTP/Lusa",
+      "type": "imprensa"
+    },
+    {
+      "id": "rtp-libertacao-2024",
+      "author": "Lusa",
+      "title": "Portugal, Cabo Verde, Guiné-Bissau e Angola assinalam hoje libertação do Tarrafal",
+      "publisher": "RTP",
+      "year": 2024,
+      "url": "https://www.rtp.pt/noticias/mundo/portugal-cabo-verde-guine-bissau-e-angola-assinalam-hoje-libertacao-do-tarrafal_n1568273",
+      "accessed": "2026-10-23",
+      "cite": "RTP/Lusa",
+      "type": "imprensa"
+    },
+    {
+      "id": "dn-tarrafal",
+      "author": "Diário de Notícias",
+      "title": "Cabo Verde quer tirar conotações políticas para elevar Tarrafal a Património Mundial",
+      "publisher": "Diário de Notícias",
+      "url": "https://www.dn.pt/arquivo/diario-de-noticias/cabo-verde-quer-tirar-conotacoes-politicas-para-elevar-tarrafal-a-patrimonio-mundial-9832133.html",
+      "accessed": "2026-10-23",
+      "cite": "Diário de Notícias",
+      "type": "imprensa"
+    },
+    {
+      "id": "dnoticias-frigideira-2026",
+      "author": "Lusa",
+      "title": "Testemunhos guiaram arqueólogos a redescobrir a \"Frigideira\" do Tarrafal",
+      "publisher": "DNoticias.pt",
+      "year": 2026,
+      "url": "https://www.dnoticias.pt/2026/5/14/491934-testemunhos-guiaram-arqueologos-a-redescobrir-a-frigideira-do-tarrafal/",
+      "accessed": "2026-10-23",
+      "cite": "DNoticias/Lusa (2026)",
+      "type": "imprensa"
+    }
+  ],
+  "images": [
+    {
+      "id": "portao",
+      "commons": "File:Campo de Concentração do Tarrafal - Portão.jpg",
+      "kind": "modern",
+      "depicts": "Pátio interior com as casernas e o portão do campo",
+      "place": "Tarrafal, Santiago",
+      "date": "2009",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "portao.jpg",
+        "author": "Gagum",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campo_de_Concentra%C3%A7%C3%A3o_do_Tarrafal_-_Port%C3%A3o.jpg",
+        "originalDate": "2009-06-26 12:45:33",
+        "fetchedAt": "2026-10-23",
+        "width": 3648,
+        "height": 2736
+      },
+      "creditAs": "Gagum"
+    },
+    {
+      "id": "cela-disciplinar",
+      "commons": "File:Tarrafal concentration camp (1).jpg",
+      "kind": "modern",
+      "depicts": "Edifício da cela disciplinar do campo",
+      "place": "Tarrafal, Santiago",
+      "date": "2009",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "cela-disciplinar.jpg",
+        "author": "Gagum from Lisbon, Portugal",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tarrafal_concentration_camp_(1).jpg",
+        "originalDate": "2009-06-26 12:27",
+        "fetchedAt": "2026-10-23",
+        "width": 3648,
+        "height": 2736
+      },
+      "creditAs": "Gagum"
+    },
+    {
+      "id": "celas",
+      "commons": "File:Tarrafal Concentration Camp.jpg",
+      "kind": "modern",
+      "depicts": "Celas de betão num pátio interior do campo",
+      "place": "Tarrafal, Santiago",
+      "date": "2009",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "celas.jpg",
+        "author": "Gagum",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tarrafal_Concentration_Camp.jpg",
+        "originalDate": "2009-06-26 12:37:59",
+        "fetchedAt": "2026-10-23",
+        "width": 3648,
+        "height": 2736
+      },
+      "creditAs": "Gagum"
+    },
+    {
+      "id": "holandinha",
+      "commons": "File:\"Holandinha\".jpg",
+      "kind": "modern",
+      "depicts": "A \"Holandinha\", uma das celas de castigo do campo",
+      "place": "Tarrafal, Santiago",
+      "date": "2009",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "holandinha.jpg",
+        "author": "Gagum",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Holandinha%22.jpg",
+        "originalDate": "2009-06-26 12:40:38",
+        "fetchedAt": "2026-10-23",
+        "width": 3648,
+        "height": 2736
+      },
+      "creditAs": "Gagum"
+    }
+  ],
+  "framing": {
+    "kea": "Nu ta lembrá es lugar pa ka skesê vítima d'ditadura d'Estado Novo e d'repressãu kolonial.",
+    "pt": "Lembramos este lugar para não esquecer as vítimas da ditadura do Estado Novo e da repressão colonial.",
+    "en": "We remember this place so that the victims of the Estado Novo dictatorship and colonial repression are not forgotten."
+  }
+}

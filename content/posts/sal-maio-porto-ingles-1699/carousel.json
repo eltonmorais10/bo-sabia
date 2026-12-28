@@ -1,0 +1,47 @@
+{
+  "planItem": "p20261105",
+  "slides": [
+    {
+      "image": "salinas",
+      "kicker": "Maio, 1699",
+      "text": "Houve anos em que *perto de cem navios ingleses* vinham carregar sal à ilha do Maio!",
+      "big": true
+    },
+    {
+      "image": "vista-1775",
+      "focus": { "x": 67, "y": 50 },
+      "kicker": "Fevereiro de 1699",
+      "text": "O navegador inglês *William Dampier* esteve 6 dias no Maio e levou *7 ou 8 toneladas* de sal. Os outros navios que viu iam todos para a *Terra Nova*, salgar bacalhau."
+    },
+    {
+      "image": "porto",
+      "focus": { "x": 40, "y": 55 },
+      "kicker": "Sal no lombo dos burros",
+      "text": "Os ilhéus raspavam o sal, juntavam-no em *montes* e levavam-no até à praia nos seus *burros*, com um número certo de viagens de manhã e à tarde."
+    },
+    {
+      "image": "vila",
+      "focus": { "x": 50, "y": 45 },
+      "kicker": "Pagos em roupa velha",
+      "text": "Os ingleses não pagavam o sal, pagavam o trabalho: *comida, algum dinheiro e roupa velha*, chapéus e camisas. A ilha tinha então *230 almas*."
+    },
+    {
+      "image": "porto",
+      "focus": { "x": 30, "y": 50 },
+      "kicker": "90 navios em 1715",
+      "text": "Um registo britânico de 1715 conta *90 navios* e quase *17 mil toneladas* de sal. Foi assim que a vila ficou conhecida como *Porto Inglês*."
+    },
+    {
+      "image": "salinas",
+      "focus": { "x": 50, "y": 40 },
+      "kicker": "Hoje",
+      "text": "As salinas do Porto Inglês *ainda estão lá*. O sal continua a tirar-se à mão, sobretudo por *mulheres da ilha*, e há um centro de interpretação desde 2019.",
+      "question": "A tua família é do Maio? Partilha memórias e fotografias!"
+    }
+  ],
+  "question": {
+    "kea": "Bo família é di Maio? Algen trabadjá na salina? Partilhá memória y foto!",
+    "pt": "A tua família é do Maio? Alguém trabalhou nas salinas? Partilha memórias e fotos!",
+    "en": "Is your family from Maio? Did anyone work the salt pans? Share memories and photos!"
+  }
+}

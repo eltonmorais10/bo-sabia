@@ -1,0 +1,1068 @@
+{
+  "slug": "tarrafal-1936",
+  "title": "Tarrafal, o \"Campo da Morte Lenta\" (1936–1974)",
+  "status": "draft",
+  "event": {
+    "date": "1936-10-29",
+    "place": "Tarrafal, ilha de Santiago, Cabo Verde"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "reviewed": true,
+      "text": "Bô sabia? Na Kabu Verdi teve un kampu d'konsentrasãu ki fká konxêdu kumu 'Kampu d'Morte Lenta' 🇨🇻\n\n🇨🇻\nEstado Novo abrí kampu d'Tarrafal na 1936 pa prezu polítiku purtugês (kes primer txegá na 29 d'otubre). El fitxá na 1954 e el torná abrí na 1961 kumu Kampu d'Chão Bom, pa antikolonialista d'Angola, Guiné-Bissau e Kabu Verdi, té 1 d'maio d'1974. Kes kontajen d'mortu ta varia konforme fonte. Dsdê 2000 el ê Muzeu d'Rezistênsia."
+    },
+    "pt": {
+      "text": "🇵🇹\nO Estado Novo abriu o campo do Tarrafal em 1936 para presos políticos portugueses (os primeiros chegaram a 29 de outubro). Fechou em 1954 e reabriu em 1961 como Campo de Chão Bom, para anticolonialistas de Angola, Guiné-Bissau e Cabo Verde, até 1 de maio de 1974. As contagens de mortos variam conforme a fonte. Desde 2000 é o Museu da Resistência."
+    },
+    "en": {
+      "text": "🇬🇧\nThe Estado Novo dictatorship opened the Tarrafal camp in 1936 for Portuguese political prisoners. It closed in 1954 and reopened in 1961 as the Chão Bom camp for anti-colonial fighters from Angola, Guinea-Bissau and Cape Verde, until 1 May 1974. Death counts vary by source. Since 2000 it has been the Museum of Resistance."
+    }
+  },
+  "question": {
+    "kea": "Algen d'bo família tevê na Tarrafal, o bo ta lembrá d'stória d'la? Partilhá memória ku fotografia.",
+    "pt": "Alguém da tua família esteve no Tarrafal, ou lembras-te de histórias de lá? Partilha memórias e fotografias.",
+    "en": "Did anyone in your family pass through Tarrafal, or do you remember stories from there? Share memories and photos."
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Tarrafal",
+    "HistoriaDeCaboVerde"
+  ],
+  "facts": [
+    {
+      "claim": "O campo ficou conhecido como \"Campo da Morte Lenta\".",
+      "sources": [
+        "unesco-6102",
+        "aljube-2024",
+        "bbc-correio-2024"
+      ],
+      "notes": "Nenhuma fonte diz explicitamente que foram os presos a dar o nome; o texto diz só 'ficou conhecido'."
+    },
+    {
+      "claim": "Foi criado pelo Estado Novo pelo Decreto n.º 26 539, de abril de 1936; os primeiros presos políticos chegaram a 29 de outubro de 1936.",
+      "sources": [
+        "unesco-6102",
+        "bo-resolucao-33-2006"
+      ],
+      "notes": "Primeiros presos: 152 (UNESCO, Museu do Aljube) ou 155 (Resolução 33/2006). O texto diz as duas versões. O decreto em si não foi aberto."
+    },
+    {
+      "claim": "Teve duas fases: 1936–1954, para presos antifascistas portugueses; 1961–1974, como Campo de Trabalho de Chão Bom, para anticolonialistas de Angola, Guiné-Bissau e Cabo Verde.",
+      "sources": [
+        "bo-portaria-23-2026",
+        "bo-resolucao-33-2006",
+        "aljube-2024",
+        "unesco-6102",
+        "ferreira-2012"
+      ],
+      "notes": "Fecho: 1954 (Resolução 33/2006, Portaria 23/2026, Aljube); a UNESCO diz que funcionou até 1956. Reabertura: 1961 (Portaria 23/2026; Aljube, 14 de abril de 1961; Resolução publicada no BO de 5/8/1961); a UNESCO e a Lusa dizem 1962 — segundo Ferreira (2012), a portaria é de 1961 e os primeiros presos chegaram em 1962."
+    },
+    {
+      "claim": "Os presos foram libertados a 1 de maio de 1974.",
+      "sources": [
+        "aljube-2024",
+        "bo-decreto-pr-05-2024"
+      ]
+    },
+    {
+      "claim": "As contagens de mortos variam: entre 32 e 36 presos portugueses na primeira fase; na segunda morreram presos guineenses e angolanos.",
+      "sources": [
+        "unesco-6102",
+        "aljube-2024",
+        "bbc-correio-2024",
+        "dn-lusa-2024"
+      ],
+      "notes": "36 (UNESCO), 34 (Aljube), 33 (BBC, citando Nélida Brito), 32 (Lusa, lápide); 2.ª fase: 'pelo menos dois guineenses' (UNESCO), dois guineenses e dois angolanos (Lusa)."
+    },
+    {
+      "claim": "A \"Frigideira\" era uma cela de castigo de betão, sem janelas, exposta ao sol.",
+      "sources": [
+        "unesco-6102",
+        "gallinaro-2010",
+        "dnoticias-frigideira-2026"
+      ],
+      "notes": "As medidas variam (9 m² na UNESCO; 6x3 m na BBC; 7x3,5 m na Lusa): o texto não dá medidas."
+    },
+    {
+      "claim": "Em 2026, arqueólogos encontraram as fundações da \"Frigideira\".",
+      "sources": [
+        "dnoticias-frigideira-2026",
+        "rtp-frigideira-2026"
+      ],
+      "notes": "Duas notícias da Lusa (não independentes); não encontrei o comunicado do IPC/Governo."
+    },
+    {
+      "claim": "O antigo campo é desde 2000 o Museu da Resistência.",
+      "sources": [
+        "bo-portaria-23-2026",
+        "unesco-6102"
+      ],
+      "presentLink": true
+    },
+    {
+      "claim": "O campo é Património Nacional desde 2006.",
+      "sources": [
+        "bo-resolucao-33-2006",
+        "bo-portaria-23-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "unesco-6102",
+      "author": "Ministério da Cultura de Cabo Verde",
+      "title": "Camp de concentration du Tarrafal (Lista Indicativa, ref. 6102)",
+      "publisher": "UNESCO (cópia web.archive.org)",
+      "year": 2016,
+      "type": "institucional-cv",
+      "url": "https://web.archive.org/web/2025/https://whc.unesco.org/en/tentativelists/6102/",
+      "accessed": "2026-10-25",
+      "cite": "UNESCO, Lista Indicativa (Cabo Verde, 2016)"
+    },
+    {
+      "id": "bo-resolucao-33-2006",
+      "author": "Conselho de Ministros",
+      "title": "Resolução n.º 33/2006, de 14 de agosto",
+      "publisher": "Boletim Oficial, I Série, n.º 25",
+      "year": 2006,
+      "type": "institucional-cv",
+      "url": "https://boe.incv.cv/Bulletins/Download/422",
+      "accessed": "2026-10-25",
+      "cite": "Boletim Oficial (2006, 2024, 2026)"
+    },
+    {
+      "id": "bo-portaria-23-2026",
+      "author": "Ministério da Cultura e das Indústrias Criativas",
+      "title": "Portaria n.º 23/2026, de 20 de março",
+      "publisher": "Boletim Oficial, I Série, n.º 33",
+      "year": 2026,
+      "type": "institucional-cv",
+      "url": "https://boe.incv.cv/Bulletins/DownloadAct?id=100432",
+      "accessed": "2026-10-25",
+      "cite": "Boletim Oficial (2006, 2024, 2026)"
+    },
+    {
+      "id": "bo-decreto-pr-05-2024",
+      "author": "Presidência da República",
+      "title": "Decreto Presidencial n.º 05/2024",
+      "publisher": "Boletim Oficial, I Série, n.º 34",
+      "year": 2024,
+      "type": "institucional-cv",
+      "url": "https://boe.incv.cv/Bulletins/Download/5708",
+      "accessed": "2026-10-25",
+      "cite": "Boletim Oficial (2006, 2024, 2026)"
+    },
+    {
+      "id": "aljube-2024",
+      "author": "Museu do Aljube",
+      "title": "Campo de Concentração do Tarrafal",
+      "publisher": "Museu do Aljube – Resistência e Liberdade",
+      "year": 2024,
+      "type": "institucional",
+      "url": "https://www.museudoaljube.pt/2024/04/23/campo-de-concentracao-do-tarrafal/",
+      "accessed": "2026-10-25",
+      "cite": "Museu do Aljube (2024)"
+    },
+    {
+      "id": "gallinaro-2010",
+      "author": "Damiano Gallinaro",
+      "title": "O papel do Museu da Resistência de Chão Bom no desenvolvimento turístico da Vila do Tarrafal",
+      "publisher": "Actas do I Seminário de Investigação em Museologia (FLUP)",
+      "year": 2010,
+      "type": "académica",
+      "url": "https://ler.letras.up.pt/uploads/ficheiros/8628.pdf",
+      "accessed": "2026-10-25",
+      "cite": "Gallinaro (2010)"
+    },
+    {
+      "id": "ferreira-2012",
+      "author": "Aurora da Fonseca Ferreira",
+      "title": "Tarrafal – memória comum de luta pela liberdade, justiça e democracia",
+      "publisher": "História Oral, v. 15, n. 2",
+      "year": 2012,
+      "type": "académica",
+      "url": "https://memoriacomum.org/sites/default/files/media/document/Tarrafal-mem%C3%B3ria%20comum%20de%20luta.pdf",
+      "accessed": "2026-10-25",
+      "cite": "Ferreira (2012)"
+    },
+    {
+      "id": "bbc-correio-2024",
+      "author": "BBC News Brasil",
+      "title": "Revolução dos Cravos: o campo de concentração usado pela ditadura salazarista contra adversários do regime",
+      "publisher": "Correio Braziliense",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://www.correiobraziliense.com.br/mundo/2024/04/6844497-revolucao-dos-cravos-o-campo-de-concentracao-usado-pela-ditadura-salazarista-contra-adversarios-do-regime.html",
+      "accessed": "2026-10-25",
+      "cite": "BBC News Brasil (2024)"
+    },
+    {
+      "id": "dn-lusa-2024",
+      "author": "Lusa",
+      "title": "Solidariedade entre presos políticos permitiu-lhes aguentar o Tarrafal",
+      "publisher": "Diário de Notícias",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://www.dn.pt/sociedade/solidariedade-entre-presos-politicos-permitiu-lhes-aguentar-o-tarrafal",
+      "accessed": "2026-10-25",
+      "cite": "Lusa (2024, 2026)"
+    },
+    {
+      "id": "dnoticias-frigideira-2026",
+      "author": "Lusa",
+      "title": "Testemunhos guiaram arqueólogos a redescobrir a \"Frigideira\" do Tarrafal",
+      "publisher": "DNoticias.pt",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.dnoticias.pt/2026/5/14/491934-testemunhos-guiaram-arqueologos-a-redescobrir-a-frigideira-do-tarrafal/",
+      "accessed": "2026-10-25",
+      "cite": "Lusa (2024, 2026)"
+    },
+    {
+      "id": "rtp-frigideira-2026",
+      "author": "Lusa",
+      "title": "Arqueólogos detetam em Cabo Verde vestígios da cela mais temida do Tarrafal",
+      "publisher": "RTP",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/cultura/arqueologos-detetam-em-cabo-verde-vestigios-da-cela-mais-temida-do-tarrafal_n1740802",
+      "accessed": "2026-10-25",
+      "cite": "Lusa (2024, 2026)"
+    }
+  ],
+  "images": [
+    {
+      "id": "portao",
+      "commons": "File:Campo de Concentração do Tarrafal - Portão.jpg",
+      "kind": "modern",
+      "depicts": "Pátio interior com as casernas e o portão do campo",
+      "place": "Tarrafal, Santiago",
+      "date": "2009",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "portao.jpg",
+        "author": "Gagum",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campo_de_Concentra%C3%A7%C3%A3o_do_Tarrafal_-_Port%C3%A3o.jpg",
+        "originalDate": "2009-06-26 12:45:33",
+        "fetchedAt": "2026-10-23",
+        "width": 3648,
+        "height": 2736
+      },
+      "creditAs": "Gagum"
+    },
+    {
+      "id": "cela-disciplinar",
+      "commons": "File:Tarrafal concentration camp (1).jpg",
+      "kind": "modern",
+      "depicts": "Edifício da cela disciplinar do campo",
+      "place": "Tarrafal, Santiago",
+      "date": "2009",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "cela-disciplinar.jpg",
+        "author": "Gagum from Lisbon, Portugal",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tarrafal_concentration_camp_(1).jpg",
+        "originalDate": "2009-06-26 12:27",
+        "fetchedAt": "2026-10-23",
+        "width": 3648,
+        "height": 2736
+      },
+      "creditAs": "Gagum"
+    },
+    {
+      "id": "celas",
+      "commons": "File:Tarrafal Concentration Camp.jpg",
+      "kind": "modern",
+      "depicts": "Celas de betão num pátio interior do campo",
+      "place": "Tarrafal, Santiago",
+      "date": "2009",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "celas.jpg",
+        "author": "Gagum",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tarrafal_Concentration_Camp.jpg",
+        "originalDate": "2009-06-26 12:37:59",
+        "fetchedAt": "2026-10-23",
+        "width": 3648,
+        "height": 2736
+      },
+      "creditAs": "Gagum"
+    },
+    {
+      "id": "holandinha",
+      "commons": "File:\"Holandinha\".jpg",
+      "kind": "modern",
+      "depicts": "A \"Holandinha\", uma das celas de castigo do campo",
+      "place": "Tarrafal, Santiago",
+      "date": "2009",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "holandinha.jpg",
+        "author": "Gagum",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Holandinha%22.jpg",
+        "originalDate": "2009-06-26 12:40:38",
+        "fetchedAt": "2026-10-23",
+        "width": 3648,
+        "height": 2736
+      },
+      "creditAs": "Gagum"
+    }
+  ],
+  "framing": {
+    "kea": "Nu ta lembrá es lugar pa ka skesê vítima d'ditadura d'Estado Novo e d'repressãu kolonial.",
+    "pt": "Lembramos este lugar para não esquecer as vítimas da ditadura do Estado Novo e da repressão colonial.",
+    "en": "We remember this place so that the victims of the Estado Novo dictatorship and colonial repression are not forgotten."
+  },
+  "facebook": {
+    "kea": "Na Kabu Verdi teve un kampu d'konsentrasãu ki fká konxêdu kumu 'Kampu d'Morte Lenta'. Estado Novo kriá-l pa dekretu na abril d'1936, na Tarrafal, na Santiago, e kes primer prezu polítiku purtugês txegá na 29 d'otubre (152 o 155, konforme fonte). El tevê dôs fase: té 1954 pa antifaxista purtugês; e dsdê 1961, kumu Kampu d'Trabadju d'Chão Bom, pa antikolonialista d'Angola, Guiné-Bissau e Kabu Verdi, té libertasãu na 1 d'maio d'1974. Kes kontajen d'mortu ta varia entre 32 e 36 purtugês na primer fase, e na sigunda morrê prezu guineense e angolanu. Kel kastigu más temídu era 'Frigideira', un sela d'betãu sem janela, na sol. Oxe el ê Muzeu d'Rezistênsia.",
+    "pt": "Em Cabo Verde houve um campo de concentração que ficou conhecido como \"Campo da Morte Lenta\". O Estado Novo criou-o por decreto em abril de 1936, no Tarrafal, em Santiago, e os primeiros presos políticos portugueses chegaram a 29 de outubro (152 ou 155, conforme a fonte). Teve duas fases: até 1954, para antifascistas portugueses; e a partir de 1961, como Campo de Trabalho de Chão Bom, para anticolonialistas de Angola, Guiné-Bissau e Cabo Verde, até à libertação a 1 de maio de 1974. As contagens de mortos variam entre 32 e 36 portugueses na primeira fase; na segunda morreram presos guineenses e angolanos. O castigo mais temido era a \"Frigideira\", uma cela de betão sem janelas, exposta ao sol. Hoje é o Museu da Resistência.",
+    "keaReviewed": true,
+    "invite": {
+      "kea": "Si algen d'bo família tevê la, kumu prezu o ta trabadjá, o si bo ta guardá stória ku fotografia d'kel tempu, partilhá ku nos na komentáriu.",
+      "pt": "Se alguém da tua família esteve lá, como preso ou a trabalhar, ou se guardas histórias e fotografias desse tempo, partilha connosco nos comentários."
+    }
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 185,
+      "reach": 92,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 517,
+      "reach": 280,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 204,
+      "reach": 101,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 520,
+      "reach": 280,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 206,
+      "reach": 103,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-07",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 523,
+      "reach": 281,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 216,
+      "reach": 109,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 532,
+      "reach": 288,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 225,
+      "reach": 114,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 537,
+      "reach": 293,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 230,
+      "reach": 118,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 538,
+      "reach": 294,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 233,
+      "reach": 120,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 538,
+      "reach": 294,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 235,
+      "reach": 122,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 547,
+      "reach": 300,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 235,
+      "reach": 122,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 548,
+      "reach": 301,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 235,
+      "reach": 122,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 549,
+      "reach": 302,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 235,
+      "reach": 122,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 549,
+      "reach": 302,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 236,
+      "reach": 123,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 554,
+      "reach": 305,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 236,
+      "reach": 123,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 554,
+      "reach": 305,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 236,
+      "reach": 123,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 555,
+      "reach": 305,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 236,
+      "reach": 123,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 557,
+      "reach": 306,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 236,
+      "reach": 123,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 557,
+      "reach": 306,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 236,
+      "reach": 123,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 557,
+      "reach": 306,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 236,
+      "reach": 123,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 557,
+      "reach": 306,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 237,
+      "reach": 124,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 558,
+      "reach": 307,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 237,
+      "reach": 124,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 560,
+      "reach": 309,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 237,
+      "reach": 124,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 560,
+      "reach": 309,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 238,
+      "reach": 125,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 560,
+      "reach": 309,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 238,
+      "reach": 125,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 560,
+      "reach": 309,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 238,
+      "reach": 125,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 561,
+      "reach": 310,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 240,
+      "reach": 127,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 561,
+      "reach": 310,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 240,
+      "reach": 127,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 561,
+      "reach": 310,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18027698129874867",
+      "kind": "carousel",
+      "views": 240,
+      "reach": 127,
+      "followersGained": 0,
+      "likes": 4,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122110321791510288",
+      "kind": "carousel",
+      "views": 562,
+      "reach": 310,
+      "likes": 2,
+      "comments": 2,
+      "shares": 3
+    }
+  ],
+  "published": [
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18027698129874867",
+      "permalink": "https://www.instagram.com/p/De6fzRACtn4/",
+      "publishedAt": "2026-10-25T10:30:21+0000"
+    },
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122110321791510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122110321791510288",
+      "publishedAt": "2026-10-25T10:30:48+0000"
+    }
+  ]
+}

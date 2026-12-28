@@ -1,0 +1,174 @@
+start: 2026-11-17
+days: 1
+createdAt: 2026-11-08
+items:
+  - id: p20261117
+    date: 2026-11-17
+    status: published
+    title: "A diáspora que parte com a mochila dos livros: de Amílcar Cabral em Lisboa (1945) à '11.ª ilha' de Bragança (2025)"
+    hook: Há quase 5 MIL cabo-verdianos a estudar em universidades portuguesas, o mesmo que toda a Universidade de Cabo Verde!
+    island: Diáspora
+    category: educação
+    era: século XXI
+    year: 2025
+    format: story
+    production: auto
+    chain: semana-diaspora-2026
+    sources:
+      - title: Já há 80 mil estudantes estrangeiros no ensino superior em Portugal (dados Pordata, 2024/2025)
+        publisher: Lusíada.net
+        url: https://lusiada.net/ja-ha-80-mil-estudantes-estrangeiros-no-ensino-superior-em-portugal/
+        quote: O Brasil é a principal nacionalidade, com 18.271 estudantes [...] Cabo Verde soma 4.696 alunos.
+        accessed: 2026-11-08
+      - title: Há 80 mil estrangeiros no ensino superior em Portugal (Almerinda Romeira, 7-9-2026)
+        publisher: Jornal Económico
+        url: https://jornaleconomico.sapo.pt/noticias/ha-80-mil-estrangeiros-no-ensino-superior-em-portugal/
+        quote: "Cabo Verde soma 4696 estudantes, assim distribuídos: CTSP 738; licenciatura 2813; [...] Os dados disponibilizados pela base estatística Pordata da Fundação Francisco Manuel dos Santos"
+        accessed: 2026-11-08
+      - title: Número de alunos no superior atingiu um novo máximo, mas subida desacelerou (Daniela Carmo, 27-9-2024; dados DGEEC/RAIDES 2023/24)
+        publisher: Público
+        url: https://www.publico.pt/2024/09/27/sociedade/noticia/numero-alunos-inscritos-superior-atingiu-novo-maximo-subida-desacelerou-2105762
+        quote: seguida da Guiné-Bissau (6276), de Angola (5856), Cabo Verde (5144) e de França (3625).
+        accessed: 2026-11-08
+      - title: Universidade de Cabo Verde (World Higher Education Database, IAU)
+        publisher: WHED / International Association of Universities
+        url: https://whed.net/institutions/IAU-018544
+        quote: "Statistics Year: 2024-2025 [...] Total: 4650"
+        accessed: 2026-11-08
+      - title: Uni-CV em números
+        publisher: Universidade de Cabo Verde
+        url: https://unicv.edu.cv/pt/planeamento/numeros
+        quote: 4.600 Estudantes inscritos
+        accessed: 2026-11-08
+      - title: Universidade pública de Cabo Verde passa a ter propinas gratuitas e recebe mais alunos (Lusa, 2026)
+        publisher: RTP
+        url: https://www.rtp.pt/noticias/mundo/universidade-publica-de-cabo-verde-passa-a-ter-propinas-gratuitas-e-recebe-mais-alunos_n1771093
+        quote: De 2024 para 2025, aumentámos [o número de] estudantes em 30%. [...] que já superava os 4.000
+        accessed: 2026-11-08
+      - title: Amílcar Cabral (Comissão Comemorativa 50 Anos do 25 de Abril)
+        publisher: 50anos25abril.pt
+        url: https://50anos25abril.pt/historia/amilcar-cabral/
+        quote: Estudou no Liceu de São Vicente, no Mindelo, e viveu na Praia [...] Em 1945, mudou-se para Lisboa, a fim de estudar Agronomia. [...] Frequentou e foi dirigente da Casa dos Estudantes do Império. [...] conclui a licenciatura em fevereiro de 1952, com uma monografia em torno do problema da erosão do solo
+        accessed: 2026-11-08
+      - title: Amílcar Lopes Cabral (Museu do Aljube – Resistência e Liberdade)
+        publisher: Museu do Aljube
+        url: https://www.museudoaljube.pt/en/2024/09/12/amilcar-lopes-cabral-2/
+        quote: In 1945, he gets a scholarship and enters the Instituto Superior de Agronomia in Lisbon [...] Casa dos Estudantes do Império [...] Mário Pinto de Andrade, Agostinho Neto, and Marcelino dos Santos
+        accessed: 2026-11-08
+      - title: Cabo Verde é segundo país dos PALOP com mais estudantes no Ensino Superior em Portugal (Sheilla Ribeiro, 20-4-2024)
+        publisher: Expresso das Ilhas
+        url: https://expressodasilhas.cv/pais/2024/04/20/cabo-verde-e-segundo-pais-dos-palop-com-mais-estudantes-no-ensino-superior-em-portugal/91034
+        quote: Com um total de 22.592 inscritos [...] referente ao período de 2015 a 2021 [...] Nos institutos politécnicos, destacam-se o Instituto Politécnico de Bragança (5.361 estudantes)
+        accessed: 2026-11-08
+      - title: Relatório sugere semestre preparatório para alunos dos PALOP que procuram Portugal (Lusa; relatório do Centro de Estudos Internacionais do Iscte, 2015–2021)
+        publisher: RTP
+        url: https://www.rtp.pt/noticias/pais/relatorio-sugere-semestre-preparatorio-para-alunos-dos-palop-que-procuram-portugal_n1557916
+        quote: Instituto Politécnico de Bragança é, neste momento, a instituição portuguesa, que recebe mais alunos dos PALOP [...] a grande maioria esmagadora maioria vêm de Cabo Verde
+        accessed: 2026-11-08
+      - title: "Aqui os estrangeiros só lamentam uma coisa: 'Isso mesmo, o frio' (Samuel Silva, 26-12-2017)"
+        publisher: Público
+        url: https://www.publico.pt/2017/12/26/sociedade/reportagem/porque-aumentam-os-estrangeiros-em-braganca-1797029
+        quote: mais de 700 cabo-verdianos [...] Há 687 alunos de Cabo Verde no IPB, a nacionalidade mais representativa. [...] 'Se não fosse pelo frio, Bragança era uma 11.ª ilha de Cabo Verde.' [...] um núcleo para cada uma das ilhas do arquipélago
+        accessed: 2026-11-08
+      - title: Cabo Verde considera 'inadmissível' vistos impedirem estudantes de se deslocarem na Lusofonia (Lusa, 7-12-2019; encontro de jovens cabo-verdianos a estudar em Portugal, Bragança)
+        publisher: Expresso das Ilhas
+        url: https://expressodasilhas.cv/politica/2019/12/07/cabo-verde-considera-inadmissivel-vistos-impedirem-estudantes-de-se-deslocarem-na-lusofonia/66985
+        quote: no encontro de jovens cabo-verdianos a estudarem em Portugal [...] junta algumas centenas de estudantes hoje e sábado na cidade transmontana [...] acolhe 1.200 estudantes cabo-verdianos, a maior comunidade dos cerca de três mil estudantes estrangeiros [...] Bragança é a terceira 'ilha' de cabo-verdianos em Portugal, a seguir a Lisboa e Porto
+        accessed: 2026-11-08
+      - title: "Portugal: Aumenta abandono escolar de alunos cabo-verdianos no Politécnico de Bragança (Inforpress, 22-11-2022)"
+        publisher: A Nação
+        url: https://www.anacao.cv/noticia/2022/11/22/portugal-aumenta-abandono-escolar-de-alunos-cabo-verdianos-no-politecnico-de-braganca/
+        quote: mais de mil alunos [...] sendo na sua maioria de Santiago, Sal e São Vicente [...] tem atribuído uma bolsa com a diferença de propina para estudante nacional
+        accessed: 2026-11-08
+      - title: PR apela aos estudantes no IPB para se capacitarem e depois ajudar no processo transformacional do país (20-5-2024)
+        publisher: A Semana
+        url: https://asemana.cv/atualidade/6120-pr-apela-aos-estudantes-no-ipb-para-se-capacitarem-e-depois-ajudar-no-processo-transformacional-do-pais
+        quote: que acolhe 1.200 estudantes cabo-verdianos, o maior grupo, entre os cerca de 10.500 alunos oriundos de 70 países
+        accessed: 2026-11-08
+      - title: 64,6% dos jovens cabo-verdianos pretende emigrar em busca de melhores oportunidades (Sheilla Ribeiro, 28-7-2026; INE, Inquérito Multiobjetivo Contínuo 2025)
+        publisher: Expresso das Ilhas
+        url: https://expressodasilhas.cv/pais/2026/07/28/646-dos-jovens-cabo-verdianos-pretende-emigrar-em-busca-de-melhores-oportunidades/103844
+        quote: Cerca de 64,6% dos jovens afirmam ter intenção de emigrar [...] Os motivos relacionados com os estudos surgem em segundo lugar, representando 20,3% das respostas.
+        accessed: 2026-11-08
+      - title: Quase 65% dos jovens cabo-verdianos querem emigrar (29-7-2026; INE, Aspirações dos Jovens Cabo-verdianos 2025)
+        publisher: DNotícias
+        url: https://www.dnoticias.pt/app/2026/7/29/500722-quase-65-dos-jovens-cabo-verdianos-querem-emigrar/
+        quote: O INE indicou que 64,6% dos jovens 'afirmam ter intenção de emigrar' [...] a procura de trabalho surge como principal razão, seguida da continuação dos estudos.
+        accessed: 2026-11-08
+      - title: "Os estudantes estrangeiros provenientes de países da CPLP no ensino superior em Portugal: contributos para uma caracterização (Pedreira, Roriz e Duarte; RAIDES 2006/07–2011/12)"
+        publisher: DGEEC / Ministério da Educação e Ciência (Portugal)
+        url: https://www.dgeec.medu.pt/api/ficheiros/658f0fdcf85d439ae0dbce7a
+        quote: Os inscritos originários de Angola, Cabo Verde e Brasil são os mais numerosos [...] Contudo, observa-se que o número de alunos naturais de Cabo Verde tem vindo a diminuir ao longo do tempo, enquanto se tem registado um forte aumento de estudantes brasileiros
+        accessed: 2026-11-08
+    images:
+      checkedAt: 2026-11-08
+      verdict: ok
+      files:
+        - commons: File:Cabral 1.png
+          depicts: Retrato de Amílcar Cabral, de fato e gravata, datado de 2-9-1948 (os anos de estudante em Lisboa, 1945–1952; Casa Comum, pasta 05221.000.001). Retrato; 1122x1560, vai ampliado.
+          date: "1948"
+          license: Public domain
+        - commons: File:Amílcar Cabral e Marcelino dos Santos na praia, Portugal.png
+          depicts: Amílcar Cabral e Marcelino dos Santos numa praia em Portugal, c. 1945 (época; Casa Comum 05221.000.011). Só 1217x900, vai muito ampliada; usar com focus nos dois ou trocar.
+          date: c. 1945
+          license: Public domain
+        - commons: File:Casa Estudantes Império.jpg
+          depicts: Placa no chão em homenagem à Casa dos Estudantes do Império (1943–1965), Lisboa, Avenidas Novas; foto atual (2018), formato vertical, pés de uma pessoa em baixo (usar focus na placa).
+          date: "2018"
+          license: CC BY-SA 4.0
+        - commons: File:Liceu Gil Eanes -liceu velho- Mindelo, São Vicente .jpg
+          depicts: Fachada do antigo Liceu Gil Eanes ("liceu velho"), Mindelo, foto atual (2018). Cabral estudou no Liceu de São Vicente; confirmar antes de usar que este edifício é o do liceu dos anos 1930–40 (presentLink).
+          date: "2018"
+          license: CC BY-SA 4.0
+        - commons: File:Praia 294A3394 University of Cape Verde.jpg
+          depicts: Entrada do campus da Universidade de Cabo Verde (Uni-CV), Praia, foto atual (2021). 6017x4011.
+          date: "2021"
+          license: CC BY-SA 4.0
+        - commons: File:Castelo de Bragança - Portugal (4714294970).jpg
+          depicts: Bragança vista do castelo, com a bandeira portuguesa na torre e a cidade e os montes de Trás-os-Montes ao fundo; foto atual (2010). 5149x3802.
+          date: "2010"
+          license: CC BY-SA 2.0
+        - commons: File:Bragança Domus Municipalis 222.jpg
+          depicts: Domus Municipalis de Bragança (edifício românico na cidadela); foto atual (2016). 4896x3264.
+          date: "2016"
+          license: CC BY-SA 3.0
+        - commons: File:Parque Urbano do Fervença - Bragança - Portugal 🇵🇹 (54670982767).jpg
+          depicts: Parque urbano do Fervença, Bragança, com a esplanada e as casas da cidade; foto atual (2025). 2048x1365.
+          date: "2025"
+          license: CC BY-SA 4.0
+        - commons: File:Primavera na Tapada da Ajuda (53741060964).jpg
+          depicts: Campo florido na Tapada da Ajuda, Lisboa, onde fica o Instituto Superior de Agronomia; foto atual (2024), sem edifício visível. 6000x4000. Só se faltar imagem.
+          date: "2024"
+          license: CC BY 2.0
+    facebook:
+      kea: |
+        Bô sabia? Oje tem kuaze 5 mil kabuverdianu ta studa na universidade y politékniku d'Purtugal: 4.696 na anu letivu 2024/25. É kuaze o mesmu númeru ki tud studante d'Universidade d'Kabu Verdi (serka d'4.600). Es storia ka é nova. Na 1945, un rapaz ki studá na liseu d'Mindelo ganhá bolsa y bai pa Lisboa studa agronomia. Txamava-se Amílcar Cabral. Na Kaza d'Studanti d'Império el konxê Agostinho Neto, Mário Pinto de Andrade y Marcelino dos Santos, y na fevereru d'1952 el terminá o kurs ku un trabadju sobre erozãu d'solu.
+        Oje a kapital d'kes studante é un sidadi pikinoti y friu na Trás-os-Montes: Bragança. O Institutu Politékniku d'Bragança é a skola purtugesa ki ta resebê mas studante d'PALOP, y a grandi maioria é d'Kabu Verdi: serka d'1.200 kabuverdianu, o maior grupu entri 10.500 alunu d'70 país. Es ben d'tud ilha, mas d'Santiago, Sal y São Visenti, y a asosiason tem un núkleu pa kada ilha. Un studante dzê un dia: "Si ka fosse o friu, Bragança era a 11.ª ilha d'Kabu Verdi." Y na enkontru d'jovem kabuverdianu ki ta studa na Purtugal, feitu na Bragança na 2019, a prezidenti d'enkontru txamá-l a terseira "ilha" d'kabuverdianu na Purtugal, dipôs d'Lisboa y Porto.
+        O Brazil ta mandá inda mas studante pa Purtugal (18.271). Má tem un ladu mas dur: o INE perguntá na 2025 a jovem d'15 a 35 anu si es kre emigrá, y 64,6% dzê ki sin; o trabadju é o motivu prinsipal y os studu vem logu dipôs, ku 20,3%.
+        Es é storia d'temp kolonial y d'oje: nu ta kontá-l sem romantizá.
+        Bô bai studa pa fora? Bô pasá pa Bragança, Coimbra, Lisboa, Porto? Bô tem fidju, sobrinhu, netu na universidade na Purtugal, Brazil ô otu país? Kem ki lembrá d'primer viagem, d'kuartu alugadu, d'primer invernu ku neve? Kontá-nu na komentáriu, y manda fotografia d'formatura!
+      pt: |
+        Há quase 5 mil cabo-verdianos a estudar em universidades e politécnicos de Portugal: 4.696 no ano letivo de 2024/25, segundo a Pordata. É quase o mesmo número de estudantes de toda a Universidade de Cabo Verde (cerca de 4.600).
+        A história não é nova. Em 1945, um rapaz que tinha estudado no liceu do Mindelo ganhou uma bolsa e foi para Lisboa estudar agronomia. Chamava-se Amílcar Cabral. Na Casa dos Estudantes do Império conheceu Agostinho Neto, Mário Pinto de Andrade e Marcelino dos Santos, e em fevereiro de 1952 terminou o curso com uma monografia sobre a erosão do solo.
+        Hoje a capital desses estudantes é uma cidade pequena e fria de Trás-os-Montes: Bragança. O Instituto Politécnico de Bragança é a instituição portuguesa que recebe mais alunos dos PALOP, e a esmagadora maioria vem de Cabo Verde: cerca de 1.200 cabo-verdianos, o maior grupo entre 10.500 alunos de 70 países. Vêm de todas as ilhas, sobretudo de Santiago, do Sal e de São Vicente, e a associação de estudantes tem um núcleo para cada ilha. Um estudante disse um dia: "Se não fosse pelo frio, Bragança era uma 11.ª ilha de Cabo Verde." E no encontro de jovens cabo-verdianos a estudar em Portugal, realizado em Bragança em 2019, a presidente do encontro chamou-lhe a terceira "ilha" de cabo-verdianos em Portugal, a seguir a Lisboa e ao Porto.
+        O Brasil manda ainda mais estudantes para Portugal (18.271). Mas há um lado mais duro: em 2025 o INE perguntou aos jovens de 15 a 35 anos se tencionam emigrar e 64,6% disseram que sim. O trabalho é o motivo principal; os estudos vêm logo a seguir, com 20,3% das respostas.
+        Esta é uma história do tempo colonial e de hoje; contamo-la sem a romantizar.
+        Foste estudar para fora? Passaste por Bragança, Coimbra, Lisboa ou Porto? Tens filhos, sobrinhos ou netos numa universidade em Portugal, no Brasil ou noutro país? Quem se lembra da primeira viagem, do quarto alugado, do primeiro inverno com neve? Contem-nos nos comentários e mandem as fotografias da formatura!
+      keaReviewed: false
+    why: |
+      Post bónus da Semana da Diáspora, pedido pelo Elton a 2026-11-08 (ideia no backlog). A 2026-11-08 o Elton pediu formato mais longo e Bragança como tema central: já esteve em encontros de estudantes cabo-verdianos em Bragança e viu a dimensão da comunidade; o público do Instagram é em boa parte adulto e em Portugal, e revê-se no tema. PRODUZIR EM FORMATO "LONG" (75–95 s, 10–16 frases; o plano diz "story" só porque o esquema não aceita "long", tal como no post de Roma), em teste desde 2026-11-06 (content/experiments.yaml): sai no Facebook; no Instagram sai a versão "história" (v1), como manda a regra do teste. Se o Elton quiser publicar o longo também no Instagram, é decisão dele e fica registada no experiments.yaml. Há 9 imagens (mínimo 8–10 para o longo). O reel anterior é a 13/11 (Dakar), 14 e 15 são carrossel e quiz, 16 fica livre: mais de 48 h.
+      A categoria diáspora é a melhor da página nas duas redes (Ernestina: 55.702 visualizações e 316 comentários+partilhas no Facebook; 67% aos 3 s no Instagram).
+      A ideia original dizia "a maior comunidade de estudantes estrangeiros em Portugal vem de Cabo Verde": NÃO é verdade. O Brasil lidera de longe (18.271), seguido de Angola (7.136) e Guiné-Bissau (5.000); Cabo Verde é o 4.º ou 5.º (4.696 em 2024/25, Pordata; 5.144 em 2023/24, DGEEC, só ciclos completos em Portugal) e a DGEEC regista a descida dos cabo-verdianos desde 2006. O gancho foi trocado por uma comparação verdadeira e mais próxima: os 4.696 em Portugal são quase o total da Uni-CV (4.650 em 2024/25 na WHED; 4.600 no site da Uni-CV). Cuidado: a reitora diz à Lusa que a Uni-CV cresceu 30% de 2024 para 2025 com as propinas gratuitas, logo em 2025/26 a Uni-CV já deve ter mais alunos do que os cabo-verdianos em Portugal. O gancho diz "o mesmo que", nunca "mais do que", e a descrição dá os dois anos.
+      Bragança: os 1.200 cabo-verdianos no IPB têm duas fontes (Lusa/Expresso das Ilhas 2019 e A Semana 2024, esta com os 10.500 alunos de 70 países); "mais de 700 cabo-verdianos na cidade" e "687 no IPB" são de 2017 (Público) e ficam só como história do crescimento; os 5.361 são inscrições acumuladas de 2015 a 2021, não alunos num ano: o guião diz "inscrições" ou não usa o número. A frase "11.ª ilha" é de um estudante, Délvis Reis, no Público (2017): no reel vai como citação ("um estudante disse"), nunca como facto nosso; a "terceira ilha" é de Maribel Brito, presidente do encontro de 2019 (Lusa). Esse encontro de 2019 não tem número de edição em nenhuma fonte aberta (o site mdb.pt não abriu): não se diz "24.º". A morte do estudante Luís Giovani em Bragança (dezembro de 2019) fica fora: tema pesado que merece post próprio, não uma frase de passagem.
+      Amílcar Cabral dá a ponte histórica (1945, bolsa, ISA, CEI, licenciatura em fevereiro de 1952) com duas fontes institucionais. O nome do liceu (Gil Eanes) não está nas fontes abertas (só "Liceu de São Vicente, no Mindelo"): diz-se "liceu do Mindelo". Enquadramento obrigatório (regra 18): Cabral viveu sob domínio colonial e foi assassinado em 1973; o post fala do estudante, não do dirigente, e a frase de framing fecha a descrição. Ficam de fora, por ter uma fonte só: os 17.961 emigrantes do 1.º semestre de 2025, mais de 12.500 com formação (Expresso das Ilhas/Inforpress, 8-9-2026); as 3.560 bolsas da FICASE; Fogo com 82,3% de intenção de emigrar; o 26% de estrangeiros no IPB (Público 2017).
+      Imagens: dois retratos de época de Cabral em domínio público (Casa Comum) com pouca resolução: o validador vai avisar; se for demais, a foto da praia sai. Bragança tem três fotos atuais boas (castelo com a cidade, Domus Municipalis, parque do Fervença). Sem fotos livres de estudantes cabo-verdianos de hoje: não usar fotos de pessoas identificáveis sem licença. O Elton tem fotografias próprias dos encontros em Bragança? Se tiver, e com autorização das pessoas, são as melhores imagens do post e entram como fonte própria. Para uma segunda fonte cabo-verdiana sobre os números atuais, pedir ao Elton o Anuário Estatístico do INE-CV ou um relatório da DGES de Cabo Verde para content/sources/.
+    details:
+      - Amílcar Cabral chegou a Lisboa em 1945 com uma bolsa para o Instituto Superior de Agronomia e acabou o curso em fevereiro de 1952 com uma monografia sobre a erosão do solo. [50anos25abril.pt; Museu do Aljube]
+      - Cerca de 1.200 cabo-verdianos estudam no Instituto Politécnico de Bragança, o maior grupo entre 10.500 alunos de 70 países; é a instituição portuguesa com mais alunos dos PALOP. [Lusa/Expresso das Ilhas 2019; A Semana 2024; RTP/Lusa 2024]
+      - "A associação de estudantes em Bragança tem um núcleo para cada ilha; a maioria vem de Santiago, Sal e São Vicente. Um estudante disse: 'Se não fosse pelo frio, Bragança era uma 11.ª ilha de Cabo Verde.' [Público 2017; A Nação/Inforpress 2022]"
+      - 4.696 cabo-verdianos no ensino superior português em 2024/25, dos quais 2.813 em licenciaturas e 738 em cursos técnicos superiores profissionais; o Brasil tem 18.271. [Jornal Económico; Lusíada, ambos com dados Pordata]
+      - 64,6% dos jovens cabo-verdianos de 15 a 35 anos dizem querer emigrar; os estudos são o segundo motivo, com 20,3% das respostas. [Expresso das Ilhas 28-7-2026; DNotícias 29-7-2026, ambos INE 2025]
+    slug: estudantes-braganca-2025
+    longVersion: true
+    theme:
+      name: diaspora

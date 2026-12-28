@@ -1,0 +1,935 @@
+{
+  "slug": "batuku-funana-proibidos-1772",
+  "title": "Batuku e funaná: a música que foi proibida",
+  "status": "draft",
+  "event": {
+    "date": "1772",
+    "place": "Ilha de Santiago, Cabo Verde"
+  },
+  "narration": {
+    "model": "eleven_v3",
+    "voiceId": "A26KfvFuSKaMzhhYkSlQ",
+    "language": "pt",
+    "stability": 0.5,
+    "tempo": 1.2,
+    "maxPause": 0.3
+  },
+  "script": {
+    "hook": {
+      "id": "hook",
+      "text": "[excited] Em Santiago, tocar FUNANÁ ou batucar já deu PRISÃO e MULTA!",
+      "image": "batukaderas",
+      "screenText": "Em Santiago, tocar FUNANÁ ou batucar já deu PRISÃO e MULTA!"
+    },
+    "body": [
+      {
+        "id": "s1",
+        "text": "[warmly] Em 1772, um GOVERNADOR proibiu o batuque na ilha.",
+        "image": "pilando-milho",
+        "transition": "whip",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "1772",
+            "text": "1772"
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "[enthusiastic] Em 1866, a Praia proibiu o batuque em TODA a cidade!",
+        "image": "praia-agua",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "1866",
+            "text": "1866"
+          },
+          {
+            "type": "pin",
+            "at": "Praia",
+            "label": "Praia, Santiago"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "[warmly] Mas as mulheres continuaram a batucar num PANO enrolado!",
+        "image": "batuque-postal",
+        "transition": "zoom"
+      },
+      {
+        "id": "s4",
+        "text": "[amazed] No tempo colonial, quem tocava funaná era vigiado por padres e catequistas, PRESO e multado.",
+        "image": "policia-praia",
+        "transition": "whip"
+      },
+      {
+        "id": "s5",
+        "text": "[excited] Chegavam a EMBEBEDAR quem os vigiava para poderem tocar!",
+        "image": "gaita-iduino",
+        "transition": "flash"
+      },
+      {
+        "id": "s6",
+        "text": "[warmly] Muitos ganharam nas roças de SÃO TOMÉ o dinheiro da gaita.",
+        "image": "servicais-1910",
+        "transition": "slide",
+        "overlays": [
+          {
+            "type": "pin",
+            "at": "SÃO",
+            "label": "São Tomé"
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "text": "[proudly] Depois da independência, os BULIMUNDO levaram o funaná ao MUNDO!",
+        "image": "bulimundo",
+        "transition": "zoom",
+        "overlays": [
+          {
+            "type": "badge",
+            "at": "BULIMUNDO",
+            "text": "1978"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "text": "[warmly] Comenta se alguém da tua família batucava ou tocava gaita!"
+    }
+  },
+  "format": "story",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Na Santiago, tocá funaná o batucá já dá prisão y multa! 🇨🇻\n\nNa 1772 un governador proibí batuku na ilha, y na 1866 Praia proibí-l na cidade intêra. Na tenpu kolonial, tocador d'funaná era vigiód pa padre y katekista, prendid y multód.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nEm 1772, um governador proibiu o batuque em Santiago; em 1866, a Praia proibiu-o em toda a cidade. No tempo colonial, os tocadores de funaná eram vigiados por padres e catequistas, presos e multados. Depois da independência, os Bulimundo levaram o funaná ao mundo."
+    },
+    "en": {
+      "text": "🇬🇧\nOn Santiago, playing funaná or batuku once meant arrest and fines. Batuku was banned on the island in 1772 and across Praia in 1866. In colonial times, funaná players were watched by priests, arrested and fined."
+    }
+  },
+  "question": {
+    "kea": "Na bô família, kem ki ta batucaba, kem ki ta tocaba gaita o feru? Kem ki ta lembrá d'festa skondidu? Kontá-nu.",
+    "pt": "Na tua família, quem batucava, quem tocava gaita ou ferro? Quem se lembra de festas escondidas, quem tem fotografias? Conta-nos.",
+    "en": "Who in your family played batuku, gaita or ferro? Share your memories."
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Funana",
+    "Batuku"
+  ],
+  "facts": [
+    {
+      "claim": "Em 1772, o governador Joaquim Salema de Saldanha Lobo proibiu na ilha de Santiago as festas de batuque (no documento: «Zambunas, Choros e Reynados»).",
+      "sources": [
+        "mv-cronologia-18",
+        "edi-opiniao-2021",
+        "edi-lusa-2021"
+      ],
+      "notes": "Museu Virtual: 'Prohibition of Batuku: on September 16, 1772, Governor Joaquim Salema de Saldanha Lobo prohibits “Zambunas, Choros and Reynados on the island of Santiago”' (o texto fala em 'disorder'). Expresso das Ilhas (opinião, José Manuel Soares Tavares): proibido 'pelo governador colonial, Joaquim Salema de Saldanha, a 13 de setembro de 1772', 'nocivos aos bons costumes'. Lusa/Expresso 2021: 'a mais antiga referência a este género musical em Cabo Verde remonta a 1772'. O dia varia (13 ou 16 de setembro): diz-se só 1772. O documento não usa a palavra 'batuque'; as fontes leem-no como proibição do batuque."
+    },
+    {
+      "claim": "Em 1866, o administrador do concelho da Praia, José Gabriel Cordeiro, proibiu o batuque em toda a cidade.",
+      "sources": [
+        "mv-cronologia-19",
+        "edi-2025"
+      ],
+      "notes": "Museu Virtual: 'banned Batuku sessions in “the entire area of the city”', chamando aos batuques 'an entertainment that is opposed to the current civilization of the century'; manda prender quem desobedecer (a prisão só aqui: não se diz no guião). Expresso das Ilhas 2025: 'o Batuco já foi proibido no passado, como em 1866, quando autoridades da Praia tentaram silenciá-lo por perturbar o sossego público'.",
+      "detail": true
+    },
+    {
+      "claim": "As batucadeiras batucam num pano enrolado entre as pernas, que ainda hoje se usa (a par de almofadas e tambores).",
+      "sources": [
+        "mv-batuku",
+        "edi-lusa-2021"
+      ],
+      "notes": "Museu Virtual: 'in the past, it was a rolled-up cloth or simply the performer’s legs'; hoje uma almofada (xabeta). Lusa/Expresso 2021: 'as mulheres passaram a ‘batucar’ em peças de tecido, que ainda se mantêm, juntamente com os tambores'. A causa ('com a proibição do uso de tambores durante o período colonial') só tem a Lusa (2021, repetida em 2024 pela mesma agência): fica fora do guião.",
+      "detail": true
+    },
+    {
+      "claim": "O batuque foi reprimido no período colonial pela Igreja Católica e pelas autoridades administrativas portuguesas.",
+      "sources": [
+        "mv-batuku",
+        "observador-2025"
+      ],
+      "notes": "Museu Virtual: 'Batuku was repressed during the colonial period by the Catholic Church [...] and by the Portuguese administrative authorities'. Observador: 'práticas musicais como o funaná, o batuque ou a tabanca eram proibidas ou reprimidas em Cabo Verde'."
+    },
+    {
+      "claim": "No tempo colonial (Estado Novo), os tocadores de funaná eram vigiados por padres e catequistas, muitas vezes presos pela polícia e obrigados a pagar multas.",
+      "sources": [
+        "rtp-2025",
+        "observador-2025"
+      ],
+      "notes": "RTP/Lusa: 'a vigilância de párocos e catequistas, acabando muitas vezes por serem detidos pela polícia e obrigados a pagar multas'. Observador: 'Era proibido, sempre que estas pessoas tocavam podiam ser detidas'; 'pagamento de multas'. As duas reportagens citam o antropólogo Rui Cidra (Universidade Nova de Lisboa): são órgãos diferentes, mas o investigador é o mesmo.",
+      "detail": true
+    },
+    {
+      "claim": "Para poderem tocar à noite, os tocadores chegavam a embebedar quem os vigiava (a autoridade local ou os catequistas).",
+      "sources": [
+        "rtp-2025",
+        "observador-2025"
+      ],
+      "notes": "RTP/Lusa: embriagavam 'a figura de autoridade local para poderem tocar durante a noite'. Observador: 'tentavam embriagar os catequistas locais para poderem tocar'; 'tocavam durante a noite em lugares inacessíveis'. Mesmo investigador (Rui Cidra) nas duas.",
+      "detail": true
+    },
+    {
+      "claim": "Muitos tocadores de funaná ganhavam nas roças de São Tomé o dinheiro para comprar a gaita (acordeão); São Tomé foi determinante para a chegada dos acordeões a Cabo Verde.",
+      "sources": [
+        "rtp-2025",
+        "observador-2025"
+      ],
+      "notes": "RTP/Lusa: migração forçada para as roças de São Tomé, 'onde muitos tocadores arranjavam dinheiro para comprarem as suas concertinas'. Observador: São Tomé, 'para onde iam trabalhar nas roças de cacau', 'tinha um comércio de instrumentos musicais' e 'foi determinante para introduzir os acordeões em Cabo Verde'. Mesmo investigador nas duas.",
+      "detail": true
+    },
+    {
+      "claim": "Depois da independência, o funaná tornou-se popular, e o grupo Bulimundo (fundado em 1978) deu-lhe fama nacional e internacional.",
+      "sources": [
+        "ipc-funana",
+        "mv-funana",
+        "rtp-2025"
+      ],
+      "notes": "IPC: 'ganhou o estatuto nacional e internacional nos anos 70 e 80 com o grupo Bulimundu'. Museu Virtual: 'Bulimundo, founded in 1978', levou o funaná para lá do meio rural. RTP/Lusa: 'Com a independência, o funaná torna-se popular, sobretudo a partir de [...] bandas como Bulimundo'. O ano de 1978 só no Museu Virtual (o IPC diz 'anos 70 e 80'): fica no badge porque é a data de fundação, não de um facto disputado; assinalar ao Elton."
+    },
+    {
+      "claim": "Hoje, o batuque tem um Dia Nacional (31 de julho, desde 2021) e o funaná é Património Cultural Imaterial cabo-verdiano desde abril de 2024.",
+      "sources": [
+        "edi-lusa-2021",
+        "edi-2025",
+        "edi-2024",
+        "rtp-2024"
+      ],
+      "notes": "Lusa/Expresso 2021: 'Dia nacional do Batuco vai passar a ser assinalado anualmente em 31 de Julho'. Expresso 2025: 'Em 2021 foi instituído o Dia Nacional do Batuco'. Expresso 2024: Funaná Património Cultural Imaterial pelo Boletim Oficial de 9-4-2024. RTP 2024: classificado como Património Cultural Imaterial de Cabo Verde. Só no texto do Facebook.",
+      "presentLink": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "mv-cronologia-18",
+      "author": "Gláucia Nogueira",
+      "title": "Chronology 15th-18th century",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/chronology-15th-18th-century/",
+      "accessed": "2026-11-24",
+      "cite": "Museu Virtual, cronologia XVIII"
+    },
+    {
+      "id": "mv-cronologia-19",
+      "author": "Gláucia Nogueira",
+      "title": "Chronology 19th-century",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/chronology-19th-century/",
+      "accessed": "2026-11-24",
+      "cite": "Museu Virtual, cronologia XIX"
+    },
+    {
+      "id": "mv-batuku",
+      "author": "Gláucia Nogueira e Graham Douglas",
+      "title": "Batuku and Finason",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "year": 2022,
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/batuku-finason/",
+      "accessed": "2026-11-24",
+      "cite": "Museu Virtual, Batuku (2022)"
+    },
+    {
+      "id": "mv-funana",
+      "author": "Gláucia Nogueira e Graham Douglas",
+      "title": "Funaná",
+      "publisher": "Cabo Verde & a Música – Museu Virtual",
+      "year": 2023,
+      "type": "académica",
+      "url": "https://eng.caboverdeamusica.online/funana/",
+      "accessed": "2026-11-24",
+      "cite": "Museu Virtual, Funaná (2023)"
+    },
+    {
+      "id": "ipc-funana",
+      "author": "Instituto do Património Cultural",
+      "title": "Funaná",
+      "publisher": "Instituto do Património Cultural (Cabo Verde)",
+      "type": "institucional-cv",
+      "url": "https://ipc.cv/patromonio-imaterial/funana/",
+      "accessed": "2026-11-24",
+      "cite": "IPC, Funaná"
+    },
+    {
+      "id": "edi-opiniao-2021",
+      "author": "José Manuel Soares Tavares",
+      "title": "Ah Batuco! Género musical - união da alma crioula! (opinião)",
+      "publisher": "Expresso das Ilhas",
+      "year": 2021,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/opiniao/2021/08/01/ah-batuco-genero-musical-uniao-da-alma-crioula/75974",
+      "accessed": "2026-11-24",
+      "cite": "Expresso das Ilhas 1-8-2021"
+    },
+    {
+      "id": "edi-lusa-2021",
+      "author": "Lusa",
+      "title": "31 de Julho instituído como dia nacional do Batuco",
+      "publisher": "Expresso das Ilhas",
+      "year": 2021,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2021/03/25/31-de-julho-instituido-como-dia-nacional-do-batuco/74021",
+      "accessed": "2026-11-24",
+      "cite": "Expresso das Ilhas/Lusa 25-3-2021"
+    },
+    {
+      "id": "edi-2025",
+      "author": "Expresso das Ilhas",
+      "title": "Batuco entre evolução e conquista",
+      "publisher": "Expresso das Ilhas",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2025/08/02/batuco-entre-evolucao-e-conquista/98326",
+      "accessed": "2026-11-24",
+      "cite": "Expresso das Ilhas 2-8-2025"
+    },
+    {
+      "id": "edi-2024",
+      "author": "Expresso das Ilhas",
+      "title": "Funaná classificado Património Cultural Imaterial Cabo-verdiano",
+      "publisher": "Expresso das Ilhas",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/cultura/2024/04/10/funana-classificado-patrimonio-cultural-imaterial-cabo-verdiano/90843",
+      "accessed": "2026-11-24",
+      "cite": "Expresso das Ilhas 10-4-2024"
+    },
+    {
+      "id": "rtp-2024",
+      "author": "Lusa",
+      "title": "Género musical funaná classificado como Património Cultural Imaterial de Cabo Verde",
+      "publisher": "RTP Notícias",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/cultura/genero-musical-funana-classificado-como-patrimonio-cultural-imaterial-de-cabo-verde_n1563319",
+      "accessed": "2026-11-24",
+      "cite": "RTP 2024"
+    },
+    {
+      "id": "rtp-2025",
+      "author": "Lusa",
+      "title": "Em Santiago, o funaná era ato de insubmissão quotidiano contra o regime colonial",
+      "publisher": "RTP Notícias",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/cultura/em-santiago-o-funana-era-ato-de-insubmissao-quotidiano-contra-o-regime-colonial_n1665780",
+      "accessed": "2026-11-24",
+      "cite": "RTP/Lusa 2025"
+    },
+    {
+      "id": "observador-2025",
+      "author": "Ricardo Farinha",
+      "title": "Funaná: como a independência de Cabo Verde libertou esta festa dançada",
+      "publisher": "Observador",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://observador.pt/especiais/funana-como-a-independencia-de-cabo-verde-libertou-esta-festa-dancada/",
+      "accessed": "2026-11-24",
+      "cite": "Observador 2025"
+    }
+  ],
+  "images": [
+    {
+      "id": "batuque-postal",
+      "commons": "File:JRD - Cidade Velha, Ilha de S. Thiago, Cabo Verde – Um grupo de indígenas (depois d'um batuque).jpg",
+      "kind": "period",
+      "depicts": "Grupo de mulheres e homens na Cidade Velha «depois d'um batuque» (postal antigo; a legenda colonial diz «indígenas»)",
+      "place": "Cidade Velha, Santiago",
+      "date": "anos 1900",
+      "crop": {
+        "x": 4,
+        "y": 5,
+        "w": 78,
+        "h": 85
+      },
+      "credit": {
+        "file": "batuque-postal.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_Cidade_Velha,_Ilha_de_S._Thiago,_Cabo_Verde_%E2%80%93_Um_grupo_de_ind%C3%ADgenas_(depois_d%27um_batuque).jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-11-24",
+        "width": 749,
+        "height": 536
+      }
+    },
+    {
+      "id": "pilando-milho",
+      "commons": "File:JRD - Cabo Verde – S. Thiago – Raparigas indígenas pilando milho.jpg",
+      "kind": "period",
+      "depicts": "Raparigas a pilar milho na ilha de Santiago (postal antigo)",
+      "place": "Ilha de Santiago",
+      "date": "anos 1900",
+      "crop": {
+        "x": 2,
+        "y": 1,
+        "w": 96,
+        "h": 91
+      },
+      "credit": {
+        "file": "pilando-milho.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_Cabo_Verde_%E2%80%93_S._Thiago_%E2%80%93_Raparigas_ind%C3%ADgenas_pilando_milho.jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-11-24",
+        "width": 445,
+        "height": 655
+      }
+    },
+    {
+      "id": "praia-agua",
+      "commons": "File:JRD - Cabo Verde – Cidade da Praia – Indígenas fazendo provisão d'água.jpg",
+      "kind": "period",
+      "depicts": "Gente da Praia a buscar água (postal antigo)",
+      "place": "Cidade da Praia, Santiago",
+      "date": "anos 1900",
+      "crop": {
+        "x": 4,
+        "y": 4,
+        "w": 83,
+        "h": 82
+      },
+      "credit": {
+        "file": "praia-agua.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_Cabo_Verde_%E2%80%93_Cidade_da_Praia_%E2%80%93_Ind%C3%ADgenas_fazendo_provis%C3%A3o_d%27%C3%A1gua.jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-11-24",
+        "width": 797,
+        "height": 510
+      }
+    },
+    {
+      "id": "batukaderas",
+      "commons": "File:Batukaderas deltacultura.jpg",
+      "kind": "modern",
+      "depicts": "Batucadeiras em Santiago (foto atual)",
+      "place": "Santiago",
+      "date": "2008",
+      "creditAs": "Jennifer Jane Smith",
+      "credit": {
+        "file": "batukaderas.jpg",
+        "author": "Jennifer Jane Smith - http://www.jennifer-jane-smith.com/",
+        "license": "CC BY-SA 2.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batukaderas_deltacultura.jpg",
+        "originalDate": "2008-02-17",
+        "fetchedAt": "2026-11-24",
+        "width": 900,
+        "height": 600
+      }
+    },
+    {
+      "id": "policia-praia",
+      "commons": "File:JRD - Cidade da Praia - Cabo Verde – Uma secção de polícia indígena.jpg",
+      "kind": "period",
+      "depicts": "Uma secção da polícia colonial na Cidade da Praia (postal antigo)",
+      "place": "Cidade da Praia, Santiago",
+      "date": "anos 1900",
+      "crop": {
+        "x": 4,
+        "y": 7,
+        "w": 72,
+        "h": 76
+      },
+      "credit": {
+        "file": "policia-praia.jpg",
+        "author": "unknown/unstated at the source",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRD_-_Cidade_da_Praia_-_Cabo_Verde_%E2%80%93_Uma_sec%C3%A7%C3%A3o_de_pol%C3%ADcia_ind%C3%ADgena.jpg",
+        "originalDate": "1900s",
+        "fetchedAt": "2026-11-24",
+        "width": 691,
+        "height": 482
+      }
+    },
+    {
+      "id": "gaita-iduino",
+      "commons": "File:Iduino 01.JPG",
+      "kind": "modern",
+      "depicts": "Iduino, dos Ferro Gaita, a tocar gaita (foto atual)",
+      "place": "Concerto dos Ferro Gaita",
+      "date": "2015",
+      "credit": {
+        "file": "gaita-iduino.jpg",
+        "author": "Schorle",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iduino_01.JPG",
+        "originalDate": "2015-07-03 14:06:59",
+        "fetchedAt": "2026-11-24",
+        "width": 5184,
+        "height": 3456
+      }
+    },
+    {
+      "id": "servicais-1910",
+      "commons": "File:São Tomé - Grupo de servicaes de roça - Contract workers on a roça.jpg",
+      "kind": "period",
+      "depicts": "Grupo de serviçais numa roça de São Tomé (postal)",
+      "place": "São Tomé",
+      "date": "c. 1910",
+      "credit": {
+        "file": "servicais-1910.jpg",
+        "author": "Government of São Tomé und Príncipe",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Tom%C3%A9_-_Grupo_de_servicaes_de_ro%C3%A7a_-_Contract_workers_on_a_ro%C3%A7a.jpg",
+        "originalDate": "ca 1910",
+        "fetchedAt": "2026-11-24",
+        "width": 1281,
+        "height": 814
+      }
+    },
+    {
+      "id": "bulimundo",
+      "commons": "File:Bulimundo1.jpg",
+      "kind": "modern",
+      "depicts": "Os Bulimundo em palco (foto atual)",
+      "place": "Sines, Portugal",
+      "date": "2018",
+      "creditAs": "Bunks",
+      "credit": {
+        "file": "bulimundo.jpg",
+        "author": "Bunks ( Diskussion )",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bulimundo1.jpg",
+        "originalDate": "2018-07-29",
+        "fetchedAt": "2026-11-24",
+        "width": 4160,
+        "height": 3120
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1176454974908549",
+      "kind": "reel",
+      "views": 4489,
+      "avgWatchTimeSec": 14.3,
+      "retention3s": 88.8,
+      "retention10s": 40.9,
+      "followersGained": 2,
+      "likes": 49,
+      "comments": 10,
+      "shares": 30
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17931240765226191",
+      "kind": "reel",
+      "views": 1558,
+      "reach": 1236,
+      "avgWatchTimeSec": 11.6,
+      "retention3s": 52.9,
+      "likes": 78,
+      "comments": 0,
+      "saves": 17,
+      "shares": 17,
+      "skipRate": 47.1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1176454974908549",
+      "kind": "reel",
+      "views": 13506,
+      "avgWatchTimeSec": 17,
+      "retention3s": 97.7,
+      "retention10s": 49.5,
+      "followersGained": 28,
+      "likes": 198,
+      "comments": 24,
+      "shares": 67
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17931240765226191",
+      "kind": "reel",
+      "views": 2420,
+      "reach": 1892,
+      "avgWatchTimeSec": 12.8,
+      "retention3s": 53.4,
+      "likes": 119,
+      "comments": 1,
+      "saves": 31,
+      "shares": 60,
+      "skipRate": 46.6
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1176454974908549",
+      "kind": "reel",
+      "views": 22557,
+      "avgWatchTimeSec": 17,
+      "retention3s": 97.6,
+      "retention10s": 49.7,
+      "followersGained": 45,
+      "likes": 392,
+      "comments": 43,
+      "shares": 110
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17931240765226191",
+      "kind": "reel",
+      "views": 3655,
+      "reach": 2954,
+      "avgWatchTimeSec": 12.3,
+      "retention3s": 49,
+      "likes": 149,
+      "comments": 2,
+      "saves": 41,
+      "shares": 78,
+      "skipRate": 51
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1176454974908549",
+      "kind": "reel",
+      "views": 24934,
+      "avgWatchTimeSec": 16.9,
+      "retention3s": 97.6,
+      "retention10s": 49.8,
+      "followersGained": 51,
+      "likes": 456,
+      "comments": 52,
+      "shares": 124
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17931240765226191",
+      "kind": "reel",
+      "views": 3857,
+      "reach": 3108,
+      "avgWatchTimeSec": 12.7,
+      "retention3s": 49.5,
+      "likes": 159,
+      "comments": 3,
+      "saves": 44,
+      "shares": 80,
+      "skipRate": 50.5
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1176454974908549",
+      "kind": "reel",
+      "views": 25524,
+      "avgWatchTimeSec": 16.9,
+      "retention3s": 97.6,
+      "retention10s": 49.7,
+      "followersGained": 54,
+      "likes": 474,
+      "comments": 52,
+      "shares": 124
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17931240765226191",
+      "kind": "reel",
+      "views": 3925,
+      "reach": 3168,
+      "avgWatchTimeSec": 12.7,
+      "retention3s": 49.7,
+      "likes": 162,
+      "comments": 4,
+      "saves": 46,
+      "shares": 80,
+      "skipRate": 50.3
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1176454974908549",
+      "kind": "reel",
+      "views": 25969,
+      "avgWatchTimeSec": 16.8,
+      "retention3s": 97.6,
+      "retention10s": 49.6,
+      "followersGained": 57,
+      "likes": 483,
+      "comments": 53,
+      "shares": 136
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17931240765226191",
+      "kind": "reel",
+      "views": 3958,
+      "reach": 3197,
+      "avgWatchTimeSec": 12.7,
+      "retention3s": 49.7,
+      "likes": 162,
+      "comments": 4,
+      "saves": 46,
+      "shares": 81,
+      "skipRate": 50.3
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1176454974908549",
+      "kind": "reel",
+      "views": 26312,
+      "avgWatchTimeSec": 16.8,
+      "retention3s": 97.6,
+      "retention10s": 49.5,
+      "followersGained": 57,
+      "likes": 491,
+      "comments": 54,
+      "shares": 139
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17931240765226191",
+      "kind": "reel",
+      "views": 3969,
+      "reach": 3206,
+      "avgWatchTimeSec": 12.7,
+      "retention3s": 49.7,
+      "likes": 163,
+      "comments": 4,
+      "saves": 46,
+      "shares": 81,
+      "skipRate": 50.3
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1176454974908549",
+      "kind": "reel",
+      "views": 26496,
+      "avgWatchTimeSec": 16.7,
+      "retention3s": 97.6,
+      "retention10s": 49.5,
+      "followersGained": 58,
+      "likes": 494,
+      "comments": 54,
+      "shares": 142
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17931240765226191",
+      "kind": "reel",
+      "views": 3978,
+      "reach": 3211,
+      "avgWatchTimeSec": 12.7,
+      "retention3s": 49.7,
+      "likes": 163,
+      "comments": 4,
+      "saves": 46,
+      "shares": 81,
+      "skipRate": 50.3
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1176454974908549",
+      "kind": "reel",
+      "views": 26527,
+      "avgWatchTimeSec": 16.7,
+      "retention3s": 97.6,
+      "retention10s": 49.5,
+      "followersGained": 58,
+      "likes": 496,
+      "comments": 54,
+      "shares": 142
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17931240765226191",
+      "kind": "reel",
+      "views": 3979,
+      "reach": 3211,
+      "avgWatchTimeSec": 12.7,
+      "retention3s": 49.7,
+      "likes": 163,
+      "comments": 4,
+      "saves": 46,
+      "shares": 81,
+      "skipRate": 50.3
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1176454974908549",
+      "kind": "reel",
+      "views": 26799,
+      "avgWatchTimeSec": 16.7,
+      "retention3s": 97.6,
+      "retention10s": 49.5,
+      "followersGained": 58,
+      "likes": 500,
+      "comments": 54,
+      "shares": 147
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17931240765226191",
+      "kind": "reel",
+      "views": 3994,
+      "reach": 3221,
+      "avgWatchTimeSec": 12.7,
+      "retention3s": 49.6,
+      "likes": 164,
+      "comments": 4,
+      "saves": 47,
+      "shares": 81,
+      "skipRate": 50.4
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1176454974908549",
+      "kind": "reel",
+      "views": 26852,
+      "avgWatchTimeSec": 16.7,
+      "retention3s": 97.6,
+      "retention10s": 49.5,
+      "followersGained": 58,
+      "likes": 500,
+      "comments": 54,
+      "shares": 147
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17931240765226191",
+      "kind": "reel",
+      "views": 3996,
+      "reach": 3221,
+      "avgWatchTimeSec": 12.7,
+      "retention3s": 49.6,
+      "likes": 164,
+      "comments": 4,
+      "saves": 47,
+      "shares": 81,
+      "skipRate": 50.4
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1176454974908549",
+      "kind": "reel",
+      "views": 27223,
+      "avgWatchTimeSec": 16.7,
+      "retention3s": 97.6,
+      "retention10s": 49.5,
+      "followersGained": 60,
+      "likes": 505,
+      "comments": 55,
+      "shares": 147
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17931240765226191",
+      "kind": "reel",
+      "views": 4059,
+      "reach": 3284,
+      "avgWatchTimeSec": 12.6,
+      "retention3s": 49.6,
+      "likes": 165,
+      "comments": 4,
+      "saves": 46,
+      "shares": 82,
+      "skipRate": 50.4
+    }
+  ],
+  "published": [
+    {
+      "platform": "youtube",
+      "kind": "reel",
+      "id": "7nGY9P40O14",
+      "permalink": "https://www.youtube.com/shorts/7nGY9P40O14",
+      "publishedAt": "2026-12-03T16:41:24.367Z"
+    },
+    {
+      "platform": "facebook",
+      "kind": "reel",
+      "id": "1176454974908549",
+      "permalink": "https://www.facebook.com/reel/1176454974908549/",
+      "publishedAt": "2026-11-27T15:06:38+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "reel",
+      "id": "17931240765226191",
+      "permalink": "https://www.instagram.com/reel/DgP_VnIEy7w/",
+      "publishedAt": "2026-11-27T15:22:00+0000"
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Na Santiago, tocá funaná o batucá já dá prisão y multa!\n\nNa 1772, un governador proibí festa d'batuku na ilha d'Santiago (na documentu es ta txomá-s «Zambunas, Choros e Reynados»). Na 1866, administrador d'Praia proibí batuku na cidade intêra. Ma mudjer ka pará: es kontinuá ta batucá na un pano enroládu entre pérna, ki inda oxe ta uzód.\n\nNa tenpu kolonial, tocador d'funaná era vigiód pa padre y katekista, y txeu vez polícia ta prendê-s y ta pô-s ta pagá multa. Es ta tocaba d'noti, na lugar lonji, y es ta txegaba ta pô kenha ki ta vigiaba-s bêbedu pa podê toká. Txeu tocador ganhá na roça d'São Tomé dinheru pa kumprá se gaita.\n\nDepos d'independênsia, Bulimundo (1978) y otu grupu levá funaná pa tud país y pa fora. Oxe batuku tem se Dia Nacional, 31 d'julhu, y funaná é Património Cultural Imaterial d'Kabu Verdi desd 2024.",
+    "pt": "Sabias que em Santiago tocar funaná ou batucar já deu prisão e multa?\n\nEm 1772, um governador proibiu as festas de batuque na ilha de Santiago (no documento, chamam-se «Zambunas, Choros e Reynados»). Em 1866, o administrador do concelho da Praia proibiu o batuque em toda a cidade. Mas as mulheres não pararam: continuaram a batucar num pano enrolado entre as pernas, que ainda hoje se usa.\n\nNo tempo colonial, os tocadores de funaná eram vigiados por padres e catequistas e muitas vezes presos pela polícia e obrigados a pagar multas. Tocavam à noite, em lugares longe de tudo, e chegavam a embebedar quem os vigiava para poderem tocar. Muitos ganhavam nas roças de São Tomé o dinheiro para comprar a gaita.\n\nDepois da independência, os Bulimundo (1978) e outros grupos deram ao funaná fama nacional e internacional. Hoje o batuque tem Dia Nacional, a 31 de julho, e o funaná é Património Cultural Imaterial de Cabo Verde desde 2024.",
+    "en": "On Santiago, playing funaná or batuku once meant arrest and fines. A governor banned batuku gatherings in 1772, and in 1866 Praia banned batuku across the whole city. In colonial times, funaná players were watched by priests and catechists, often arrested and fined; some got their watchers drunk so they could play at night. After independence, bands like Bulimundo made funaná famous at home and abroad.",
+    "invite": {
+      "kea": "Na bô família, kem ki ta batucaba, kem ki ta tocaba gaita o feru? Kem ki ta lembrá d'festa skondidu, kem ki tem fotografia? Kontá-nu na komentáriu.",
+      "pt": "Na tua família, quem batucava, quem tocava gaita ou ferro? Quem se lembra de festas escondidas, quem tem fotografias? Conte-nos nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Na kolonialismu portugés, autoridade y Igreja persegí es múzika; só depos d'independênsia es podê ser tocód na klaru.",
+    "pt": "No colonialismo português, as autoridades e a Igreja perseguiram estas músicas; só depois da independência puderam ser tocadas às claras.",
+    "en": "Under Portuguese colonial rule, the authorities and the Church persecuted this music; only after independence could it be played openly."
+  },
+  "cover": {
+    "image": "batukaderas"
+  }
+}

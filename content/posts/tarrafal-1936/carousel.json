@@ -1,0 +1,41 @@
+{
+  "planItem": "p20261025",
+  "slides": [
+    {
+      "image": "portao",
+      "kicker": "Tarrafal, Santiago",
+      "text": "Em Cabo Verde houve um campo de concentração que ficou conhecido como *«Campo da Morte Lenta»*.",
+      "big": true
+    },
+    {
+      "image": "cela-disciplinar",
+      "kicker": "1936",
+      "text": "O Estado Novo criou-o por decreto em abril de 1936. Os primeiros presos políticos chegaram a 29 de outubro: *152 ou 155*, conforme a fonte."
+    },
+    {
+      "image": "celas",
+      "kicker": "Duas fases",
+      "text": "*1936–1954:* presos antifascistas portugueses. *1961–1974:* anticolonialistas de Angola, Guiné-Bissau e Cabo Verde, no Campo de Trabalho de Chão Bom."
+    },
+    {
+      "image": "holandinha",
+      "kicker": "Quantos morreram?",
+      "text": "As contagens variam: *entre 32 e 36* presos portugueses na primeira fase. Na segunda morreram presos guineenses e angolanos."
+    },
+    {
+      "kicker": "A «Frigideira»",
+      "text": "Uma cela de castigo de *betão, sem janelas, exposta ao sol*. Em 2026, arqueólogos encontraram as suas fundações."
+    },
+    {
+      "image": "portao",
+      "kicker": "Hoje",
+      "text": "Os presos foram libertados a 1 de maio de 1974. Desde 2000 é o *Museu da Resistência*, Património Nacional desde 2006.",
+      "question": "Alguém da tua família esteve lá? Partilha memórias e fotografias!"
+    }
+  ],
+  "question": {
+    "kea": "Algen d'bo família tevê na Tarrafal, o bo ta lembrá d'stória d'la? Partilhá memória ku fotografia.",
+    "pt": "Alguém da tua família esteve no Tarrafal, ou lembras-te de histórias de lá? Partilha memórias e fotografias.",
+    "en": "Did anyone in your family pass through Tarrafal, or do you remember stories from there? Share memories and photos."
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "slug": "paigc-guine-cabo-verde-1975",
+  "title": "Cabo Verde e a Guiné: o projeto de um só país (1956–1981)",
+  "status": "draft",
+  "event": {
+    "date": "1975-07-05",
+    "place": "Cabo Verde e Guiné-Bissau"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Durante cinco anos, Cabo Verde ma Guiné-Bissau foi governod pa MESMO partido 🇨🇻\n\nPAIGC (fundod na 1956, segundo versão oficial) tava ta defendê unidade d'ês dôs país. Cabo Verde ficá independente na 1975: um partido, dôs Estado. Na 14 de novembro de 1980, um golpe militar na Bissau acabá ma ês projeto, e na 1981 nascê PAICV.",
+      "reviewed": true
+    },
+    "pt": {
+      "text": "🇵🇹\nDurante cinco anos, Cabo Verde e a Guiné-Bissau foram governados pelo mesmo partido, o PAIGC (fundado em 1956, segundo a versão oficial), que defendia a unidade dos dois. Cabo Verde ficou independente em 1975: um partido, dois Estados. A 14 de novembro de 1980, um golpe militar em Bissau acabou com o projeto, e em 1981 nasceu o PAICV."
+    },
+    "en": {
+      "text": "🇬🇧\nFor five years, Cabo Verde and Guinea-Bissau were governed by the same party, the PAIGC, which stood for their unity. A military coup in Bissau on 14 November 1980 ended the project; in 1981 Cabo Verde's PAICV was born."
+    }
+  },
+  "question": {
+    "kea": "Na bô família, quem lembrá dês tempo? Quem tava na Guiné, quem tem fotografia? Contá-nos!",
+    "pt": "Na tua família, quem se lembra desses anos? Quem esteve na Guiné, quem tem fotografias? Partilha!",
+    "en": "Does anyone in your family remember those years, or keep photos? Share with us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "GuineBissau",
+    "BoSabia",
+    "HistoriaDeCaboVerde",
+    "PAIGC"
+  ],
+  "facts": [
+    {
+      "claim": "Segundo a versão oficial, o PAIGC foi fundado na clandestinidade, em Bissau, a 19 de setembro de 1956, com Amílcar Cabral entre os fundadores. Os historiadores consideram essa história incerta, e há quem dê outra data.",
+      "sources": [
+        "coutinho-2017",
+        "rtp-paigc70-2026",
+        "parlamento-gw"
+      ],
+      "notes": "Coutinho 2017, p. 22: «De acordo com as fontes oficiais, o PAIGC foi fundado na clandestinidade na cidade de Bissau, no dia 19 de Setembro de 1956»; p. 42: «A fundação do partido na clandestinidade ou como a sua história é incerta». RTP/Lusa 2026: «Fundado em 19 de setembro de 1956 por […] Amílcar Cabral, Aristides Pereira, Luís Cabral…». Parlamento: «em 1956, Amílcar Cabral criava o […] PAIGC». Versão diferente: Museu do Aljube dá 1959. A afirmação de que Aristides Pereira contou que a data foi escolhida depois (notas do plano) não foi confirmada nas fontes abertas: não se usa.",
+      "detail": true
+    },
+    {
+      "claim": "A luta armada pela independência da Guiné começou em 1963.",
+      "sources": [
+        "coutinho-2010",
+        "parlamento-gw"
+      ],
+      "notes": "Coutinho 2010, p. 2: «A luta armada teve início no ano de 1963 e prolongou-se até 1974.» Parlamento: «a qual começou efectivamente em 1963»."
+    },
+    {
+      "claim": "Amílcar Cabral foi assassinado em Conacri a 20 de janeiro de 1973.",
+      "sources": [
+        "coutinho-2017",
+        "aljube-cabral"
+      ],
+      "notes": "Coutinho 2017, p. 124: «A 20 de Janeiro de 1973, Amílcar Cabral foi assassinado em Conakry, em frente à sua residência». Aljube: «On January 20, 1973, Amilcar Cabral was assassinated in Conakry.» O post não diz quem o matou: as versões divergem."
+    },
+    {
+      "claim": "A 24 de setembro de 1973 o PAIGC declarou a independência da Guiné-Bissau; Portugal reconheceu-a a 10 de setembro de 1974.",
+      "sources": [
+        "coutinho-2017",
+        "parlamento-gw",
+        "bpb-1974"
+      ],
+      "notes": "Coutinho 2017, p. 24: «a 24 de Setembro de 1973, o PAIGC declarou a independência da Guiné-Bissau» (reconhecimento português «no ano seguinte»). Parlamento: «declarara unilateralmente a independência da Guiné-Bissau o 24 de Setembro de 1973 […] a 10 de Setembro de 1974 reconheceu». bpb: «Am 10. September 1974 erkannte Portugal diesen Schritt an»."
+    },
+    {
+      "claim": "Cabo Verde tornou-se independente a 5 de julho de 1975.",
+      "sources": [
+        "bo-1981",
+        "coutinho-2017",
+        "coutinho-2010"
+      ],
+      "notes": "BO 14-2-1981, p. 2 (preâmbulo da Constituição): «A 5 de Julho de 1975 […] o Povo de Cabo Verde proclamou solenemente a sua Independência». Coutinho 2017, p. 24: «O Estado de Cabo Verde nasceu a 5 de Julho de 1975»."
+    },
+    {
+      "claim": "De 1975 a 1980 o PAIGC foi o partido único nos dois países, que tinham governos, chefes de Estado e parlamentos distintos.",
+      "sources": [
+        "coutinho-2017",
+        "parlamento-gw",
+        "bpb-1974"
+      ],
+      "notes": "Coutinho 2017, p. 24: «o PAIGC tornou-se o único partido existente nos dois países, que tinham, no entanto, dois governos, chefes de Estado e parlamentos distintos». Parlamento: «os dois países mantiveram o PAIGC como partido político comum durante cinco anos». bpb: «formell voneinander unabhängig […] de facto vereint geführt»."
+    },
+    {
+      "claim": "A 14 de novembro de 1980 um golpe de Estado militar em Bissau, dirigido por João Bernardo «Nino» Vieira, depôs o presidente Luís Cabral.",
+      "sources": [
+        "coutinho-2017",
+        "dn-nino-2009"
+      ],
+      "notes": "Coutinho 2017, p. 229: Conselho da Revolução «dirigido por João Bernardo Vieira […] Ele teria aprisionado o chefe de Estado, Luís Cabral»; p. 24: «golpe de Estado militar de 14 de Novembro de 1980 em Bissau». DN 2009: Luís Cabral «nunca perdoou a João Bernardo \"Nino\" Vieira o golpe de Estado de 14 de Novembro de 1980». O Parlamento da Guiné-Bissau dá 14 de novembro e, noutro passo, 13: segue-se o 14 (Coutinho, DN, Parlamento). «À noite» (plano) só em Coutinho: não se usa. As razões dos golpistas («desvios no processo de unidade», Coutinho p. 234, citando o Nô Pintcha) só têm uma fonte: ficam fora.",
+      "detail": true
+    },
+    {
+      "claim": "O golpe de 1980 acabou com o projeto de unidade entre a Guiné-Bissau e Cabo Verde.",
+      "sources": [
+        "parlamento-gw",
+        "dn-nino-2009",
+        "expresso-2025"
+      ],
+      "notes": "Parlamento: «caiu por terra o projecto e a política de unidade dos dois países e povos». DN 2009: projeto «que morreu definitivamente com o golpe de Estado de 1980». Expresso das Ilhas (Cláudio Furtado citado): o golpe «viria a fazer cair o projecto de unidade»."
+    },
+    {
+      "claim": "Em janeiro de 1981 (conferência de 16 a 20 de janeiro), o partido em Cabo Verde reconheceu o fim do PAIGC binacional e passou a chamar-se PAICV; o partido dividiu-se em dois.",
+      "sources": [
+        "bo-1981",
+        "coutinho-2017",
+        "coutinho-2010",
+        "parlamento-gw"
+      ],
+      "notes": "BO 14-2-1981, p. 1 (Lei n.º 2/81): a Conferência Nacional, «de 16 a 20 de Janeiro, reconheceu que a alteração da ordem institucional ocorrida na Guiné-Bissau em 14 de Novembro de 1980, acarretou de facto o termo da existência do [PAIGC] como organização política binacional»; «transformada em partido nacional autónomo, com a denominação de […] PAICV». Coutinho 2017, p. 24: «foi criado um novo partido em Cabo Verde em Janeiro de 1981: o PAICV. […] o partido dividiu-se em dois». Coutinho 2010: «A partir de 20 de Janeiro de 1981 […] o PAICV». Parlamento: «transformar o PAIGC, em PAICV»."
+    },
+    {
+      "claim": "Cabo Verde viveu em regime de partido único de 1975 até à abertura política de 1990.",
+      "sources": [
+        "coutinho-2010",
+        "expresso-2025"
+      ],
+      "notes": "Coutinho 2010: «A partir de 5 de Julho de 1975 […] regime de partido único […] A mudança do regime de partido único para o multi-partidarismo surgiu formalmente em Fevereiro de 1990». Expresso das Ilhas: «Em Cabo Verde a abertura política foi anunciada em mil novecentos e noventa». As primeiras eleições com vários partidos foram em 1991 (Coutinho 2017, p. 83): o framing diz «1975 a 1990»."
+    }
+  ],
+  "sources": [
+    {
+      "id": "coutinho-2017",
+      "author": "Ângela Sofia Benoliel Coutinho",
+      "title": "Os dirigentes do PAIGC: da fundação à rutura (1956-1980)",
+      "publisher": "Imprensa da Universidade de Coimbra",
+      "year": 2017,
+      "type": "académica",
+      "url": "https://dl.uc.pt/bitstream/10316.2/79492/1/os_dirigentes_do_paigc.pdf",
+      "pages": "22, 24, 42, 83, 124, 229, 234",
+      "accessed": "2026-11-24",
+      "cite": "Coutinho (2017)"
+    },
+    {
+      "id": "coutinho-2010",
+      "author": "Ângela Sofia Benoliel Coutinho",
+      "title": "Da luta de libertação nacional ao governo da República de Cabo Verde: as trajectórias dos membros de governo de 1975 a 1991 (7.º Congresso Ibérico de Estudos Africanos)",
+      "publisher": "ISCTE-IUL, Repositório",
+      "year": 2010,
+      "type": "académica",
+      "url": "https://repositorio.iscte-iul.pt/bitstream/10071/2228/1/CIEA7_13_COUTINHO_Da%20luta%20de%20liberta%c3%a7%c3%a3o%20nacional%20ao%20governo%20da%20Rep%c3%bablica%20de%20Cabo%20Verde.pdf",
+      "pages": "1–2",
+      "accessed": "2026-11-24",
+      "cite": "Coutinho (2010)"
+    },
+    {
+      "id": "bo-1981",
+      "author": "Assembleia Nacional Popular de Cabo Verde",
+      "title": "Boletim Oficial n.º 7 (suplemento), 14 de fevereiro de 1981: Lei n.º 2/81 e Constituição da República de Cabo Verde",
+      "publisher": "Imprensa Nacional de Cabo Verde",
+      "year": 1981,
+      "type": "institucional-cv",
+      "url": "https://boe.incv.cv/Bulletins/Download/10443",
+      "pages": "1–2",
+      "accessed": "2026-11-24",
+      "notes": "Texto lido por OCR do PDF digitalizado; as citações batem com o plano.",
+      "cite": "Boletim Oficial, 14-2-1981"
+    },
+    {
+      "id": "parlamento-gw",
+      "author": "Assembleia Nacional Popular da Guiné-Bissau",
+      "title": "História da Guiné-Bissau",
+      "publisher": "Assembleia Nacional Popular da Guiné-Bissau",
+      "type": "institucional",
+      "url": "https://www.parlamento.gw/institucional/historia/historia-guine-bissau/historia-da-guine-bissau",
+      "accessed": "2026-11-24",
+      "cite": "Parlamento da Guiné-Bissau"
+    },
+    {
+      "id": "rtp-paigc70-2026",
+      "author": "Lusa",
+      "title": "PAIGC celebra 70 anos com eventos em Lisboa e outros locais fora do país",
+      "publisher": "RTP Notícias",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.rtp.pt/noticias/mundo/paigc-celebra-70-anos-com-eventos-em-lisboa-e-outros-locais-fora-do-pais_n1766447",
+      "accessed": "2026-11-24",
+      "cite": "RTP/Lusa (2026)"
+    },
+    {
+      "id": "aljube-cabral",
+      "author": "Museu do Aljube – Resistência e Liberdade",
+      "title": "Amílcar Lopes Cabral",
+      "publisher": "Museu do Aljube",
+      "year": 2024,
+      "type": "institucional",
+      "url": "https://museudoaljube.pt/en/2024/09/12/amilcar-lopes-cabral-2",
+      "accessed": "2026-11-24",
+      "notes": "Dá 1959 para a fundação do PAIGC, ao contrário das fontes de 1956: só se usa para a morte de Cabral.",
+      "cite": "Museu do Aljube"
+    },
+    {
+      "id": "bpb-1974",
+      "author": "Bundeszentrale für politische Bildung",
+      "title": "10. September 1974: Guinea-Bissau erlangt die Unabhängigkeit",
+      "publisher": "bpb.de",
+      "type": "institucional",
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/551887/10-september-1974-guinea-bissau-erlangt-die-unabhaengigkeit/",
+      "accessed": "2026-11-24",
+      "cite": "bpb.de"
+    },
+    {
+      "id": "dn-nino-2009",
+      "author": "Diário de Notícias",
+      "title": "O homem que Nino Vieira derrubou",
+      "publisher": "Diário de Notícias",
+      "year": 2009,
+      "type": "imprensa",
+      "url": "https://www.dn.pt/arquivo/diario-de-noticias/o-homem-que-nino-vieira-derrubou.html",
+      "accessed": "2026-11-24",
+      "cite": "DN (2009)"
+    },
+    {
+      "id": "expresso-2025",
+      "author": "José André Leitão da Graça",
+      "title": "TRINTA ANOS DE INDEPENDÊNCIA: do Estado unipartidário ao Estado democrático",
+      "publisher": "Expresso das Ilhas (opinião)",
+      "year": 2025,
+      "type": "imprensa",
+      "url": "https://expressodasilhas.cv/opiniao/2025/01/27/trinta-anos-de-independencia-do-estado-unipartidario-ao-estado-democratico/95320",
+      "accessed": "2026-11-24",
+      "notes": "Artigo de opinião (publicado primeiro em 2007 em Direito e Cidadania); usado só para a abertura política de 1990 e o golpe de 1980.",
+      "cite": "Expresso das Ilhas (2025)"
+    }
+  ],
+  "images": [
+    {
+      "id": "mapa",
+      "commons": "File:Cape Verde-Guinea-Bissau Locator.png",
+      "kind": "modern",
+      "depicts": "Mapa de localização de Cabo Verde e da Guiné-Bissau",
+      "place": "Cabo Verde e Guiné-Bissau",
+      "date": "2015",
+      "credit": {
+        "file": "mapa.png",
+        "author": "Fences and windows",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Verde-Guinea-Bissau_Locator.png",
+        "originalDate": "2015-10-31",
+        "fetchedAt": "2026-11-24",
+        "width": 1036,
+        "height": 1096
+      }
+    },
+    {
+      "id": "cabral-1964",
+      "commons": "File:Cabral 2.png",
+      "kind": "portrait",
+      "depicts": "Amílcar Cabral, provavelmente no Congresso de Cassacá",
+      "place": "Guiné",
+      "date": "1964",
+      "credit": {
+        "file": "cabral-1964.png",
+        "author": "Anonymous Unknown author",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabral_2.png",
+        "originalDate": "1964-02",
+        "fetchedAt": "2026-11-24",
+        "width": 1834,
+        "height": 1337
+      },
+      "creditAs": "autor desconhecido"
+    },
+    {
+      "id": "guerrilha-1974",
+      "commons": "File:ASC Leiden - Coutinho Collection - 5 02 - PAIGC soldiers in Guinea-Bissau - Guerrillas at school - 1974.tif",
+      "kind": "period",
+      "depicts": "Guerrilheiros do PAIGC a estudar ao ar livre",
+      "place": "Guiné-Bissau",
+      "date": "1974",
+      "credit": {
+        "file": "guerrilha-1974.jpg",
+        "author": "Roel Coutinho",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Coutinho_Collection_-_5_02_-_PAIGC_soldiers_in_Guinea-Bissau_-_Guerrillas_at_school_-_1974.tif",
+        "originalDate": "1974",
+        "fetchedAt": "2026-11-24",
+        "width": 4804,
+        "height": 3213
+      }
+    },
+    {
+      "id": "haia-1973",
+      "commons": "File:DemoCabral-1973NL.jpg",
+      "kind": "period",
+      "depicts": "Manifestação em Haia pela morte de Amílcar Cabral, 23-1-1973",
+      "place": "Haia",
+      "date": "1973-01-23",
+      "credit": {
+        "file": "haia-1973.jpg",
+        "author": "Rob Mieremet (ANEFO)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DemoCabral-1973NL.jpg",
+        "originalDate": "1973-01-23",
+        "fetchedAt": "2026-11-24",
+        "width": 3566,
+        "height": 2399
+      },
+      "creditAs": "Rob Mieremet / Anefo"
+    },
+    {
+      "id": "luis-cabral-1973",
+      "commons": "File:ASC Leiden - Coutinho Collection - 10 07 - Luís Cabral at Chico Mendes' marriage in Ziguinchor, Senegal - 1973.tiff",
+      "kind": "portrait",
+      "depicts": "Luís Cabral, presidente da Guiné-Bissau deposto em 1980",
+      "place": "Ziguinchor, Senegal",
+      "date": "1973",
+      "credit": {
+        "file": "luis-cabral-1973.jpg",
+        "author": "Roel Coutinho",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Coutinho_Collection_-_10_07_-_Lu%C3%ADs_Cabral_at_Chico_Mendes%27_marriage_in_Ziguinchor,_Senegal_-_1973.tiff",
+        "originalDate": "Autumn 1973",
+        "fetchedAt": "2026-11-24",
+        "width": 4796,
+        "height": 3219
+      }
+    },
+    {
+      "id": "delegacao-1974",
+      "commons": "File:De minister (rechts) met de delegatie, Bestanddeelnr 926-9928.jpg",
+      "kind": "period",
+      "depicts": "Delegação do movimento de libertação da Guiné-Bissau recebida pelo ministro neerlandês Van der Stoel",
+      "place": "Haia, Países Baixos",
+      "date": "1974-02-09",
+      "credit": {
+        "file": "delegacao-1974.jpg",
+        "author": "Fotograaf Onbekend / Anefo",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_minister_(rechts)_met_de_delegatie,_Bestanddeelnr_926-9928.jpg",
+        "originalDate": "1974-02-09",
+        "fetchedAt": "2026-11-24",
+        "width": 3709,
+        "height": 2442
+      },
+      "creditAs": "Anefo"
+    },
+    {
+      "id": "aristides-1983",
+      "commons": "File:DF-SC-84-10021.jpg",
+      "kind": "portrait",
+      "depicts": "Aristides Pereira, secretário-geral do PAIGC e depois do PAICV, presidente de Cabo Verde",
+      "place": "Cabo Verde",
+      "date": "1983-10-04",
+      "credit": {
+        "file": "aristides-1983.jpg",
+        "author": "SSGT Maria Briestline",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DF-SC-84-10021.jpg",
+        "originalDate": "1983-10-04",
+        "fetchedAt": "2026-11-24",
+        "width": 3041,
+        "height": 1988
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Durante cinco anos, Cabo Verde ma Guiné-Bissau foi governod pa mesmo partido, PAIGC, que tava ta defendê unidade d'ês dôs país.\n\nSegundo versão oficial, partido nascê na Bissau na 19 de setembro de 1956, ma Amílcar Cabral entre ses fundador; historiadores ta dzê que ês história é incerta, e tem fonte que ta dá ôte data. Na 1963 luta armada começá na Guiné. Amílcar Cabral foi assassinod na Conacri na 20 de janeiro de 1973. Na 24 de setembro de 1973 PAIGC proclamá independência di Guiné-Bissau, e Portugal reconhecê-l na 10 de setembro de 1974. Cabo Verde ficá independente na 5 de julho de 1975: um partido, dôs Estado, cada um ma sê governo e sê parlamento.\n\nNa 14 de novembro de 1980, um golpe militar na Bissau, dirigid pa Nino Vieira, tirá presidente Luís Cabral, e ês projeto de unidade acabá. Na janeiro de 1981, partido na Cabo Verde reconhecê que PAIGC di dôs país ka tava ta existi más, e el passá ta chamá PAICV.",
+    "pt": "Sabias que, durante cinco anos, Cabo Verde e a Guiné-Bissau foram governados pelo mesmo partido, o PAIGC, que defendia a unidade dos dois países?\n\nSegundo a versão oficial, o partido foi fundado em Bissau a 19 de setembro de 1956, com Amílcar Cabral entre os fundadores; os historiadores chamam a esta história incerta, e há fontes que dão outra data. Em 1963 começou a luta armada na Guiné. Amílcar Cabral foi assassinado em Conacri a 20 de janeiro de 1973. A 24 de setembro de 1973 o PAIGC declarou a independência da Guiné-Bissau, e Portugal reconheceu-a a 10 de setembro de 1974. Cabo Verde ficou independente a 5 de julho de 1975: um partido, dois Estados, cada um com o seu governo e o seu parlamento.\n\nA 14 de novembro de 1980, um golpe militar em Bissau, dirigido por Nino Vieira, depôs o presidente Luís Cabral, e o projeto de unidade acabou. Em janeiro de 1981, o partido em Cabo Verde reconheceu o fim do PAIGC dos dois países e passou a chamar-se PAICV.",
+    "invite": {
+      "kea": "Na bô família, quem lembrá dês tempo? Quem tava na Guiné, quem tem fotografia, carta ou história? Contá-nos na comentário.",
+      "pt": "Na tua família, quem se lembra desses anos? Quem esteve na Guiné, quem tem fotografias, cartas ou histórias? Partilha connosco nos comentários."
+    },
+    "keaReviewed": true
+  },
+  "framing": {
+    "kea": "Nô ta contá ês história sem elogiá nenhum regime nem partido: de 1975 a 1990 Cabo Verde vivê na partido único.",
+    "pt": "Contamos esta história sem elogiar nenhum regime nem partido: de 1975 a 1990 Cabo Verde viveu em partido único.",
+    "en": "We tell this story without praising any regime or party: from 1975 to 1990 Cabo Verde was a one-party state."
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122126362701510288",
+      "kind": "carousel",
+      "views": 4434,
+      "reach": 2715,
+      "likes": 21,
+      "comments": 1,
+      "shares": 44
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "17962994757017214",
+      "kind": "carousel",
+      "views": 1390,
+      "reach": 657,
+      "followersGained": 4,
+      "likes": 67,
+      "comments": 1,
+      "saves": 9,
+      "shares": 11
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122126362701510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122126362701510288",
+      "publishedAt": "2026-12-10T11:34:07+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "17962994757017214",
+      "permalink": "https://www.instagram.com/p/DgxDrIgFacf/",
+      "publishedAt": "2026-12-10T11:34:12+0000"
+    }
+  ]
+}

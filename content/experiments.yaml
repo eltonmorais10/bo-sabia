@@ -1,0 +1,47 @@
+# Mudanças de regras em teste. Cada uma lista os posts que contam e confirma-se (ou reverte-se)
+# quando todos tiverem métricas gravadas com /metrics. O plan:context mostra o progresso.
+- id: historia-facebook-2026-10
+  started: 2026-10-25
+  status: confirmed
+  confirmed: 2026-11-05
+  why: >-
+    O público que apareceu está no Facebook: pessoas mais velhas, com memórias próprias, que leem a
+    descrição inteira, comentam longo e partilham documentos e fotografias (o post do aeroporto do Sal
+    teve 89 comentários no Facebook). Prefere histórias bem contadas com pormenores a vídeos curtos.
+  rules:
+    - O formato "história" (30–45 s) é o principal; o "curto" (10–15 s) fica para teasers no Instagram.
+    - Cada guião tem pelo menos 2 pormenores concretos e humanos, verificados.
+    - O texto do Facebook é mais longo e detalhado, com crioulo e português à frente.
+    - Todo o post termina com um convite a partilhar memórias de família.
+  measure: os próximos 4 posts produzidos a partir de 2026-10-25
+  posts_needed: 4
+  compare_with: [aeroporto-sal-1939, drake-ribeira-grande-1585]
+  result: >-
+    Confirmado pelo Elton a 2026-11-05 com os 5 reels "história" (Cesária, Ernestina, Assistência,
+    União Ibérica, cabo submarino). No Instagram retiveram em média 59% aos 3 s, contra 30% do Drake
+    (curto) e 36% do aeroporto do Sal; os 5 passaram a meta dos 50%. No Facebook, 4 dos 5 tiveram 5 a 10
+    comentários+partilhas por 1000 visualizações (a Assistência só 2), contra 4 do Drake e 5 do Sal. O total de
+    visualizações no Facebook depende mais do tema (diáspora, Sal, potências estrangeiras) do que
+    do formato. Todos foram medidos no mesmo dia, por isso os mais recentes tiveram menos tempo.
+- id: longo-facebook-2026-11
+  started: 2026-11-06
+  status: provisional
+  why: >-
+    O público do Facebook lê textos longos e o reel do Sal (56 s) é o mais visto. Quer-se saber se uma
+    história de ~90 s, com mais pormenores humanos, segura as pessoas no Facebook.
+  rules:
+    - Formato "long" (75–95 s, 10–16 frases), só no Facebook; no Instagram sai a versão "história".
+    - Só com factos verificados e pelo menos 8–10 imagens.
+  measure: >-
+    Tempo médio de visualização e comentários+partilhas por 1000 visualizações no Facebook, comparados
+    com os reels "história" da mesma semana, na mesma idade (recolhas diárias do /metrics sync).
+  posts_needed: 2
+  posts: [cabo-verdianas-roma-1963, estudantes-braganca-2025]
+  notes: >-
+    Roma (9/11), ao fim de 1 dia: no Facebook a versão longa (88 s) teve 39 201 visualizações, 34,2 s de
+    tempo médio (o mais alto até agora; Sinagoga 26,7 s, forte 14,8 s ao fim de 1 dia), 10,6
+    comentários+partilhas por 1000 visualizações e +164 seguidores. Ao fim de 1 dia, a Sinagoga tinha
+    23 116 e o forte 9 442. Mas a versão curta de Roma (45 s) também foi a melhor de sempre no
+    Instagram (23 341 visualizações, 606 partilhas), por isso o tema conta muito: falta um 2.º post para
+    separar a duração do tema.
+  compare_with: [forte-sal-rei-1820, sinagoga-santo-antao-1850]

@@ -1,0 +1,954 @@
+{
+  "slug": "burela-1978",
+  "title": "Burela: a vila galega onde uma em cada dez pessoas é de Cabo Verde (1978)",
+  "status": "draft",
+  "event": {
+    "date": "1978",
+    "place": "Burela, Lugo, Galiza, Espanha (a partir da ilha de Santiago, Cabo Verde)"
+  },
+  "format": "carousel",
+  "descriptions": {
+    "kea": {
+      "text": "Bô sabia? Na un vila d'peskador na Galiza, un en kada dez pessoa tem raiz na Kabu Verdi! 🇨🇻\n\n🇨🇻\nPrimêrs kabuverdianu txegá na Burela na 1978; txeu ben trabadjá na konstrusãu d'fábrika d'Alúmina. Kuandu obra kabá, alguns fiká y bai pa peska. Oxe, kuaze 10% d'kes más o menos 10 mil pessoa d'Burela é d'orijen kabuverdiana, y mdjer d'Batuko Tabanka foi nomeadu Mestra d'Memória na 2020.",
+      "reviewed": true
+    },
+    "local": {
+      "lang": "es",
+      "text": "🇪🇸\nEn Burela, un pueblo pesquero de Galicia, cerca de una de cada diez personas tiene raíces en Cabo Verde. Desde 1978 llegaron caboverdianos para construir la fábrica de Alúmina. Al terminar las obras, algunos se quedaron en Burela y trabajaron en la pesca. En 2020, la AELG nombró Mestras da Memoria al grupo de mujeres Batuko Tabanka.",
+      "reviewed": false
+    },
+    "pt": {
+      "text": "🇵🇹\nOs primeiros cabo-verdianos chegaram a Burela em 1978; vários vieram trabalhar na construção da fábrica da Alúmina. Quando as obras acabaram, alguns ficaram e foram para a pesca. Hoje, perto de 10% dos cerca de 10 mil habitantes de Burela são de origem cabo-verdiana, e as mulheres das Batuko Tabanka foram nomeadas Mestras da Memória em 2020."
+    },
+    "en": {
+      "text": "🇬🇧\nThe first Cape Verdeans reached Burela, a fishing town in Galicia, in 1978; many came to help build the Alúmina factory. When the works ended, some stayed and went to sea. Today about 10% of Burela's roughly 10,000 people are of Cape Verdean origin, and the women of Batuko Tabanka were named Mestras da Memória (Masters of Memory) in 2020."
+    }
+  },
+  "theme": {
+    "name": "diaspora",
+    "to": "burela"
+  },
+  "question": {
+    "kea": "Bô tem família na Burela? Kem ki foi d'primêrs, kem ki tem fotografia d'kes anos? Kontá-nu!",
+    "pt": "Tens família em Burela? Quem foi dos primeiros, quem tem fotografias desses anos? Conta-nos!",
+    "en": "Family in Burela? Who came first, who has photos from those years? Tell us!"
+  },
+  "hashtags": [
+    "CaboVerde",
+    "KabuVerdi",
+    "BoSabia",
+    "Diaspora",
+    "Burela"
+  ],
+  "facts": [
+    {
+      "claim": "Burela, vila piscatória da Galiza, tem cerca de 10 mil habitantes, e perto de 10% são de origem cabo-verdiana.",
+      "sources": [
+        "eldiario-2026-derbi",
+        "eldiario-2026-empate",
+        "xataka-2026"
+      ],
+      "notes": "elDiario 14/6: 'apenas llega a los 10.000 habitantes. De ellos, alrededor del 10% de la población es originaria de Cabo Verde'. elDiario 15/6: 'casi el 10% de su población de apenas 10.000 habitantes es de origen caboverdiano' (mesmo autor e jornal: não conta como fonte independente). Xataka: 'En Burela el 10% de la población tiene raíces en el país africano'. Versão diferente: El Salto (2024) fala numa comunidade de 'máis de 600 persoas de ata catro xeracións' (cerca de 6%); Talent24h dá 'más de 10.000 habitantes'. Por isso o post diz 'perto de 10%' / 'cerca de uma em cada dez', que é o número da imprensa espanhola de 2026. Só imprensa."
+    },
+    {
+      "claim": "A chegada de cabo-verdianos a Burela começou em 1978.",
+      "sources": [
+        "talent24h-2026",
+        "oca-2013",
+        "aelg-2020",
+        "elsalto-2024",
+        "eldiario-2026-derbi"
+      ],
+      "notes": "Talent24h: 'La llegada de personas procedentes de Cabo Verde a Burela se remonta a 1978'. A tese de Luzia Oca (USC, 2013) tem por título 'Caboverdianas en Burela (1978/2008)' (só o título está aberto). Laudatio da AELG (23/10/2020): 'convivemos desde hai 42 anos'. El Salto: 'enrolándose na campaña do bonito no ano 78'. elDiario 14/6: pais que 'a finales de los 70 llegaron a Galicia'."
+    },
+    {
+      "claim": "Vários vieram trabalhar na construção da fábrica da Alúmina-Aluminio; quando as obras acabaram, alguns ficaram em Burela e foram para a pesca (pesca de altura).",
+      "sources": [
+        "talent24h-2026",
+        "eldiario-2026-derbi",
+        "xataka-2026",
+        "elsalto-2024"
+      ],
+      "notes": "Talent24h: 'al finalizar las obras de la antigua Alúmina-Aluminio, algunos trabajadores caboverdianos permanecieron en Burela' e 'La pesca de altura fue decisiva'. elDiario e Xataka: testemunho de Manuel Mendes (pai veio em 1978 para a construção da Alúmina e acabou na pesca). El Salto dá uma versão com outra ênfase: homens que tinham trabalhado na construção em Espanha entraram na campanha do bonito em 1978, quando a fábrica da Alcoa levou muitos marinheiros locais para a indústria e faltou gente no porto. O post diz as duas coisas sem escolher: a fábrica e o mar."
+    },
+    {
+      "claim": "O pai de Manuel Mendes veio da ilha de Santiago em 1978 para trabalhar na construção da fábrica da Alúmina, gostou do mar e acabou na pesca; a mãe veio anos depois.",
+      "sources": [
+        "eldiario-2026-derbi",
+        "xataka-2026"
+      ],
+      "notes": "Mesmo testemunho em dois meios (a Xataka cita o jornal Sport). elDiario: 'Mi padre llegó en 1978 para trabajar en la construcción de la fábrica de Alúmina y años después vino mi madre'; 'su padre procedía de la Isla de Santiago y conocía bien el mar'. Xataka: 'oriundo de Porto Mosquito, en la isla de Santiago'; 'Le gustó el mar y acabó vinculado a la pesca'; mãe chegou em 1989. Porto Mosquito e 1989 só têm a Xataka: ficam fora dos textos (a foto de Porto Mosquito ilustra a ilha de Santiago).",
+      "detail": true
+    },
+    {
+      "claim": "A fábrica da Alúmina-Aluminio é o complexo industrial de San Cibrao (Cervo), perto de Burela, hoje da Alcoa.",
+      "sources": [
+        "xunta-sancibrao",
+        "elsalto-2024",
+        "talent24h-2026"
+      ],
+      "notes": "Xunta: 'Alúmina Española, S.A. Planta de Alúmina-Aluminio San Cibrao, Lieiro'. El Salto: 'a fábrica de aluminio Alcoa San Ciprián, moi preto de Burela'. Talent24h: 'la antigua Alúmina-Aluminio'. A data de arranque da fábrica não foi confirmada com duas fontes e não entra.",
+      "presentLink": true
+    },
+    {
+      "claim": "As Batuko Tabanka são um grupo de mulheres cabo-verdianas de Burela, com Antonina Semedo.",
+      "sources": [
+        "eldiario-2026-empate",
+        "publico-luzes-2023",
+        "xataka-2026",
+        "elsalto-2024"
+      ],
+      "notes": "El Salto: 'doce mulleres batukadeiras de orixe caboverdiano que viven en Burela'. Xataka: 'formado por mujeres de origen caboverdiano', criado 'hace más de dos décadas'. elDiario 15/6: Antonina Semedo, 'integrante del grupo caboverdiano Batuko Tabanka'. Público/Luzes: 'capitaneadas por Antonina Semedo'.",
+      "detail": true
+    },
+    {
+      "claim": "Em 2020, a Associação de Escritoras e Escritores em Língua Galega (AELG) deu às Batuko Tabanka o prémio Mestras da Memória.",
+      "sources": [
+        "aelg-2020",
+        "publico-luzes-2023"
+      ],
+      "notes": "Laudatio de Bernardo Penabade na gala de entrega do Prémio Mestras da Memória (23/10/2020), publicada no site da AELG. Público/Luzes: 'la AELG nombró Maestras de la Memoria el año de la pandemia'.",
+      "detail": true
+    },
+    {
+      "claim": "Burela é um porto de pesca de referência na Galiza.",
+      "sources": [
+        "eldiario-2026-derbi",
+        "casareal-2025"
+      ],
+      "notes": "elDiario: 'puerto pesquero gallego de referencia en el Cantábrico'. Casa Real: 'Su puerto y su flota pesquera son destacados en Galicia'. Ficaram fora (só uma fonte): segundo maior porto da Galiza, 82 barcos da confraria e 42 nacionalidades (La Moncloa; a Talent24h diz 52), e marinheiros cabo-verdianos no Gran Sol (Casa Real)."
+    }
+  ],
+  "sources": [
+    {
+      "id": "eldiario-2026-derbi",
+      "author": "Alfonso Pato",
+      "title": "España - Cabo Verde, casi un derbi en Burela",
+      "publisher": "elDiario.es",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.eldiario.es/mundial-2026/espana-cabo-verde-derbi-burela_1_13300895.html",
+      "accessed": "2026-11-10",
+      "cite": "elDiario.es (2026)"
+    },
+    {
+      "id": "eldiario-2026-empate",
+      "author": "Alfonso Pato",
+      "title": "\"Empatamos, pero es como si ganásemos el Mundial\": Burela celebra el primer España - Cabo Verde de la historia",
+      "publisher": "elDiario.es",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.eldiario.es/mundial-2026/empatamos-si-ganasemos-mundial-burela-celebra-primer-espana-cabo-verde-historia_1_13306893.html",
+      "accessed": "2026-11-10",
+      "notes": "Mesmo autor e jornal que eldiario-2026-derbi: não conta como fonte independente dessa.",
+      "cite": "elDiario.es (2026)"
+    },
+    {
+      "id": "xataka-2026",
+      "author": "Carlos Prego",
+      "title": "En el España-Cabo Verde, un pequeño pueblo de Galicia tenía el corazón partido por la mitad: Burela",
+      "publisher": "Xataka / Magnet",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://www.xataka.com/magnet/espana-se-estrena-mundial-partido-cabo-verde-hay-remoto-pueblo-galicia-que-se-vive-como-derbi",
+      "accessed": "2026-11-10",
+      "cite": "Xataka (2026)"
+    },
+    {
+      "id": "talent24h-2026",
+      "author": "Talent24h",
+      "title": "Burela, el pueblo de Lugo donde Cabo Verde tiene una de sus comunidades más consolidadas en España",
+      "publisher": "Talent24h (OKDiario)",
+      "year": 2026,
+      "type": "imprensa",
+      "url": "https://talent24h.okdiario.com/burela-el-pueblo-de-lugo-donde-cabo-verde-tiene-una-de-sus-comunidades-mas-consolidadas-en-espana/",
+      "accessed": "2026-11-10",
+      "notes": "Resume a tese de Luzia Oca (USC), o El Progreso, a Galicia Press e a Cadena SER.",
+      "cite": "Talent24h (2026)"
+    },
+    {
+      "id": "elsalto-2024",
+      "author": "Sara Garchi",
+      "title": "Mulleres á fronte dende o sur global",
+      "publisher": "El Salto",
+      "year": 2024,
+      "type": "imprensa",
+      "url": "https://www.elsaltodiario.com/investigacion/mulleres-ao-fronte-dende-sur-global",
+      "accessed": "2026-11-10",
+      "cite": "El Salto (2024)"
+    },
+    {
+      "id": "publico-luzes-2023",
+      "author": "Luzes-Público",
+      "title": "Cabo Verde, fábula de sal",
+      "publisher": "Público / Luzes",
+      "year": 2023,
+      "type": "imprensa",
+      "url": "https://www.publico.es/luzes/cabo-verde-fabula-sal.html",
+      "accessed": "2026-11-10",
+      "cite": "Público/Luzes (2023)"
+    },
+    {
+      "id": "aelg-2020",
+      "author": "Bernardo Penabade",
+      "title": "Laudatio a Batuko Tabanka (gala do Prémio Mestras da Memória, 23 de outubro de 2020)",
+      "publisher": "Asociación de Escritoras e Escritores en Lingua Galega (AELG)",
+      "year": 2020,
+      "type": "institucional",
+      "url": "https://www.aelg.gal/resources/upload/2020/2020_Laudatio_Bernardo_Penabade.pdf",
+      "accessed": "2026-11-10",
+      "cite": "AELG (2020)"
+    },
+    {
+      "id": "oca-2013",
+      "author": "Luzia Oca González",
+      "title": "Caboverdianas en Burela (1978/2008): migración, relacións de xénero e intervención social (tese de doutoramento)",
+      "publisher": "Universidade de Santiago de Compostela",
+      "year": 2013,
+      "type": "académica",
+      "url": "https://investigacion.usc.gal/investigadores/262665/tesis?lang=en",
+      "accessed": "2026-11-10",
+      "notes": "Só o título e o ano estão abertos (sem resumo).",
+      "cite": "Oca (2013, USC)"
+    },
+    {
+      "id": "xunta-sancibrao",
+      "author": "Xunta de Galicia, Dirección Xeral de Emerxencias e Interior",
+      "title": "Plan de Emerxencia Exterior Complexo Industrial San Cibrao (Alúmina Española, S.A.)",
+      "publisher": "Xunta de Galicia",
+      "year": 2022,
+      "type": "institucional",
+      "url": "https://ficheiros-web.xunta.gal/emerxencias/plans/seveso/nivel-superior/alumina-gal.pdf",
+      "accessed": "2026-11-10",
+      "cite": "Xunta de Galicia (2022)"
+    },
+    {
+      "id": "casareal-2025",
+      "author": "Casa de S.M. el Rey",
+      "title": "Sus Majestades los Reyes visitan el Concello de Burela (Lugo)",
+      "publisher": "Casa de S.M. el Rey",
+      "year": 2025,
+      "type": "institucional",
+      "url": "https://www.casareal.es/EN/ArchivoMultimedia/Paginas/archivo-multimedia_archivos-videos-detalle.aspx?data=6253",
+      "accessed": "2026-11-10",
+      "cite": "Casa Real (2025)"
+    }
+  ],
+  "images": [
+    {
+      "id": "porto-barcos",
+      "commons": "File:Barcos.001 - Burela.jpg",
+      "kind": "modern",
+      "depicts": "Barcos de pesca no porto de Burela",
+      "place": "Porto de Burela, Lugo, Galiza",
+      "date": "2024",
+      "focus": {
+        "x": 45,
+        "y": 65
+      },
+      "credit": {
+        "file": "porto-barcos.jpg",
+        "author": "Fernando Losada Rodríguez",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barcos.001_-_Burela.jpg",
+        "originalDate": "2024-07-12 18:25:34",
+        "fetchedAt": "2026-11-10",
+        "width": 6000,
+        "height": 4000
+      }
+    },
+    {
+      "id": "porto-mosquito",
+      "commons": "File:Porto Mosquito 294A1587 Stgo CV.jpg",
+      "kind": "modern",
+      "depicts": "Porto Mosquito, Ribeira Grande de Santiago, ilha de Santiago",
+      "place": "Porto Mosquito, Santiago, Cabo Verde",
+      "date": "2022",
+      "focus": {
+        "x": 65,
+        "y": 55
+      },
+      "credit": {
+        "file": "porto-mosquito.jpg",
+        "author": "Christian Pirkl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porto_Mosquito_294A1587_Stgo_CV.jpg",
+        "originalDate": "2022-10-11 17:31:29",
+        "fetchedAt": "2026-11-10",
+        "width": 5000,
+        "height": 2747
+      }
+    },
+    {
+      "id": "fabrica-sancibrao",
+      "commons": "File:Fábrica de Aluminio de Alcoa.001 - San Cibrao (Cervo).jpg",
+      "kind": "modern",
+      "depicts": "Complexo de alumínio de San Cibrao (antiga Alúmina-Aluminio, hoje Alcoa), perto de Burela",
+      "place": "San Cibrao, Cervo, Lugo, Galiza",
+      "date": "2020",
+      "focus": {
+        "x": 30,
+        "y": 55
+      },
+      "credit": {
+        "file": "fabrica-sancibrao.jpg",
+        "author": "Fernando Losada Rodríguez",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:F%C3%A1brica_de_Aluminio_de_Alcoa.001_-_San_Cibrao_(Cervo).jpg",
+        "originalDate": "2020-09-02 16:24:54",
+        "fetchedAt": "2026-11-10",
+        "width": 5152,
+        "height": 3864
+      }
+    },
+    {
+      "id": "barcos-burela",
+      "commons": "File:Barcos.004 - Burela.jpg",
+      "kind": "modern",
+      "depicts": "Barcos no porto de Burela",
+      "place": "Porto de Burela, Lugo, Galiza",
+      "date": "2024",
+      "focus": {
+        "x": 60,
+        "y": 65
+      },
+      "credit": {
+        "file": "barcos-burela.jpg",
+        "author": "Fernando Losada Rodríguez",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barcos.004_-_Burela.jpg",
+        "originalDate": "2024-07-12 18:27:18",
+        "fetchedAt": "2026-11-10",
+        "width": 6000,
+        "height": 4000
+      }
+    },
+    {
+      "id": "porto-2015",
+      "commons": "File:Porto de Burela.JPG",
+      "kind": "modern",
+      "depicts": "Porto de Burela",
+      "place": "Porto de Burela, Lugo, Galiza",
+      "date": "2015",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "credit": {
+        "file": "porto-2015.jpg",
+        "author": "Elisardojm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porto_de_Burela.JPG",
+        "originalDate": "2015-05-02 12:46:18",
+        "fetchedAt": "2026-11-10",
+        "width": 2592,
+        "height": 1944
+      }
+    }
+  ],
+  "facebook": {
+    "kea": "Bô sabia? Na Galiza, na nort d'Spanha, tem un vila d'peskador ond kuaze un en kada dez pessoa tem raiz na Kabu Verdi: Burela! Es vila tem más o menos 10 mil pessoa, y imprensa spanhola ta kontá ma kuaze 10% é d'orijen kabuverdiana.\n\nTud komesá na 1978. Txeu d'kes primêr kabuverdianu ben trabadjá na konstrusãu d'fábrika d'Alúmina, perto d'Burela, na San Cibrao. Kuandu obra kabá, alguns fiká y bai pa mar, na peska d'altura. Un d'es, pai d'Manuel Mendes, saí d'ilha d'Santiago na 1978; el gostá d'mar y kabá na peska, y mãe d'Manuel ben anos dpos.\n\nY ku kabuverdianu ben tambê batuko. Batuko Tabanka, grupe d'mdjer kabuverdiana d'Burela, ku Antonina Semedo, foi nomeadu 'Mestra d'Memória' na 2020 pa Asosiasãu d'Skritor na Lingua Galega.",
+    "pt": "Na Galiza, no norte de Espanha, há uma vila de pescadores onde quase uma em cada dez pessoas tem raízes em Cabo Verde: Burela! A vila tem cerca de 10 mil habitantes e a imprensa espanhola conta que perto de 10% são de origem cabo-verdiana.\n\nTudo começou em 1978. Vários dos primeiros cabo-verdianos vieram trabalhar na construção da fábrica da Alúmina, em San Cibrao, perto de Burela. Quando as obras acabaram, alguns ficaram e foram para o mar, na pesca de altura. Um deles, o pai de Manuel Mendes, saiu da ilha de Santiago em 1978; gostou do mar e acabou na pesca, e a mãe de Manuel veio anos depois.\n\nE com os cabo-verdianos veio também o batuko. As Batuko Tabanka, grupo de mulheres cabo-verdianas de Burela, com Antonina Semedo, foram nomeadas \"Mestras da Memória\" em 2020 pela Associação de Escritoras e Escritores em Língua Galega.",
+    "local": "En Burela, un pueblo pesquero de Galicia, cerca de una de cada diez personas tiene raíces en Cabo Verde. Desde 1978 llegaron caboverdianos para construir la fábrica de Alúmina, en San Cibrao. Al terminar las obras, algunos se quedaron en Burela y trabajaron en la pesca. En 2020, la AELG nombró Mestras da Memoria al grupo de mujeres caboverdianas Batuko Tabanka.",
+    "invite": {
+      "kea": "Bô tem família na Burela o na Galiza? Kem ki foi d'primêrs, kem ki trabadjá na Alúmina o na mar, kem ki tem fotografia d'kes anos? Partilhá bos memória na komentáriu!",
+      "pt": "Tens família em Burela ou na Galiza? Quem foi dos primeiros, quem trabalhou na Alúmina ou no mar, quem tem fotografias desses anos? Partilhem as vossas memórias nos comentários!"
+    },
+    "keaReviewed": true
+  },
+  "metrics": [
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 998,
+      "reach": 709,
+      "likes": 8,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-11",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 333,
+      "reach": 119,
+      "followersGained": 0,
+      "likes": 6,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1645,
+      "reach": 1095,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-12",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 421,
+      "reach": 152,
+      "followersGained": 0,
+      "likes": 11,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1848,
+      "reach": 1198,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-16",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 604,
+      "reach": 272,
+      "followersGained": 0,
+      "likes": 15,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1851,
+      "reach": 1200,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-17",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 620,
+      "reach": 283,
+      "followersGained": 0,
+      "likes": 15,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1861,
+      "reach": 1200,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-18",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 639,
+      "reach": 291,
+      "followersGained": 0,
+      "likes": 15,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1862,
+      "reach": 1200,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-19",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 651,
+      "reach": 298,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1876,
+      "reach": 1205,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-23",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 668,
+      "reach": 305,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1877,
+      "reach": 1207,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-24",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 671,
+      "reach": 308,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1879,
+      "reach": 1209,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-25",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 675,
+      "reach": 309,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1881,
+      "reach": 1212,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-26",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 675,
+      "reach": 309,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1881,
+      "reach": 1212,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-27",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 676,
+      "reach": 310,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1886,
+      "reach": 1216,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 676,
+      "reach": 310,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1888,
+      "reach": 1216,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-11-29",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 678,
+      "reach": 312,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1894,
+      "reach": 1220,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-01",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 678,
+      "reach": 312,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1895,
+      "reach": 1221,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-02",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 680,
+      "reach": 313,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1895,
+      "reach": 1221,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-03",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 680,
+      "reach": 313,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1895,
+      "reach": 1221,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-04",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 681,
+      "reach": 314,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1896,
+      "reach": 1221,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-05",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 681,
+      "reach": 314,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1897,
+      "reach": 1223,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-06",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 681,
+      "reach": 314,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1898,
+      "reach": 1223,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-09",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 683,
+      "reach": 315,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1898,
+      "reach": 1223,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-10",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 683,
+      "reach": 315,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "facebook",
+      "source": "api",
+      "mediaId": "1352874697913444_122117064741510288",
+      "kind": "carousel",
+      "views": 1901,
+      "reach": 1225,
+      "likes": 9,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "collectedAt": "2026-12-28",
+      "platform": "instagram",
+      "source": "api",
+      "mediaId": "18001587477174078",
+      "kind": "carousel",
+      "views": 684,
+      "reach": 315,
+      "followersGained": 0,
+      "likes": 16,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1
+    }
+  ],
+  "published": [
+    {
+      "platform": "facebook",
+      "kind": "carousel",
+      "id": "1352874697913444_122117064741510288",
+      "permalink": "https://www.facebook.com/122115121143510288/posts/122117064741510288",
+      "publishedAt": "2026-11-10T12:09:59+0000"
+    },
+    {
+      "platform": "instagram",
+      "kind": "carousel",
+      "id": "18001587477174078",
+      "permalink": "https://www.instagram.com/p/Dfj37ggDves/",
+      "publishedAt": "2026-11-10T12:10:03+0000"
+    }
+  ]
+}

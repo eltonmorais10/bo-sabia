@@ -1,0 +1,384 @@
+start: 2026-12-29
+days: 23
+postsPerWeek: 3
+createdAt: 2026-12-28
+items:
+  - id: p20261210
+    date: 2026-12-29
+    status: produced
+    title: "Nho Erman di França: o conde francês que ficou no Fogo e os Montrond da Chã das Caldeiras"
+    hook: Os foguenses chamavam 'Nho Erman di França' a um conde FRANCÊS, e é dos filhos dele que vêm os Montrond da Chã das Caldeiras!
+    island: Fogo
+    category: comunidade
+    era: séculos XIX–XX
+    year: 1872
+    format: carousel
+    style: historia
+    production: manual
+    chain: fogo-erupcao-2014
+    sources:
+      - title: « Le volcan est comme une vie pour nous ». Destruction, vitalité et compensation du Pico do Fogo (F. Laugrand & L. Simon, Frontières 34(2), 2023)
+        publisher: Université du Québec à Montréal / Érudit
+        url: https://doi.org/10.7202/1112438ar
+        quote: Ce n’est qu’à partir de 1917 que trois grandes familles d’agriculteurs s’y installèrent, cherchant des terres fertiles où s’installer (Nunes, 2015). [...] Les frères Manuel da Cruz Montrond et Miguel Montrond, tous deux d’origine française, ont rapidement été convaincus par le succès de leurs expérimentations horticoles et se sont installés à Bangaeira.
+        accessed: 2026-11-24
+      - title: François Louis Armand Fourcheut De Montrond (Sidónio Monteiro, 01-03-2018)
+        publisher: Portal da Ilha do Fogo
+        url: http://www.fogo.cv/index.php/personalidades/237-francois-louis-armand-fourchent-de-montrond
+        quote: Nho Erman di França, como era amavelmente chamado pelos foguenses de então [...] fora no ano 1872 que o Conde Montrond chegara ao porto Grande em S.Vicente [...] conseguia habilmente tratar muitos doentes com ervas, infusões botânicas e outras plantas medicinais
+        accessed: 2026-11-24
+      - title: "Chã das Caldeiras: um Clã Francês à Mercê do Fogo"
+        publisher: Got2Globe
+        url: https://www.got2globe.com/editorial/um-cla-frances-a-merce-do-fogo/
+        quote: Em 1872, aportou em São Vicente. [...] os filhos de Armand Montrond, Manuel da Cruz e Miguel, para lá se mudaram com as suas famílias.
+        accessed: 2026-11-24
+      - title: Um conde francês em Cabo Verde (Ricardo Figueira & Lusa, 14-01-2020)
+        publisher: Euronews
+        url: https://pt.euronews.com/2020/01/14/um-conde-frances-em-cabo-verde
+        quote: Era engenheiro militar com alguns conhecimentos de medicina.
+        accessed: 2026-11-24
+      - title: Doutorando da Uni-CV conquista bolsa do Governo Italiano para decifrar código genético das videiras da ilha do Fogo
+        publisher: Universidade de Cabo Verde
+        url: https://unicv.edu.cv/pt/ecaa/noticias-ecaa/5573-doutorando-da-uni-cv-conquista-bolsa-do-governo-italiano-para-decifrar-codigo-genetico-das-videiras-da-ilha-do-fogo
+        quote: Miguel Montrond, natural de Chã das Caldeiras e investigador no Centro Nacional de Investigação de Turim, já extraiu 40 amostras de DNA e RNA das costas locais
+        accessed: 2026-11-24
+    images:
+      checkedAt: 2026-11-24
+      verdict: ok
+      files:
+        - commons: File:Cabo Verde. Villa de S. Filippe, provoaçao principal da ilha do Fogo - btv1b8439919w.jpg
+          depicts: Planta da vila de São Filipe, Fogo, BnF (época do conde; 8622x9130; capa)
+          date: "1888"
+          license: Public domain
+        - commons: File:AFR V3 D117 General View of Porto-Grande St Vincent Island.jpg
+          depicts: Porto Grande, São Vicente, gravura (onde o conde chegou em 1872)
+          date: "1892"
+          license: Public domain
+        - commons: File:Vignes et Pico do Fogo à Chã das Caldeiras.jpg
+          depicts: Vinhas e Pico do Fogo, Chã das Caldeiras (foto atual; 1915x2860)
+          date: "2009"
+          license: CC BY-SA 2.0
+        - commons: File:Vignes dans les laves de Chã das Caldeiras.jpg
+          depicts: Vinhas na lava, Chã das Caldeiras (foto atual; 3872x2592)
+          date: "2011"
+          license: CC BY-SA 2.0
+        - commons: File:Chã das Caldeiras-Paysans (1).jpg
+          depicts: Camponês da Chã das Caldeiras com um feixe de ramos (foto atual; 3648x2736)
+          date: "2012"
+          license: CC BY-SA 3.0 (Ji-Elle)
+        - commons: File:Sao Filipe2, Fogo.jpg
+          depicts: São Filipe, Fogo (foto atual; 3264x2448)
+          date: "2010"
+          license: CC BY-SA 3.0
+        - commons: File:Bangaeira Lava.jpg
+          depicts: Bangaeira sob a lava de 2014–15 (foto atual; já usada em fogo-erupcao-2014)
+          date: "2017"
+          license: CC BY-SA 4.0
+    facebook:
+      kea: "Bô sabia? Na fin d'séklu XIX, un konde fransês, Armand Montrond, fká na Fogo. Povo txmá-l 'Nho Erman di França'. El era engenheiro militar e el ta trotá doente ku erva. Chã das Caldeiras inda ka tinha morador: sô dsde 1917 ki famílias bá móra la. Dos fidje d'el, Manuel da Cruz e Miguel Montrond, bá pa Bangaeira. Oje Montrond é nome d'agricultor, d'músico e d'investigador. Bô família é Montrond? Bô tem foto o storia d'Chã d'antes? Kontá-nu na komentário."
+      pt: "No fim do século XIX, um conde francês, Armand Montrond, ficou no Fogo, e os foguenses chamavam-lhe 'Nho Erman di França'. As fontes dizem que chegou ao Porto Grande, em São Vicente, em 1872 (outras dizem 1870). Era engenheiro militar e tratava doentes com ervas. Ao contrário do que muitas vezes se conta, a Chã das Caldeiras só foi povoada a partir de 1917: dois filhos dele, Manuel da Cruz e Miguel Montrond, instalaram-se em Bangaeira. Hoje o apelido é de agricultores, músicos e investigadores da ilha. A tua família é Montrond? Tens fotografias ou memórias da Chã antes das erupções? Partilha nos comentários: quem lá viveu, quem se lembra, quem tem fotografias."
+      keaReviewed: true
+    why: "O Fogo só teve 1 post (a erupção de 2014: 60% aos 3 s no Instagram, 66% aos 10 s no Facebook). Os seguidores procuram o próprio apelido nos posts (Sinagoga, ingleses do cabo submarino, Galleano): um apelido de família da ilha, contado do lado da Chã e das famílias, e para guardar. Encadeia com a erupção. Avisos: (1) a biografia do conde assenta sobretudo em sites e imprensa (o validate vai avisar); a tese de Popinsky (ULisboa 2021) e o livro de Nunes (2015) reforçariam, mas o repositório tem verificação anti-robô: se os conseguires, guarda-os em content/sources/; (2) o conde não viveu na Chã (morreu em 1900; a Chã só foi povoada a partir de 1917): o post diz que foram os filhos; (3) chegada em 1872 ou 1870: dizer as duas; (4) não se diz que trouxe as vinhas (só 'se crê') nem o número de descendentes (só Euronews/Lusa); (5) nada de 'olhos azuis', o ângulo dos sites de turismo. Leva framing (período colonial). Não há retrato do conde no Commons: capa com a planta de São Filipe de 1888."
+    slug: nho-erman-montrond-1872
+    movedFrom: 2026-12-08 (2026-12-14)
+  - id: p20261214
+    date: 2026-12-31
+    status: produced
+    title: "Reaproveitamento: os submarinos de Hitler em Santo Antão, em imagem"
+    hook: Submarinos de HITLER encontraram-se a duzentos metros de uma praia de SANTO ANTÃO!
+    island: Santo Antão
+    category: defesa
+    era: século XX
+    year: 1941
+    format: story
+    production: manual
+    repurposeOf: submarinos-tarrafal-monte-trigo-1941
+    sources:
+      - title: U-68 (patrulhas, 27-9-1941)
+        publisher: uboat.net
+        url: https://uboat.net/boats/u68.htm
+        quote: U-68 and U-111 met at a remote location, Tarafal Bay in the Cape Verde Islands at 1320 hrs
+        accessed: 2026-11-24
+      - title: A defesa de Cabo Verde durante a Segunda Guerra Mundial. Defesas costeiras do Porto Grande da cidade do Mindelo (Hugo Durão), p. 36
+        publisher: Escola Naval (Alfeite), repositório Comum/RCAAP (2020)
+        url: https://comum.rcaap.pt/server/api/core/bitstreams/177ce762-f38d-4b67-a0fc-1fdcf3dcc507/content
+        quote: os populares do Tarrafal do Monte Trigo, na ilha de Santo Antão, constataram o aparecimento de dois submarinos bastante perto da costa
+        accessed: 2026-11-24
+    images:
+      checkedAt: 2026-11-24
+      verdict: ok
+      files:
+        - commons: File:Beach at Tarrafal de Monte Trigo.jpg
+          depicts: Baía e praia do Tarrafal de Monte Trigo, Santo Antão (foto atual, paisagem forte; é a capa do reel, id baia-2005)
+          date: "2005"
+          license: CC BY-SA 4.0 (Mar Tranquilidade)
+    facebook:
+      kea: Bô sabia? Na 27 d'setembre d'1941, dos submarine d'Hitler, U-68 e U-111, enkontrá na baía d'Tarrafal d'Monte Trigo, na Santo Antão, a uns 200 metre d'praia. Pove d'Tarrafal oiá-s bem pert d'kosta. Na kel note, un submarine inglês tentá afundá-s. Bô família é d'Tarrafal d'Monte Trigo? Alguén ta lembrá d'storia d'kes submarine? Kontá-nos na komentário!
+      pt: "Sabias que, a 27 de setembro de 1941, dois submarinos de Hitler, o U-68 e o U-111, se encontraram na baía do Tarrafal de Monte Trigo, em Santo Antão, a cerca de 200 metros da praia? A população do Tarrafal viu-os bem perto da costa. Nessa noite, um submarino britânico tentou afundá-los. A tua família é do Tarrafal de Monte Trigo? Alguém se lembra das histórias desses submarinos que os avós contavam? Conta-nos nos comentários: quem se lembra, quem tem fotografias."
+      keaReviewed: true
+    why: "Reaproveitamento da semana: o reel dos submarinos sai a 7/12 e volta como imagem (publishAs: image, capa em 4:5), para chegar a quem não viu o vídeo; defesa teve 69% aos 3 s no Instagram e 18 646 visualizações no Facebook (forte de Sal Rei). Não é reel, por isso não conta para as 48 h entre reels (13/12 e 15/12). Se outro post da semana correr muito melhor (por exemplo o de Itália a 11/12), troca-se o repurposeOf por esse. Os factos e as imagens são os do post.json de submarinos-tarrafal-monte-trigo-1941; o texto do Facebook é um resumo novo e precisa de revisão do crioulo."
+    slug: submarinos-tarrafal-monte-trigo-1941
+    publishAs: image
+    movedFrom: 2026-12-08 (2026-12-18)
+  - id: p20261209
+    date: 2027-01-02
+    status: topic_approved
+    title: "Os cristãos-novos de Cabo Verde: a Inquisição em Santiago e no Fogo (século XVI)"
+    hook: Quase 300 anos antes dos judeus de Marrocos, a INQUISIÇÃO já prendia cristãos-novos em Cabo Verde!
+    island: Santiago
+    category: religião
+    era: século XVI
+    year: 1558
+    format: story
+    production: auto
+    chain: sinagoga-santo-antao-1850
+    sources:
+      - title: A estreita aliança entre os bispos e o Santo Ofício em Cabo Verde (1538-1646), pp. 199-201
+        publisher: Matilde Mendonça dos Santos, Revista de História da Sociedade e da Cultura, 12 (2012), Universidade de Coimbra
+        url: https://impactum-journals.uc.pt/rhsc/article/download/15099/10217/67548
+        quote: A 17 de Dezembro de 1558 na cidade de Santiago de Cabo Verde, D. Frei Francisco da Cruz [...] foram a casa de Mécia Dias, mulher de Manuel Dias, que fora morador e feitor na Ilha do Fogo [...] Prenderam-na e a sua filha Inês Dias, por suspeitas de judaísmo.
+        accessed: 2026-11-24
+      - title: "Masters of difference: Creolization and the Jewish presence in Cabo Verde, 1497-1672 (tese de doutoramento), pp. 127, 147-148"
+        publisher: Tobias Green, University of Birmingham (2007)
+        url: https://etheses.bham.ac.uk/id/eprint/208/
+        quote: As a destination of (successful) escape for cristãos novos fleeing the Inquisition, Cabo Verde lacked effective control by the metropolis [...] In Cabo Verde, there were substantial cristão novo populations in both the major inhabited islands, Fogo and Santiago.
+        accessed: 2026-11-24
+      - title: "Redes comerciais e colonialismo: A diáspora sefardita no mundo ibérico (sécs. XVI e XVII)"
+        publisher: Ana Hutz, Revista História (UFG), v. 30, n. 1 (2025)
+        url: https://revistas.ufg.br/historia/article/download/82299/43926/428478
+        quote: seguida pela imposição do batismo forçado em Portugal em 1497 [...] Fernão de Loronha - primeiro arrendatário do pau-brasil (1501) e contratador de escravos das regiões de Guiné-Cabo Verde (1502-1503)
+        accessed: 2026-11-24
+      - title: History
+        publisher: Cape Verde Jewish Heritage Project
+        url: https://capeverdejewishheritage.org/history/
+        quote: Because fear of the Inquisition caused them to hide their Jewish identity, no vestiges of these "Conversos" remain.
+        accessed: 2026-11-24
+    images:
+      checkedAt: 2026-11-24
+      verdict: ok
+      files:
+        - commons: File:Ortelius Africae Tabula Nova 1570 UTA.jpg
+          depicts: Costa da Guiné e ilhas de Cabo Verde, mapa de Ortelius (época; 6650x4925)
+          date: "1570"
+          license: Public domain
+        - commons: File:Map and views illustrating Sir Francis Drake's West Indian voyage, 1585-6 LOC 2007626708-3.jpg
+          depicts: Vista de Santiago (Ribeira Grande) por Boazio (época; 6677x5145; feita para a viagem de Drake, por isso não serve de capa)
+          date: "1589"
+          license: Public domain
+        - commons: File:Cidade Velha-Rua da Banana (3).jpg
+          depicts: Rua Banana, Cidade Velha (foto atual; 2736x3648)
+          date: "2012"
+          license: CC BY-SA 3.0 (Ji-Elle)
+        - commons: File:Cidade Velha-Igreja Nossa Senhora do Rosário (2).jpg
+          depicts: Igreja de Nossa Senhora do Rosário, Cidade Velha, do século XV (foto atual; 2736x3648)
+          date: "2012"
+          license: CC BY-SA 3.0 (Ji-Elle)
+        - commons: File:Cidade Velha-Sé Catedral (1).jpg
+          depicts: Ruínas da Sé da Ribeira Grande (foto atual; 2736x3648)
+          date: "2012"
+          license: CC BY-SA 3.0 (Ji-Elle)
+        - commons: File:Cape Verde Pico do Fogo wide.jpg
+          depicts: Ilha do Fogo, paisagem (foto atual; 4256x2832)
+          date: "2011"
+          license: CC BY-SA 3.0
+    facebook:
+      kea: Bô sabia? Kuaze 300 ane antes d'judeu d'Marroks, Inkizison dja tava ta prendê kriston-nóv na Kabu Verdi! Na 1497, Portugal batizá judeu à força. Txeu d'ses fidje bem pa ilha, fuxide d'Inkizison o pa fazê negóse. Na 17 d'dezembre d'1558, na Ribera Grande, Mécia Dias ku se fidja Inês foi prendide pa suspeita d'judaísme; se maride, Manuel Dias, tinha sido feitor na Fogo. Na Natal d'1562, na kosta d'Gine, un lansode txmode Mestre Diogo, ki tinha vivide na Fogo, foi dnunsiode. Medu fazê-s skondê kenha es era, e kuaze nada ka fká. Bô família tem algun memória, nome o storia d'kel tempe? Kontá-nos, partilhá fotografia o dokumente!
+      pt: "Sabias que quase 300 anos antes dos judeus de Marrocos, a Inquisição já prendia cristãos-novos em Cabo Verde? Em 1497, Portugal batizou os judeus à força. Muitos desses cristãos-novos vieram para as ilhas, a fugir da Inquisição ou para fazer comércio; alguns viviam como lançados na costa da Guiné. A 17 de dezembro de 1558, na Ribeira Grande, Mécia Dias e a filha Inês foram presas por suspeita de judaísmo; o marido, Manuel Dias, tinha sido feitor no Fogo. No Natal de 1562, um lançado chamado Mestre Diogo, que vivera no Fogo, foi denunciado por uma farsa sobre o nascimento de Cristo. O medo fez muitos esconderem quem eram, e quase não ficaram vestígios. A tua família guarda alguma memória, nome ou história desse tempo? Conta-nos e partilha fotografias ou documentos: quem se lembra, quem tem papéis antigos."
+      keaReviewed: true
+    why: "Pedido direto do público: o reel da Sinagoga (Santo Antão) teve cerca de 85 comentários, muitos a perguntar pelos cristãos-novos, pelo Fogo e por São Nicolau. Religião é a melhor categoria no Facebook (101 851 visualizações e 536 comentários+partilhas na Sinagoga; 70% aos 3 s no Instagram). Leva framing (Inquisição, colonialismo; Mécia Dias tinha pessoas escravizadas). Avisos: (1) fica de fora o que tem só 1 fonte (processo de Branca Dias em 1543, revolta do Fogo de 1582, lei de 1507); (2) não se diz que vieram como degredados (sem fonte); (3) 'quase não ficaram vestígios' só tem 1 fonte (CVJHP): o guião diz que usavam apelidos portugueses comuns (Dias), o que as fontes mostram; (4) a capa deve ser o mapa de Ortelius ou uma paisagem forte, não a gravura feita para Drake. Versão longa possível (cerca de 7 factos com 2 fontes, 10 imagens), mas a recomendação é fazer primeiro a 'história'."
+    details:
+      - A 17 de dezembro de 1558, na Ribeira Grande, prenderam Mécia Dias e a filha Inês por suspeita de judaísmo; o marido, Manuel Dias, tinha sido feitor no Fogo (Santos 2012, p. 199; Green 2007, p. 148, sobre a denúncia da família Dias, 'related to both Fogo and Santiago').
+      - No Natal de 1562, na costa da Guiné (rio São Domingos), cristãos-novos foram denunciados por uma farsa do nascimento de Cristo; um deles, Mestre Diogo, lançado que vivera no Fogo, vestido de mulher (Santos 2012, pp. 200-201; Green 2007, p. 127).
+      - Os lançados viviam e negociavam na costa da Guiné sem autorização do rei (Santos 2012, p. 200, citando António Carreira; Green 2007, p. 127).
+    movedFrom: 2026-12-08 (2026-12-13)
+  - id: p20261217
+    date: 2027-01-05
+    status: produced
+    title: A nota de 2000 escudos de Cesária Évora, eleita a melhor de África
+    hook: A nota com a cara de Cesária Évora foi eleita a MELHOR nota de África!
+    island: São Vicente
+    category: música
+    era: século XXI
+    year: 2026
+    format: date
+    production: manual
+    chain: cesaria-evora-2004
+    sources:
+      - title: Nota de 2000 Escudos
+        publisher: Banco de Cabo Verde
+        url: https://www.bcv.cv/pt/Notas e Moedas/Notas/Paginas/20152000Escudos.aspx
+        quote: A nota de 2000 escudos pretende enaltecer um dos expoentes máximos da cultura musical cabo-verdiana,
+        accessed: 2026-11-24
+      - title: 2,000-Escudo Banknote Featuring Cesária Évora Named Africa's Best Banknote of 2026 (02-09-2026)
+        publisher: Inforpress
+        url: https://www.inforpress.cv/en/2-000-escudo-banknote-featuring-cesaria-evora-named-africa-s-best-banknote-of-2026
+        quote: The 2,000-escudo banknote issued by the Bank of Cape Verde (BCV) in 2024 in honor of singer Cesária Évora
+        accessed: 2026-11-24
+      - title: Nota de 2.000 escudos com Cesária Évora eleita “Melhor Cédula Africana em Circulação de 2026” (01-09-2026)
+        publisher: Mindel Insite
+        url: https://mindelinsite.com/economia/nota-de-2-000-escudos-com-cesaria-evora-eleita-melhor-cedula-africana-em-circulacao-de-2026/
+        quote: foi distinguida em 2014 pela International Association of Currency Affairs (IACA)
+        accessed: 2026-11-24
+      - title: Nota de 2.000 escudos emitida em homenagem a Cesária Évora eleita a melhor nota africana em circulação (02-09-2026)
+        publisher: TVA
+        url: https://tva.cv/index.php/2026/09/02/nota-de-2-000-escudos-emitida-em-homenagem-a-cesaria-evora-eleita-a-melhor-nota-africana-em-circulacao/
+        quote: A distinção foi atribuída num concurso internacional que reuniu notas de 42 países africanos.
+        accessed: 2026-11-24
+      - title: Cabo Verde vai ter notas de 1.000 e 2.000 escudos mais seguras e com detalhes inovadores (15-04-2025)
+        publisher: Inforpress
+        url: https://inforpress.cv/en/article-3121
+        quote: a nota de 2.000 a homenagear Cesária Évora, a “Diva dos pés descalços”, considerada embaixadora da morna.
+        accessed: 2026-11-24
+    images:
+      checkedAt: 2026-11-24
+      verdict: ok
+      files:
+        - commons: File:Cesária Évora (2457868427).jpg
+          depicts: Cesária Évora em palco, Virada Cultural, São Paulo (retrato; 2592x3872; outra foto da mesma série já saiu no post de 2004)
+          date: 2008-04-26
+          license: CC BY-SA 2.0 (Silvio Tanaka)
+    facebook:
+      kea: "Bô sabia? Nota d'2000 skudu ku kára d'Cesária Évora foi skoldjida mjor nota d'Áfrika! Faz 15 ane, na 17 d'dezembre d'2011, Cize bai-se na Mindelo. Mas el ka sai d'nos algibera: nota d'2000 é dedikáde a el, e na 2024 Banku d'Kabu Verdi pô na rua un nota nova, más sigura. Na setembre d'2026, un konkurse internasional ku nota d'42 país afrikane dá-l primer lugar. Kel ki ta kantá d'pé déskalse ta viajá oxe na tud kárteira. Bô ta lembrá d'Cize na Mindelo? Bô família konxê-l, ouvi-l kantá na bar, tem fotografia ku el? Kontá-nos na komentário!"
+      pt: "Sabias que a nota de 2000 escudos com a cara de Cesária Évora foi eleita a melhor nota de África? Há 15 anos, a 17 de dezembro de 2011, a Cize partiu no Mindelo. Mas nunca saiu dos nossos bolsos: a nota de 2000 escudos é dedicada a ela, e em 2024 o Banco de Cabo Verde emitiu uma versão nova e mais segura. Em setembro de 2026, um concurso internacional com notas de 42 países africanos deu-lhe o primeiro lugar. A diva dos pés descalços anda hoje em todas as carteiras. Lembras-te da Cize no Mindelo? Alguém da tua família a conheceu, a ouviu cantar nos bares, tem fotografias com ela? Partilha connosco nos comentários."
+      keaReviewed: true
+    why: "Data de prioridade alta (morte de Cesária Évora, 17/12/2011): tem de haver post nesse dia. Os factos não repetem o reel de 2004 (o luto nacional e o nome do aeroporto já lá estão). É uma ligação ao presente com fases (regra 17): a nota de 2000 escudos homenageia a Cesária desde a série de 2014 (distinguida pela IACA nesse ano); nova emissão de 2024, em circulação desde 15/04/2025; prémio de melhor nota africana em circulação de 2026 (IBNS, setembro de 2026). As fontes são cabo-verdianas (BCV, Inforpress, Mindel Insite, TVA). A imagem da nota no Commons só tem 1664x839 e o desenho é do BCV, por isso não se usa: a imagem é o retrato de 2008. Música vai de novo ao Mindelo, mas é uma data obrigatória e 14 dias depois do último post de morna (3/12). Algumas citações vieram de uma ferramenta que resume páginas: confirmar no /produce."
+    slug: cesaria-nota-2000-2026
+    movedFrom: 2026-12-17 (2026-12-17)
+    note: 'Era post de data (15 anos da morte, 17/12). Sai sem a data: tirar "15 anos" e "17 de dezembro" do gancho, dos slides 1, 2 e do resumo, e das descrições; o resto fica.'
+  - id: p20261213
+    date: 2027-01-07
+    status: topic_approved
+    title: "O saque de Cassard: a Ribeira Grande pagou e foi saqueada na mesma (1712)"
+    hook: A Ribeira Grande prometeu 60 MIL patacas a um corsário francês para não ser saqueada, e foi saqueada NA MESMA!
+    island: Santiago
+    category: pirataria
+    era: século XVIII
+    year: 1712
+    format: story
+    production: auto
+    chain: uniao-iberica-1580
+    sources:
+      - title: Cidade Velha, centre historique de Ribeira Grande – dossier de candidature, pp. 36, 52, 55
+        publisher: República de Cabo Verde / IIPC
+        url: https://whc.unesco.org/uploads/nominations/1310.pdf
+        quote: la plus dévastatrice menée par le français Jacques Cassard en mai 1712, qui endommagera la cathédrale et la forteresse royale. [...] la population, surtout l'élite, va abandonner peu à peu la ville et s'installera à l'intérieur de l'île.
+        accessed: 2026-11-24
+      - title: Advisory Body Evaluation, Cidade Velha (No. 1310), p. 3
+        publisher: ICOMOS / UNESCO
+        url: https://whc.unesco.org/archive/advisory_body_evaluation/1310.pdf
+        quote: Jacques Cassard, a corsair from Nantes, attacked and laid waste to Ribeira Grande in 1712 on behalf of Louis XIV, but already by that time it was no longer the rich and powerful maritime citadel of earlier centuries. [...] It was then that Ribeira Grande became Cidade Velha, the 'old town.'
+        accessed: 2026-11-24
+      - title: Subsidios para a historia de Cabo Verde e Guiné, parte II, pp. 193-198 (auto do governador José Pinheiro da Câmara e carta da câmara de 26-5-1712)
+        publisher: Christiano José de Senna Barcellos, Academia Real das Sciencias (1900), Internet Archive
+        url: https://archive.org/details/subsidiosparaah00lisbgoog
+        quote: sessenta mil patacas, pelo parecer da nobreza [...] S. Filippe uns poucos de barris de pólvora
+        accessed: 2026-11-24
+      - title: Histoire de la marine française, t. VI, pp. 541-542
+        publisher: Charles de La Roncière, Plon (1932), Internet Archive
+        url: https://archive.org/details/histoiredelamari06laro
+        quote: le gouverneur s'engage à payer une contribution de guerre de 60000 piastres [...] les cloches et les marchandises de la place, dont il fait sauter les forts et brûler les maisons
+        accessed: 2026-11-24
+    images:
+      checkedAt: 2026-11-24
+      verdict: ok
+      files:
+        - commons: File:Planta de la Ciudade Cabo Verde.jpg
+          depicts: Ribeira Grande e o porto, vista aguarelada de Leonardo de Ferrari, Riksarkivet (época; 7970x5749; capa proposta, ver 'why')
+          date: "1655"
+          license: Public domain
+        - commons: File:Cidade Velha-Sé Catedral (1).jpg
+          depicts: Ruínas da Sé da Ribeira Grande (foto atual; 2736x3648)
+          date: "2012"
+          license: CC BY-SA 3.0 (Ji-Elle)
+        - commons: File:CV-cid-velh-fortaleza-01.jpg
+          depicts: Fortaleza Real de São Filipe (foto atual; 4928x3264)
+          date: "2015"
+          license: CC BY-SA 4.0 (Balou46)
+        - commons: File:Jacques Cassard-Pierren img 3095.jpg
+          depicts: Retrato de Jacques Cassard, reprodução de um livro de 1934 (1048x1636; nunca na capa)
+          date: sem data
+          license: Public domain (PD-Art)
+    facebook:
+      kea: Bô sabia? Na 1712, Ribera Grande d'Santiago prometê pagá 60 mil pataka pa ka ser sakeóde, e foi sakeóde na mesma. Na 4 d'maio, navi d'korsáriu fransês Jacques Cassard dzembarká na Praia; na ot dia ses soldod dja tava na porta d'sidade. Generál fransês pedi 100 mil pataka; governador baxá pa 60 mil, ta flá d'pobreza d'pove. Ma kes kasa foi sakeóde, fransês levá artilharia, e es dexá barril d'pólvra na Fortaleza d'São Filipe. Dpos d'kel atake, gente, sobretude kes riku, bá ta dexá sidade pa interior d'ilha, e Ribera Grande bira 'Sidade Bedja'. Bô família é d'Sidade Bedja? Bô ta lembrá d'storia d'pirata ki bô avô ta kontá? Kontá-nos na komentário e partilhá fotografia!
+      pt: "Sabias que, em 1712, a Ribeira Grande, em Santiago, prometeu pagar 60 mil patacas para não ser saqueada, e foi saqueada na mesma? A 4 de maio, os navios do corsário francês Jacques Cassard desembarcaram na Praia; no dia seguinte, os soldados estavam às portas da cidade. O general francês pediu 100 mil patacas; o governador conseguiu baixar para 60 mil, invocando a pobreza do povo. As fontes não concordam sobre quem quebrou o acordo: os documentos portugueses dizem que os franceses saquearam as casas dos moradores; o historiador francês La Roncière diz que o governador fugiu sem pagar. Certo é que os franceses levaram a artilharia e deixaram barris de pólvora na Fortaleza de São Filipe. A cidade já estava em declínio, mas depois do ataque a população, sobretudo a elite, foi deixando a Ribeira Grande pelo interior da ilha, e a capital passou aos poucos para a Praia. Foi assim que a Ribeira Grande passou a ser a 'Cidade Velha'. A tua família é da Cidade Velha? Quem se lembra das histórias de piratas que os avós contavam, quem tem fotografias da Sé ou da fortaleza? Partilha nos comentários!"
+      keaReviewed: true
+    why: "Pirataria é a melhor categoria no Facebook pela retenção aos 10 s (Drake: 47 781 visualizações, 76% aos 10 s), e os seguidores lembraram Cassard nos comentários à União Ibérica. Não repete o Drake: é o saque de 1712 contado do lado de quem vivia na Ribeira Grande, e explica porque é que a cidade passou a 'Cidade Velha'. A mudança da capital para a Praia já saiu no Drake e na União Ibérica: aqui só como consequência, com as fases (de meados do século XVIII a meados do XIX). Avisos: (1) duas versões de quem quebrou o acordo (regra 17): o guião tem de as dizer; (2) as citações de Barcellos vêm do texto OCR do archive.org: confirmar nas imagens das páginas antes de publicar; (3) só 1 fonte, fora do guião: os sinos, os 12 navios com bandeiras falsas, os quase 500 homens nos Picos, a pilhagem da Sé; (4) a aguarela de Ferrari tem data de 1655 no Commons (a ficha do Riksarkivet diz 1699), fora dos ±20 anos da regra das imagens, mas é a única vista de época da cidade e não mostra figuras coloniais: decides tu se serve de capa; senão, capa com uma paisagem forte da Cidade Velha; (5) leva framing: a esquadra de Cassard levava também 1500 africanos escravizados para a companhia do Asiento (La Roncière, p. 541), e a riqueza da cidade vinha do tráfico."
+    details:
+      - "O general francês pediu 100 mil patacas e o governador baixou para 60 mil, alegando 'a pobreza do povo': os 60 mil estão em Barcellos e em La Roncière (60000 piastres); os 100 mil só em Barcellos, por isso o guião só diz os 60 mil."
+      - Ao partir, os franceses levaram a artilharia e deixaram barris de pólvora na fortaleza de São Filipe para a mandar pelos ares (Barcellos, p. 198; La Roncière, p. 542).
+      - Desembarcaram na Praia a 4 de maio de 1712 e chegaram à cidade no dia seguinte (Barcellos; La Roncière; o dossier da UNESCO diz 'mai 1712').
+      - Depois do saque, a população, sobretudo a elite, foi deixando a cidade, e a Ribeira Grande passou a ser a 'Cidade Velha' (dossier UNESCO, p. 52; ICOMOS, p. 3).
+    movedFrom: 2026-12-08 (2026-12-15)
+  - id: p20261212
+    date: 2027-01-09
+    status: topic_approved
+    title: "De Rabat, Mogador e Tânger: 6 apelidos judeus de Cabo Verde e onde ficaram"
+    hook: Benoliel veio de RABAT, Brigham de MOGADOR, Auday de TÂNGER, e cada um ficou numa ilha diferente!
+    island: Cabo Verde
+    category: religião
+    era: século XIX
+    year: 1850
+    format: carousel
+    style: lista
+    production: manual
+    chain: sinagoga-santo-antao-1850
+    sources:
+      - title: "Para lá dos túmulos e da herança patronímica: práticas judaicas nas ilhas Cabo Verde"
+        publisher: Zelinda Cohen, Hamsa, 7 (2021), OpenEdition
+        url: https://journals.openedition.org/hamsa/1345
+        quote: Esther e Abraham Benoliel eram naturais de Rabat [...] natural de Mogador, província de Marrocos [...] natural de Tanger, ora residente na ilha de Santo Antão [...] Hillel Benchimol era originário de Oran, Argélia [...] José Bento d'Oliveira, nascido Joseph Abithbal / Abitbol
+        accessed: 2026-11-24
+      - title: Um caso de dupla identidade, judia e católica, no espaço económico-cultural cabo-verdiano da segunda metade do século XIX, p. 50
+        publisher: Marco Piazza, Kwanissa, v. 07, n. 17 (2024), UFMA
+        url: https://periodicoseletronicos.ufma.br/index.php/kwanissa/article/view/23207
+        quote: No cemitério de Tabuga, na ilha de São Nicolau (ver figura n.º 1) encontra-se duas lápides com inscrições em hebraico.
+        accessed: 2026-11-24
+      - title: Meet Some Prominent Cape Verdean Jewish Families
+        publisher: Cape Verde Jewish Heritage Project
+        url: https://capeverdejewishheritage.org/meet-some-prominent-cape-verdean-jewish-families/
+        quote: In about 1860, they settled in the island of Boa Vista.
+        accessed: 2026-11-24
+      - title: Rediscovering the Jewish Heritage of Cape Verde (Larry Luxner, 2009; guardado em content/sources/sinagoga-santo-antao)
+        publisher: B'nai B'rith Magazine
+        url: https://capeverdejewishheritage.org/wp-content/uploads/2010/05/Rediscovering_the_Jewish_Heritage_of_Cape_Verde.pdf
+        quote: a descendant of the Brigham family, which came to Santo Antão from Mogador, Morocco [...] Salomão Auday, came from Tangier in 1836 and settled in Santo Antão
+        accessed: 2026-11-24
+    images:
+      checkedAt: 2026-11-24
+      verdict: ok
+      files:
+        - commons: File:A Jewish house in Mogador by Darondeau 1807 1841.jpg
+          depicts: Casa judaica em Mogador (época; 1740x2479; capa)
+          date: c. 1830
+          license: Public domain
+        - commons: File:Eugène Delacroix - Vue de Tanger.jpg
+          depicts: Tânger, pintura de Delacroix (época; 5500x4555)
+          date: 1852–1853
+          license: Public domain
+        - commons: File:Cabo verde. Villa de Sal-Rei, provoaçào principal da ilha da Boa Vista. 1-2 500. (Signé - Ernesto Soares d'Andrade.) - btv1b8439923s.jpg
+          depicts: Planta de Sal Rei, Boa Vista (época; 8218x8211)
+          date: "1888"
+          license: Public domain
+        - commons: File:בית הקברות היהודי בפונטה דו סול באי סנטו אנטאו באיי כף ורדה 04.jpg
+          depicts: Cemitério judaico de Ponta do Sol, Santo Antão (foto atual; 4000x3000)
+          date: "2023"
+          license: CC BY-SA 3.0
+        - commons: File:Ponta do Sol, Santo Antão.jpg
+          depicts: Ponta do Sol, Santo Antão (foto atual; 4032x3024)
+          date: "2024"
+          license: CC0
+        - commons: File:View Ribeira Brava São Nicolau, Cabo Verde.jpg
+          depicts: Ribeira Brava, São Nicolau, perto de Tabuga (foto atual; 2048x1536)
+          date: "2023"
+          license: CC BY-SA 4.0
+        - commons: File:Cidade Velha-Rua da Banana (3).jpg
+          depicts: Santiago, para o slide dos Benrós e dos Benchimol (foto atual; 2736x3648)
+          date: "2012"
+          license: CC BY-SA 3.0 (Ji-Elle)
+    facebook:
+      kea: Bô sabia? Benoliel bem d'Rabat, Brigham d'Mogador, Auday d'Tânger! Kada apelide judeu na Kabu Verdi tem se sidade. Benoliel fká na Boa Vista volta d'1860; Brigham, Auday e Cohen na Santo Antão; Benrós na Praia e na Santo Antão; Hillel Benchimol, na Santa Catarina, foi intérrode na se própria terra. Na Tabuga, na São Nicolau, Joseph Abitbol, d'Tânger, tá intérrode ku lápide na ebraiku, mas el vivê kma José Bento d'Oliveira. Bô apelide tá li? D'kal ilha bô família é? Kontá-nos, partilhá fotografia d'lápide o d'bô avôs!
+      pt: "Sabias que Benoliel veio de Rabat, Brigham de Mogador e Auday de Tânger? Cada apelido judeu de Cabo Verde tem uma cidade de origem. Os Benoliel fixaram-se na Boa Vista por volta de 1860; os Brigham, os Auday e os Cohen em Santo Antão; os Benrós na Praia e em Santo Antão; Hillel Benchimol foi enterrado na sua própria terra, em Santa Catarina. Em Tabuga, São Nicolau, Joseph Abitbol, de Tânger, está sepultado com uma lápide em hebraico, mas viveu como José Bento d'Oliveira. O teu apelido está aqui? De que ilha é a tua família? Conta-nos e partilha fotografias de lápides ou dos teus avós: quem se lembra, quem tem fotografias."
+      keaReviewed: true
+    why: "Carrossel para guardar, pedido nos cerca de 85 comentários à Sinagoga ('que apelidos, de que ilha', Boa Vista, São Nicolau e Tabuga). Religião é a melhor categoria no Facebook. Os 6 itens, com 2 fontes cada: Benoliel (Rabat → Boa Vista, c. 1860; CVJHP + Cohen); Brigham (Mogador → Santo Antão, lápide na Penha de França; Cohen + Luxner); Auday (Tânger → Santo Antão, Salomão Auday, 1836; Cohen + Luxner); Benrós (Tânger; Abraham Benrós enterrado na Praia em 1868; Cohen + CVJHP + Luxner); Benchimol (Santa Catarina, enterrado na própria terra, lápide em hebraico; Orão segundo Cohen, Marrocos segundo Luxner: dizer as duas); Abitbol → d'Oliveira (Tânger → São Nicolau, lápide só em hebraico em Tabuga; Piazza + Cohen). Reservas: Cohen (Mogador → Santo Antão) e Pinto (Tânger ou Gibraltar). Nenhum destes factos estava no reel da Sinagoga, que só listou os apelidos. Os carrosséis têm tido pouco alcance (630 visualizações em média no Instagram), mas uma lista com o apelido de cada um é o que os seguidores pediram e convida a guardar e a identificar familiares. Avisos: Luxner é imprensa; o cemitério destruído em São Vicente continua só como testemunho."
+    movedFrom: 2026-12-08 (2026-12-16)
+    slug: apelidos-judeus-cabo-verde-1850

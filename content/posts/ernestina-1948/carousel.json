@@ -1,0 +1,50 @@
+{
+  "planItem": "p20261114",
+  "theme": {
+    "name": "diaspora",
+    "to": "new-bedford"
+  },
+  "slides": [
+    {
+      "image": "ernestina-vela",
+      "kicker": "New Bedford, Massachusetts",
+      "text": "Cabo Verde *OFERECEU* um navio aos Estados Unidos, e ele ainda navega a partir de New Bedford!",
+      "big": true
+    },
+    {
+      "image": "furna",
+      "kicker": "Os «Bravas»",
+      "text": "Na América chamavam *Bravas* aos cabo-verdianos: os primeiros vinham da Brava. Os seus navios, os *Brava packets*, ligaram as ilhas à Nova Inglaterra de 1892 a 1965."
+    },
+    {
+      "image": "morrissey-1926",
+      "kicker": "1894 · Essex, Massachusetts",
+      "text": "Nasceu em 1894 como *Effie M. Morrissey* e andou 20 anos no Ártico. O capitão *Henrique Mendes* comprou-a e deu-lhe o nome da filha: *Ernestina*."
+    },
+    {
+      "image": "faja",
+      "kicker": "1949 · Brava → Providence",
+      "text": "Na primeira viagem com passageiros saiu da Brava com só *cinco passageiros*. Foi o *último veleiro* em serviço regular a levar emigrantes para New Bedford e Providence, até *1965*."
+    },
+    {
+      "image": "ernestina-cais",
+      "kicker": "1982 · e hoje",
+      "text": "Depois da independência, Cabo Verde restaurou-a e *ofereceu-a ao povo dos Estados Unidos*. Ainda navega, com *estudantes*, a partir de New Bedford.",
+      "question": "Alguém da tua família viajou num paquete da Brava? Partilha memórias e fotografias!"
+    }
+  ],
+  "question": {
+    "kea": "Bo tem família na New Bedford o Providence? Algen viajá na Ernestina? Partilhá memória ku fotografia!",
+    "pt": "Tens família em New Bedford ou Providence? Alguém viajou na Ernestina? Partilha memórias e fotografias!",
+    "en": "Family in New Bedford or Providence? Did anyone travel on the Ernestina? Share memories and photos!"
+  },
+  "facebook": {
+    "kea": "Bô sabia? Na Nova Inglaterra, primêrs kabuverdianu ta txomada \"Bravas\", pamodi maioria ta vinha d'ilha Brava! Es ta bai na \"Brava packets\", kes paket kabuverdianu ki, entre 1892 y 1965, levá gent, karga y karta entre ilhas y New Bedford y Providence. Últim veler d'es tud foi Ernestina: kapitãu Henrique Mendes kumprá-l y pô-l nom d'se fidja. Na primêr viajen ku passajer, na 1949, el saí d'Brava ku sô sinku passajer y txegá Providence na 8 d'agost. Dpos d'independênsia, Kabu Verdi restaurá Ernestina y oferesê-l a povu d'Stados Unidos: el txegá New Bedford na agost d'1982. Y inda oxe el ta navegá: na 2025 fazê viajen ku studant a partir d'New Bedford! Es semana nu ta kontá diáspora d'Kabu Verdi na 7 país; es é parada na Amérika.",
+    "pt": "Na Nova Inglaterra, os primeiros cabo-verdianos eram chamados \"Bravas\", porque a maioria vinha da ilha Brava!\nIam nos \"Brava packets\", os paquetes cabo-verdianos que, entre 1892 e 1965, levaram pessoas, carga e correio entre as ilhas e New Bedford e Providence. O último veleiro em serviço regular foi a Ernestina: o capitão Henrique Mendes comprou-a e deu-lhe o nome da filha. Na primeira viagem com passageiros, em 1949, saiu da Brava com só cinco passageiros e chegou a Providence a 8 de agosto. Depois da independência, Cabo Verde restaurou a Ernestina e ofereceu-a ao povo dos Estados Unidos: chegou a New Bedford em agosto de 1982. E ainda hoje navega: em 2025 fez viagens com estudantes a partir de New Bedford!\nEsta semana contamos a diáspora de Cabo Verde em sete países; esta é a paragem na América.",
+    "invite": {
+      "kea": "Bô tem família na New Bedford, Brockton, Providence? Kem ki viajá na Ernestina o noutro paket, kem ki lembrá, kem ki tem fotografia? Kontá-nu na komentário!",
+      "pt": "Tens família em New Bedford, Brockton ou Providence? Quem viajou na Ernestina ou noutro paquete, quem se lembra, quem tem fotografias? Partilhem as vossas memórias nos comentários."
+    },
+    "keaReviewed": false
+  }
+}

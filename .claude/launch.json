@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "gestor",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "gestor"],
+      "port": 4321
+    }
+  ]
+}

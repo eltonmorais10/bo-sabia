@@ -1,0 +1,25 @@
+# Testemunhos e documentos sobre a emigração de cabo-verdianas para Itália (anos 1960–1980).
+# Os comentários são testemunhos orais de seguidores: servem para pistas, pormenores humanos e para o texto
+# do Facebook, NUNCA como fonte de um facto (regra 7: cada facto precisa de 2 fontes verificáveis).
+tema: cabo-verdianas em itália
+keywords: [itália, roma, milão, reggio emilia, empregadas domésticas, capuchinhos, alitalia, ilha do sal]
+documents:
+  - title: "Comentários ao reel 'Roma: as cabo-verdianas que chegaram primeiro' (Facebook e Instagram)"
+    publisher: Bô Sabia? CV (Graph API da Meta)
+    year: 2026
+    type: testemunho
+    status: guardado
+    file: comentarios-cabo-verdianas-roma-1963-2026-11-09.json
+    received: 2026-11-09 (npm run comments; 39 comentários no Facebook e no Instagram, com as respostas da página)
+    supports: >-
+      Testemunhos em primeira mão: partidas do Sal desde 1962 ("3 irmãs na Itália em 1962 [...] ilha do sal"),
+      várias famílias do Sal com "contratos de trabalho" no início dos anos 70; Santiago (Praia) para Reggio Emilia
+      em 1968; São Vicente para Roma no início dos anos 70; São Nicolau em 1975–77 (uma família casou em Roma e
+      voltou a São Nicolau); Santo Antão em 1982 "por uma cena da igreja" (Instagram). Cidades: Roma, Milão
+      (início dos anos 60), Reggio Emilia. Filhos deixados com avós e tias, alguns recém-nascidos; anos depois
+      muitas trouxeram os filhos (vários comentadores chegaram em 1981 e 1984). Cadeias familiares de três gerações.
+    notes: >-
+      A API não devolveu os nomes dos autores (falta a permissão pages_read_user_content no token; no Instagram o
+      username também veio vazio): os nomes veem-se no próprio post. Os testemunhos do Sal reforçam a versão da
+      cadeia do Sal (Tsimba 2024, Gissi 2024); o de Santo Antão reforça a dos capuchinhos. Antes de citar alguém
+      pelo nome num post, pedir autorização.

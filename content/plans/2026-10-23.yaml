@@ -1,0 +1,299 @@
+start: 2026-10-23
+days: 5
+createdAt: 2026-10-23
+items:
+  - id: p20261023
+    date: 2026-10-23
+    status: published
+    title: "Repetição em carrossel: o aeroporto do Sal de Mussolini"
+    hook: Mussolini construiu um aeroporto em Cabo Verde.
+    island: Sal
+    category: aviação
+    era: século XX
+    year: 1939
+    format: carousel
+    production: manual
+    repurposeOf: aeroporto-sal-1939
+    sources:
+      - title: The War for the Air. Ilha do Sal airport, between Fascism and Estado Novo
+        publisher: Histories of Postwar Architecture n.º 13 (Elisa Pegorin, 2023)
+        url: https://web.archive.org/web/2025id_/https://hpa.unibo.it/article/download/19250/18959/87806
+        quote: The Portuguese Estado Novo decided to provide the Ilha do Sal for use by the Italian aviation company L.A.T .I. (Linee Aeree Transcontinentali Italiane), born from the Ala Littoria in 1939 and led by Bruno Mussolini, the Duce son.
+        accessed: 2026-10-21
+      - title: Aeroporto Internacional Amílcar Cabral (Sal)
+        publisher: Governo de Cabo Verde
+        url: https://www.governo.cv/cidadao/transportes/aeroporto-internacional-amilcar-cabral-sal/
+        quote: Construído em 1939, o então Aeródromo Internacional da Ilha do Sal foi um projecto italiano criado para abastecer aviões em trânsito entre Roma e a América do Sul.
+        accessed: 2026-10-21
+      - title: The Italian Air Service to South America, December 1939—December 1941
+        publisher: Smithsonian Postal History Seminar (Samuel J. Pezzillo, 2014)
+        url: https://stamps.org/Portals/0/Symposium/PezzilloPaper.pdf
+        quote: Italy inaugurated their regular air service to South America on December 21, 1939 flying with land-based planes from Guidonia airport east of Rome to Rio.
+        accessed: 2026-10-21
+    images:
+      checkedAt: 2026-10-23
+      verdict: ok
+      files:
+        - commons: File:Savoia Marchetti SM.83 I-AMER.jpg
+          depicts: Savoia-Marchetti SM.83 I-AMER da Ala Littoria Linee Atlantiche, antecessora da LATI
+          date: antes de 1945
+          license: Public domain
+        - commons: File:SM79 Ala Littoria.png
+          depicts: SM.79T I-ALAN da Ala Littoria Linee Atlantiche, rota Itália–Brasil
+          date: "1939"
+          license: Public domain
+        - commons: File:Desert on Sal Island.jpg
+          depicts: Planície deserta da ilha do Sal
+          date: "2019"
+          license: CC BY-SA 4.0
+        - commons: File:Monte Grande, Sal.jpg
+          depicts: Monte Grande e a planície do Sal
+          date: "2007"
+          license: Public domain
+        - commons: File:Sal Island, Cape Verde (P-070261-00-29).jpg
+          depicts: Espargos e a pista do aeroporto vistos do satélite
+          date: "2025"
+          license: CC BY 4.0
+        - commons: File:Gago Coutinho e Sacadura Cabral.jpg
+          depicts: Sacadura Cabral e Gago Coutinho no Lusitânia
+          date: "1922"
+          license: Public domain
+    facebook:
+      kea: |-
+        Bô sabia? Aeroporto d'Sal foi fet pa Itália d'Mussolini 🇨🇻
+
+        Na 1939, companhia italiana LATI kria voá d'Roma pa Rio, e Salazar dxá-s uzá ilha d'Sal, ultima paragem antes d'océano. Na menos d'sês mês es monta pista, hangar e stason d'rádio. Voos dura d'dezembre 1939 té dezembre 1941, ora k'Brasil, pa presão d'Merka, korta ligason. Dpos d'guera Portugal kompra aeroporto: oxe el ê Amílcar Cabral. Bo sabê kuze ki fká d'tempu d'italianu na Sal?
+      pt: "Em 1939, a companhia aérea italiana LATI queria ligar Roma ao Rio e o governo de Salazar deixou-a usar a ilha do Sal, a última paragem antes do oceano. Em menos de seis meses montou-se uma pista, hangares e uma estação de rádio. Os voos duraram de dezembro de 1939 a dezembro de 1941, quando o Brasil, pressionado pelos EUA, cortou a ligação. Depois da guerra Portugal comprou o aeroporto: hoje é o Amílcar Cabral. Sabes o que ficou do tempo dos italianos no Sal?"
+      keaReviewed: false
+    why: "Dia de reaproveitamento da semana: o reel do Sal foi o melhor (51,6% de retenção aos 3 s, acima da meta de 50%; 13 s de tempo médio; 21 comentários; 11 784 visualizações no Facebook), contra o Drake (26,1% aos 3 s, 3 s em média). Em carrossel, para o público do Facebook que lê e comenta mais; o último slide pergunta pelo legado italiano no Sal, a ideia que veio dos comentários. O crioulo da nota é o da descrição do post do Sal, já revisto pelo Elton, com uma frase nova no fim."
+    slug: aeroporto-sal-1939
+  - id: p20261024
+    date: 2026-10-24
+    status: published
+    title: O vulcão do Fogo que engoliu duas aldeias (2014)
+    hook: Um vulcão engoliu duas aldeias inteiras em Cabo Verde, e ninguém morreu!
+    island: Fogo
+    category: natureza
+    era: século XXI
+    year: 2014
+    format: short
+    production: auto
+    sources:
+      - title: "Fogo – Bulletin Report: November 2014-February 2015 eruption destroys two villages"
+        publisher: Smithsonian Institution, Global Volcanism Program (cópia web.archive.org)
+        url: https://web.archive.org/web/2024/https://volcano.si.edu/volcano.cfm?vn=384010
+        quote: were not spared during the 2014-15 eruption as they had been in 1995; both villages were largely destroyed (figure 18), although their inhabitants were safely rescued.
+        accessed: 2026-10-23
+      - title: Eruption at Fogo
+        publisher: NASA Earth Observatory
+        url: https://science.nasa.gov/earth/earth-observatory/eruption-at-fogo-84819
+        quote: According to news reports, no deaths have been caused by the eruption because local residents and visitors were evacuated.
+        accessed: 2026-10-23
+      - title: Volcanic eruption in Cape Verde destroys villages
+        publisher: Terra Daily / AFP
+        url: https://www.solardaily.com/reports/Volcanic_eruption_in_Cape_Verde_destroys_villages_999.html
+        quote: Some 1,500 people were forced to abandon their homes before the lava flow reached the villages of Portela and Bangeira on Fogo island
+        accessed: 2026-10-23
+      - title: Erupção vulcânica reganha intensidade e obriga à retirada de equipas de segurança na ilha do Fogo
+        publisher: Observador / Lusa
+        url: https://observador.pt/2014/12/07/erupcao-vulcanica-reganha-intensidade-e-obriga-retirada-de-equipas-de-seguranca-na-ilha-fogo/
+        quote: Os quase 1.500 habitantes de Portela e de Bangaeira, a outra localidade de Chã das Caldeiras, já foram todos retirados
+        accessed: 2026-10-23
+      - title: "Cabo Verde: Autoridades registam aumento de atividades sísmicas no Fogo"
+        publisher: Notícias ao Minuto / Lusa
+        url: https://www.noticiasaominuto.com/mundo/1497523/cabo-verde-autoridades-registam-aumento-de-atividades-sismicas-no-fogo
+        quote: O vulcão da ilha do Fogo entrou em erupção em novembro de 2014 até fevereiro de 2015, com inúmeros danos, mas sem registo de vítimas.
+        accessed: 2026-10-23
+    images:
+      checkedAt: 2026-10-23
+      verdict: ok
+      files:
+        - commons: File:Cha de Caldeira - destructions Pico de Fogo eruption 2014-15. --2.jpg
+          depicts: Edifício de Portela engolido pela lava, com o Pico do Fogo ao fundo
+          date: 2017-04-01
+          license: CC BY-SA 3.0
+        - commons: File:Bangaeira Lava.jpg
+          depicts: Telhados de Bangaeira a sair do campo de lava de 2014–15
+          date: 2017-02-16
+          license: CC BY-SA 4.0
+        - commons: File:Cha de Caldeira - destructions Pico de Fogo eruption 2014-15. --3.jpg
+          depicts: Ruínas de Portela diante de uma muralha de lava
+          date: 2017-04-01
+          license: CC BY-SA 3.0
+    facebook:
+      kea: Na novembre d'2014, Pico d'Fogo torná entrá na erupsãu, 19 ano dpos d'erupsãu d'1995. Lava dsê pa Chã das Caldeiras e el kubri kuaze tud Portela ku Bangaeira, kes dôs aldeia dentu d'kratera. Kuaze 1500 pesoa saí na tempu e ninguém ka morrê. Erupsãu só kabá na fevereire d'2015. Bo tem família o amigu d'Chã? Kumâ ês vivê kes mês?
+      pt: Em novembro de 2014, o Pico do Fogo voltou a entrar em erupção, 19 anos depois da erupção de 1995. A lava desceu sobre Chã das Caldeiras e soterrou quase por completo Portela e Bangaeira, as duas aldeias dentro da cratera. Cerca de 1.500 pessoas foram retiradas a tempo e não houve vítimas. A erupção só terminou em fevereiro de 2015. Tens família ou amigos de Chã das Caldeiras? Como viveram esses meses?
+      keaReviewed: false
+    why: "Ainda não há métricas: escolhido pelas regras de equilíbrio (ilha, categoria e época diferentes do dia anterior e dos 4 posts já feitos: ciência, aviação, pirataria). Gancho forte e imagens recentes do lugar (2017, lava de 2014–15)."
+    slug: fogo-erupcao-2014
+  - id: p20261025
+    date: 2026-10-25
+    status: published
+    title: Tarrafal, o "Campo da Morte Lenta"
+    hook: Em Cabo Verde houve um campo de concentração a que os presos chamavam "Campo da Morte Lenta".
+    island: Santiago
+    category: política
+    era: século XX
+    year: 1936
+    format: carousel
+    production: manual
+    sources:
+      - title: "Revolução dos Cravos: o campo de concentração usado pela ditadura salazarista contra adversários do regime"
+        publisher: Correio Braziliense (BBC News Brasil)
+        url: https://www.correiobraziliense.com.br/mundo/2024/04/6844497-revolucao-dos-cravos-o-campo-de-concentracao-usado-pela-ditadura-salazarista-contra-adversarios-do-regime.html
+        quote: Tanto que o Tarrafal começa a ser conhecido como "o campo da morte lenta".
+        accessed: 2026-10-23
+      - title: Memorial quer recordar os que passaram e morreram no campo do Tarrafal
+        publisher: RTP / Lusa
+        url: https://www.rtp.pt/noticias/mundo/memorial-quer-recordar-os-que-passaram-e-morreram-no-campo-do-tarrafal_n1209153
+        quote: o antigo Campo de Concentração do Tarrafal foi construído em 1936 e recebeu os primeiros 152 presos políticos portugueses em 29 de outubro do mesmo ano, tendo funcionado até 1954.
+        accessed: 2026-10-23
+      - title: Portugal, Cabo Verde, Guiné-Bissau e Angola assinalam hoje libertação do Tarrafal
+        publisher: RTP / Lusa
+        url: https://www.rtp.pt/noticias/mundo/portugal-cabo-verde-guine-bissau-e-angola-assinalam-hoje-libertacao-do-tarrafal_n1568273
+        quote: O antigo campo, hoje Museu da Resistência, foi preparado para receber as cerimónias centrais que evocam a resistência de mais de 500 pessoas que estiveram presas no "campo da morte lenta"
+        accessed: 2026-10-23
+      - title: Testemunhos guiaram arqueólogos a redescobrir a "Frigideira" do Tarrafal
+        publisher: DNoticias.pt / Lusa
+        url: https://www.dnoticias.pt/2026/5/14/491934-testemunhos-guiaram-arqueologos-a-redescobrir-a-frigideira-do-tarrafal/
+        quote: eram as fundações da "Frigideira", caixa de betão que estava exposta ao sol, propositadamente escaldante.
+        accessed: 2026-10-23
+      - title: Cabo Verde quer tirar conotações políticas para elevar Tarrafal a Património Mundial
+        publisher: Diário de Notícias
+        url: https://www.dn.pt/arquivo/diario-de-noticias/cabo-verde-quer-tirar-conotacoes-politicas-para-elevar-tarrafal-a-patrimonio-mundial-9832133.html
+        quote: O campo do Tarrafal, inaugurado em outubro de 1936, foi inspirado nos campos de concentração nazis, e nele morreram 32 presos políticos portugueses e dezenas de outros oriundos das então colónias de Portugal.
+        accessed: 2026-10-23
+    images:
+      checkedAt: 2026-10-23
+      verdict: ok
+      files:
+        - commons: File:Campo de Concentração do Tarrafal - Portão.jpg
+          depicts: Pátio interior com as casernas dos presos e, ao fundo, o portão do campo
+          date: 2009-06-26
+          license: CC BY 2.0
+        - commons: File:"Holandinha".jpg
+          depicts: A "Holandinha", cela de castigo de betão (não é a Frigideira)
+          date: 2009-06-26
+          license: CC BY 2.0
+        - commons: File:Tarrafal concentration camp (1).jpg
+          depicts: Edifício da cela disciplinar (Grupo n.º 4) do campo
+          date: 2009-06-26
+          license: CC BY 2.0
+        - commons: File:Tarrafal Concentration Camp.jpg
+          depicts: Celas de betão num pátio interior do campo
+          date: 2009-06-26
+          license: CC BY 2.0
+    facebook:
+      kea: Na otubre d'1936, ditadura d'Salazar abrí na Tarrafal, na Santiago, un kampu pa prezu polítiku purtugês. Malária, agu ki ka ta da pa bebê e maus-tratu matá más d'30 prezu té 1954, e kel lugar fká konxêdu kumu 'Kampu d'Morte Lenta'. Kel kastigu más temídu era 'Frigideira', un kaxa d'betãu na sol. Na kumesu d'anus 60 el torná abrí kumu Kampu d'Trabadju d'Chão Bom, pa antikolonialista d'Angola, Guiné-Bissau e Kabu Verdi, e el só fitxá na 1 d'maio d'1974. Oxe el ê Muzeu d'Rezistênsia. Bo dja bai la? Kuze ke bo sintí?
+      pt: Em outubro de 1936, a ditadura de Salazar abriu no Tarrafal, em Santiago, um campo para presos políticos portugueses. A malária, a água imprópria para beber e os maus-tratos mataram mais de 30 presos até 1954, e o lugar ficou conhecido como "Campo da Morte Lenta". O castigo mais temido era a "Frigideira", uma caixa de betão exposta ao sol. No início dos anos 60 reabriu como Campo de Trabalho de Chão Bom, para anticolonialistas de Angola, Guiné-Bissau e Cabo Verde, e só fechou a 1 de maio de 1974. Hoje é o Museu da Resistência. Já o visitaste? O que sentiste?
+      keaReviewed: false
+    why: 'Ainda não há métricas: escolhido pelas regras de equilíbrio (ilha, categoria e época diferentes do dia anterior e dos 4 posts já feitos: ciência, aviação, pirataria). Tema com muito a contar: encaixa num carrossel de 5 slides. Os números variam entre fontes (32–34 mortos portugueses; reabertura em 1961 ou 1962), por isso o texto usa "mais de 30" e "início dos anos 60".'
+    slug: tarrafal-1936
+  - id: p20261026
+    date: 2026-10-26
+    status: published
+    title: Cesária Évora, a diva dos pés descalços
+    hook: A cantora descalça de Mindelo só ganhou um Grammy aos 62 anos!
+    island: São Vicente
+    category: música
+    era: século XX
+    year: 2004
+    format: story
+    production: auto
+    sources:
+      - title: Cesaria Evora | Artist
+        publisher: Recording Academy (GRAMMY.com)
+        url: https://www.grammy.com/artists/cesaria-evora/9690
+        quote: 46th Annual Grammy Awards Best Contemporary World Music Album - Winner Voz D'Amor.
+        accessed: 2026-10-23
+      - title: Grammy-Winning Singer Cesaria Evora Dies (All Things Considered)
+        publisher: NPR (via KAZU 90.3)
+        url: https://www.kazu.org/2011-12-17/grammy-winning-singer-cesaria-evora-dies
+        quote: Cesaria Evora won her first and only Grammy in the World Music category in 2004.
+        accessed: 2026-10-23
+      - title: Cesária Évora obituary
+        publisher: The Guardian
+        url: https://www.theguardian.com/music/2011/dec/17/cesaria-evora
+        quote: On those ships she gained a certain celebrity for refusing to wear shoes and performing barefoot. This was natural enough, since she had grown up without shoes, but it became her trademark.
+        accessed: 2026-10-23
+      - title: Cesaria Evora (cópia arquivada)
+        publisher: Encyclopaedia Britannica
+        url: https://web.archive.org/web/2024/https://www.britannica.com/biography/Cesaria-Evora
+        quote: Cesaria Evora (born August 27, 1941, Mindelo , Cape Verde—died December 17, 2011, Mindelo)
+        accessed: 2026-10-23
+    images:
+      checkedAt: 2026-10-23
+      verdict: ok
+      files:
+        - commons: File:Cesária Évora (2457851527).jpg
+          depicts: Cesária Évora a cantar ao vivo em São Paulo
+          date: 2008-04-26
+          license: CC BY-SA 2.0
+        - commons: File:Cesária Évora (2457868427).jpg
+          depicts: Cesária Évora em concerto, grande plano
+          date: 2008-04-26
+          license: CC BY-SA 2.0
+        - commons: File:HouseCesariaEvoriaMindelo.jpg
+          depicts: Casa de Cesária Évora em Mindelo, com a sua foto na fachada
+          date: 2026-02-07
+          license: CC0
+    facebook:
+      kea: "Cesária Évora nascê na Mindelo na 27 d'agostu d'1941 e el kantá txeu ano na bar e pa navi d'Porto Grande. El ta kantá sempre d'pé na tchon: el kriá sem sapatu, e kel li bira se marka. Fama na mundu só txegá dpos d'es 40 ano, e na 2004 se disku 'Voz d'Amor' ganhá Grammy d'Melhor Álbum d'World Music Kontemporânea. El tinha 62 ano. Kual ê bo morna favorita d'Cesária? E si algen d'bo família ovi-l ta kantá na Mindelo, o ta guardá fotografia d'kel tempu, partilhá ku nos."
+      pt: "Cesária Évora nasceu em Mindelo a 27 de agosto de 1941 e cantou durante décadas em bares e para os navios do Porto Grande. Cantava sempre descalça: tinha crescido sem sapatos, e isso tornou-se a sua marca. A fama internacional só chegou depois dos 40, e em 2004 o álbum \"Voz d'Amor\" ganhou o Grammy de Melhor Álbum de World Music Contemporânea. Tinha 62 anos. Qual é a tua morna preferida da Cesária? E se alguém da tua família a ouviu cantar no Mindelo, ou guarda fotografias desse tempo, partilha connosco."
+      keaReviewed: false
+    why: 'Ainda não há métricas: escolhido pelas regras de equilíbrio (ilha, categoria e época diferentes do dia anterior e dos 4 posts já feitos: ciência, aviação, pirataria). Nome que toda a gente conhece e surpresa simples (a fama tardia). "62 anos" resulta da data de nascimento (27/08/1941) e da 46.ª cerimónia, em 2004. Passou a story (30–45 s) com as regras provisórias de 25/10; antes do áudio, o /produce tem de juntar 2 pormenores humanos verificados (details).'
+    slug: cesaria-evora-2004
+  - id: p20261027
+    date: 2026-10-27
+    status: published
+    title: "Quiz: até quando viveu gente em Santa Luzia?"
+    hook: "Santa Luzia não tem ninguém, mas já teve gente: até quando viveu lá alguém?"
+    island: Santa Luzia
+    category: natureza
+    era: atual
+    format: quiz
+    production: manual
+    sources:
+      - title: Ilha de Santa Luzia
+        publisher: Infopédia (cópia web.archive.org)
+        url: https://web.archive.org/web/20260707141021/https://www.infopedia.pt/$ilha-de-santa-luzia
+        quote: Trata-se da única ilha cabo-verdiana desabitada, nomeadamente devido à escassez de água.
+        accessed: 2026-10-23
+      - title: Santa Luzia
+        publisher: Cabo Verde Airports
+        url: https://www.caboverde-airports.cv/?p=1180
+        quote: Santa Luzia is the only uninhabited island in Cape Verde, but that does not make it any less significant.
+        accessed: 2026-10-23
+      - title: Santa Luzia
+        publisher: macaronesian.org
+        url: https://macaronesian.org/en/map/cabo_verde/santa-luzia
+        quote: In the 19th century, this tiny island was inhabited by some twenty people whose main activities were fishing and stockbreeding.
+        accessed: 2026-10-23
+      - title: Santa Luzia (anos 1950)
+        publisher: macaronesian.org
+        url: https://macaronesian.org/en/map/cabo_verde/santa-luzia
+        quote: Up until the 1950s, the island was still home to one inhabitant, who occupied one of the few remaining buildings.
+        accessed: 2026-10-26
+      - title: L'île de Santa Luzia et des Ilots Branco et Raso (Liste indicative, réf. 6101)
+        publisher: UNESCO (cópia web.archive.org)
+        url: https://web.archive.org/web/20260725154854/https://whc.unesco.org/fr/listesindicatives/6101/
+        quote: ont été toujours inhabitées à l’exception de Santa Luzia qui était habitée par un période au XIXe et à la première moitié du XXe siècle.
+        accessed: 2026-10-23
+    images:
+      checkedAt: 2026-10-23
+      verdict: ok
+      files:
+        - commons: File:Santa Luzia, Sentinel-2.jpg
+          depicts: Ilha de Santa Luzia vista do satélite
+          date: 2016-2017
+          license: CC BY-SA 4.0
+        - commons: File:Sta. Luzia, Branco und Razo.jpg
+          depicts: Mapa de Santa Luzia e dos ilhéus Branco e Raso, de Alphons Stübel
+          date: "1863"
+          license: CC0
+    facebook:
+      kea: "Santa Luzia ê úniku ilha d'Kabu Verdi ond oxe ka ta vivê ningén, sobretud pamód falta d'agu. Mas el ka foi sempre sim: na sékulu XIX vivê la algen, d'pesk e d'kriasãu d'gadu, e té meiu d'sékulu XX inda tinha moradôr. Resposta: té meiu d'sékulu XX. Dsdê 1990 ilha ku ilhéu Branku e Razu ê rezerva natural, e na 2016 ês entrá na lista indikativa d'Patrimóniu Mundial d'UNESCO. Bo kertá? Algen d'bo família vivê, peská o passá pa Santa Luzia? Bo ta lembrá d'kes últimu moradôr? Partilhá memória ku fotografia."
+      pt: "Santa Luzia é a única das dez ilhas de Cabo Verde onde hoje não vive ninguém, sobretudo por falta de água. Mas nem sempre foi assim: no século XIX viveu lá gente, da pesca e da criação de gado, e até meados do século XX ainda havia moradores. Resposta: até meados do século XX. Desde 1990, a ilha e os ilhéus Branco e Raso são reserva natural, e em 2016 entraram na lista indicativa do Património Mundial da UNESCO. Acertaste? Alguém da tua família viveu, pescou ou passou por Santa Luzia? Lembras-te dos últimos moradores? Partilha as memórias e fotografias."
+      keaReviewed: false
+    why: "Reformulado a 26/10 a pedido do Elton: a pergunta antiga ('qual é a única ilha desabitada?') era demasiado fácil para o público do Facebook. Pergunta: \"Santa Luzia não tem ninguém, mas já teve gente: até quando viveu lá alguém?\" Opções: século XVIII / meados do século XX / nunca teve ninguém. Resposta: meados do século XX (UNESCO: habitada no século XIX e na primeira metade do século XX; macaronesian.org: até aos anos 1950 ainda lá vivia um habitante). 'Cerca de vinte pessoas no século XIX' e 'um último habitante nos anos 50' têm uma fonte só (macaronesian.org): não entram no quiz."
+    slug: santa-luzia-quiz
