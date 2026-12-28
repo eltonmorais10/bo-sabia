@@ -382,6 +382,174 @@ items:
     why: "Carrossel para guardar, pedido nos cerca de 85 comentários à Sinagoga ('que apelidos, de que ilha', Boa Vista, São Nicolau e Tabuga). Religião é a melhor categoria no Facebook. Os 6 itens, com 2 fontes cada: Benoliel (Rabat → Boa Vista, c. 1860; CVJHP + Cohen); Brigham (Mogador → Santo Antão, lápide na Penha de França; Cohen + Luxner); Auday (Tânger → Santo Antão, Salomão Auday, 1836; Cohen + Luxner); Benrós (Tânger; Abraham Benrós enterrado na Praia em 1868; Cohen + CVJHP + Luxner); Benchimol (Santa Catarina, enterrado na própria terra, lápide em hebraico; Orão segundo Cohen, Marrocos segundo Luxner: dizer as duas); Abitbol → d'Oliveira (Tânger → São Nicolau, lápide só em hebraico em Tabuga; Piazza + Cohen). Reservas: Cohen (Mogador → Santo Antão) e Pinto (Tânger ou Gibraltar). Nenhum destes factos estava no reel da Sinagoga, que só listou os apelidos. Os carrosséis têm tido pouco alcance (630 visualizações em média no Instagram), mas uma lista com o apelido de cada um é o que os seguidores pediram e convida a guardar e a identificar familiares. Avisos: Luxner é imprensa; o cemitério destruído em São Vicente continua só como testemunho."
     movedFrom: 2026-12-08 (2026-12-16)
     slug: apelidos-judeus-cabo-verde-1850
+  - id: p20270113
+    date: 2027-01-13
+    status: proposed
+    title: "O dia em que três em cada quatro eleitores foram votar: as primeiras eleições com mais de um partido (1991)"
+    hook: Três em cada quatro eleitores foram às URNAS e, pela primeira vez, o poder em Cabo Verde mudou de mãos PELO VOTO, em paz!
+    island: Cabo Verde
+    category: política
+    era: século XX
+    year: 1991
+    format: date
+    production: manual
+    calendar: dia-liberdade-democracia
+    chain: paigc-guine-cabo-verde-1975
+    sources:
+      - title: Resolução n.º 120/2025
+        publisher: Boletim Oficial (INCV)
+        type: institucional-cv
+        url: https://boe.incv.cv/Bulletins/DownloadAct?id=88268
+        quote: a Lei n.º 95/V/99, de 22 de março, consagrou o dia 13 de janeiro como feriado nacional, denominado «Dia da Liberdade e da Democracia»
+        accessed: 2026-10-23
+      - title: Constituição da República de Cabo Verde (1992), Preâmbulo
+        publisher: Assembleia Nacional (texto alojado pela OMS, CPCD)
+        type: institucional-cv
+        url: https://extranet.who.int/cpcd/sites/default/files/public_file_repository/CPV_Cabo-Verde_Constituicao-da-Republica-de-Cabo-Verde_1992.pdf
+        quote: Foi assim que a 28 de Setembro a Assembleia Nacional Popular aprovou a Lei Constitucional n.º 2/III/90 que, revogando o artigo 4º da Constituição e institucionalizando o princípio do pluralismo, consubstanciou um novo tipo de regime político. [...] Foi nesse quadro que se realizaram as primeiras eleições legislativas em Janeiro de 1991, seguidas, em Fevereiro, de eleições presidenciais. A expressiva participação das populações nessas eleições [...]
+        notes: Texto tirado do PDF pelo agente (acentos repostos); confirmar no /produce.
+        accessed: 2026-12-28
+      - title: "Cape Verde: Election Observation Mission, 1991"
+        publisher: Comissão Africana dos Direitos Humanos e dos Povos (União Africana)
+        type: institucional
+        url: https://achpr.au.int/en/mission-reports/cape-verde-election-observation-mission-1991
+        quote: The Mission was composed of delegates of the parliaments of Portugal, Brazil and Senegal as well as representatives of the Organization of African Union and the Association of African Jurists. [...] the electoral process took place in an unquestionably democratic way, where the rights of both parties were guaranteed, in an atmosphere of tranquility and an example of good citizenship.
+        accessed: 2026-12-28
+      - title: "Polity5 Country Report: Cape Verde (2018)"
+        publisher: Center for Systemic Peace (Polity5 Project)
+        type: académica
+        url: https://www.systemicpeace.org/polity/P5CapeVerde2018.pdf
+        quote: The one-party state was abolished on 28 September 1990. [...] As a result of the country's first multi-party legislative elections held January 13, 1991, the opposition MPD won 56 of the 79 seats in the legislature. [...] presidential elections were held on February 17, 1991. MPD-candidate Antonio Mascarenhas Monteiro won the election and was inaugurated on 22 March 1991.
+        accessed: 2026-12-28
+      - title: "Cabo Verde: da descolonização à abertura democrática (L. Cardoso Pereira, dissertação de mestrado), pp. 71-73"
+        publisher: Universidade Lusófona de Humanidades e Tecnologias (2013)
+        type: académica
+        url: https://recil.ulusofona.pt/bitstreams/644bc94b-1da5-4828-ba27-f70d146f6f1e/download
+        quote: A 13 de janeiro de 1991, iniciou-se um novo ciclo político com a realização das primeiras eleições legislativas livres e pluralistas em Cabo Verde, disputadas pelo PAICV e o MpD. [...] exigiu a presença de observadores internacionais para fiscalizar as primeiras eleições. [...] os restantes três círculos eleitorais do estrangeiro deviam eleger três deputados – um por círculo. A participação dos eleitores nestas eleições foi bastante expressiva - 75,3% [...] permitiu eleger 56 deputados, enquanto o PAICV obteve apenas 23 assentos parlamentares. [...] a 17 de fevereiro, foram realizadas as eleições presidenciais
+        accessed: 2026-12-28
+      - title: "Partidos e Democracia: Cabo Verde e São Tomé e Príncipe em perspectiva comparada (E. Rodrigues Sanches), 7.º Congresso Ibérico de Estudos Africanos"
+        publisher: ISCTE-IUL, repositório (2010)
+        type: académica
+        url: https://repositorio.iscte-iul.pt/bitstream/10071/2270/1/CIEA7_13_SANCHES_Partidos%20e%20Democracia.pdf
+        quote: O MPD – liderado por Carlos Veiga – foi o primeiro partido da oposição legalmente reconhecido (a 16 de Novembro de 1990). [...] o território nacional cabo-verdiano foi dividido em 16 círculos eleitorais nacionais [...] e três círculos eleitorais no estrangeiro (África, América, Europa/Resto do mundo).
+        accessed: 2026-12-28
+      - title: "Elections in Cape Verde, 1991-2016: Testing the second-order election model (J. Santana Pereira, S. Rogeiro Nina, D. Delgado), Tabelas 2 e 3 (fonte: CNE)"
+        publisher: Cadernos de Estudos Africanos, 38 (2019), pp. 67-91
+        type: académica
+        url: https://journals.openedition.org/cea/4331
+        quote: a process that was formalised by the 1991 legislative elections. These elections led to an immediate change in the incumbent and peaceful alternation in political power since then [...] 1991 PAICV 75.3
+        accessed: 2026-12-28
+    images:
+      checkedAt: 2026-12-28
+      verdict: ok
+      files:
+        - commons: File:Flag of Cape Verde (1975–1992).svg
+          depicts: A bandeira de Cabo Verde no dia da votação (época; SVG; já usada no quiz de 12/12). Não há no Commons fotos livres de 1985–1995 das eleições, da Praia nem de pessoas em Cabo Verde.
+          date: "1975"
+          license: Public domain
+        - commons: File:Praia-Assemblée nationale.jpg
+          depicts: Palácio da Assembleia Nacional, Praia (foto atual; 3523x2572). Só serve depois de confirmar com 2 fontes que já existia em 1991 (presentLink por verificar).
+          date: 2009-06-26
+          license: CC BY 2.0 (Gagum)
+    why: "Data de prioridade alta (13/1, Dia da Liberdade e da Democracia). Post de data: não há fotos livres da época para um carrossel. Ângulo nas pessoas: participação de 75,3% (Pereira 2013; CNE via Santana Pereira et al. 2019), observadores internacionais que descreveram um ambiente de tranquilidade (CADHP; Pereira), três deputados eleitos pela emigração (Sanches; Pereira), pormenor para a diáspora. Resultado só em lugares (56 de 79), porque as percentagens de votos têm versões diferentes. Presidenciais de 17/2 só com a data e o vencedor (Polity; confirmar o vencedor numa 2.ª fonte no /produce). Sem adjetivos para nenhum partido. Com a Kriolish a partir de meados de janeiro, o texto em inglês tem de lhes chegar até 6/1."
+    details:
+      - A participação foi de 75,3%, três em cada quatro eleitores inscritos (Pereira 2013, p. 72; Santana Pereira et al. 2019, dados da CNE).
+      - "Pela primeira vez a emigração elegeu deputados: 3 dos 79 lugares, um por círculo (África, América, Europa/Resto do mundo) (Sanches 2010; Pereira 2013)."
+      - Houve observadores internacionais, e a missão concluiu que o voto decorreu num ambiente de tranquilidade (CADHP 1991; Pereira 2013).
+      - O MpD só foi legalizado a 16 de novembro de 1990, menos de dois meses antes do voto (Sanches 2010; Pereira 2013).
+    facebook:
+      kea: "Bô sabia? Na 13 di Janeru di 1991, Kabu Verdi fazê se primer eleison legislativa ku más di un partidu. Tres en kada kuatu eleitor inskritu bá vota (75,3%), e pa primer bez puder mudá di mon pa votu, en pas: MpD ganhá 56 di 79 lugar na Asembleia Nasional, PAICV fika ku 23. Kel mudansa kumesa ku Lei Konstitusional di 28 di Setenbru di 1990, ki tirá artigu 4 di Konstituison, kel ki ta daba puder sô a un partidu. MpD sô foi legalizadu na 16 di Novenbru di 1990, menus di dos mês antis di votu. Observador internasional akonpanhá eleison e skrebê ma tudu kore ku tranquilidadi. Y nos emigranti tanbé tevê se deputadu: tres sírkulu na stranjer (Áfrika, Amérika, Europa). Oxi 13 di Janeru é Dia di Liberdadi y di Demokrasia. Bu ta lenbra di kel dia? Bu bá vota, bu fika na fila ku bu pai o ku bu mai, bu vota di stranjer, bu ten fotu di kel tenpu? Konta-nu na komentáriu y partilha bu memória di família: kenha ki vota, kenha ki trabadja na mesa di votu, kenha ki ta lenbra."
+      pt: "Sabias que a 13 de janeiro de 1991 Cabo Verde fez as primeiras eleições legislativas com mais de um partido? Três em cada quatro eleitores inscritos foram votar (75,3%) e, pela primeira vez, o poder mudou de mãos pelo voto, em paz: o MpD ganhou 56 dos 79 lugares da Assembleia Nacional e o PAICV ficou com 23. A mudança começou com a Lei Constitucional de 28 de setembro de 1990, que revogou o artigo 4.º da Constituição, o que dava o poder a um só partido. O MpD só foi legalizado a 16 de novembro de 1990, menos de dois meses antes do voto. Observadores internacionais acompanharam as eleições e escreveram que decorreram num ambiente de tranquilidade. Até a emigração elegeu deputados: três círculos no estrangeiro (África, América, Europa). Hoje, 13 de janeiro é o Dia da Liberdade e da Democracia. Lembras-te desse dia? Foste votar, foste com os teus pais, votaste no estrangeiro, trabalhaste numa mesa de voto? Tens fotografias desse tempo? Conta-nos nos comentários e partilha as memórias da tua família: quem votou, quem lá trabalhou, quem se lembra."
+      keaReviewed: false
+    framing:
+      kea: "Nu ta konta es data pa nu lenbra-l, sen tomá partidu: di 1975 te 1990 Kabu Verdi vive ku un partidu sô, y mudansa pa multipartidarismu fazedu pa lei y pa votu, en pas."
+      pt: "Contamos esta data para a lembrar, sem tomar partido: de 1975 a 1990 Cabo Verde viveu em partido único, e a passagem ao multipartidarismo fez-se por lei e pelo voto, em paz."
+      en: "We tell this date to remember it, without taking sides: from 1975 to 1990 Cabo Verde was a one-party state, and the move to multiparty politics came through law and the ballot, peacefully."
+  - id: p20270115
+    date: 2027-01-15
+    status: proposed
+    title: Joachim Pease, o marinheiro (provavelmente do Fogo) que ganhou a Medalha de Honra dos EUA e nunca a foi buscar
+    hook: Um marinheiro que tudo indica ser do FOGO ganhou a MEDALHA DE HONRA dos Estados Unidos, e nunca a foi buscar!
+    island: Diáspora
+    category: diáspora
+    era: século XIX
+    year: 1864
+    format: story
+    production: auto
+    chain: baleeiros-brava-1847
+    sources:
+      - title: The Search for Seaman Joachim Pease (D. Stevens e J. Ashton)
+        publisher: Naval History and Heritage Command, The Sextant (18 fev. 2020)
+        url: https://usnhistory.navylive.dodlive.mil/Recent/Article/2686980/the-search-for-seaman-joachim-pease
+        type: institucional
+        quote: Pease enlisted on January 13 for three years at the rank of Ordinary Seaman. [...] The National Archives and Records Administration transcription of the Enlistment Rendezvous lists his birthplace as "Togo Island". [...] Additional analysis of the handwriting on the rest of this page indicates that the T in Togo Island is actually an F, thus changing his birthplace to Fogo Island. [...] There is a listing for a " Joakim Pease" in the ship log of the whaling ship Kensington out of New Bedford, MA while on her 1857-1861 voyage. [...] Of those, eight were awarded to U.S. Navy people of color.
+        notes: Lido na cópia do Wayback de 2025-07-22 (o site atual deu erro de certificado).
+        accessed: 2026-12-28
+      - title: Medal of Honor awarded to Joachim Pease, USS Kearsarge (1862)
+        publisher: Naval History and Heritage Command (NHHC 1957-02-AO)
+        url: https://www.history.navy.mil/our-collections/artifacts/uniforms-and-personal-equipment/awards/medals/MedalofHonorCU0/medal-of-honor-joachim-pease.html
+        type: institucional
+        quote: "Inscribed lettering on reverse reads, “Personal Valor / JOACHIM PEASE / (Colored) Seaman / U.S.S. Kearsarge / Destruction on the Alabama / June 9, 1864.” Citation for Award: Served as seaman on board the U.S.S. Kearsarge when she destroyed the Alabama off Cherbourg, France, 19 June 1864. [...] Following the Kearsarge’s return to the United States in 1864, Joachim Pease disappeared from the historical record."
+        notes: Lido na cópia do Wayback de 2025-12-09 (o site atual deu 404).
+        accessed: 2026-12-28
+      - title: African American US Navy Medal of Honor Recipients During the Civil War (J. V. Quarstein)
+        publisher: The Mariners' Museum and Park (18 fev. 2021)
+        url: https://www.marinersmuseum.org/2021/02/african-american-us-navy-medal-of-honor-recipients-during-the-civil-war/
+        type: institucional
+        quote: Joachim Pease was a native of Fogo Island, Cape Verde Islands. [...] He enlisted in the US Navy on January 12, 1862, and was detailed to the Mohican-class sloop of war USS Kearsarge.
+        accessed: 2026-12-28
+      - title: Pease, Joachim (ficha do condecorado)
+        publisher: National Medal of Honor Museum
+        url: https://mohmuseum.org/recipient/pease-joachim
+        type: institucional
+        quote: Fogo Island [...] Served as seaman on board the USS Kearsarge when she destroyed the Alabama off Cherbourg, France, 19 June 1864.
+        accessed: 2026-12-28
+      - title: "For the 'Deliverance of Their Race': Black Civil War Sailors and the Medal of Honor (R. Sisk)"
+        publisher: Military.com, via Yahoo News (30 maio 2022)
+        url: https://www.yahoo.com/news/deliverance-race-black-civil-war-105836038.html
+        type: imprensa
+        quote: the date is wrong -- the battle was fought on June 19. [...] he never received the medal. [...] But the Navy has since concluded that he was from Fogo Island in Cape Verde, rather than Long Island [...] the embassy of Cape Verde in Washington, D.C., said there was no record of a Joachim Pease in the country's databases.
+        accessed: 2026-12-28
+      - title: Joachim Pease, Cape Verdean, may be the first African recipient of the prestigious Medal of Honor during the US Civil War (resumo da Smithsonian Magazine, 21 jun. 2023)
+        publisher: Brava News (8 jul. 2023)
+        url: https://brava.news/en/joachim-pease-caboverdean-may-be-the-first-african-recipient-of-the-prestigious-medal-of-honor-during-the-us-civil-war
+        type: imprensa
+        quote: they gathered evidence suggesting that Pease was a native of Fogo, one of the Cape Verde islands. [...] Pease's enlistment record reveals that he joined the Navy at New Bedford, a whaling port, in January 1862. [...] the Medal of Honor he won for his bravery at the Battle of Cherbourg in 1864 has remained unclaimed in a museum in Washington, D.C.
+        accessed: 2026-12-28
+    images:
+      checkedAt: 2026-12-28
+      verdict: ok
+      files:
+        - commons: File:NH 52027 (16546900123).jpg
+          depicts: Tripulação do USS Kearsarge nos postos de combate, logo depois da batalha com o CSS Alabama, junho de 1864 (época, com pessoas; 7929x5885; capa)
+          date: "1864"
+          license: Public domain
+        - commons: File:Édouard Manet, French - The Battle of the U.S.S. "Kearsarge" and the C.S.S. "Alabama" - Google Art Project.jpg
+          depicts: A batalha do Kearsarge e do Alabama, pintura de Manet (época; 4453x4805)
+          date: "1864"
+          license: Public domain
+        - commons: File:Lot-6922-19 (36028511736).jpg
+          depicts: Combate do Alabama e do Kearsarge, gravura do Illustrated London News de 2 jul. 1864 (época; 3211x1970)
+          date: "1864"
+          license: Public domain
+        - commons: File:Cape Verde Pico do Fogo wide.jpg
+          depicts: Ilha do Fogo e o Pico (foto atual de paisagem que já existia; 4256x2832)
+          date: "2011"
+          license: CC BY-SA 3.0 (Cayambe)
+    why: "Ideia da Kriolish (série da diáspora nos EUA). Diáspora é a categoria com mais visualizações nas duas redes. Segue os baleeiros sem repetir factos: uma pessoa com nome, uma batalha e uma medalha. Capa: foto de 1864 com a tripulação. Versões a dizer (regra 17): a citação oficial diz 'Born Long Island, N.Y.', o registo diz 'Togo Island', e a Marinha (NHHC) e a Mariners' Museum dizem Fogo; a embaixada de Cabo Verde disse não ter registo dele, por isso 'tudo indica'. Diz-se só 'um canhão' (n.º 1 ou n.º 2 conforme a fonte). A ligação ao baleeiro Kensington é só possível. Confirmar com o Elton como a voz lê 'Joachim Pease' (narration.say). As miniaturas do Commons não foram vistas a olho (limite da API): ver no /produce."
+    details:
+      - "O registo de alistamento em New Bedford (janeiro de 1862) dizia 'Togo Island'; a análise da letra mostrou que o T era um F: Fogo (NHHC 2020; Military.com 2022; Brava News/Smithsonian 2023)."
+      - Era carregador de um canhão do USS Kearsarge na batalha que afundou o CSS Alabama ao largo de Cherbourg, a 19 de junho de 1864 (NHHC; Mariners' Museum; Medal of Honor Museum).
+      - A medalha foi gravada com a data errada, 'June 9, 1864', quando a batalha foi a 19 (NHHC; Military.com).
+      - "Nunca recebeu a medalha: depois de 1864 desaparece dos registos, e a medalha ficou na Marinha, em Washington (NHHC; Military.com; Brava News/Smithsonian)."
+    framing:
+      kea: Pease luta na Marinha di un país ki inda tinha skravatura, y na se medalha el ta txmadu '(Colored) Seaman'; se storia é tanbe kel di txeu marinher pretu ki rejist skese.
+      pt: Pease combateu pela Marinha de um país que ainda tinha escravatura, e na medalha chamam-lhe '(Colored) Seaman'; a sua história é também a de muitos marinheiros negros que os registos esqueceram.
+      en: Pease fought for the Navy of a country that still allowed slavery, and his medal calls him a '(Colored) Seaman'; his story is also that of many Black sailors the records forgot.
+    facebook:
+      kea: "Bô sabia? Na 1864, un marinher ki, tud ta indika, era d'ilha d'Fogo ganha Medalha d'Onra, kel medalha militar más alta di Merka. Se nome era Joachim Pease. Na janer di 1862 el alista na Marinha amerikana na New Bedford, kel porto di baleer. Na rejist, se terra staba skrebedu 'Togo Island'; más tard, Marinha odja ma kel T era un F: Fogo. Na dia 19 di junh di 1864, la fora di Cherbourg, na Fransa, el era karegador di un kanhon na navio USS Kearsarge, ki afunda navio di Sul, CSS Alabama. Medalha sai ku data trokadu (9 di junh na lugar di 19), y Pease nunka ka bai buska-l: dpos di gera el dsaparse di rejist. Inda oje medalha sta guardadu pa Marinha na Washington. Ma inbaxada di Kabu Verde na Washington fla ma ka atxa rejist d'el, pur isu nu ta fla 'tud ta indika'. Bô ten alguen na bô família ki andaba na baleer o ki luta na gera di Merka? Konta-nu, manda foto: ken ki bai, ken ki lembra, ken ki ten papel antigu."
+      pt: "Sabias que, em 1864, um marinheiro que tudo indica ser da ilha do Fogo ganhou a Medalha de Honra, a mais alta condecoração militar dos Estados Unidos? Chamava-se Joachim Pease. Em janeiro de 1862 alistou-se na Marinha da União em New Bedford, o porto dos baleeiros. No registo, a terra dele ficou escrita como 'Togo Island'; mais tarde a Marinha percebeu que o T era um F: Fogo. A citação oficial chegou a dizer que tinha nascido em Long Island, Nova Iorque. A 19 de junho de 1864, ao largo de Cherbourg, em França, era carregador de um canhão do USS Kearsarge, que afundou o navio confederado CSS Alabama. Foi um dos oito marinheiros negros com a Medalha de Honra da Marinha na guerra. A medalha foi gravada com a data errada (9 de junho em vez de 19), e Pease nunca a foi buscar: depois da guerra desapareceu dos registos, e a medalha continua guardada pela Marinha, em Washington. Pode ter chegado à América num baleeiro: um 'Joakim Pease' aparece na tripulação do Kensington, de New Bedford, que partiu em 1857. A embaixada de Cabo Verde em Washington disse não ter registo dele, por isso dizemos 'tudo indica'. Tens alguém na família que andou nos baleeiros ou que serviu nas guerras da América? Conta-nos nos comentários e partilha fotografias: quem foi, quem se lembra, quem guarda papéis antigos."
+      keaReviewed: false
   - id: p20270120
     date: 2027-01-20
     status: proposed
