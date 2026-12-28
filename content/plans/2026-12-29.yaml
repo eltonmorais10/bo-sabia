@@ -550,6 +550,107 @@ items:
       kea: "Bô sabia? Na 1864, un marinher ki, tud ta indika, era d'ilha d'Fogo ganha Medalha d'Onra, kel medalha militar más alta di Merka. Se nome era Joachim Pease. Na janer di 1862 el alista na Marinha amerikana na New Bedford, kel porto di baleer. Na rejist, se terra staba skrebedu 'Togo Island'; más tard, Marinha odja ma kel T era un F: Fogo. Na dia 19 di junh di 1864, la fora di Cherbourg, na Fransa, el era karegador di un kanhon na navio USS Kearsarge, ki afunda navio di Sul, CSS Alabama. Medalha sai ku data trokadu (9 di junh na lugar di 19), y Pease nunka ka bai buska-l: dpos di gera el dsaparse di rejist. Inda oje medalha sta guardadu pa Marinha na Washington. Ma inbaxada di Kabu Verde na Washington fla ma ka atxa rejist d'el, pur isu nu ta fla 'tud ta indika'. Bô ten alguen na bô família ki andaba na baleer o ki luta na gera di Merka? Konta-nu, manda foto: ken ki bai, ken ki lembra, ken ki ten papel antigu."
       pt: "Sabias que, em 1864, um marinheiro que tudo indica ser da ilha do Fogo ganhou a Medalha de Honra, a mais alta condecoração militar dos Estados Unidos? Chamava-se Joachim Pease. Em janeiro de 1862 alistou-se na Marinha da União em New Bedford, o porto dos baleeiros. No registo, a terra dele ficou escrita como 'Togo Island'; mais tarde a Marinha percebeu que o T era um F: Fogo. A citação oficial chegou a dizer que tinha nascido em Long Island, Nova Iorque. A 19 de junho de 1864, ao largo de Cherbourg, em França, era carregador de um canhão do USS Kearsarge, que afundou o navio confederado CSS Alabama. Foi um dos oito marinheiros negros com a Medalha de Honra da Marinha na guerra. A medalha foi gravada com a data errada (9 de junho em vez de 19), e Pease nunca a foi buscar: depois da guerra desapareceu dos registos, e a medalha continua guardada pela Marinha, em Washington. Pode ter chegado à América num baleeiro: um 'Joakim Pease' aparece na tripulação do Kensington, de New Bedford, que partiu em 1857. A embaixada de Cabo Verde em Washington disse não ter registo dele, por isso dizemos 'tudo indica'. Tens alguém na família que andou nos baleeiros ou que serviu nas guerras da América? Conta-nos nos comentários e partilha fotografias: quem foi, quem se lembra, quem guarda papéis antigos."
       keaReviewed: false
+  - id: p20270117
+    date: 2027-01-17
+    status: proposed
+    title: "Claridade: a revista do Mindelo que abriu com um batuque em crioulo (1936–1960)"
+    hook: Uma revista do Mindelo abriu o primeiro número com um BATUQUE EM CRIOULO na capa, e mudou a literatura de Cabo Verde!
+    island: São Vicente
+    category: literatura
+    era: século XX
+    year: 1936
+    format: carousel
+    style: cronologia
+    production: manual
+    chain: bleza-dia-da-morna-1905
+    sources:
+      - title: Os 80 anos da Claridade
+        publisher: Expresso das Ilhas (Cabo Verde), 11 out. 2016
+        type: imprensa
+        url: https://expressodasilhas.cv/opiniao/2016/10/11/os-80-anos-da-claridade/50476
+        quote: Em Março de 1936, porém, foi lançado o grito da independência literária de Cabo Verde. [...] no frontispício do seu 1.º número apresentou três textos poéticos da tradição oral registados em língua crioula – “lantuna & 2 motivos de ‘finaçom’ (batuques da ilha de Sant’iago)”. [...] Os dois primeiros números saíram nos meses de Março e Agosto de 36; o terceiro, em Março de 37; o quarto, em Janeiro de 47; o quinto, em Setembro desse mesmo ano; o sexto, em Julho de 48; o sétimo, em Dezembro de 49; o oitavo, em Maio de 58; o nono, em Dezembro de 1960.
+        accessed: 2026-12-28
+      - title: 'Revista "Claridade": o "fincar os pés na terra" cabo-verdiano (S. Donegá Marques)'
+        publisher: Garrafa, v. 17, n. 50 (2019), UFRJ
+        type: académica
+        url: https://revistas.ufrj.br/index.php/garrafa/article/view/30953/17501
+        quote: A revista Claridade teve seu primeiro número publicado no ano de 1936 e perdurou por 24 anos, tendo seu último exemplar publicado em 1960. [...] o capítulo Bibia foi publicado no primeiro número da revista [...] o segundo exemplar da revista exaltou a morna, trazendo em sua capa a letra da morna Venus, na língua cabo-verdiana, de autoria de B. Léza (Xavier da Cruz)
+        accessed: 2026-12-28
+      - title: O modelo brasileiro e a literatura moderna cabo-verdiana (M. Brito Semedo)
+        publisher: África (CEA, USP), 22-23 (1999/2001), p. 253-265
+        type: académica
+        url: https://revistas.usp.br/africa/article/download/74846/78416/101002
+        quote: O grito da “independência literária” de Cabo Verde lançado em Março de 1936 com a publicação da Revista de Arte e Letras Claridade [...] O Movimento da Claridade irrompe com o propósito de fincar os pés na terra. [...] Logo no número 1 da Claridade (1936), Baltasar Lopes publica um capítulo do seu romance Chiquinho (1947)
+        accessed: 2026-12-28
+      - title: A revista Claridade e o discurso freyreano (T. Mio Salla)
+        publisher: Via Atlântica, n. 25 (2014), USP
+        type: académica
+        url: https://revistas.usp.br/viaatlantica/article/download/69495/97318/171639
+        quote: "Entre 1936 e 1960, de maneira assistemática, foram publicados nove números do periódico: dois em 1936; um em 1937; dois em 1947; um em 1948; um em 1949; um em 1958 e um último em 1960."
+        accessed: 2026-12-28
+      - title: As «sombras» da Claridade (V. Barros)
+        publisher: Comunidades Imaginadas, Imprensa da Universidade de Coimbra (2008)
+        type: académica
+        url: https://dl.uc.pt/rest/bitstreams/11360541/retrieve
+        quote: teve como principais figuras fundacionais Jorge Barbosa, Manuel lopes, Baltasar lopes [...] o centro editorial da revista era a cidade do Mindelo [...] a finaçom (cantiga popular) que veio publicada na capa de rosto do primeiro número da revista; e também de uma morna – Venus – de xavier da Cruz, no segundo número.
+        accessed: 2026-12-28
+    images:
+      checkedAt: 2026-12-28
+      verdict: ok
+      note: "COM RESERVAS: as fotos de época (São Vicente 1941–43, Luís Henriques, domínio público) têm só 381–990 px e pedem fit contain; não há retratos livres dos fundadores; a capa do n.º 1 no Commons tem 201x259 e licença duvidosa. Folha de contacto em scratchpad do Claude (pode ter desaparecido)."
+      files:
+        - commons: File:LG&CD - CaboVerde Festa Povo.jpg
+          depicts: Festa popular em São Vicente (990x615; capa)
+          date: 1941–1943
+          license: Public domain
+        - commons: File:LG&CD - Cabo Verde Festa2.jpg
+          depicts: Batuque na Ribeira de São João, São Vicente (625x408)
+          date: 1943-06-24
+          license: Public domain
+        - commons: File:LG&CD - Cabo Verde M indelo V2.jpg
+          depicts: Porto Grande do Mindelo, out. 1941 (611x406)
+          date: 1941-10
+          license: Public domain
+        - commons: File:LG&CG - Cabo Verde Edif Governador2.jpg
+          depicts: Palácio do Governador, Mindelo (610x296)
+          date: 1942-05-01
+          license: Public domain
+        - commons: File:LG&CD - CaboVerde Milho.jpg
+          depicts: Mulheres a pilar milho, São Vicente (390x509)
+          date: 1943-05
+          license: Public domain
+        - commons: File:LG&CD - CaboVerde PorSol.jpg
+          depicts: Pôr do sol sobre o Monte Cara (381x499)
+          date: 1943-05
+          license: Public domain
+        - commons: File:Monument to Baltasar Lopes da Silva Mindelo.jpg
+          depicts: Monumento a Baltasar Lopes (foto atual; 3989x2889)
+          date: "2022"
+          license: CC BY-SA 4.0
+        - commons: File:Liceu Gil Eanes -liceu velho- Mindelo, São Vicente .jpg
+          depicts: Liceu velho Gil Eanes (foto atual; 3264x2448)
+          date: "2018"
+          license: CC BY-SA 4.0
+    why: "90 anos da Claridade em 2026; literatura de São Vicente, ainda sem post. Cronologia para guardar (1935–1960), um pormenor por slide: Arquipélago (1935), batuque em crioulo na capa do n.º 1 e 'Bibia', a morna 'Venus' de B.Léza na capa do n.º 2 (liga ao post do B.Léza), dez anos calada depois de 1937, regresso em 1947, fim em dezembro de 1960: nove números em 24 anos. Avisos: sem fonte institucional cabo-verdiana em linha; o Expresso de 2016 diz '34 anos' (erro, são 24); n.º 8 em 1958 (Carvalho dá também 1959); leva framing (saiu sob o Estado Novo, com censura). Fora por só 1 fonte: Manuel Lopes como diretor, pormenores da vida de Jorge Barbosa, páginas de cada número."
+    slidesDraft:
+      - "1 (big) Mindelo, São Vicente: Uma revista do Mindelo abriu o primeiro número com um *batuque em crioulo* na capa, e mudou a literatura de Cabo Verde!"
+      - "2 (big) Claridade, 1936–1960: Só *9 números em 24 anos*, e 90 anos depois o Mindelo ainda a celebra. Desliza →"
+      - "3 · 1935: Jorge Barbosa publica *Arquipélago*, o prelúdio da revista."
+      - "4 · 1936 (março): N.º 1. Na capa, em crioulo e sem tradução: *lantuna & 2 motivos de finaçom (batuques da ilha de Sant'Iago)*. Lá dentro, 'Bibia', do Chiquinho de Baltasar Lopes."
+      - "5 · 1936 (agosto): N.º 2. Na capa, a morna *Venus*, de B.Léza, em crioulo."
+      - "6 · 1937 (março): N.º 3. Depois, a revista *cala-se dez anos*."
+      - "7 · 1947: Regressa com o n.º 4 (janeiro) e o n.º 5 (setembro). No mesmo ano, o *Chiquinho* sai em livro."
+      - "8 · 1960 (dezembro): N.º 9, o último. Nove números ao todo."
+      - "9 (resumo) Fincar os pés na terra: Baltasar Lopes, Jorge Barbosa e Manuel Lopes quiseram escrever Cabo Verde a partir do chão que pisavam: o *crioulo*, o batuque, a morna."
+      - 10 (pergunta) E na tua família? Alguém guardou um número da Claridade? Os teus avós conheceram os claridosos no Mindelo? · Guarda para mais tarde
+    facebook:
+      kea: "Bô Sabia? Un revista di Mindelo abri se primer númer ku un batuku na kriolu na kapa! Foi na marsu di 1936: 'lantuna & 2 motivos de finaçom (batuques da ilha de Sant'Iago)'. Kel revista txomaba Claridade, e kes amigu ki fazê-l era Baltasar Lopes, Jorge Barbosa i Manuel Lopes, ku otus. Na primer númer, Baltasar Lopes pô 'Bibia', un kapítlu di Chiquinho; na sigundu, na agostu di 1936, kapa tinha morna 'Venus' di B.Léza, na kriolu. Dpos di terser númer, na marsu di 1937, revista kalá dés anu. El volta na 1947, i últimu númer sai na dezembru di 1960: nove númer na 24 anu. Kes klaridozu kriaba 'fincar os pés na terra': skrebê Kabu Verdi a partir di txon ki ses pé tava pizá. Bo família ten un númer di Claridade guardadu? Bo avô o bo avó konxeba Baltasar, Jorge Barbosa o Manuel Lopes na Mindelo? Kontá-nu, partilhá fotografia: kenha ki ta lembrá, kenha ki ten fotografia!"
+      pt: "Sabias que uma revista do Mindelo abriu o primeiro número com um batuque em crioulo na capa? Foi em março de 1936: 'lantuna & 2 motivos de finaçom (batuques da ilha de Sant'Iago)', sem tradução. A revista chamava-se Claridade, e fizeram-na Baltasar Lopes, Jorge Barbosa e Manuel Lopes, com outros amigos. No n.º 1, Baltasar Lopes publicou 'Bibia', um capítulo do seu Chiquinho; no n.º 2, em agosto de 1936, a capa trazia a morna 'Venus', de B.Léza, em crioulo. Depois do n.º 3, em março de 1937, a revista calou-se dez anos. Voltou em 1947, o ano em que o Chiquinho saiu em livro, e o último número saiu em dezembro de 1960: nove números em 24 anos. Os claridosos queriam 'fincar os pés na terra': escrever Cabo Verde a partir do chão que pisavam. A revista saiu sob a ditadura do Estado Novo e a sua censura. A tua família tem algum número da Claridade guardado? Os teus avós conheceram Baltasar Lopes, Jorge Barbosa ou Manuel Lopes no Mindelo? Conta-nos e partilha fotografias: quem se lembra, quem tem fotografias."
+      keaReviewed: false
+    framing:
+      kea: Claridade sai na tenpu di ditadura di Stadu Novu, ku sensura; nu ta kontá se storia sen elójiu a nenhun rejimi.
+      pt: A Claridade saiu no tempo da ditadura do Estado Novo, com censura; contamos a sua história sem elogio a nenhum regime.
+      en: Claridade was published under the Estado Novo dictatorship, with censorship; we tell its story without praise for any regime.
   - id: p20270120
     date: 2027-01-20
     status: proposed
