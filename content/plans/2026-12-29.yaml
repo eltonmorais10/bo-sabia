@@ -382,3 +382,99 @@ items:
     why: "Carrossel para guardar, pedido nos cerca de 85 comentários à Sinagoga ('que apelidos, de que ilha', Boa Vista, São Nicolau e Tabuga). Religião é a melhor categoria no Facebook. Os 6 itens, com 2 fontes cada: Benoliel (Rabat → Boa Vista, c. 1860; CVJHP + Cohen); Brigham (Mogador → Santo Antão, lápide na Penha de França; Cohen + Luxner); Auday (Tânger → Santo Antão, Salomão Auday, 1836; Cohen + Luxner); Benrós (Tânger; Abraham Benrós enterrado na Praia em 1868; Cohen + CVJHP + Luxner); Benchimol (Santa Catarina, enterrado na própria terra, lápide em hebraico; Orão segundo Cohen, Marrocos segundo Luxner: dizer as duas); Abitbol → d'Oliveira (Tânger → São Nicolau, lápide só em hebraico em Tabuga; Piazza + Cohen). Reservas: Cohen (Mogador → Santo Antão) e Pinto (Tânger ou Gibraltar). Nenhum destes factos estava no reel da Sinagoga, que só listou os apelidos. Os carrosséis têm tido pouco alcance (630 visualizações em média no Instagram), mas uma lista com o apelido de cada um é o que os seguidores pediram e convida a guardar e a identificar familiares. Avisos: Luxner é imprensa; o cemitério destruído em São Vicente continua só como testemunho."
     movedFrom: 2026-12-08 (2026-12-16)
     slug: apelidos-judeus-cabo-verde-1850
+  - id: p20270120
+    date: 2027-01-20
+    status: proposed
+    title: "O dia em que a chuva voltou: Amílcar Cabral na Praia, depois da fome (1949)"
+    hook: Amílcar Cabral viu a CHUVA voltar a Santiago depois de anos de fome, e escreveu sobre a Praia inteira a correr para ver as cheias!
+    island: Santiago
+    category: literatura
+    era: século XX
+    year: 1949
+    format: date
+    production: manual
+    calendar: dia-nacionalidade-herois-nacionais
+    chain: desastre-assistencia-1949
+    sources:
+      - title: Algumas considerações acerca das chuvas (Amílcar Lopes Cabral), p. 6; sumário na p. 2
+        publisher: Cabo Verde – Boletim de Propaganda e Informação, ano I, n.º 1, Praia, 1-10-1949 (Hemeroteca Digital, Câmara Municipal de Lisboa)
+        type: institucional
+        url: https://hemerotecadigital.cm-lisboa.pt/Periodicos/CaboVerde/N01/CaboVerde_master/CaboVerde_BoletimdePropagandaeInformação_Ano1_N01_01Out1949.pdf
+        quote: Após 4 anos de seca [...] Foi, segundo toda a gente conserva devotadamente na memória, na madrugada de 18 de Agosto, último, que teve real início a quadra das chuvas. A cidade da Praia, alvoroçada, incrédula, duvidosa da notícia, acorreu pressurosa ao Monteagarro, a todos os parapeitos, para ver «com os seus olhos» as grandes cheias [...] «A chuva voltou! E vai chover de verdade, porque já houve cheias!»
+        notes: "Texto tirado do PDF digitalizado (OCR), só com gralhas evidentes corrigidas. Na mesma edição, a notícia 'Chuvas abundantes em todas as ilhas' fala de 'cinco anos seguidos de seca' (Cabral diz 4): duas versões, regra 17. O boletim era o órgão de propaganda do governo colonial e Cabral liga a chuva à chegada do novo governador: não o apresentar como texto de resistência."
+        accessed: 2026-12-28
+      - title: "Boletim de Propaganda e Informação: fotocópia de artigo de Amílcar Cabral 'Algumas considerações acerca das chuvas' (cota 07701.034, Arquivo Amílcar Cabral)"
+        publisher: Casa Comum – Fundação Mário Soares e Maria Barroso
+        type: institucional
+        url: http://casacomum.org/cc/visualizador?pasta=07701.034
+        quote: Fotocópia de artigo de Amílcar Cabral "Algumas considerações acerca das chuvas". [...] quinta, 8 de setembro de 1949
+        accessed: 2026-12-28
+      - title: Transcrição do comentário de Amílcar Cabral na Rádio Club de Cabo Verde (cota 10193.001.003, Arquivo Mário Pinto de Andrade)
+        publisher: Casa Comum – Fundação Mário Soares e Maria Barroso
+        type: institucional
+        url: http://casacomum.org/cc/visualizador?pasta=10193.001.003
+        quote: Transcrição do comentário de Amílcar Cabral, na Rádio Club de Cabo Verde [...] Cabo Verde é um território rico e de grandes possibilidades industriais
+        accessed: 2026-12-28
+      - title: Caderno de Mário de Andrade com anotações sobre o percurso de Amílcar Cabral durante os anos 40 (cota 10193.001.001)
+        publisher: Casa Comum – Fundação Mário Soares e Maria Barroso
+        type: institucional
+        url: http://casacomum.org/cc/visualizador?pasta=10193.001.001
+        quote: Caderno de Mário de Andrade com anotações sobre o percurso de Amílcar Cabral durante os anos 40. [...] colaboração na Rádio Clube de Cabo Verde, poesia, prosa [...] programa do Rádio Club da Praia [...] 15 de outubro de 1949
+        accessed: 2026-12-28
+      - title: The Political Thought of Amílcar Cabral (Ronald H. Chilcote), p. 374, nota 1
+        publisher: The Journal of Modern African Studies, 6(3), 1968, Cambridge University Press
+        type: académica
+        url: https://www.cambridge.org/core/journals/journal-of-modern-african-studies/article/political-thought-of-amlicar-cabral/B5DC0E6CD165D9199298C75EDCB2B93E
+        quote: Cabral also published a short poem, 'Regresso…', in Cabo Verde, I, November 1949.
+        accessed: 2026-12-28
+      - title: Amílcar Cabral (Comissão Comemorativa 50 Anos do 25 de Abril)
+        publisher: 50anos25abril.pt
+        type: institucional
+        url: https://50anos25abril.pt/historia/amilcar-cabral/
+        quote: Aos oito anos, a família levou-o para Cabo Verde. Estudou no Liceu de São Vicente, no Mindelo, e viveu na Praia [...] arquipélago que revisitara em 1949, em período de férias, como testemunha o poema «Regresso…»
+        accessed: 2026-12-28
+      - title: Regresso (Amílcar Cabral), in Antologia Poética da Guiné-Bissau, Editorial Inquérito, 1990
+        publisher: Arquivo Marxista na Internet (marxists.org)
+        type: geral
+        url: https://www.marxists.org/portugues/cabral/ano/mes/40.htm
+        quote: Mamãe Velha, venha ouvir comigo [...] A chuva amiga, Mamãe Velha, a chuva, [...] Que a terra, agora, é mesmo Cabo Verde.
+        accessed: 2026-12-28
+      - title: As secas e as fomes na iconografia colonial de Cabo Verde (séc. XIX–XX) (J. M. Borges Tavares e A. M. Gomes Furtado Moreira, Instituto do Arquivo Nacional de Cabo Verde), pp. 173-191
+        publisher: Cartas diferentes. Revista canaria de patrimonio documental, n.º 19 (2023)
+        type: institucional-cv
+        url: https://dialnet.unirioja.es/descarga/articulo/9352810.pdf
+        quote: "As fomes de 1946 a 1949, as últimas com enorme mortalidade nas ilhas e que ficaram marcadas: por uma elevada taxa de emigração de cabo-verdianos, sobretudo, para S. Tomé, em 1947 e pelo «Desastre da Assistência» em 1949"
+        accessed: 2026-12-28
+    images:
+      checkedAt: 2026-12-28
+      verdict: ok
+      files:
+        - commons: File:Cabral 1.png
+          depicts: Retrato de Amílcar Cabral, datado de 2-9-1948, um ano antes da viagem de 1949 (Casa Comum 05221.000.001); 1122x1560. Já entrou no reel estudantes-braganca-2025.
+          date: "1948"
+          license: Public domain
+    why: "Data de prioridade alta (Lei n.º 4/IX/2016). Ângulo novo: o próprio Cabral, aos 24 anos, de férias na Praia, a descrever o regresso da chuva depois da fome de 1946–1949; encadeia com o Desastre da Assistência, um dos reels de maior alcance. Imagem única (date): não há no Commons imagens livres da Praia dos anos 40 com resolução para um carrossel. Fora do texto, com só 1 fonte: a proibição do programa de rádio, a morna 'Vulcan-Bar' com Jotamont, o trabalho da mãe numa fábrica de peixe."
+    details:
+      - As chuvas começaram na madrugada de 18 de agosto de 1949, e a Praia correu ao Monteagarro e aos parapeitos para ver as cheias 'com os seus olhos' (Boletim Cabo Verde n.º 1, p. 6; Casa Comum 07701.034).
+      - "A frase que correu as ilhas, segundo Cabral: 'A chuva voltou! E vai chover de verdade, porque já houve cheias!' (Boletim Cabo Verde n.º 1, p. 6; Casa Comum 07701.034)."
+      - "No mesmo ano publicou no mesmo boletim o poema 'Regresso…': 'Que a terra, agora, é mesmo Cabo Verde.' (Chilcote 1968; 50 Anos do 25 de Abril; Antologia Poética da Guiné-Bissau, 1990)."
+    facebook:
+      kea: |
+        Bô sabia? Amílcar Cabral oiá txuva volta pa Santiagu dipôs di anus di seka y fómi, y el skrebê sobri kel dia.
+        Na veron di 1949, el era studanti di agronomia na Lisboa y el staba di féria na Praia. Na madrugada di 18 di agostu, txuva kumesá ta kai. Na se artigu "Algumas considerações acerca das chuvas", ki sai na purmeru númeru di boletin "Cabo Verde" (Praia, 1 di otubru di 1949), el kontá ma povu di Praia kóre pa Monteagarro pa oiá kes xeia ku ses odju, y ma un frasi kóre tudu ilha: "A txuva voltá! Y ta bai txobe di verdadi, pamodi dja tebe xeia!"
+        Es era fin di fómi di 1946 a 1949, kel últimu ku txeu mórti na ilha, kel mésmu di Dezastri di Asisténsia, na Praia, na fevereru di kel anu. Cabral ta skrebê "4 anu di seka"; na mésmu boletin, un notísia ta fala di sinku.
+        Na mésmu anu el publiká un poema, "Regresso…", ki ta kaba ku un vérsu ki txeu genti konxe: "Que a terra, agora, é mesmo Cabo Verde."
+        Na 20 di janeru, Dia di Nasionalidadi y di Erói Nasional, nu ta lembra-l ku se própi palavra, di un tenpu di seka y di speransa.
+        Bô família ta lembra di kes anu di seka di 1940? Di dia ki txuva voltá? Kenha ki tem storia, karta ô fotografia di kel tenpu? Kontá-nu na komentáriu!
+      pt: |
+        Sabias que Amílcar Cabral viu a chuva voltar a Santiago depois de anos de seca e fome, e escreveu sobre esse dia?
+        No verão de 1949, era estudante de agronomia em Lisboa e passava férias na Praia. Na madrugada de 18 de agosto, a chuva começou a cair. No artigo "Algumas considerações acerca das chuvas", publicado no primeiro número do boletim "Cabo Verde" (Praia, 1 de outubro de 1949), contou que a cidade da Praia, "alvoroçada, incrédula", correu ao Monteagarro e aos parapeitos para ver as cheias "com os seus olhos", e que uma frase correu o arquipélago: "A chuva voltou! E vai chover de verdade, porque já houve cheias!"
+        Era o fim da fome de 1946–1949, a última com enorme mortalidade nas ilhas, a mesma do Desastre da Assistência, na Praia, em fevereiro desse ano. Cabral escreve "4 anos de seca"; na mesma edição do boletim, uma notícia fala em cinco.
+        Nesse ano publicou também o poema "Regresso…", que fala da "chuva amiga": "Que a terra, agora, é mesmo Cabo Verde."
+        Neste 20 de janeiro, Dia da Nacionalidade e dos Heróis Nacionais, lembramo-lo pelas suas próprias palavras, num tempo de seca e de esperança.
+        A tua família lembra-se dos anos de seca de 1940? Do dia em que a chuva voltou? Quem tem histórias, cartas ou fotografias desse tempo? Conta-nos nos comentários.
+      keaReviewed: false
+    framing:
+      kea: Nu ta kontá fatu di vida di Amílcar Cabral, sen fazi omenaji a ninhun partidu ô rejimi; kada família ten se própi memória di kolonialismu, di fómi y di luta.
+      pt: Contamos factos da vida de Amílcar Cabral sem homenagear nenhum partido ou regime; cada família guarda a sua própria memória do colonialismo, da fome e da luta.
+      en: We tell facts from Amílcar Cabral's life without honouring any party or regime; every family holds its own memory of colonialism, famine and struggle.
